@@ -13,9 +13,9 @@ Click the file format that you want and copy the URL.
 
 |File|Content|Count|
 |----|-------|-----|
-|[data.txt](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.txt)|`ip_address:port` combined (seperated new line)|344|
-|[data.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.json)|`ip, port`|344|
-|[data-with-geolocation.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data-with-geolocation.json)|`ip, port, geolocation`|344|
+|[data.txt](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.txt)|`ip_address:port` combined (seperated new line)|313|
+|[data.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.json)|`ip, port`|313|
+|[data-with-geolocation.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data-with-geolocation.json)|`ip, port, geolocation`|313|
 
 ## Sources
 
@@ -39,26 +39,26 @@ Click the file format that you want and copy the URL.
 
 |#|Ip|Port|Country|City|Internet Service Provider|
 |-|--|----|-------|----|-------------------------|
-|1|198.199.86.11|3128|United States|North Bergen|DigitalOcean, LLC|
-|2|4.144.146.21|80|Singapore|Singapore|Microsoft Corporation|
-|3|154.92.133.66|8080|Japan|Tokyo|Stacks Inc|
-|4|42.112.14.230|2099|Vietnam|Hanoi|Vietnam Internet Network Information Center|
-|5|159.203.61.169|3128|Canada|Toronto|DigitalOcean, LLC|
-|6|58.69.124.137|8080|Philippines|Antipolo City|Philippine Long Distance Telephone Co.|
-|7|34.43.46.91|80|United States|Mountain View|Google LLC|
-|8|103.82.20.76|8080|Vietnam|Dich Vong|INETACADEMY|
-|9|81.168.119.85|5443|United Kingdom|Maidenhead|Iomart Cloud Services Limited|
-|10|20.98.234.24|8080|United States|Boydton|Microsoft Corporation|
-|11|5.198.179.172|10800|Iran|Isfahan|Iran Telecommunication Company PJS|
-|12|102.244.78.61|8082|Cameroon|Maroua|Orange CAM INTERNET|
-|13|31.223.16.134|8888|Türkiye|Çankaya|TurkNet Iletisim Hizmetleri|
-|14|158.247.125.5|9443|Colombia|Bogotá|Oracle Corporation|
-|15|157.15.62.50|8080|Indonesia|Malang|AMAN ISP Customer Malang|
-|16|158.101.152.7|7890|Japan|Tokyo|Oracle Corporation|
-|17|27.69.71.254|2109|Vietnam|Cẩm Thủy|Viettel Group|
-|18|129.153.97.250|9443|United States|Phoenix|Oracle Corporation|
-|19|161.22.33.213|999|Venezuela|Caracas|THUNDERNET, C.A|
-|20|20.235.56.94|8080|India|Chennai|Microsoft Corporation|
+|1|154.92.133.66|8080|Japan|Tokyo|Stacks Inc|
+|2|198.199.86.11|3128|United States|North Bergen|DigitalOcean, LLC|
+|3|4.144.146.21|80|Singapore|Singapore|Microsoft Corporation|
+|4|8.219.97.248|80|Singapore|Singapore|Alibaba Cloud (Singapore) Private Limited|
+|5|34.43.46.91|80|United States|Mountain View|Google LLC|
+|6|159.203.61.169|3128|Canada|Toronto|DigitalOcean, LLC|
+|7|20.98.234.24|8080|United States|Boydton|Microsoft Corporation|
+|8|158.247.125.5|9443|Colombia|Bogotá|Oracle Corporation|
+|9|102.244.78.61|8084|Cameroon|Maroua|Orange CAM INTERNET|
+|10|81.168.119.85|5443|United Kingdom|Maidenhead|Iomart Cloud Services Limited|
+|11|43.161.205.36|80|Hong Kong|Hong Kong|Shenzhen Tencent Computer Systems Company Limited|
+|12|129.153.97.250|9443|United States|Phoenix|Oracle Corporation|
+|13|160.202.42.156|80|Indonesia|Jakarta|Jakarta 5 8 Iconpln|
+|14|20.235.56.94|8080|India|Chennai|Microsoft Corporation|
+|15|103.237.102.191|11111|Germany|Frankfurt am Main|Zenlayer Inc|
+|16|173.212.207.102|1214|France|Lauterbourg|Contabo GmbH|
+|17|65.109.184.151|8443|Finland|Helsinki|Hetzner Online GmbH|
+|18|34.43.46.91|80|United States|Mountain View|Google LLC|
+|19|116.104.52.59|2087|Vietnam|Nam Định|Viettel Group|
+|20|171.253.91.148|2087|Vietnam|Hanoi|Viettel Corporation|
 
 
 
