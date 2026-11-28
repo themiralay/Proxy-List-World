@@ -13,9 +13,9 @@ Click the file format that you want and copy the URL.
 
 |File|Content|Count|
 |----|-------|-----|
-|[data.txt](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.txt)|`ip_address:port` combined (seperated new line)|470|
-|[data.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.json)|`ip, port`|470|
-|[data-with-geolocation.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data-with-geolocation.json)|`ip, port, geolocation`|470|
+|[data.txt](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.txt)|`ip_address:port` combined (seperated new line)|422|
+|[data.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.json)|`ip, port`|422|
+|[data-with-geolocation.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data-with-geolocation.json)|`ip, port, geolocation`|422|
 
 ## Sources
 
@@ -42,23 +42,23 @@ Click the file format that you want and copy the URL.
 |1|4.144.146.21|80|Singapore|Singapore|Microsoft Corporation|
 |2|4.144.146.21|80|Singapore|Singapore|Microsoft Corporation|
 |3|20.98.234.24|8080|United States|Boydton|Microsoft Corporation|
-|4|34.43.46.91|80|United States|Mountain View|Google LLC|
-|5|20.98.234.24|8080|United States|Boydton|Microsoft Corporation|
-|6|116.104.52.59|2033|Vietnam|Nam Định|Viettel Group|
-|7|120.136.23.176|8800|China|Beijing|China Unicom Beijing Province Network|
-|8|45.195.91.59|8080|India|Noida|Real Time Data Services Private Limited|
-|9|183.88.218.225|8080|Thailand|Kanchanaburi|Triple T Broadband Public Company Limited|
-|10|58.187.97.254|2026|Vietnam|Ho Chi Minh City|FPT Telecom Company|
-|11|173.212.207.102|1214|France|Lauterbourg|Contabo GmbH|
-|12|144.124.251.24|10124|The Netherlands|Amsterdam|Servers Tech Fzco|
-|13|144.124.251.24|10124|The Netherlands|Amsterdam|Servers Tech Fzco|
-|14|144.124.251.24|10124|The Netherlands|Amsterdam|Servers Tech Fzco|
-|15|160.30.204.24|10001|Vietnam|Vinhomes Smart City|TVC|
-|16|144.124.251.24|10124|The Netherlands|Amsterdam|Servers Tech Fzco|
-|17|144.124.251.24|10124|The Netherlands|Amsterdam|Servers Tech Fzco|
-|18|144.124.251.24|10124|The Netherlands|Amsterdam|Servers Tech Fzco|
-|19|144.124.251.24|10124|The Netherlands|Amsterdam|Servers Tech Fzco|
-|20|173.212.207.102|1214|France|Lauterbourg|Contabo GmbH|
+|4|45.195.91.59|8080|India|Noida|Real Time Data Services Private Limited|
+|5|120.136.23.176|9480|China|Beijing|China Unicom Beijing Province Network|
+|6|34.43.46.91|80|United States|Mountain View|Google LLC|
+|7|20.98.234.24|8080|United States|Boydton|Microsoft Corporation|
+|8|34.43.46.91|80|United States|Mountain View|Google LLC|
+|9|116.104.52.59|2033|Vietnam|Nam Định|Viettel Group|
+|10|45.195.91.59|8080|India|Noida|Real Time Data Services Private Limited|
+|11|180.180.217.52|80|Thailand|Chon Buri|TOT Public Company Limited|
+|12|120.136.23.176|9480|China|Beijing|China Unicom Beijing Province Network|
+|13|173.212.207.102|1214|France|Lauterbourg|Contabo GmbH|
+|14|120.136.23.176|9480|China|Beijing|China Unicom Beijing Province Network|
+|15|179.63.6.239|999|Peru|Lima|RED AMONES S.A.C.|
+|16|50.238.106.26|3128|United States|Atlanta|Comcast Cable Communications, LLC|
+|17|200.48.64.107|999|Peru|El Pedregal|Telefonica del Peru S.A.A.|
+|18|173.212.207.102|1214|France|Lauterbourg|Contabo GmbH|
+|19|89.43.133.116|8080|Syria|Ḩīsh|High Speed For Internet Services L.L.C|
+|20|216.125.18.67|3128|United States|Brookfield|Illinois Century Network|
 
 
 
