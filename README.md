@@ -13,9 +13,9 @@ Click the file format that you want and copy the URL.
 
 |File|Content|Count|
 |----|-------|-----|
-|[data.txt](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.txt)|`ip_address:port` combined (seperated new line)|490|
-|[data.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.json)|`ip, port`|490|
-|[data-with-geolocation.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data-with-geolocation.json)|`ip, port, geolocation`|490|
+|[data.txt](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.txt)|`ip_address:port` combined (seperated new line)|504|
+|[data.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.json)|`ip, port`|504|
+|[data-with-geolocation.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data-with-geolocation.json)|`ip, port, geolocation`|504|
 
 ## Sources
 
@@ -40,25 +40,25 @@ Click the file format that you want and copy the URL.
 |#|Ip|Port|Country|City|Internet Service Provider|
 |-|--|----|-------|----|-------------------------|
 |1|4.144.146.21|80|Singapore|Singapore|Microsoft Corporation|
-|2|34.96.238.40|8080|Hong Kong|Hong Kong|Google LLC|
-|3|103.82.20.76|8080|Vietnam|Dich Vong|INETACADEMY|
-|4|158.247.125.5|9443|Colombia|Bogotá|Oracle Corporation|
-|5|198.199.86.11|3128|United States|North Bergen|DigitalOcean, LLC|
-|6|159.203.61.169|3128|Canada|Toronto|DigitalOcean, LLC|
-|7|129.153.97.250|9443|United States|Phoenix|Oracle Corporation|
-|8|113.53.29.48|80|Thailand|Phuket|TOT Public Company Limited|
-|9|210.8.69.103|808|Australia|Sydney|AAPT Limited|
-|10|38.44.17.142|999|Dominican Republic|Yamasá|REYNOSO, S.R.L.|
-|11|103.247.14.146|8080|Indonesia|Magelang|TERABIT|
-|12|161.22.37.17|999|Venezuela|Petare|THUNDERNET, C.A.|
-|13|182.52.149.68|80|Thailand|Bangkok|TOT Public Company Limited|
-|14|160.19.16.66|8080|Indonesia|Tanjungbalai|PT Media Balai Nusa|
-|15|201.4.69.164|8080|Turkey|Kilis|High Speed For Internet Services L.L.C|
-|16|158.101.152.7|7890|Japan|Tokyo|Oracle Corporation|
-|17|103.179.84.143|8080|Indonesia|Boyolali|PT CYB Media Group|
-|18|103.4.76.242|1111|Indonesia|Depok|PT Khazanah Net Indonesia|
-|19|101.255.151.246|8080|Indonesia|Central Jakarta|PT Remala Abadi|
-|20|163.223.118.99|8087|Indonesia|Dumai|PT Dra Net Solution|
+|2|43.161.205.36|80|Hong Kong|Hong Kong|Shenzhen Tencent Computer Systems Company Limited|
+|3|159.203.61.169|3128|Canada|Toronto|DigitalOcean, LLC|
+|4|171.253.91.148|2087|Vietnam|Hanoi|Viettel Corporation|
+|5|20.98.234.24|8080|United States|Boydton|Microsoft Corporation|
+|6|45.43.60.220|8080|Japan|Tokyo|Zenlayer Inc|
+|7|198.199.86.11|3128|United States|North Bergen|DigitalOcean, LLC|
+|8|38.226.243.191|8080|Indonesia|Randudongkal|PT Putra Garsel Interkoneksi|
+|9|116.104.52.124|2052|Vietnam|Nam Định|Viettel Group|
+|10|115.79.70.69|8470|Vietnam|Ho Chi Minh City|VIETELftth|
+|11|103.60.173.173|8080|Bangladesh|Dhaka|Mazeda Networks Limited|
+|12|116.206.61.254|9104|Bangladesh|Dhaka|aamra Outsourcing Ltd.|
+|13|180.191.142.188|8080|Philippines|Makati City|Globe Telecom|
+|14|103.193.144.91|8080|Indonesia|Batam|PT Lintas Jaringan Nusantara|
+|15|36.88.111.250|8787|Indonesia|Jakarta|PT. Telekomunikasi Indonesia|
+|16|103.188.173.99|8080|Indonesia|Jakarta|PT Satria Digital Media|
+|17|27.74.247.173|8080|Vietnam|Ho Chi Minh City|Newass2011xDSLHN|
+|18|103.237.102.191|11111|Germany|Frankfurt am Main|Zenlayer Inc|
+|19|116.104.52.59|2113|Vietnam|Nam Định|Viettel Group|
+|20|202.138.242.31|9090|Indonesia|Bandung|PT Melvar Lintasnusa|
 
 
 
