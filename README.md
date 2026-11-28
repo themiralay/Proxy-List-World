@@ -13,9 +13,9 @@ Click the file format that you want and copy the URL.
 
 |File|Content|Count|
 |----|-------|-----|
-|[data.txt](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.txt)|`ip_address:port` combined (seperated new line)|250|
-|[data.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.json)|`ip, port`|250|
-|[data-with-geolocation.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data-with-geolocation.json)|`ip, port, geolocation`|250|
+|[data.txt](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.txt)|`ip_address:port` combined (seperated new line)|309|
+|[data.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.json)|`ip, port`|309|
+|[data-with-geolocation.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data-with-geolocation.json)|`ip, port, geolocation`|309|
 
 ## Sources
 
@@ -40,25 +40,25 @@ Click the file format that you want and copy the URL.
 |#|Ip|Port|Country|City|Internet Service Provider|
 |-|--|----|-------|----|-------------------------|
 |1|47.254.213.60|1081|Malaysia|Kuala Lumpur|Alibaba Cloud LLC|
-|2|171.253.91.148|2113|Vietnam|Hanoi|Viettel Corporation|
+|2|20.98.234.24|8080|United States|Boydton|Microsoft Corporation|
 |3|129.153.97.250|9443|United States|Phoenix|Oracle Corporation|
-|4|20.98.234.24|8080|United States|Boydton|Microsoft Corporation|
-|5|47.254.213.60|1081|Malaysia|Kuala Lumpur|Alibaba Cloud LLC|
-|6|120.136.23.170|80|China|Beijing|China Unicom Beijing Province Network|
-|7|102.244.78.61|8082|Cameroon|Maroua|Orange CAM INTERNET|
-|8|202.62.84.210|53281|India|Gudivāda|CityOnline Services Ltd|
-|9|210.8.69.103|808|Australia|Sydney|AAPT Limited|
-|10|36.92.61.75|8080|Indonesia|Jakarta|Telekomunikasi Indonesia|
+|4|120.136.23.170|8800|China|Beijing|China Unicom Beijing Province Network|
+|5|167.99.3.26|7549|United States|North Bergen|DigitalOcean, LLC|
+|6|103.237.102.191|11111|Germany|Frankfurt am Main|Zenlayer Inc|
+|7|36.64.44.51|8080|Indonesia|Depok|PT. Telekomunikasi Indonesia|
+|8|102.244.78.61|8082|Cameroon|Maroua|Orange CAM INTERNET|
+|9|102.244.78.61|8082|Cameroon|Maroua|Orange CAM INTERNET|
+|10|102.244.78.61|8082|Cameroon|Maroua|Orange CAM INTERNET|
 |11|102.244.78.61|8082|Cameroon|Maroua|Orange CAM INTERNET|
-|12|180.149.235.49|311|Bangladesh|Dhaka|Digi Jadoo Broadband Ltd|
-|13|139.135.182.132|8081|Philippines|Santo Tomas|ComClark Network & Technology Corp|
-|14|20.235.56.94|8080|India|Chennai|Microsoft Corporation|
-|15|5.26.111.181|8080|Türkiye|Kartal|Turkcell Internet|
-|16|79.106.44.66|2095|Albania|Tirana|ONE ALBANIA SH.A.|
-|17|190.43.92.34|999|Peru|Lima|Telefonica Del Peru|
-|18|80.191.46.62|1090|Iran|Tehran|Telecommunication Company of Iran|
-|19|193.233.90.71|40000|Russia|St Petersburg|Aeza Group LLC|
-|20|12.49.24.22|8080|United States|Winnemucca|AT&T Services|
+|12|210.8.69.103|808|Australia|Sydney|AAPT Limited|
+|13|222.252.97.26|8008|Vietnam|Phú Thương|VietNam Post and Telecom Corporation|
+|14|47.254.213.60|1081|Malaysia|Kuala Lumpur|Alibaba Cloud LLC|
+|15|157.15.186.71|8080|Indonesia|Banyuwangi|HAPPYINET|
+|16|111.118.149.40|8080|Cambodia|Phnom Penh|VIETTEL (CAMBODIA) PTE., LTD|
+|17|190.110.34.22|999|Dominican Republic|Santiago de los Caballeros|WIRELESS MULTI SERVICE VARGAS CABRERA, S. R. L|
+|18|158.101.152.7|7890|Japan|Tokyo|Oracle Corporation|
+|19|102.244.78.61|8082|Cameroon|Maroua|Orange CAM INTERNET|
+|20|20.235.56.94|8080|India|Chennai|Microsoft Corporation|
 
 
 
