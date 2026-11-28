@@ -13,9 +13,9 @@ Click the file format that you want and copy the URL.
 
 |File|Content|Count|
 |----|-------|-----|
-|[data.txt](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.txt)|`ip_address:port` combined (seperated new line)|512|
-|[data.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.json)|`ip, port`|512|
-|[data-with-geolocation.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data-with-geolocation.json)|`ip, port, geolocation`|512|
+|[data.txt](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.txt)|`ip_address:port` combined (seperated new line)|460|
+|[data.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.json)|`ip, port`|460|
+|[data-with-geolocation.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data-with-geolocation.json)|`ip, port, geolocation`|460|
 
 ## Sources
 
@@ -40,25 +40,25 @@ Click the file format that you want and copy the URL.
 |#|Ip|Port|Country|City|Internet Service Provider|
 |-|--|----|-------|----|-------------------------|
 |1|4.144.146.21|80|Singapore|Singapore|Microsoft Corporation|
-|2|34.43.46.91|443|United States|Mountain View|Google LLC|
-|3|34.125.117.216|443|United States|Las Vegas|Google LLC|
-|4|20.235.56.94|8080|India|Chennai|Microsoft Corporation|
-|5|8.219.97.248|80|Singapore|Singapore|Alibaba Cloud (Singapore) Private Limited|
-|6|120.136.23.170|8800|China|Beijing|China Unicom Beijing Province Network|
-|7|129.153.97.250|9443|United States|Phoenix|Oracle Corporation|
-|8|145.220.227.24|8080|The Netherlands|Utrecht|SURFnet III d|
-|9|173.212.207.102|1214|France|Lauterbourg|Contabo GmbH|
-|10|103.169.232.124|3125|Indonesia|Weleri|PT Sukma Sejati Media|
-|11|91.107.186.23|8081|Germany|Frankfurt Am Main|Hetzner Online AG|
-|12|8.213.37.17|8888|Saudi Arabia|Riyadh|Alibaba (US) Technology Co., Ltd.|
-|13|180.180.156.117|80|Thailand|Khwaeng Thung Song Hong|TOT Public Company Limited|
-|14|42.112.14.230|2030|Vietnam|Hanoi|Vietnam Internet Network Information Center|
-|15|120.136.23.176|80|China|Beijing|China Unicom Beijing Province Network|
-|16|193.233.90.71|40000|Russia|St Petersburg|Aeza Group LLC|
-|17|190.61.37.142|999|Honduras|La Entrada|Ufinet Panama S.A.|
-|18|69.75.140.157|8080|United States|Los Angeles|Spectrum|
-|19|200.60.102.51|8080|Peru|Lima|Telefonica del Peru S.A.A.|
-|20|181.232.190.121|999|Dominican Republic|Santo Domingo Este|Airtime Technology SRL|
+|2|34.43.46.91|80|United States|Mountain View|Google LLC|
+|3|20.235.56.94|8080|India|Chennai|Microsoft Corporation|
+|4|145.220.227.24|8080|The Netherlands|Utrecht|SURFnet III d|
+|5|129.153.97.250|9443|United States|Phoenix|Oracle Corporation|
+|6|173.212.207.102|1214|France|Lauterbourg|Contabo GmbH|
+|7|193.233.90.71|40000|Russia|St Petersburg|Aeza Group LLC|
+|8|120.136.23.176|80|China|Beijing|China Unicom Beijing Province Network|
+|9|103.155.167.230|8070|Indonesia|Cileungsir|PT. Network Lintas Fiberindo|
+|10|115.79.70.69|8470|Vietnam|Ho Chi Minh City|VIETELftth|
+|11|104.111.32.26|10001|Germany|Frankfurt am Main|Akamai Technologies, Inc.|
+|12|210.8.69.103|808|Australia|Sydney|AAPT Limited|
+|13|165.154.162.73|8888|United States|Los Angeles|UCLOUD INFORMATION TECHNOLOGY (HK) LIMITED|
+|14|134.249.185.223|41890|Ukraine|Kyiv|Kyivstar UA|
+|15|49.146.231.205|8081|Philippines|Cebu City|Philippine Long Distance Telephone Co.|
+|16|116.254.113.83|8080|Indonesia|Semarang|PT Media Sarana Data|
+|17|165.101.25.186|8080|Indonesia|Boyolali|PT ALPHA DATA CONNECSINDO|
+|18|129.222.204.27|10000|Nigeria|Lagos|Space Exploration Technologies Corporation|
+|19|103.82.20.76|8080|Vietnam|Dich Vong|INETACADEMY|
+|20|163.47.25.50|8080|Indonesia|Purwakarta|PT STAR HOME INDONESIA|
 
 
 
