@@ -13,9 +13,9 @@ Click the file format that you want and copy the URL.
 
 |File|Content|Count|
 |----|-------|-----|
-|[data.txt](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.txt)|`ip_address:port` combined (seperated new line)|317|
-|[data.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.json)|`ip, port`|317|
-|[data-with-geolocation.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data-with-geolocation.json)|`ip, port, geolocation`|317|
+|[data.txt](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.txt)|`ip_address:port` combined (seperated new line)|280|
+|[data.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.json)|`ip, port`|280|
+|[data-with-geolocation.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data-with-geolocation.json)|`ip, port, geolocation`|280|
 
 ## Sources
 
@@ -40,25 +40,25 @@ Click the file format that you want and copy the URL.
 |#|Ip|Port|Country|City|Internet Service Provider|
 |-|--|----|-------|----|-------------------------|
 |1|158.101.152.7|7890|Japan|Tokyo|Oracle Corporation|
-|2|4.144.146.21|80|Singapore|Singapore|Microsoft Corporation|
-|3|20.98.234.24|8080|United States|Boydton|Microsoft Corporation|
-|4|173.212.207.102|1214|France|Lauterbourg|Contabo GmbH|
-|5|173.212.207.102|1214|France|Lauterbourg|Contabo GmbH|
-|6|103.237.102.191|11111|Germany|Frankfurt am Main|Zenlayer Inc|
-|7|129.153.97.250|9443|United States|Phoenix|Oracle Corporation|
-|8|47.239.140.6|80|Hong Kong|Hong Kong|Alibaba Cloud LLC|
-|9|102.244.78.61|8082|Cameroon|Maroua|Orange CAM INTERNET|
-|10|103.178.42.7|8080|Indonesia|Jakarta Pusat|PT Jaring Solusi Persada|
-|11|23.185.192.66|8181|United States|Frankfort|Swayzee Telephone Company, Inc.|
-|12|59.153.82.236|8080|Indonesia|North Jakarta|ATSINDO|
-|13|34.96.238.40|8080|Hong Kong|Hong Kong|Google LLC|
-|14|210.87.124.36|1111|Indonesia|Kediri|CV Brawijaya Giga Network|
-|15|38.58.66.167|999|Mexico|Tantoyuca|Velocom SA De CV|
-|16|38.226.243.95|8080|Indonesia|Randudongkal|PT Putra Garsel Interkoneksi|
-|17|45.43.60.220|8080|Japan|Tokyo|Zenlayer Inc|
+|2|20.98.234.24|8080|United States|Boydton|Microsoft Corporation|
+|3|27.69.71.254|2082|Vietnam|Cẩm Thủy|Viettel Group|
+|4|103.237.102.191|11111|Germany|Frankfurt am Main|Zenlayer Inc|
+|5|103.76.12.158|8080|Indonesia|Jambi City|PT Mora Telematika Indonesia|
+|6|61.118.38.234|60808|Japan|Ishigaki|Open Computer Network|
+|7|173.212.207.102|1214|France|Lauterbourg|Contabo GmbH|
+|8|36.64.241.218|8080|Indonesia|Jakarta|PT. Telekomunikasi Indonesia|
+|9|149.50.228.91|8080|Türkiye|Istanbul|Veganet Teknolojileri VE Hizmetleri Limited Sirketi|
+|10|157.15.40.219|8080|Indonesia|Madiun|PT Trisari Data Indonusa|
+|11|116.104.52.59|2113|Vietnam|Nam Định|Viettel Group|
+|12|89.43.132.219|8080|Syria|Ad Dānā|High Speed For Internet Services L.L.C|
+|13|219.148.171.178|9445|China|Hechi|Chinanet|
+|14|180.180.217.52|80|Thailand|Chon Buri|TOT Public Company Limited|
+|15|103.25.79.150|8054|Myanmar|Yangon|Global Technology Co|
+|16|213.135.6.13|8080|Germany|Saarbrücken|intersaar GmbH|
+|17|167.99.8.113|8006|United States|North Bergen|DigitalOcean, LLC|
 |18|20.235.56.94|8080|India|Chennai|Microsoft Corporation|
-|19|165.154.162.73|8888|United States|Los Angeles|UCLOUD INFORMATION TECHNOLOGY (HK) LIMITED|
-|20|193.233.90.71|40000|Russia|St Petersburg|Aeza Group LLC|
+|19|58.136.98.104|8080|Thailand|Phaya Thai|AIS-Fibre|
+|20|203.76.220.121|4840|Bangladesh|Nawāb Char|BUSINESSNETWORK|
 
 
 
