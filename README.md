@@ -13,9 +13,9 @@ Click the file format that you want and copy the URL.
 
 |File|Content|Count|
 |----|-------|-----|
-|[data.txt](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.txt)|`ip_address:port` combined (seperated new line)|507|
-|[data.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.json)|`ip, port`|507|
-|[data-with-geolocation.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data-with-geolocation.json)|`ip, port, geolocation`|507|
+|[data.txt](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.txt)|`ip_address:port` combined (seperated new line)|286|
+|[data.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.json)|`ip, port`|286|
+|[data-with-geolocation.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data-with-geolocation.json)|`ip, port, geolocation`|286|
 
 ## Sources
 
@@ -39,26 +39,26 @@ Click the file format that you want and copy the URL.
 
 |#|Ip|Port|Country|City|Internet Service Provider|
 |-|--|----|-------|----|-------------------------|
-|1|159.203.61.169|3128|Canada|Toronto|DigitalOcean, LLC|
-|2|198.199.86.11|3128|United States|North Bergen|DigitalOcean, LLC|
-|3|38.51.206.73|999|Venezuela|Maracaibo|Tecnoven Services C.A|
-|4|37.187.109.70|10111|France|Roubaix|OVH SAS|
-|5|187.245.202.17|999|Mexico|San Felipe Jalapa de Díaz|Mega Cable, S.A. de C.V.|
-|6|103.237.102.191|11111|Germany|Frankfurt am Main|Zenlayer Inc|
-|7|103.122.67.91|8080|Indonesia|Ponorogo|PT. Jinom Network Indonesia|
-|8|165.101.231.152|8080|Indonesia|Arjawinangun|PT Anugerah Cimanuk Raya|
-|9|203.201.190.67|8080|Indonesia|Tulang Bawang Regency|PT WIRA HASTA JITU|
-|10|206.135.47.107|999|Mexico|Puebla City|Ientc S De RL De CV|
-|11|112.202.247.109|3128|Philippines|Quezon City|Philippine Long Distance Telephone Co.|
-|12|180.180.156.69|80|Thailand|Khwaeng Thung Song Hong|TOT Public Company Limited|
-|13|149.2.82.195|999|Dominican Republic|Santo Domingo|TELECABLE DOMINICANO, S.A.|
-|14|38.156.89.76|999|Dominican Republic|Esperanza|Openconnection Fernandez s.r.l|
+|1|103.193.144.41|8080|Indonesia|Batam|PT Lintas Jaringan Nusantara|
+|2|159.203.61.169|3128|Canada|Toronto|DigitalOcean, LLC|
+|3|198.199.86.11|3128|United States|North Bergen|DigitalOcean, LLC|
+|4|103.237.102.191|11111|Germany|Frankfurt am Main|Zenlayer Inc|
+|5|45.198.10.130|8080|Indonesia|Jatiroto|PT Jaringan Lintas Artha|
+|6|102.244.78.61|8081|Cameroon|Maroua|Orange CAM INTERNET|
+|7|102.244.78.61|8081|Cameroon|Maroua|Orange CAM INTERNET|
+|8|37.187.109.70|10111|France|Roubaix|OVH SAS|
+|9|103.25.79.178|4700|Myanmar|Yangon|Global Technology Co|
+|10|170.78.208.28|999|Mexico|San Juan del Río|Wantelco SAS de CV|
+|11|45.158.169.36|8443|Latvia|Riga|CGI GLOBAL LIMITED|
+|12|65.109.184.151|8443|Finland|Helsinki|Hetzner Online GmbH|
+|13|167.99.3.26|6226|United States|North Bergen|DigitalOcean, LLC|
+|14|191.44.91.30|8080|France|Paris|High Speed For Internet Services L.L.C|
 |15|182.176.164.41|8080|Pakistan|Lahore|Pakistan Telecommuication company limited|
-|16|203.190.44.148|1111|Indonesia|Ponorogo|PT Jaring Lintas Utara|
-|17|38.156.14.66|999|Dominican Republic|Santo Domingo Este|Cogent Communications|
-|18|4.144.146.21|80|Singapore|Singapore|Microsoft Corporation|
-|19|119.159.251.98|8080|Pakistan|Kotla Arab Ali Khan|Pakistan Telecommuication company limited|
-|20|91.210.117.184|8080|Ukraine|Odesa|Miratel Ltd|
+|16|91.210.117.184|8080|Ukraine|Odesa|Miratel Ltd|
+|17|4.144.146.21|80|Singapore|Singapore|Microsoft Corporation|
+|18|103.155.167.230|8070|Indonesia|Cileungsir|PT. Network Lintas Fiberindo|
+|19|34.43.46.91|443|United States|Mountain View|Google LLC|
+|20|160.30.204.24|10015|Vietnam|Vinhomes Smart City|TVC|
 
 
 
