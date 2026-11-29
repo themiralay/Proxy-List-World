@@ -13,9 +13,9 @@ Click the file format that you want and copy the URL.
 
 |File|Content|Count|
 |----|-------|-----|
-|[data.txt](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.txt)|`ip_address:port` combined (seperated new line)|446|
-|[data.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.json)|`ip, port`|446|
-|[data-with-geolocation.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data-with-geolocation.json)|`ip, port, geolocation`|446|
+|[data.txt](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.txt)|`ip_address:port` combined (seperated new line)|616|
+|[data.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.json)|`ip, port`|616|
+|[data-with-geolocation.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data-with-geolocation.json)|`ip, port, geolocation`|616|
 
 ## Sources
 
@@ -39,26 +39,26 @@ Click the file format that you want and copy the URL.
 
 |#|Ip|Port|Country|City|Internet Service Provider|
 |-|--|----|-------|----|-------------------------|
-|1|158.101.152.7|7890|Japan|Tokyo|Oracle Corporation|
-|2|4.144.146.21|80|Singapore|Singapore|Microsoft Corporation|
-|3|154.92.133.66|8080|Japan|Tokyo|Stacks Inc|
-|4|159.203.61.169|3128|Canada|Toronto|DigitalOcean, LLC|
-|5|198.199.86.11|3128|United States|North Bergen|DigitalOcean, LLC|
-|6|4.144.146.21|80|Singapore|Singapore|Microsoft Corporation|
-|7|58.69.208.243|8081|Philippines|San Pedro|Philippine Long Distance Telephone Co.|
-|8|49.146.230.252|9999|Philippines|Cebu City|Philippine Long Distance Telephone Co.|
-|9|20.98.234.24|8080|United States|Boydton|Microsoft Corporation|
-|10|103.237.102.191|11111|Germany|Frankfurt am Main|Zenlayer Inc|
-|11|201.58.182.153|3128|The Netherlands|Amsterdam|Play2go - Fzco|
-|12|163.47.25.50|8080|Indonesia|Purwakarta|PT STAR HOME INDONESIA|
-|13|102.244.78.61|8081|Cameroon|Maroua|Orange CAM INTERNET|
-|14|42.112.14.230|2095|Vietnam|Hanoi|Vietnam Internet Network Information Center|
-|15|38.226.243.145|8080|Indonesia|Santosa|PT Putra Garsel Interkoneksi|
-|16|31.77.18.217|10000|Sweden|Stockholm|Play2go - Fzco|
-|17|102.244.78.61|8081|Cameroon|Maroua|Orange CAM INTERNET|
-|18|102.244.78.61|8081|Cameroon|Maroua|Orange CAM INTERNET|
-|19|102.244.78.61|8081|Cameroon|Maroua|Orange CAM INTERNET|
-|20|181.209.108.218|999|Argentina|Campo Gallo|ARSAT - Empresa Argentina de Soluciones Satelitales S.A|
+|1|198.199.86.11|3128|United States|North Bergen|DigitalOcean, LLC|
+|2|159.203.61.169|3128|Canada|Toronto|DigitalOcean, LLC|
+|3|4.144.146.21|80|Singapore|Singapore|Microsoft Corporation|
+|4|20.98.234.24|8080|United States|Boydton|Microsoft Corporation|
+|5|45.194.90.194|8080|India|Noida|Shanxi Liyun Breeding Co|
+|6|180.180.156.117|80|Thailand|Khwaeng Thung Song Hong|TOT Public Company Limited|
+|7|180.190.222.93|8082|Philippines|Lahug|Globe Telecom|
+|8|160.202.146.48|8080|Bangladesh|Brāhmanbāria|Antaranga Dot Com Ltd|
+|9|65.109.184.151|8443|Finland|Helsinki|Hetzner Online GmbH|
+|10|34.43.46.91|80|United States|Mountain View|Google LLC|
+|11|118.137.63.115|8080|Indonesia|Surabaya|Linknet-Fastnet ASN|
+|12|102.244.78.61|8081|Cameroon|Maroua|Orange CAM INTERNET|
+|13|103.147.246.189|8181|Indonesia|Ketapang|PLBNET|
+|14|116.206.61.254|9104|Bangladesh|Dhaka|aamra Outsourcing Ltd.|
+|15|101.51.121.149|80|Thailand|Mueang Nonthaburi|TOT Public Company Limited|
+|16|89.43.133.116|8080|Syria|Ḩīsh|High Speed For Internet Services L.L.C|
+|17|45.4.202.146|999|Ecuador|Quito|Eliana Vanessa Morocho Oña|
+|18|89.135.59.65|8090|Hungary|Budapest|One Hungary Ltd.|
+|19|31.77.18.217|10000|Sweden|Stockholm|Play2go - Fzco|
+|20|160.19.16.45|8181|Indonesia|Tanjungbalai|PT Media Balai Nusa|
 
 
 
