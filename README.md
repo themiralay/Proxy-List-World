@@ -4,7 +4,7 @@
 It is a lightweight project that, every 10 minutes, scrapes lots of free-proxy sites, validates if it works, and serves a clean proxy list.
 
 
-> Scraper found **5626** proxies at the latest update. Usable proxies are below.
+> Scraper found **5636** proxies at the latest update. Usable proxies are below.
 
 ## Usage
 
@@ -29,7 +29,7 @@ Click the file format that you want and copy the URL.
 |[vpnoverview.com](https://vpnoverview.com/privacy/anonymous-browsing/free-proxy-servers)|0|🚫|
 |[proxyscan.io](https://www.proxyscan.io)|0|🚫|
 |[proxylist.geonode.com](https://proxylist.geonode.com/api/proxy-list?limit=300&page=1&sort_by=lastChecked&sort_type=desc&protocols=http,https)|300|✅|
-|[proxyscrape.com](https://api.proxyscrape.com/v2/?request=displayproxies&protocol=http&timeout=10000&country=all&ssl=all&anonymity=all)|1138|✅|
+|[proxyscrape.com](https://api.proxyscrape.com/v2/?request=displayproxies&protocol=http&timeout=10000&country=all&ssl=all&anonymity=all)|1148|✅|
 |[github.com/clarketm/proxy-list](https://raw.githubusercontent.com/clarketm/proxy-list/master/proxy-list-raw.txt)|400|✅|
 |[github.com/monosans/proxy-list](https://raw.githubusercontent.com/monosans/proxy-list/main/proxies/http.txt)|1647|✅|
 |[github.com/TheSpeedX/PROXY-List](https://raw.githubusercontent.com/TheSpeedX/PROXY-List/master/http.txt)|2115|✅|
@@ -41,24 +41,24 @@ Click the file format that you want and copy the URL.
 |-|--|----|-------|----|-------------------------|
 |1|159.203.61.169|3128|Canada|Toronto|DigitalOcean, LLC|
 |2|198.199.86.11|3128|United States|North Bergen|DigitalOcean, LLC|
-|3|145.220.227.67|8080|The Netherlands|Utrecht|SURFnet III d|
-|4|164.52.11.194|18080|Taiwan|Taipei|CDS Global Cloud Co., Ltd|
-|5|103.237.102.191|11111|Germany|Frankfurt am Main|Zenlayer Inc|
-|6|103.112.44.197|8085|Indonesia|Bandung|PT.Globalnet Multi Data|
-|7|112.202.247.109|3128|Philippines|Quezon City|Philippine Long Distance Telephone Co.|
-|8|103.124.136.70|8080|Indonesia|Subang|Global Media Data Prima|
-|9|38.76.251.115|999|Dominican Republic|Pizarrete|Cogent Communications|
-|10|201.4.68.250|8080|Turkey|Kilis|High Speed For Internet Services L.L.C|
-|11|130.250.199.73|999|Mexico|Hermosillo|NGX Networks|
-|12|171.253.93.127|2069|Vietnam|Hanoi|Viettel Corporation|
-|13|113.176.46.96|8080|Vietnam|Hanoi|VNPT|
-|14|217.154.195.87|8888|Germany|Berlin|IONOS SE|
-|15|186.65.106.90|2024|Brazil|Salvador|Bahiadados Telecom Ltda.|
-|16|103.193.144.251|8080|Indonesia|Batam|PT Lintas Jaringan Nusantara|
-|17|116.204.166.34|8080|Turkey|Hıdırbey|High Speed For Internet Services L.L.C|
-|18|161.22.33.20|999|Venezuela|Caracas|THUNDERNET, C.A|
-|19|182.176.164.41|8080|Pakistan|Lahore|Pakistan Telecommuication company limited|
-|20|171.253.90.204|2033|Vietnam|Hanoi|Viettel Corporation|
+|3|34.43.46.91|80|United States|Mountain View|Google LLC|
+|4|129.153.97.250|9443|United States|Phoenix|Oracle Corporation|
+|5|12.218.209.130|53281|United States|San Jose|AT&T Enterprises, LLC|
+|6|145.220.227.67|8080|The Netherlands|Utrecht|SURFnet III d|
+|7|103.237.102.191|11111|Germany|Frankfurt am Main|Zenlayer Inc|
+|8|20.98.234.24|8080|United States|Boydton|Microsoft Corporation|
+|9|124.105.20.100|8082|Philippines|Pasay|Philippine Long Distance Telephone Co.|
+|10|38.51.206.73|999|Venezuela|Maracaibo|Tecnoven Services C.A|
+|11|38.156.14.66|999|Dominican Republic|Santo Domingo Este|Cogent Communications|
+|12|171.253.91.148|2033|Vietnam|Hanoi|Viettel Corporation|
+|13|37.59.138.176|8080|Spain|Madrid|OVH SAS|
+|14|164.92.105.30|1080|United States|Santa Clara|DigitalOcean, LLC|
+|15|173.212.207.102|1214|France|Lauterbourg|Contabo GmbH|
+|16|23.185.192.66|8181|United States|Frankfort|Swayzee Telephone Company, Inc.|
+|17|101.255.211.46|8181|Indonesia|Depok|PT Remala Abadi|
+|18|103.176.96.179|8090|Indonesia|Purwakarta|PT Global Sarana Elektronika|
+|19|160.25.35.204|8181|Indonesia|Pandeglang|PT AURORA SENTRAL INFORMATIKA|
+|20|139.135.77.166|8085|Philippines|Tibigan|Dito Telecommunity Corp.|
 
 
 
