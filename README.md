@@ -13,9 +13,9 @@ Click the file format that you want and copy the URL.
 
 |File|Content|Count|
 |----|-------|-----|
-|[data.txt](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.txt)|`ip_address:port` combined (seperated new line)|385|
-|[data.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.json)|`ip, port`|385|
-|[data-with-geolocation.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data-with-geolocation.json)|`ip, port, geolocation`|385|
+|[data.txt](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.txt)|`ip_address:port` combined (seperated new line)|379|
+|[data.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.json)|`ip, port`|379|
+|[data-with-geolocation.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data-with-geolocation.json)|`ip, port, geolocation`|379|
 
 ## Sources
 
@@ -42,23 +42,23 @@ Click the file format that you want and copy the URL.
 |1|4.144.146.21|80|Singapore|Singapore|Microsoft Corporation|
 |2|159.203.61.169|3128|Canada|Toronto|DigitalOcean, LLC|
 |3|198.199.86.11|3128|United States|North Bergen|DigitalOcean, LLC|
-|4|144.24.72.155|20202|South Korea|Chuncheon|Oracle Corporation|
-|5|42.112.14.230|2095|Vietnam|Hanoi|Vietnam Internet Network Information Center|
-|6|154.201.126.44|8080|India|Noida|CtrlS|
-|7|165.154.162.73|8888|United States|Los Angeles|UCLOUD INFORMATION TECHNOLOGY (HK) LIMITED|
-|8|8.213.37.17|8888|Saudi Arabia|Riyadh|Alibaba (US) Technology Co., Ltd.|
-|9|139.135.77.166|8085|Philippines|Tibigan|Dito Telecommunity Corp.|
-|10|181.78.1.229|999|Colombia|Bogotá|Ufinet Panama S.A.|
-|11|102.244.78.61|8083|Cameroon|Maroua|Orange CAM INTERNET|
-|12|158.247.125.5|9443|Colombia|Bogotá|Oracle Corporation|
-|13|181.188.238.196|999|Ecuador|Quito|Otecel S.A|
-|14|38.10.71.218|8081|Turkey|Beymelek|Gibirnet Iletisim Hizmetleri Sanayi VE Ticaret Limited Sirketi|
-|15|1.4.141.80|8080|Thailand|Khon Kaen|TOT Public Company Limited|
-|16|187.190.114.57|999|Mexico|Texcoco|TOTAL PLAY TELECOMUNICACIONES, S.A.P.I. DE C.V.|
-|17|161.22.33.93|999|Venezuela|Caracas|THUNDERNET, C.A|
-|18|154.201.127.46|8080|India|Noida|Real Time Data Services Private Limited|
-|19|170.78.208.28|999|Mexico|San Juan del Río|Wantelco SAS de CV|
-|20|190.242.46.51|999|Colombia|Cali|Liberty Networks De Colombia|
+|4|192.220.34.66|443|United States|Los Angeles|NTT America, Inc.|
+|5|184.70.113.34|3128|Canada|Calgary|Shaw Communications|
+|6|34.43.46.91|80|United States|Mountain View|Google LLC|
+|7|42.112.14.230|2095|Vietnam|Hanoi|Vietnam Internet Network Information Center|
+|8|1.10.185.111|443|Thailand|Suphan Buri|TOT Public Company Limited|
+|9|158.247.125.5|9443|Colombia|Bogotá|Oracle Corporation|
+|10|51.38.120.110|10004|Germany|Limburg an der Lahn|OVH SAS|
+|11|102.244.78.61|8081|Cameroon|Maroua|Orange CAM INTERNET|
+|12|151.237.86.78|8080|Bulgaria|Kardzhali|Netroniks EOOD|
+|13|113.53.29.48|80|Thailand|Phuket|TOT Public Company Limited|
+|14|165.101.231.152|8080|Indonesia|Arjawinangun|PT Anugerah Cimanuk Raya|
+|15|38.159.36.156|999|Dominican Republic|Santo Domingo Este|Orbitek SRL|
+|16|102.244.78.61|8081|Cameroon|Maroua|Orange CAM INTERNET|
+|17|102.244.78.61|8081|Cameroon|Maroua|Orange CAM INTERNET|
+|18|27.69.70.18|2105|Vietnam|Hanoi|Viettel Group|
+|19|112.198.128.171|8083|Philippines|Nasugbu|Globe Telecom|
+|20|103.98.117.126|8080|Indonesia|Pinrang|TESOLCITYNET|
 
 
 
