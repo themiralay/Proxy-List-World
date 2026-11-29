@@ -13,9 +13,9 @@ Click the file format that you want and copy the URL.
 
 |File|Content|Count|
 |----|-------|-----|
-|[data.txt](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.txt)|`ip_address:port` combined (seperated new line)|293|
-|[data.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.json)|`ip, port`|293|
-|[data-with-geolocation.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data-with-geolocation.json)|`ip, port, geolocation`|293|
+|[data.txt](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.txt)|`ip_address:port` combined (seperated new line)|291|
+|[data.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.json)|`ip, port`|291|
+|[data-with-geolocation.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data-with-geolocation.json)|`ip, port, geolocation`|291|
 
 ## Sources
 
@@ -39,26 +39,26 @@ Click the file format that you want and copy the URL.
 
 |#|Ip|Port|Country|City|Internet Service Provider|
 |-|--|----|-------|----|-------------------------|
-|1|158.101.152.7|7890|Japan|Tokyo|Oracle Corporation|
-|2|159.203.61.169|3128|Canada|Toronto|DigitalOcean, LLC|
-|3|198.199.86.11|3128|United States|North Bergen|DigitalOcean, LLC|
+|1|159.203.61.169|3128|Canada|Toronto|DigitalOcean, LLC|
+|2|198.199.86.11|3128|United States|North Bergen|DigitalOcean, LLC|
+|3|154.92.133.66|8080|Japan|Tokyo|Stacks Inc|
 |4|20.98.234.24|8080|United States|Boydton|Microsoft Corporation|
-|5|20.235.56.94|8080|India|Chennai|Microsoft Corporation|
-|6|144.31.66.195|8888|Finland|Helsinki|U1 DIGITAL SERVICES LTD|
-|7|173.212.207.102|1214|France|Lauterbourg|Contabo GmbH|
-|8|45.144.49.64|5443|Poland|Warsaw|3hcloud|
+|5|165.154.162.73|8888|United States|Los Angeles|UCLOUD INFORMATION TECHNOLOGY (HK) LIMITED|
+|6|118.137.63.115|8080|Indonesia|Surabaya|Linknet-Fastnet ASN|
+|7|129.153.97.250|9443|United States|Phoenix|Oracle Corporation|
+|8|58.187.97.254|2115|Vietnam|Ho Chi Minh City|FPT Telecom Company|
 |9|102.244.78.61|8081|Cameroon|Maroua|Orange CAM INTERNET|
-|10|102.244.78.61|8081|Cameroon|Maroua|Orange CAM INTERNET|
+|10|31.77.18.217|10000|Sweden|Stockholm|Play2go - Fzco|
 |11|102.244.78.61|8081|Cameroon|Maroua|Orange CAM INTERNET|
-|12|210.8.69.103|808|Australia|Sydney|AAPT Limited|
-|13|65.108.203.36|28080|Finland|Helsinki|Hetzner Online GmbH|
-|14|102.244.78.61|8081|Cameroon|Maroua|Orange CAM INTERNET|
-|15|160.191.180.123|8080|Indonesia|Kebumen|PT.Global Media Data Prima|
-|16|185.196.182.22|8080|Albania|Krume|shqiponjaisp.al LLC|
-|17|102.244.78.61|8081|Cameroon|Maroua|Orange CAM INTERNET|
-|18|171.253.91.148|2087|Vietnam|Hanoi|Viettel Corporation|
-|19|154.92.133.66|8080|Japan|Tokyo|Stacks Inc|
-|20|193.233.90.71|40000|Russia|St Petersburg|Aeza Group LLC|
+|12|36.91.148.36|8080|Indonesia|Jakarta|PT. Telekomunikasi Indonesia|
+|13|201.7.31.179|8080|Turkey|Istanbul|High Speed For Internet Services L.L.C|
+|14|206.135.47.107|999|Mexico|Puebla City|Ientc S De RL De CV|
+|15|103.122.67.91|8080|Indonesia|Ponorogo|PT. Jinom Network Indonesia|
+|16|190.109.126.44|1010|Argentina|Córdoba|Internet Cordoba S.A.S|
+|17|171.253.90.204|2065|Vietnam|Hanoi|Viettel Corporation|
+|18|118.173.233.203|8080|Thailand|Bangkok|TOT Public Company Limited|
+|19|20.235.56.94|8080|India|Chennai|Microsoft Corporation|
+|20|43.161.205.36|80|Hong Kong|Hong Kong|Shenzhen Tencent Computer Systems Company Limited|
 
 
 
