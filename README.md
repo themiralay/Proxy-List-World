@@ -13,9 +13,9 @@ Click the file format that you want and copy the URL.
 
 |File|Content|Count|
 |----|-------|-----|
-|[data.txt](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.txt)|`ip_address:port` combined (seperated new line)|730|
-|[data.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.json)|`ip, port`|730|
-|[data-with-geolocation.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data-with-geolocation.json)|`ip, port, geolocation`|730|
+|[data.txt](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.txt)|`ip_address:port` combined (seperated new line)|812|
+|[data.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.json)|`ip, port`|812|
+|[data-with-geolocation.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data-with-geolocation.json)|`ip, port, geolocation`|812|
 
 ## Sources
 
@@ -44,21 +44,21 @@ Click the file format that you want and copy the URL.
 |3|159.203.61.169|3128|Canada|Toronto|DigitalOcean, LLC|
 |4|198.199.86.11|3128|United States|North Bergen|DigitalOcean, LLC|
 |5|4.144.146.21|80|Singapore|Singapore|Microsoft Corporation|
-|6|68.183.60.51|3129|United States|Clifton|DigitalOcean, LLC|
-|7|34.43.46.91|443|United States|Mountain View|Google LLC|
-|8|103.237.102.191|11111|Germany|Frankfurt am Main|Zenlayer Inc|
-|9|20.235.56.94|8080|India|Chennai|Microsoft Corporation|
-|10|38.19.106.44|999|Mexico|Progreso de Obregón|Hulux Telecomunicaciones|
-|11|154.92.133.66|8080|Japan|Tokyo|Stacks Inc|
-|12|42.112.14.230|2099|Vietnam|Hanoi|Vietnam Internet Network Information Center|
-|13|120.136.23.176|8800|China|Beijing|China Unicom Beijing Province Network|
-|14|13.140.178.224|3128|France|Lauterbourg|Contabo GmbH|
-|15|156.233.231.38|3128|United States|Los Angeles|cognetcloud INC|
-|16|180.191.140.185|8082|Philippines|Makati City|Globe Telecom|
-|17|12.218.209.130|53281|United States|San Jose|AT&T Enterprises, LLC|
-|18|112.203.216.218|8082|Philippines|Quezon City|Philippine Long Distance Telephone Co.|
-|19|180.191.232.182|3128|Philippines|Marilao|Globe Telecom|
-|20|178.185.231.196|3128|Russia|St Petersburg|JSC Rostelecom . Korporativniy Centr|
+|6|20.235.56.94|8080|India|Chennai|Microsoft Corporation|
+|7|154.92.133.66|8080|Japan|Tokyo|Stacks Inc|
+|8|49.151.188.197|3128|Philippines|Clark Freeport Zone|Philippine Long Distance Telephone Co.|
+|9|120.136.23.176|9480|China|Beijing|China Unicom Beijing Province Network|
+|10|120.136.23.176|9480|China|Beijing|China Unicom Beijing Province Network|
+|11|156.233.231.38|3128|United States|Los Angeles|cognetcloud INC|
+|12|8.219.97.248|80|Singapore|Singapore|Alibaba Cloud (Singapore) Private Limited|
+|13|103.237.102.191|11111|Germany|Frankfurt am Main|Zenlayer Inc|
+|14|38.226.243.191|8080|Indonesia|Randudongkal|PT Putra Garsel Interkoneksi|
+|15|42.112.14.230|2059|Vietnam|Hanoi|Vietnam Internet Network Information Center|
+|16|180.190.80.200|3128|Philippines|Cagayan de Oro|Globe Telecom|
+|17|178.185.231.196|3128|Russia|St Petersburg|JSC Rostelecom . Korporativniy Centr|
+|18|217.154.195.87|8888|Germany|Berlin|IONOS SE|
+|19|122.54.119.79|8080|Philippines|Mariano Marcos|Philippine Long Distance Telephone Co.|
+|20|103.224.65.82|8080|Indonesia|Jember|BLAMBANGAN|
 
 
 
