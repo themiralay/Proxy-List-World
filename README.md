@@ -13,9 +13,9 @@ Click the file format that you want and copy the URL.
 
 |File|Content|Count|
 |----|-------|-----|
-|[data.txt](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.txt)|`ip_address:port` combined (seperated new line)|518|
-|[data.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.json)|`ip, port`|518|
-|[data-with-geolocation.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data-with-geolocation.json)|`ip, port, geolocation`|518|
+|[data.txt](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.txt)|`ip_address:port` combined (seperated new line)|683|
+|[data.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.json)|`ip, port`|683|
+|[data-with-geolocation.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data-with-geolocation.json)|`ip, port, geolocation`|683|
 
 ## Sources
 
@@ -39,26 +39,26 @@ Click the file format that you want and copy the URL.
 
 |#|Ip|Port|Country|City|Internet Service Provider|
 |-|--|----|-------|----|-------------------------|
-|1|198.199.86.11|3128|United States|North Bergen|DigitalOcean, LLC|
-|2|159.203.61.169|3128|Canada|Toronto|DigitalOcean, LLC|
+|1|159.203.61.169|3128|Canada|Toronto|DigitalOcean, LLC|
+|2|198.199.86.11|3128|United States|North Bergen|DigitalOcean, LLC|
 |3|4.144.146.21|80|Singapore|Singapore|Microsoft Corporation|
-|4|107.191.40.150|2011|United States|Piscataway|The Constant Company|
-|5|120.136.23.176|8800|China|Beijing|China Unicom Beijing Province Network|
-|6|120.136.23.176|8800|China|Beijing|China Unicom Beijing Province Network|
-|7|120.136.23.176|8800|China|Beijing|China Unicom Beijing Province Network|
-|8|173.212.207.102|1214|France|Lauterbourg|Contabo GmbH|
-|9|31.77.18.217|10000|Sweden|Stockholm|Play2go - Fzco|
-|10|58.84.16.214|1231|Malaysia|Putrajaya|Extreme Broadband|
-|11|102.244.78.61|8090|Cameroon|Maroua|Orange CAM INTERNET|
-|12|45.232.0.2|8080|Argentina|San Miguel de Tucumán|Sistemas Informaticos S.A.S.|
-|13|103.125.15.69|8080|Indonesia|Medan|PT. RACKH LINTAS ASIA|
-|14|102.244.78.61|8090|Cameroon|Maroua|Orange CAM INTERNET|
-|15|185.89.156.2|44224|Albania|Elbasan|ATU|
-|16|103.237.102.191|11111|Germany|Frankfurt am Main|Zenlayer Inc|
-|17|154.92.133.66|8080|Japan|Tokyo|Stacks Inc|
-|18|120.136.23.176|8800|China|Beijing|China Unicom Beijing Province Network|
-|19|158.247.125.5|9443|Colombia|Bogotá|Oracle Corporation|
-|20|138.118.106.237|999|Guatemala|San José Pinula|ONNO NETWORKS, SOCIEDAD ANÓNIMA|
+|4|218.207.164.174|7890|China|Guangzhou|China Mobile communications corporation|
+|5|103.90.67.170|8080|Indonesia|Belawan|PT Rajawali Bintang Cemerlang Telkomedia|
+|6|120.136.23.170|8800|China|Beijing|China Unicom Beijing Province Network|
+|7|107.191.40.150|2011|United States|Piscataway|The Constant Company|
+|8|120.136.23.176|8800|China|Beijing|China Unicom Beijing Province Network|
+|9|120.136.23.176|8800|China|Beijing|China Unicom Beijing Province Network|
+|10|158.247.125.5|9443|Colombia|Bogotá|Oracle Corporation|
+|11|120.136.23.176|8800|China|Beijing|China Unicom Beijing Province Network|
+|12|173.212.207.102|1214|France|Lauterbourg|Contabo GmbH|
+|13|59.153.82.236|8080|Indonesia|North Jakarta|ATSINDO|
+|14|206.135.80.94|999|Mexico|Querétaro City|Ientc S De RL De CV|
+|15|37.187.109.70|10111|France|Roubaix|OVH SAS|
+|16|138.2.64.185|8118|Singapore|Singapore|Oracle Corporation|
+|17|172.235.116.78|8118|Brazil|São Paulo|Akamai Technologies, Inc.|
+|18|141.133.172.92|3390|Czechia|Veselí nad Lužnicí|SmartApe OU|
+|19|165.101.230.76|8080|Indonesia|Jatibarang|PT Anugerah Cimanuk Raya|
+|20|45.158.169.36|8443|Latvia|Riga|CGI GLOBAL LIMITED|
 
 
 
