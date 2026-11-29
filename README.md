@@ -13,9 +13,9 @@ Click the file format that you want and copy the URL.
 
 |File|Content|Count|
 |----|-------|-----|
-|[data.txt](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.txt)|`ip_address:port` combined (seperated new line)|349|
-|[data.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.json)|`ip, port`|349|
-|[data-with-geolocation.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data-with-geolocation.json)|`ip, port, geolocation`|349|
+|[data.txt](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.txt)|`ip_address:port` combined (seperated new line)|293|
+|[data.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.json)|`ip, port`|293|
+|[data-with-geolocation.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data-with-geolocation.json)|`ip, port, geolocation`|293|
 
 ## Sources
 
@@ -40,25 +40,25 @@ Click the file format that you want and copy the URL.
 |#|Ip|Port|Country|City|Internet Service Provider|
 |-|--|----|-------|----|-------------------------|
 |1|4.144.146.21|80|Singapore|Singapore|Microsoft Corporation|
-|2|159.203.61.169|3128|Canada|Toronto|DigitalOcean, LLC|
+|2|129.153.97.250|9443|United States|Phoenix|Oracle Corporation|
 |3|43.161.205.36|80|Hong Kong|Hong Kong|Shenzhen Tencent Computer Systems Company Limited|
-|4|198.199.86.11|3128|United States|North Bergen|DigitalOcean, LLC|
-|5|20.98.234.24|8080|United States|Boydton|Microsoft Corporation|
-|6|50.238.106.26|3128|United States|Atlanta|Comcast Cable Communications, LLC|
-|7|34.43.46.91|80|United States|Mountain View|Google LLC|
-|8|27.69.71.254|2030|Vietnam|Cẩm Thủy|Viettel Group|
-|9|103.169.188.34|8080|Indonesia|Magetan|Sarana Media Cemerlang|
-|10|173.212.207.102|1214|France|Lauterbourg|Contabo GmbH|
-|11|58.187.97.254|2026|Vietnam|Ho Chi Minh City|FPT Telecom Company|
-|12|103.237.102.191|11111|Germany|Frankfurt am Main|Zenlayer Inc|
+|4|159.203.61.169|3128|Canada|Toronto|DigitalOcean, LLC|
+|5|34.43.46.91|80|United States|Mountain View|Google LLC|
+|6|20.98.234.24|8080|United States|Boydton|Microsoft Corporation|
+|7|198.199.86.11|3128|United States|North Bergen|DigitalOcean, LLC|
+|8|50.238.106.26|3128|United States|Atlanta|Comcast Cable Communications, LLC|
+|9|216.125.18.67|3128|United States|Brookfield|Illinois Century Network|
+|10|158.247.125.5|9443|Colombia|Bogotá|Oracle Corporation|
+|11|103.237.102.191|11111|Germany|Frankfurt am Main|Zenlayer Inc|
+|12|173.212.207.102|1214|France|Lauterbourg|Contabo GmbH|
 |13|20.98.234.24|8080|United States|Boydton|Microsoft Corporation|
-|14|27.69.71.254|2030|Vietnam|Cẩm Thủy|Viettel Group|
-|15|4.144.146.21|80|Singapore|Singapore|Microsoft Corporation|
-|16|129.153.97.250|9443|United States|Phoenix|Oracle Corporation|
-|17|65.109.184.151|8443|Finland|Helsinki|Hetzner Online GmbH|
-|18|182.52.136.44|80|Thailand|Bangkok|TOT Public Company Limited|
-|19|173.212.207.102|1214|France|Lauterbourg|Contabo GmbH|
-|20|102.244.78.61|8083|Cameroon|Maroua|Orange CAM INTERNET|
+|14|4.144.146.21|80|Singapore|Singapore|Microsoft Corporation|
+|15|173.212.207.102|1214|France|Lauterbourg|Contabo GmbH|
+|16|102.244.78.61|8082|Cameroon|Maroua|Orange CAM INTERNET|
+|17|102.244.78.61|8082|Cameroon|Maroua|Orange CAM INTERNET|
+|18|34.43.46.91|80|United States|Mountain View|Google LLC|
+|19|27.69.71.254|2113|Vietnam|Cẩm Thủy|Viettel Group|
+|20|103.183.8.243|8080|Indonesia|Cilaja|PT Cepat Multi Data|
 
 
 
