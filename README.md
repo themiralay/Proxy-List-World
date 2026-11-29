@@ -13,9 +13,9 @@ Click the file format that you want and copy the URL.
 
 |File|Content|Count|
 |----|-------|-----|
-|[data.txt](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.txt)|`ip_address:port` combined (seperated new line)|445|
-|[data.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.json)|`ip, port`|445|
-|[data-with-geolocation.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data-with-geolocation.json)|`ip, port, geolocation`|445|
+|[data.txt](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.txt)|`ip_address:port` combined (seperated new line)|464|
+|[data.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.json)|`ip, port`|464|
+|[data-with-geolocation.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data-with-geolocation.json)|`ip, port, geolocation`|464|
 
 ## Sources
 
@@ -41,24 +41,24 @@ Click the file format that you want and copy the URL.
 |-|--|----|-------|----|-------------------------|
 |1|198.199.86.11|3128|United States|North Bergen|DigitalOcean, LLC|
 |2|159.203.61.169|3128|Canada|Toronto|DigitalOcean, LLC|
-|3|20.98.234.24|8080|United States|Boydton|Microsoft Corporation|
-|4|101.255.210.11|3125|Indonesia|Depok|PT Remala Abadi|
-|5|103.237.102.191|11111|Germany|Frankfurt am Main|Zenlayer Inc|
-|6|158.247.125.5|9443|Colombia|Bogotá|Oracle Corporation|
-|7|120.136.23.176|80|China|Beijing|China Unicom Beijing Province Network|
-|8|163.227.146.38|8080|Indonesia|Cianjur|PT EXA TELEKOMUNIKASI NUSANTARA|
-|9|43.161.205.36|80|Hong Kong|Hong Kong|Shenzhen Tencent Computer Systems Company Limited|
-|10|102.244.78.61|8085|Cameroon|Maroua|Orange CAM INTERNET|
-|11|38.75.80.32|999|Dominican Republic|Santo Domingo Este|Cogent Communications|
+|3|158.101.152.7|7890|Japan|Tokyo|Oracle Corporation|
+|4|20.98.234.24|8080|United States|Boydton|Microsoft Corporation|
+|5|120.136.23.176|9480|China|Beijing|China Unicom Beijing Province Network|
+|6|171.253.90.204|2073|Vietnam|Hanoi|Viettel Corporation|
+|7|173.212.207.102|1214|France|Lauterbourg|Contabo GmbH|
+|8|103.237.102.191|11111|Germany|Frankfurt am Main|Zenlayer Inc|
+|9|158.247.125.5|9443|Colombia|Bogotá|Oracle Corporation|
+|10|45.43.60.220|8080|Japan|Tokyo|Zenlayer Inc|
+|11|118.179.84.131|81|Bangladesh|Dhaka|AmberIT Limited|
 |12|102.244.78.61|8085|Cameroon|Maroua|Orange CAM INTERNET|
-|13|103.97.141.40|8080|Indonesia|Cianjur|PT Jembatan Data Pangrango|
-|14|120.136.23.176|80|China|Beijing|China Unicom Beijing Province Network|
-|15|41.90.103.85|8080|Kenya|Nairobi|Safaricom Limited|
-|16|38.156.238.96|999|Dominican Republic|Santo Domingo Este|BITNET DOMINICANA, S.R.L|
-|17|37.187.109.70|10111|France|Roubaix|OVH SAS|
-|18|47.254.122.220|5443|United States|Minkler|Alibaba Cloud LLC|
-|19|20.235.56.94|8080|India|Chennai|Microsoft Corporation|
-|20|192.220.34.66|443|United States|Los Angeles|NTT America, Inc.|
+|13|202.154.17.18|8080|Indonesia|Krian|PT Eno Cyber Sentinel|
+|14|112.207.166.195|8082|Philippines|San Jose del Monte|Philippine Long Distance Telephone Co.|
+|15|47.254.122.220|5443|United States|Minkler|Alibaba Cloud LLC|
+|16|4.144.146.21|80|Singapore|Singapore|Microsoft Corporation|
+|17|120.136.23.176|9480|China|Beijing|China Unicom Beijing Province Network|
+|18|20.235.56.94|8080|India|Chennai|Microsoft Corporation|
+|19|129.153.97.250|9443|United States|Phoenix|Oracle Corporation|
+|20|103.112.163.131|8080|Indonesia|Jakarta|24AS|
 
 
 
