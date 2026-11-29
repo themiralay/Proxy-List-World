@@ -13,9 +13,9 @@ Click the file format that you want and copy the URL.
 
 |File|Content|Count|
 |----|-------|-----|
-|[data.txt](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.txt)|`ip_address:port` combined (seperated new line)|483|
-|[data.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.json)|`ip, port`|483|
-|[data-with-geolocation.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data-with-geolocation.json)|`ip, port, geolocation`|483|
+|[data.txt](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.txt)|`ip_address:port` combined (seperated new line)|600|
+|[data.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.json)|`ip, port`|600|
+|[data-with-geolocation.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data-with-geolocation.json)|`ip, port, geolocation`|600|
 
 ## Sources
 
@@ -41,24 +41,24 @@ Click the file format that you want and copy the URL.
 |-|--|----|-------|----|-------------------------|
 |1|159.203.61.169|3128|Canada|Toronto|DigitalOcean, LLC|
 |2|198.199.86.11|3128|United States|North Bergen|DigitalOcean, LLC|
-|3|158.101.152.7|7890|Japan|Tokyo|Oracle Corporation|
-|4|124.217.33.148|8082|Philippines|Lucena City|Philippine Long Distance Telephone Co.|
-|5|27.49.76.149|8082|Philippines|Pasig|Converge ICT|
-|6|34.43.46.91|443|United States|Mountain View|Google LLC|
-|7|103.98.117.126|8080|Indonesia|Pinrang|TESOLCITYNET|
-|8|103.247.23.204|8080|Indonesia|Ngawi|PT wifian Solution|
-|9|113.53.29.245|80|Thailand|Phuket|TOT Public Company Limited|
-|10|154.88.136.50|999|Dominican Republic|Santiago de los Caballeros|DOMINICAN CABLE GROUP DCG, S.R.L.|
-|11|160.22.222.135|8097|Indonesia|Tegal|PT Juara Network Tegal|
-|12|103.166.158.213|8080|Indonesia|Penajam|PT Timor Lintas Nusantara|
-|13|65.109.184.151|8443|Finland|Helsinki|Hetzner Online GmbH|
-|14|186.5.94.207|999|Ecuador|Manta|Telconet S.A|
-|15|157.15.62.50|8080|Indonesia|Malang|AMAN ISP Customer Malang|
-|16|116.204.166.34|8080|Turkey|Hıdırbey|High Speed For Internet Services L.L.C|
-|17|110.76.145.118|1111|Indonesia|Peninjawan|PT Pika Media Komunika|
-|18|75.148.159.121|8080|United States|Houston|Comcast Cable Communications|
-|19|36.64.54.98|8080|Indonesia|Tangerang|PT. Telekomunikasi Indonesia|
-|20|49.146.231.205|8081|Philippines|Cebu City|Philippine Long Distance Telephone Co.|
+|3|34.43.46.91|443|United States|Mountain View|Google LLC|
+|4|34.96.238.40|8080|Hong Kong|Hong Kong|Google LLC|
+|5|160.25.35.204|8181|Indonesia|Pandeglang|PT AURORA SENTRAL INFORMATIKA|
+|6|167.99.3.26|8445|United States|North Bergen|DigitalOcean, LLC|
+|7|103.131.18.198|8080|Indonesia|Ungaran|PT Global Media Data Prima|
+|8|160.22.222.135|8097|Indonesia|Tegal|PT Juara Network Tegal|
+|9|38.7.23.105|999|Mexico|Morelia|Internet Telefonia Y TV De Michoacan SA De CV|
+|10|160.19.203.241|999|Chile|Santiago|Makronet Consulting Tecnologia E Informatica Limitada|
+|11|65.109.184.151|8443|Finland|Helsinki|Hetzner Online GmbH|
+|12|138.84.65.187|9090|Philippines|Marilao|Globe Telecom|
+|13|80.211.24.177|3128|Italy|Arezzo|Aruba S.p.A.|
+|14|181.119.185.194|999|Ecuador|Quito|Ufinet Panama S.A.|
+|15|45.158.169.36|8443|Latvia|Riga|CGI GLOBAL LIMITED|
+|16|37.187.109.70|10111|France|Roubaix|OVH SAS|
+|17|206.135.47.109|999|Mexico|Puebla City|Ientc S De RL De CV|
+|18|120.136.23.176|8800|China|Beijing|China Unicom Beijing Province Network|
+|19|103.23.236.191|8080|India|Phalodi|Kappa Internet Services Private Limited|
+|20|49.145.48.165|8080|Philippines|Cebu City|Philippine Long Distance Telephone Co.|
 
 
 
