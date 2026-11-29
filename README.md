@@ -13,9 +13,9 @@ Click the file format that you want and copy the URL.
 
 |File|Content|Count|
 |----|-------|-----|
-|[data.txt](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.txt)|`ip_address:port` combined (seperated new line)|321|
-|[data.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.json)|`ip, port`|321|
-|[data-with-geolocation.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data-with-geolocation.json)|`ip, port, geolocation`|321|
+|[data.txt](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.txt)|`ip_address:port` combined (seperated new line)|333|
+|[data.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.json)|`ip, port`|333|
+|[data-with-geolocation.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data-with-geolocation.json)|`ip, port, geolocation`|333|
 
 ## Sources
 
@@ -40,25 +40,25 @@ Click the file format that you want and copy the URL.
 |#|Ip|Port|Country|City|Internet Service Provider|
 |-|--|----|-------|----|-------------------------|
 |1|4.144.146.21|80|Singapore|Singapore|Microsoft Corporation|
-|2|159.203.61.169|3128|Canada|Toronto|DigitalOcean, LLC|
-|3|198.199.86.11|3128|United States|North Bergen|DigitalOcean, LLC|
-|4|42.112.14.230|2095|Vietnam|Hanoi|Vietnam Internet Network Information Center|
-|5|171.253.90.204|2069|Vietnam|Hanoi|Viettel Corporation|
-|6|165.154.7.156|8888|Hong Kong|Hong Kong|UCLOUD INFORMATION TECHNOLOGY (HK) LIMITED|
-|7|171.253.93.127|2061|Vietnam|Hanoi|Viettel Corporation|
-|8|42.112.14.230|2095|Vietnam|Hanoi|Vietnam Internet Network Information Center|
-|9|20.98.234.24|8080|United States|Boydton|Microsoft Corporation|
-|10|102.244.78.61|8081|Cameroon|Maroua|Orange CAM INTERNET|
-|11|102.244.78.61|8081|Cameroon|Maroua|Orange CAM INTERNET|
-|12|101.255.210.9|3125|Indonesia|Depok|PT Remala Abadi|
-|13|113.53.29.176|80|Thailand|Phuket|TOT Public Company Limited|
-|14|45.149.24.61|8080|Turkey|Kilis|High Speed For Internet Services L.L.C|
-|15|36.88.163.36|8080|Indonesia|Sidoarjo|PT. Telekomunikasi Indonesia|
-|16|203.190.44.148|1111|Indonesia|Ponorogo|PT Jaring Lintas Utara|
-|17|45.232.211.130|999|Chile|La Pintana|Nanotik Telecomunicaciones SPA|
-|18|43.161.205.36|80|Hong Kong|Hong Kong|Shenzhen Tencent Computer Systems Company Limited|
-|19|192.220.34.66|443|United States|Los Angeles|NTT America, Inc.|
-|20|34.96.238.40|8080|Hong Kong|Hong Kong|Google LLC|
+|2|198.199.86.11|3128|United States|North Bergen|DigitalOcean, LLC|
+|3|159.203.61.169|3128|Canada|Toronto|DigitalOcean, LLC|
+|4|20.98.234.24|8080|United States|Boydton|Microsoft Corporation|
+|5|36.88.163.36|8080|Indonesia|Sidoarjo|PT. Telekomunikasi Indonesia|
+|6|163.227.146.38|8080|Indonesia|Cianjur|PT EXA TELEKOMUNIKASI NUSANTARA|
+|7|165.154.7.156|8888|Hong Kong|Hong Kong|UCLOUD INFORMATION TECHNOLOGY (HK) LIMITED|
+|8|102.244.78.61|8081|Cameroon|Maroua|Orange CAM INTERNET|
+|9|182.52.149.67|80|Thailand|Bangkok|TOT Public Company Limited|
+|10|38.156.14.66|999|Dominican Republic|Santo Domingo Este|Cogent Communications|
+|11|65.109.184.151|8443|Finland|Helsinki|Hetzner Online GmbH|
+|12|38.226.243.145|8080|Indonesia|Santosa|PT Putra Garsel Interkoneksi|
+|13|165.101.231.152|8080|Indonesia|Arjawinangun|PT Anugerah Cimanuk Raya|
+|14|38.50.165.182|999|Dominican Republic|Dajabon|NEXTELECOM, S.R.L|
+|15|58.69.119.69|8080|Philippines|Antipolo City|Philippine Long Distance Telephone Co.|
+|16|34.96.238.40|8080|Hong Kong|Hong Kong|Google LLC|
+|17|58.187.97.254|2069|Vietnam|Ho Chi Minh City|FPT Telecom Company|
+|18|27.69.70.18|2090|Vietnam|Hanoi|Viettel Group|
+|19|20.235.56.94|8080|India|Chennai|Microsoft Corporation|
+|20|1.10.185.111|443|Thailand|Suphan Buri|TOT Public Company Limited|
 
 
 
