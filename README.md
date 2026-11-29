@@ -13,9 +13,9 @@ Click the file format that you want and copy the URL.
 
 |File|Content|Count|
 |----|-------|-----|
-|[data.txt](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.txt)|`ip_address:port` combined (seperated new line)|479|
-|[data.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.json)|`ip, port`|479|
-|[data-with-geolocation.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data-with-geolocation.json)|`ip, port, geolocation`|479|
+|[data.txt](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.txt)|`ip_address:port` combined (seperated new line)|617|
+|[data.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.json)|`ip, port`|617|
+|[data-with-geolocation.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data-with-geolocation.json)|`ip, port, geolocation`|617|
 
 ## Sources
 
@@ -41,24 +41,24 @@ Click the file format that you want and copy the URL.
 |-|--|----|-------|----|-------------------------|
 |1|159.203.61.169|3128|Canada|Toronto|DigitalOcean, LLC|
 |2|198.199.86.11|3128|United States|North Bergen|DigitalOcean, LLC|
-|3|4.144.146.21|80|Singapore|Singapore|Microsoft Corporation|
-|4|129.153.97.250|9443|United States|Phoenix|Oracle Corporation|
-|5|47.254.122.220|5443|United States|Minkler|Alibaba Cloud LLC|
-|6|154.92.133.66|8080|Japan|Tokyo|Stacks Inc|
+|3|129.153.97.250|9443|United States|Phoenix|Oracle Corporation|
+|4|4.144.146.21|80|Singapore|Singapore|Microsoft Corporation|
+|5|45.43.60.220|8080|Japan|Tokyo|Zenlayer Inc|
+|6|103.46.11.129|8090|Indonesia|Sukoanyar|Lintas Data Prima, PT|
 |7|20.235.56.94|8080|India|Chennai|Microsoft Corporation|
-|8|34.96.238.40|8080|Hong Kong|Hong Kong|Google LLC|
+|8|154.92.133.66|8080|Japan|Tokyo|Stacks Inc|
 |9|173.212.207.102|1214|France|Lauterbourg|Contabo GmbH|
-|10|173.212.207.102|1214|France|Lauterbourg|Contabo GmbH|
-|11|103.237.102.191|11111|Germany|Frankfurt am Main|Zenlayer Inc|
+|10|34.96.238.40|8080|Hong Kong|Hong Kong|Google LLC|
+|11|46.148.234.53|8120|Russia|St Petersburg|JSC Selectel|
 |12|65.109.184.151|8443|Finland|Helsinki|Hetzner Online GmbH|
-|13|34.43.46.91|443|United States|Mountain View|Google LLC|
-|14|178.252.171.229|8080|Iran|Golsār|GOSTARESH-E-ERTEBATAT-E MABNA COMPANY (Private Joint Stock)|
-|15|113.53.29.245|80|Thailand|Phuket|TOT Public Company Limited|
-|16|102.244.78.61|8085|Cameroon|Maroua|Orange CAM INTERNET|
-|17|103.11.218.223|8787|Cambodia|Phnom Penh|M.A.T Co., Ltd.|
-|18|210.8.69.103|808|Australia|Sydney|AAPT Limited|
-|19|113.53.29.143|8080|Thailand|Phuket|TOT Public Company Limited|
-|20|102.244.78.61|8085|Cameroon|Maroua|Orange CAM INTERNET|
+|13|129.153.97.250|9443|United States|Phoenix|Oracle Corporation|
+|14|103.237.102.191|11111|Germany|Frankfurt am Main|Zenlayer Inc|
+|15|113.53.29.204|80|Thailand|Phuket|TOT Public Company Limited|
+|16|180.191.121.151|8080|Philippines|Quezon City|Globe Telecom|
+|17|210.8.69.103|808|Australia|Sydney|AAPT Limited|
+|18|36.64.18.91|8080|Indonesia|Depok|Telekomunikasi Indonesia|
+|19|45.198.10.194|9191|Indonesia|Karawang|PT Jaringan Lintas Artha|
+|20|36.93.163.219|8080|Indonesia|West Jakarta|Telekomunikasi Indonesia|
 
 
 
