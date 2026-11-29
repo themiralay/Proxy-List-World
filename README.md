@@ -13,9 +13,9 @@ Click the file format that you want and copy the URL.
 
 |File|Content|Count|
 |----|-------|-----|
-|[data.txt](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.txt)|`ip_address:port` combined (seperated new line)|407|
-|[data.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.json)|`ip, port`|407|
-|[data-with-geolocation.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data-with-geolocation.json)|`ip, port, geolocation`|407|
+|[data.txt](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.txt)|`ip_address:port` combined (seperated new line)|438|
+|[data.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.json)|`ip, port`|438|
+|[data-with-geolocation.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data-with-geolocation.json)|`ip, port, geolocation`|438|
 
 ## Sources
 
@@ -43,22 +43,22 @@ Click the file format that you want and copy the URL.
 |2|198.199.86.11|3128|United States|North Bergen|DigitalOcean, LLC|
 |3|4.144.146.21|80|Singapore|Singapore|Microsoft Corporation|
 |4|129.153.97.250|9443|United States|Phoenix|Oracle Corporation|
-|5|116.104.52.59|2033|Vietnam|Nam Định|Viettel Group|
-|6|34.96.238.40|8080|Hong Kong|Hong Kong|Google LLC|
-|7|34.43.46.91|443|United States|Mountain View|Google LLC|
-|8|173.212.207.102|1214|France|Lauterbourg|Contabo GmbH|
-|9|103.84.210.30|8080|Indonesia|Padang|CINOXMEDIANET|
-|10|173.212.207.102|1214|France|Lauterbourg|Contabo GmbH|
-|11|20.98.234.24|8080|United States|Boydton|Microsoft Corporation|
-|12|103.242.106.155|3125|Indonesia|Subang|PT Lintas Jaringan Nusantara|
-|13|165.154.162.73|8888|United States|Los Angeles|UCLOUD INFORMATION TECHNOLOGY (HK) LIMITED|
-|14|103.134.222.182|8888|Indonesia|Boyolali|PT GLOBAL MEDIA PRATAMA SOLUSINDO|
-|15|65.109.184.151|8443|Finland|Helsinki|Hetzner Online GmbH|
-|16|103.98.118.14|8080|Indonesia|Mamuju|TESOLCITYNET|
-|17|154.117.154.194|8080|South Africa|Johannesburg|BitCo|
+|5|34.43.46.91|443|United States|Mountain View|Google LLC|
+|6|173.212.207.102|1214|France|Lauterbourg|Contabo GmbH|
+|7|173.212.207.102|1214|France|Lauterbourg|Contabo GmbH|
+|8|20.98.234.24|8080|United States|Boydton|Microsoft Corporation|
+|9|193.233.90.71|40000|Russia|St Petersburg|Aeza Group LLC|
+|10|148.222.136.64|999|Dominican Republic|Boca Chica|BITNET DOMINICANA, S.R.L.|
+|11|103.97.224.223|8841|Indonesia|Kudus|PT Sistem Interkoneksi Data|
+|12|43.161.205.36|80|Hong Kong|Hong Kong|Shenzhen Tencent Computer Systems Company Limited|
+|13|154.92.133.66|8080|Japan|Tokyo|Stacks Inc|
+|14|49.146.249.213|9999|Philippines|Cebu City|Philippine Long Distance Telephone Co.|
+|15|20.235.56.94|8080|India|Chennai|Microsoft Corporation|
+|16|103.125.15.69|8080|Indonesia|Medan|PT. RACKH LINTAS ASIA|
+|17|103.237.102.191|11111|Germany|Frankfurt am Main|Zenlayer Inc|
 |18|45.158.169.36|8443|Latvia|Riga|CGI GLOBAL LIMITED|
-|19|200.110.173.240|999|Colombia|Cali|Media Commerce Partners S.A|
-|20|161.49.84.3|8081|Philippines|Pasig|Converge ICT Solution Inc|
+|19|103.156.16.241|8081|Indonesia|Maribaya|RSTNET|
+|20|201.7.31.230|8080|Turkey|Istanbul|High Speed For Internet Services L.L.C|
 
 
 
