@@ -13,9 +13,9 @@ Click the file format that you want and copy the URL.
 
 |File|Content|Count|
 |----|-------|-----|
-|[data.txt](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.txt)|`ip_address:port` combined (seperated new line)|487|
-|[data.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.json)|`ip, port`|487|
-|[data-with-geolocation.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data-with-geolocation.json)|`ip, port, geolocation`|487|
+|[data.txt](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.txt)|`ip_address:port` combined (seperated new line)|513|
+|[data.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.json)|`ip, port`|513|
+|[data-with-geolocation.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data-with-geolocation.json)|`ip, port, geolocation`|513|
 
 ## Sources
 
@@ -39,26 +39,26 @@ Click the file format that you want and copy the URL.
 
 |#|Ip|Port|Country|City|Internet Service Provider|
 |-|--|----|-------|----|-------------------------|
-|1|159.203.61.169|3128|Canada|Toronto|DigitalOcean, LLC|
-|2|198.199.86.11|3128|United States|North Bergen|DigitalOcean, LLC|
-|3|42.112.14.230|2113|Vietnam|Hanoi|Vietnam Internet Network Information Center|
-|4|43.161.205.36|80|Hong Kong|Hong Kong|Shenzhen Tencent Computer Systems Company Limited|
-|5|45.194.3.132|8080|India|Noida|CtrlS|
-|6|34.105.252.3|3128|United Kingdom|London|Google LLC|
-|7|34.43.46.91|80|United States|Mountain View|Google LLC|
-|8|24.173.217.114|55443|United States|Balch Springs|Spectrum|
-|9|31.77.18.217|10000|Sweden|Stockholm|Play2go - Fzco|
-|10|154.92.133.66|8080|Japan|Tokyo|Stacks Inc|
-|11|129.213.162.27|17777|United States|Ashburn|Oracle Corporation|
-|12|120.136.23.176|8800|China|Beijing|China Unicom Beijing Province Network|
-|13|145.220.227.24|8080|The Netherlands|Utrecht|SURFnet III d|
-|14|102.244.78.61|8081|Cameroon|Maroua|Orange CAM INTERNET|
-|15|102.244.78.61|8081|Cameroon|Maroua|Orange CAM INTERNET|
-|16|190.237.238.65|999|Peru|Lima|TDP-GRS|
-|17|103.84.210.30|8080|Indonesia|Padang|CINOXMEDIANET|
-|18|102.244.78.61|8081|Cameroon|Maroua|Orange CAM INTERNET|
-|19|180.191.136.92|8082|Philippines|Cebu City|Globe Telecom|
-|20|89.135.59.71|8090|Hungary|Budapest|One Hungary Ltd.|
+|1|158.101.152.7|7890|Japan|Tokyo|Oracle Corporation|
+|2|4.144.146.21|80|Singapore|Singapore|Microsoft Corporation|
+|3|198.199.86.11|3128|United States|North Bergen|DigitalOcean, LLC|
+|4|159.203.61.169|3128|Canada|Toronto|DigitalOcean, LLC|
+|5|222.127.76.123|8082|Philippines|Lahug|INNOVE|
+|6|42.112.14.230|2073|Vietnam|Hanoi|Vietnam Internet Network Information Center|
+|7|45.194.90.225|8080|India|Noida|Shanxi Liyun Breeding Co|
+|8|45.194.3.132|8080|India|Noida|CtrlS|
+|9|43.161.205.36|80|Hong Kong|Hong Kong|Shenzhen Tencent Computer Systems Company Limited|
+|10|103.193.144.81|8080|Indonesia|Batam|PT Lintas Jaringan Nusantara|
+|11|163.47.25.50|8080|Indonesia|Purwakarta|PT STAR HOME INDONESIA|
+|12|181.205.205.170|999|Colombia|Medellín|EPM Telecomunicaciones S.A. E.S.P.|
+|13|45.195.91.59|8080|India|Noida|Real Time Data Services Private Limited|
+|14|163.227.146.38|8080|Indonesia|Cianjur|PT EXA TELEKOMUNIKASI NUSANTARA|
+|15|129.213.162.27|17777|United States|Ashburn|Oracle Corporation|
+|16|182.253.40.39|8080|Indonesia|Central Jakarta|BIZNET|
+|17|154.92.133.66|8080|Japan|Tokyo|Stacks Inc|
+|18|167.249.29.105|999|Chile|Santiago|Grupo Metrowan Telecom SPA|
+|19|103.98.117.126|8080|Indonesia|Pinrang|TESOLCITYNET|
+|20|185.109.244.69|8080|Iran|Tehran|Asiatech Data Transmission company|
 
 
 
