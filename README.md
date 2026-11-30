@@ -13,9 +13,9 @@ Click the file format that you want and copy the URL.
 
 |File|Content|Count|
 |----|-------|-----|
-|[data.txt](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.txt)|`ip_address:port` combined (seperated new line)|344|
-|[data.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.json)|`ip, port`|344|
-|[data-with-geolocation.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data-with-geolocation.json)|`ip, port, geolocation`|344|
+|[data.txt](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.txt)|`ip_address:port` combined (seperated new line)|362|
+|[data.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.json)|`ip, port`|362|
+|[data-with-geolocation.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data-with-geolocation.json)|`ip, port, geolocation`|362|
 
 ## Sources
 
@@ -39,26 +39,26 @@ Click the file format that you want and copy the URL.
 
 |#|Ip|Port|Country|City|Internet Service Provider|
 |-|--|----|-------|----|-------------------------|
-|1|4.144.146.21|80|Singapore|Singapore|Microsoft Corporation|
-|2|198.199.86.11|3128|United States|North Bergen|DigitalOcean, LLC|
-|3|159.203.61.169|3128|Canada|Toronto|DigitalOcean, LLC|
-|4|107.191.40.150|2011|United States|Piscataway|The Constant Company|
-|5|20.235.56.94|8080|India|Chennai|Microsoft Corporation|
-|6|58.187.97.254|2065|Vietnam|Ho Chi Minh City|FPT Telecom Company|
-|7|20.235.56.94|8080|India|Chennai|Microsoft Corporation|
-|8|120.136.23.170|9480|China|Beijing|China Unicom Beijing Province Network|
-|9|120.136.23.170|9480|China|Beijing|China Unicom Beijing Province Network|
-|10|145.220.227.67|8080|The Netherlands|Utrecht|SURFnet III d|
-|11|213.171.212.110|8080|United Kingdom|Worcester|IONOS SE|
-|12|178.185.231.196|3128|Russia|St Petersburg|JSC Rostelecom . Korporativniy Centr|
-|13|34.43.46.91|443|United States|Mountain View|Google LLC|
-|14|36.64.241.218|8080|Indonesia|Jakarta|PT. Telekomunikasi Indonesia|
-|15|171.232.74.78|8080|Vietnam|Ho Chi Minh City|Viettel Corporation|
-|16|45.55.139.13|5533|United States|Clifton|DigitalOcean, LLC|
-|17|158.247.125.5|9443|Colombia|Bogotá|Oracle Corporation|
-|18|118.175.201.100|8080|Thailand|Chana|TOT Public Company Limited|
-|19|38.196.221.146|999|Dominican Republic|Boca Chica|Cogent Communications|
-|20|103.31.103.71|8080|Pakistan|Karachi|Cyber Internet Services Pakistan|
+|1|198.199.86.11|3128|United States|North Bergen|DigitalOcean, LLC|
+|2|159.203.61.169|3128|Canada|Toronto|DigitalOcean, LLC|
+|3|107.191.40.150|2011|United States|Piscataway|The Constant Company|
+|4|20.235.56.94|8080|India|Chennai|Microsoft Corporation|
+|5|58.187.97.254|2049|Vietnam|Ho Chi Minh City|FPT Telecom Company|
+|6|20.235.56.94|8080|India|Chennai|Microsoft Corporation|
+|7|145.220.227.67|8080|The Netherlands|Utrecht|SURFnet III d|
+|8|178.185.231.196|3128|Russia|St Petersburg|JSC Rostelecom . Korporativniy Centr|
+|9|120.136.23.170|8800|China|Beijing|China Unicom Beijing Province Network|
+|10|171.232.74.78|8080|Vietnam|Ho Chi Minh City|Viettel Corporation|
+|11|206.135.47.110|999|Mexico|Puebla City|Ientc S De RL De CV|
+|12|45.55.139.13|5533|United States|Clifton|DigitalOcean, LLC|
+|13|180.191.140.185|8082|Philippines|Makati City|Globe Telecom|
+|14|34.43.46.91|443|United States|Mountain View|Google LLC|
+|15|210.8.69.103|808|Australia|Sydney|AAPT Limited|
+|16|49.231.230.126|3128|Thailand|Bangkok|Advanced Wireless Network Company Limited|
+|17|206.135.47.109|999|Mexico|Puebla City|Ientc S De RL De CV|
+|18|158.247.125.5|9443|Colombia|Bogotá|Oracle Corporation|
+|19|202.152.134.202|8071|Indonesia|Yogyakarta|PT Jembatan Citra Nusantara|
+|20|38.211.35.34|999|Peru|Satipo|Wimaxperu E.I.R.L.|
 
 
 
