@@ -13,9 +13,9 @@ Click the file format that you want and copy the URL.
 
 |File|Content|Count|
 |----|-------|-----|
-|[data.txt](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.txt)|`ip_address:port` combined (seperated new line)|356|
-|[data.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.json)|`ip, port`|356|
-|[data-with-geolocation.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data-with-geolocation.json)|`ip, port, geolocation`|356|
+|[data.txt](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.txt)|`ip_address:port` combined (seperated new line)|384|
+|[data.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.json)|`ip, port`|384|
+|[data-with-geolocation.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data-with-geolocation.json)|`ip, port, geolocation`|384|
 
 ## Sources
 
@@ -39,26 +39,26 @@ Click the file format that you want and copy the URL.
 
 |#|Ip|Port|Country|City|Internet Service Provider|
 |-|--|----|-------|----|-------------------------|
-|1|8.210.169.124|3128|Hong Kong|Hong Kong|Alibaba (US) Technology Co., Ltd.|
-|2|159.203.61.169|3128|Canada|Toronto|DigitalOcean, LLC|
-|3|38.226.243.95|8080|Indonesia|Randudongkal|PT Putra Garsel Interkoneksi|
+|1|159.203.61.169|3128|Canada|Toronto|DigitalOcean, LLC|
+|2|198.199.86.11|3128|United States|North Bergen|DigitalOcean, LLC|
+|3|4.144.146.21|80|Singapore|Singapore|Microsoft Corporation|
 |4|20.98.234.24|8080|United States|Boydton|Microsoft Corporation|
-|5|198.199.86.11|3128|United States|North Bergen|DigitalOcean, LLC|
-|6|187.250.191.244|999|Mexico|Tijuana|Uninet S.A. de C.V.|
-|7|45.55.139.13|5533|United States|Clifton|DigitalOcean, LLC|
-|8|210.8.69.103|808|Australia|Sydney|AAPT Limited|
-|9|103.187.23.29|40000|Bangladesh|Rajnagar|MD Abu Bakkar|
-|10|190.116.183.178|999|Peru|Cayma|America Movil Peru S.A.C.|
-|11|180.180.156.69|8080|Thailand|Khwaeng Thung Song Hong|TOT Public Company Limited|
-|12|103.237.102.191|11111|Germany|Frankfurt am Main|Zenlayer Inc|
-|13|38.156.235.37|999|Dominican Republic|Santo Domingo Este|BITNET DOMINICANA, S.R.L|
-|14|190.112.201.75|999|Dominican Republic|Santo Domingo|LAUAM MEGARED TELECOM, S.R.L.|
-|15|38.156.89.76|999|Dominican Republic|Esperanza|Openconnection Fernandez s.r.l|
-|16|158.101.152.7|7890|Japan|Tokyo|Oracle Corporation|
-|17|222.127.76.123|8082|Philippines|Lahug|INNOVE|
-|18|50.238.106.26|3128|United States|Atlanta|Comcast Cable Communications, LLC|
-|19|107.191.40.150|2011|United States|Piscataway|The Constant Company|
-|20|158.247.125.5|9443|Colombia|Bogotá|Oracle Corporation|
+|5|45.55.139.13|5533|United States|Clifton|DigitalOcean, LLC|
+|6|129.153.97.250|9443|United States|Phoenix|Oracle Corporation|
+|7|187.250.191.244|999|Mexico|Tijuana|Uninet S.A. de C.V.|
+|8|158.101.152.7|7890|Japan|Tokyo|Oracle Corporation|
+|9|50.238.106.26|3128|United States|Atlanta|Comcast Cable Communications, LLC|
+|10|177.234.217.45|999|Ecuador|Quito|Ufinet Panama S.A.|
+|11|158.247.125.5|9443|Colombia|Bogotá|Oracle Corporation|
+|12|165.101.231.153|8080|Indonesia|Weru|PT Anugerah Cimanuk Raya|
+|13|103.4.76.237|1111|Indonesia|Depok|PT Khazanah Net Indonesia|
+|14|123.24.119.227|3128|Vietnam|Hanoi|VietNam Post and Telecom Corporation|
+|15|103.187.23.29|40000|Bangladesh|Rajnagar|MD Abu Bakkar|
+|16|103.237.102.191|11111|Germany|Frankfurt am Main|Zenlayer Inc|
+|17|111.68.122.154|8080|Indonesia|Jakarta|Varnion Technology Semesta, PT|
+|18|210.8.69.103|808|Australia|Sydney|AAPT Limited|
+|19|165.101.231.92|8090|Indonesia|Arjawinangun|PT Anugerah Cimanuk Raya|
+|20|41.242.117.3|50003|Mayotte|Kaouéni|STOI-block2|
 
 
 
