@@ -13,9 +13,9 @@ Click the file format that you want and copy the URL.
 
 |File|Content|Count|
 |----|-------|-----|
-|[data.txt](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.txt)|`ip_address:port` combined (seperated new line)|497|
-|[data.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.json)|`ip, port`|497|
-|[data-with-geolocation.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data-with-geolocation.json)|`ip, port, geolocation`|497|
+|[data.txt](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.txt)|`ip_address:port` combined (seperated new line)|591|
+|[data.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.json)|`ip, port`|591|
+|[data-with-geolocation.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data-with-geolocation.json)|`ip, port, geolocation`|591|
 
 ## Sources
 
@@ -39,26 +39,26 @@ Click the file format that you want and copy the URL.
 
 |#|Ip|Port|Country|City|Internet Service Provider|
 |-|--|----|-------|----|-------------------------|
-|1|168.110.106.228|20202|South Korea|Chuncheon|Oracle Corporation|
-|2|4.144.146.21|80|Singapore|Singapore|Microsoft Corporation|
-|3|198.199.86.11|3128|United States|North Bergen|DigitalOcean, LLC|
-|4|159.203.61.169|3128|Canada|Toronto|DigitalOcean, LLC|
-|5|20.235.56.94|8080|India|Chennai|Microsoft Corporation|
-|6|42.112.14.230|2026|Vietnam|Hanoi|Vietnam Internet Network Information Center|
-|7|20.98.234.24|8080|United States|Boydton|Microsoft Corporation|
-|8|124.83.118.108|8082|Philippines|Meycauayan|Philippine Long Distance Telephone Co.|
-|9|49.231.230.126|3128|Thailand|Bangkok|Advanced Wireless Network Company Limited|
-|10|103.208.102.93|1080|Indonesia|Muntilan|PT Tidar Lintas Nusa|
-|11|180.180.156.69|8080|Thailand|Khwaeng Thung Song Hong|TOT Public Company Limited|
-|12|1.4.141.42|80|Thailand|Khon Kaen|TOT Public Company Limited|
-|13|178.185.231.196|3128|Russia|St Petersburg|JSC Rostelecom . Korporativniy Centr|
-|14|42.118.14.190|3128|Vietnam|Hanoi|FPT Telecom Company|
-|15|160.25.222.205|8181|Indonesia|Kurungannyawa|PT Telemedia Prima Nusantara|
-|16|118.175.201.100|8080|Thailand|Chana|TOT Public Company Limited|
-|17|157.20.35.39|9090|Indonesia|Jakarta|PT Desible Eradata Komunikasi|
-|18|145.220.227.67|8080|The Netherlands|Utrecht|SURFnet III d|
-|19|125.25.167.208|80|Thailand|Bangkok|TOT Public Company Limited|
-|20|223.25.110.76|3125|Indonesia|Purbalingga|SinergiNet|
+|1|159.203.61.169|3128|Canada|Toronto|DigitalOcean, LLC|
+|2|198.199.86.11|3128|United States|North Bergen|DigitalOcean, LLC|
+|3|107.191.40.150|2011|United States|Piscataway|The Constant Company|
+|4|20.235.56.94|8080|India|Chennai|Microsoft Corporation|
+|5|145.220.227.67|8080|The Netherlands|Utrecht|SURFnet III d|
+|6|178.185.231.196|3128|Russia|St Petersburg|JSC Rostelecom . Korporativniy Centr|
+|7|38.7.18.150|999|Mexico|Morelia|Internet Telefonia Y TV De Michoacan SA De CV|
+|8|102.244.78.61|8082|Cameroon|Maroua|Orange CAM INTERNET|
+|9|103.131.18.198|8080|Indonesia|Ungaran|PT Global Media Data Prima|
+|10|118.175.201.100|8080|Thailand|Chana|TOT Public Company Limited|
+|11|20.235.56.94|8080|India|Chennai|Microsoft Corporation|
+|12|206.135.47.110|999|Mexico|Puebla City|Ientc S De RL De CV|
+|13|68.183.60.51|3129|United States|Clifton|DigitalOcean, LLC|
+|14|148.224.7.84|999|Mexico|Uruapan|Jorge Luis Torres Fernandez|
+|15|113.176.118.255|7654|Vietnam|Hanoi|VNPT|
+|16|125.25.167.208|80|Thailand|Bangkok|TOT Public Company Limited|
+|17|120.136.23.170|8800|China|Beijing|China Unicom Beijing Province Network|
+|18|38.7.20.200|999|Mexico|Morelia|Internet Telefonia Y TV De Michoacan SA De CV|
+|19|213.217.34.2|8080|Syria|Damascus|ISP-TARASSUL|
+|20|112.198.128.171|8083|Philippines|Nasugbu|Globe Telecom|
 
 
 
