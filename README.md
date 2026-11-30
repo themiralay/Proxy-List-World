@@ -13,9 +13,9 @@ Click the file format that you want and copy the URL.
 
 |File|Content|Count|
 |----|-------|-----|
-|[data.txt](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.txt)|`ip_address:port` combined (seperated new line)|266|
-|[data.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.json)|`ip, port`|266|
-|[data-with-geolocation.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data-with-geolocation.json)|`ip, port, geolocation`|266|
+|[data.txt](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.txt)|`ip_address:port` combined (seperated new line)|292|
+|[data.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.json)|`ip, port`|292|
+|[data-with-geolocation.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data-with-geolocation.json)|`ip, port, geolocation`|292|
 
 ## Sources
 
@@ -39,26 +39,26 @@ Click the file format that you want and copy the URL.
 
 |#|Ip|Port|Country|City|Internet Service Provider|
 |-|--|----|-------|----|-------------------------|
-|1|159.203.61.169|3128|Canada|Toronto|DigitalOcean, LLC|
-|2|198.199.86.11|3128|United States|North Bergen|DigitalOcean, LLC|
+|1|198.199.86.11|3128|United States|North Bergen|DigitalOcean, LLC|
+|2|159.203.61.169|3128|Canada|Toronto|DigitalOcean, LLC|
 |3|20.98.234.24|8080|United States|Boydton|Microsoft Corporation|
 |4|103.237.102.191|11111|Germany|Frankfurt am Main|Zenlayer Inc|
 |5|103.237.102.191|11111|Germany|Frankfurt am Main|Zenlayer Inc|
-|6|144.124.251.24|10811|The Netherlands|Amsterdam|Servers Tech Fzco|
-|7|144.124.251.24|10811|The Netherlands|Amsterdam|Servers Tech Fzco|
-|8|144.124.251.24|10811|The Netherlands|Amsterdam|Servers Tech Fzco|
-|9|144.124.251.24|10811|The Netherlands|Amsterdam|Servers Tech Fzco|
-|10|144.124.251.24|10811|The Netherlands|Amsterdam|Servers Tech Fzco|
-|11|144.124.251.24|10811|The Netherlands|Amsterdam|Servers Tech Fzco|
-|12|144.124.251.24|10811|The Netherlands|Amsterdam|Servers Tech Fzco|
-|13|144.124.251.24|10811|The Netherlands|Amsterdam|Servers Tech Fzco|
-|14|144.124.251.24|10811|The Netherlands|Amsterdam|Servers Tech Fzco|
-|15|144.124.251.24|10811|The Netherlands|Amsterdam|Servers Tech Fzco|
-|16|125.25.167.208|80|Thailand|Bangkok|TOT Public Company Limited|
-|17|102.244.78.61|8090|Cameroon|Maroua|Orange CAM INTERNET|
-|18|50.238.106.26|3128|United States|Atlanta|Comcast Cable Communications, LLC|
-|19|144.124.251.24|10811|The Netherlands|Amsterdam|Servers Tech Fzco|
-|20|206.135.47.110|999|Mexico|Puebla City|Ientc S De RL De CV|
+|6|144.124.251.24|10084|The Netherlands|Amsterdam|Servers Tech Fzco|
+|7|144.124.251.24|10084|The Netherlands|Amsterdam|Servers Tech Fzco|
+|8|173.212.207.102|1214|France|Lauterbourg|Contabo GmbH|
+|9|144.124.251.24|10084|The Netherlands|Amsterdam|Servers Tech Fzco|
+|10|119.93.199.43|3128|Philippines|Mandaluyong|Philippine Long Distance Telephone Co.|
+|11|144.124.251.24|10084|The Netherlands|Amsterdam|Servers Tech Fzco|
+|12|144.124.251.24|10084|The Netherlands|Amsterdam|Servers Tech Fzco|
+|13|165.101.231.152|8080|Indonesia|Arjawinangun|PT Anugerah Cimanuk Raya|
+|14|190.97.250.230|999|Venezuela|San Francisco de Yare|Viginet C.A|
+|15|120.28.169.31|5050|Philippines|Iloilo City|Globe Telecom|
+|16|45.127.205.10|7777|Indonesia|Bogor|FORPRO|
+|17|50.238.106.26|3128|United States|Atlanta|Comcast Cable Communications, LLC|
+|18|210.8.69.103|808|Australia|Sydney|AAPT Limited|
+|19|20.235.56.94|8080|India|Chennai|Microsoft Corporation|
+|20|124.6.164.13|3128|Philippines|Lahug|INNOVE|
 
 
 
