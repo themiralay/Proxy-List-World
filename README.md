@@ -13,9 +13,9 @@ Click the file format that you want and copy the URL.
 
 |File|Content|Count|
 |----|-------|-----|
-|[data.txt](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.txt)|`ip_address:port` combined (seperated new line)|475|
-|[data.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.json)|`ip, port`|475|
-|[data-with-geolocation.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data-with-geolocation.json)|`ip, port, geolocation`|475|
+|[data.txt](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.txt)|`ip_address:port` combined (seperated new line)|354|
+|[data.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.json)|`ip, port`|354|
+|[data-with-geolocation.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data-with-geolocation.json)|`ip, port, geolocation`|354|
 
 ## Sources
 
@@ -41,24 +41,24 @@ Click the file format that you want and copy the URL.
 |-|--|----|-------|----|-------------------------|
 |1|159.203.61.169|3128|Canada|Toronto|DigitalOcean, LLC|
 |2|198.199.86.11|3128|United States|North Bergen|DigitalOcean, LLC|
-|3|45.55.139.13|5533|United States|Clifton|DigitalOcean, LLC|
-|4|206.135.47.109|999|Mexico|Puebla City|Ientc S De RL De CV|
-|5|103.193.144.251|8080|Indonesia|Batam|PT Lintas Jaringan Nusantara|
-|6|171.5.23.152|8080|Thailand|Phuket|TRIPLETNET|
-|7|154.201.127.46|8080|India|Noida|Real Time Data Services Private Limited|
-|8|38.226.243.61|8080|Indonesia|Randudongkal|PT Putra Garsel Interkoneksi|
-|9|178.185.231.196|3128|Russia|St Petersburg|JSC Rostelecom . Korporativniy Centr|
-|10|193.33.157.18|8080|Syria|Aleppo|High Speed For Internet Services L.L.C|
-|11|193.43.140.220|7890|Syria|Zākīyah|Syrian Telecom|
-|12|45.43.60.220|8080|Japan|Tokyo|Zenlayer Inc|
-|13|120.28.82.207|8082|Philippines|Caloocan|Globe Telecom|
-|14|103.36.10.63|3125|Indonesia|Malang|PT Awinet Global Mandiri|
-|15|38.236.240.202|999|Colombia|Florencia|Cogent Communications|
-|16|124.6.156.226|8082|Philippines|San Martin|Globe Telecom|
-|17|182.52.113.61|80|Thailand|Bangkok|TOT Public Company Limited|
-|18|216.49.115.7|8080|United States|Huntingburg|Perry-Spencer Communications, Inc.|
-|19|129.153.97.250|9443|United States|Phoenix|Oracle Corporation|
-|20|36.89.56.169|8080|Indonesia|Jakarta|PT. Telekomunikasi Indonesia|
+|3|129.153.97.250|9443|United States|Phoenix|Oracle Corporation|
+|4|223.207.97.249|8080|Thailand|Loei|Triple T Broadband Public Company Limited|
+|5|65.109.184.151|8443|Finland|Helsinki|Hetzner Online GmbH|
+|6|42.118.14.190|3128|Vietnam|Hanoi|FPT Telecom Company|
+|7|38.44.17.142|999|Dominican Republic|Yamasá|REYNOSO, S.R.L.|
+|8|45.174.108.141|999|Mexico|Almoloya del Río|Iptvtel Comunicaciones S De RL De CV|
+|9|102.244.78.61|8084|Cameroon|Maroua|Orange CAM INTERNET|
+|10|36.91.148.36|8080|Indonesia|Jakarta|PT. Telekomunikasi Indonesia|
+|11|45.55.139.13|5533|United States|Clifton|DigitalOcean, LLC|
+|12|185.196.182.29|8080|Albania|Krume|shqiponjaisp.al LLC|
+|13|139.135.77.166|8085|Philippines|Tibigan|Dito Telecommunity Corp.|
+|14|103.237.102.191|11111|Germany|Frankfurt am Main|Zenlayer Inc|
+|15|103.133.24.75|8080|Indonesia|Purwakarta|PT PHATRIA INTI PERSADA|
+|16|190.92.212.193|8080|Singapore|Singapore|Huawei International Pte. LTD|
+|17|20.98.234.24|8080|United States|Boydton|Microsoft Corporation|
+|18|20.235.56.94|8080|India|Chennai|Microsoft Corporation|
+|19|45.55.139.13|5533|United States|Clifton|DigitalOcean, LLC|
+|20|34.96.238.40|8080|Hong Kong|Hong Kong|Google LLC|
 
 
 
