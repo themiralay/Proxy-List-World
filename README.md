@@ -4,7 +4,7 @@
 It is a lightweight project that, every 10 minutes, scrapes lots of free-proxy sites, validates if it works, and serves a clean proxy list.
 
 
-> Scraper found **5278** proxies at the latest update. Usable proxies are below.
+> Scraper found **5246** proxies at the latest update. Usable proxies are below.
 
 ## Usage
 
@@ -13,9 +13,9 @@ Click the file format that you want and copy the URL.
 
 |File|Content|Count|
 |----|-------|-----|
-|[data.txt](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.txt)|`ip_address:port` combined (seperated new line)|694|
-|[data.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.json)|`ip, port`|694|
-|[data-with-geolocation.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data-with-geolocation.json)|`ip, port, geolocation`|694|
+|[data.txt](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.txt)|`ip_address:port` combined (seperated new line)|727|
+|[data.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.json)|`ip, port`|727|
+|[data-with-geolocation.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data-with-geolocation.json)|`ip, port, geolocation`|727|
 
 ## Sources
 
@@ -29,7 +29,7 @@ Click the file format that you want and copy the URL.
 |[vpnoverview.com](https://vpnoverview.com/privacy/anonymous-browsing/free-proxy-servers)|0|🚫|
 |[proxyscan.io](https://www.proxyscan.io)|0|🚫|
 |[proxylist.geonode.com](https://proxylist.geonode.com/api/proxy-list?limit=300&page=1&sort_by=lastChecked&sort_type=desc&protocols=http,https)|300|✅|
-|[proxyscrape.com](https://api.proxyscrape.com/v2/?request=displayproxies&protocol=http&timeout=10000&country=all&ssl=all&anonymity=all)|1054|✅|
+|[proxyscrape.com](https://api.proxyscrape.com/v2/?request=displayproxies&protocol=http&timeout=10000&country=all&ssl=all&anonymity=all)|1022|✅|
 |[github.com/clarketm/proxy-list](https://raw.githubusercontent.com/clarketm/proxy-list/master/proxy-list-raw.txt)|400|✅|
 |[github.com/monosans/proxy-list](https://raw.githubusercontent.com/monosans/proxy-list/main/proxies/http.txt)|1739|✅|
 |[github.com/TheSpeedX/PROXY-List](https://raw.githubusercontent.com/TheSpeedX/PROXY-List/master/http.txt)|1759|✅|
@@ -39,26 +39,26 @@ Click the file format that you want and copy the URL.
 
 |#|Ip|Port|Country|City|Internet Service Provider|
 |-|--|----|-------|----|-------------------------|
-|1|8.210.169.124|3128|Hong Kong|Hong Kong|Alibaba (US) Technology Co., Ltd.|
-|2|43.161.205.36|80|Hong Kong|Hong Kong|Shenzhen Tencent Computer Systems Company Limited|
-|3|154.92.133.66|8080|Japan|Tokyo|Stacks Inc|
-|4|38.226.243.191|8080|Indonesia|Randudongkal|PT Putra Garsel Interkoneksi|
-|5|198.199.86.11|3128|United States|North Bergen|DigitalOcean, LLC|
+|1|154.92.133.66|8080|Japan|Tokyo|Stacks Inc|
+|2|8.210.169.124|3128|Hong Kong|Hong Kong|Alibaba (US) Technology Co., Ltd.|
+|3|4.144.146.21|80|Singapore|Singapore|Microsoft Corporation|
+|4|198.199.86.11|3128|United States|North Bergen|DigitalOcean, LLC|
+|5|112.211.134.23|3128|Philippines|Taguig|Philippine Long Distance Telephone Co.|
 |6|159.203.61.169|3128|Canada|Toronto|DigitalOcean, LLC|
-|7|4.144.146.21|80|Singapore|Singapore|Microsoft Corporation|
-|8|101.109.119.24|8080|Thailand|Bangkok|TOT Public Company Limited|
+|7|129.153.97.250|9443|United States|Phoenix|Oracle Corporation|
+|8|129.212.233.244|3128|Singapore|Singapore|DigitalOcean, LLC|
 |9|20.235.56.94|8080|India|Chennai|Microsoft Corporation|
-|10|110.92.72.204|8081|Indonesia|Malang|NEXIS|
-|11|34.43.46.91|80|United States|Mountain View|Google LLC|
-|12|20.98.234.24|8080|United States|Boydton|Microsoft Corporation|
-|13|216.125.18.67|3128|United States|Brookfield|Illinois Century Network|
-|14|20.235.56.94|8080|India|Chennai|Microsoft Corporation|
-|15|103.124.137.193|8181|Indonesia|Pandaan|Global Media Data Prima|
-|16|180.191.142.241|8081|Philippines|Makati City|Globe Telecom|
-|17|42.112.14.230|2080|Vietnam|Hanoi|Vietnam Internet Network Information Center|
-|18|158.247.125.5|9443|Colombia|Bogotá|Oracle Corporation|
-|19|103.237.102.191|11111|Germany|Frankfurt am Main|Zenlayer Inc|
-|20|20.98.234.24|8080|United States|Boydton|Microsoft Corporation|
+|10|20.98.234.24|8080|United States|Boydton|Microsoft Corporation|
+|11|216.125.18.67|3128|United States|Brookfield|Illinois Century Network|
+|12|43.161.205.36|80|Hong Kong|Hong Kong|Shenzhen Tencent Computer Systems Company Limited|
+|13|49.231.230.126|3128|Thailand|Bangkok|Advanced Wireless Network Company Limited|
+|14|167.99.8.113|8020|United States|North Bergen|DigitalOcean, LLC|
+|15|50.238.106.26|3128|United States|Atlanta|Comcast Cable Communications, LLC|
+|16|8.218.104.116|3128|Hong Kong|Hong Kong|Alibaba Cloud (Singapore) Private Limited|
+|17|158.247.125.5|9443|Colombia|Bogotá|Oracle Corporation|
+|18|103.237.102.191|11111|Germany|Frankfurt am Main|Zenlayer Inc|
+|19|129.153.97.250|9443|United States|Phoenix|Oracle Corporation|
+|20|154.92.133.66|8080|Japan|Tokyo|Stacks Inc|
 
 
 
