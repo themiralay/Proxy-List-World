@@ -13,9 +13,9 @@ Click the file format that you want and copy the URL.
 
 |File|Content|Count|
 |----|-------|-----|
-|[data.txt](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.txt)|`ip_address:port` combined (seperated new line)|581|
-|[data.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.json)|`ip, port`|581|
-|[data-with-geolocation.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data-with-geolocation.json)|`ip, port, geolocation`|581|
+|[data.txt](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.txt)|`ip_address:port` combined (seperated new line)|573|
+|[data.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.json)|`ip, port`|573|
+|[data-with-geolocation.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data-with-geolocation.json)|`ip, port, geolocation`|573|
 
 ## Sources
 
@@ -39,26 +39,26 @@ Click the file format that you want and copy the URL.
 
 |#|Ip|Port|Country|City|Internet Service Provider|
 |-|--|----|-------|----|-------------------------|
-|1|129.153.97.250|9443|United States|Phoenix|Oracle Corporation|
+|1|4.144.146.21|80|Singapore|Singapore|Microsoft Corporation|
 |2|198.199.86.11|3128|United States|North Bergen|DigitalOcean, LLC|
 |3|159.203.61.169|3128|Canada|Toronto|DigitalOcean, LLC|
-|4|123.24.119.227|3128|Vietnam|Hanoi|VietNam Post and Telecom Corporation|
-|5|171.232.74.78|8080|Vietnam|Ho Chi Minh City|Viettel Corporation|
-|6|203.142.74.116|8080|Indonesia|Tabanan|BIZNET|
-|7|20.98.234.24|8080|United States|Boydton|Microsoft Corporation|
-|8|129.153.97.250|9443|United States|Phoenix|Oracle Corporation|
-|9|45.55.139.13|5533|United States|Clifton|DigitalOcean, LLC|
-|10|46.250.244.221|8080|United Kingdom|London|Contabo Asia Private Limited|
-|11|1.55.207.13|3128|Vietnam|Ho Chi Minh City|FPT Telecom Company|
-|12|218.207.164.174|7890|China|Guangzhou|China Mobile communications corporation|
-|13|8.213.37.17|8888|Saudi Arabia|Riyadh|Alibaba (US) Technology Co., Ltd.|
-|14|118.175.201.100|8080|Thailand|Chana|TOT Public Company Limited|
-|15|103.195.142.250|8180|Indonesia|Makassar|Universitas Hasanuddin|
-|16|38.194.250.66|999|Mexico|Campo Grande|IENTC S de RL de CV|
-|17|38.7.17.83|999|Mexico|Morelia|Internet Telefonia Y TV De Michoacan SA De CV|
-|18|8.219.97.248|80|Singapore|Singapore|Alibaba Cloud (Singapore) Private Limited|
-|19|194.62.98.109|8080|Spain|Madrid|UpCloud Ltd|
-|20|103.153.134.62|1111|Indonesia|Cikupa|WMINET|
+|4|23.185.192.66|8181|United States|Frankfort|Swayzee Telephone Company, Inc.|
+|5|129.153.97.250|9443|United States|Phoenix|Oracle Corporation|
+|6|20.98.234.24|8080|United States|Boydton|Microsoft Corporation|
+|7|45.55.139.13|5533|United States|Clifton|DigitalOcean, LLC|
+|8|145.220.227.67|8080|The Netherlands|Utrecht|SURFnet III d|
+|9|202.148.13.182|8080|Indonesia|Mojosari|DNET-SBY|
+|10|202.152.37.86|8080|Indonesia|West Jakarta|PT Aplikanusa Lintasarta|
+|11|171.232.74.78|8080|Vietnam|Ho Chi Minh City|Viettel Corporation|
+|12|173.212.207.102|1214|France|Lauterbourg|Contabo GmbH|
+|13|118.179.84.131|81|Bangladesh|Dhaka|AmberIT Limited|
+|14|45.195.91.59|8080|India|Noida|Real Time Data Services Private Limited|
+|15|82.22.54.135|5050|Philippines|Ormoc City|Code Asset LTD|
+|16|46.250.244.221|8080|United Kingdom|London|Contabo Asia Private Limited|
+|17|200.48.64.107|999|Peru|El Pedregal|Telefonica del Peru S.A.A.|
+|18|45.4.202.146|999|Ecuador|Quito|Eliana Vanessa Morocho Oña|
+|19|118.175.201.100|8080|Thailand|Chana|TOT Public Company Limited|
+|20|203.201.190.67|8080|Indonesia|Tulang Bawang Regency|PT WIRA HASTA JITU|
 
 
 
