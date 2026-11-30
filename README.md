@@ -13,9 +13,9 @@ Click the file format that you want and copy the URL.
 
 |File|Content|Count|
 |----|-------|-----|
-|[data.txt](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.txt)|`ip_address:port` combined (seperated new line)|692|
-|[data.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.json)|`ip, port`|692|
-|[data-with-geolocation.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data-with-geolocation.json)|`ip, port, geolocation`|692|
+|[data.txt](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.txt)|`ip_address:port` combined (seperated new line)|690|
+|[data.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.json)|`ip, port`|690|
+|[data-with-geolocation.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data-with-geolocation.json)|`ip, port, geolocation`|690|
 
 ## Sources
 
@@ -39,26 +39,26 @@ Click the file format that you want and copy the URL.
 
 |#|Ip|Port|Country|City|Internet Service Provider|
 |-|--|----|-------|----|-------------------------|
-|1|158.101.152.7|7890|Japan|Tokyo|Oracle Corporation|
-|2|154.92.133.66|8080|Japan|Tokyo|Stacks Inc|
-|3|4.144.146.21|80|Singapore|Singapore|Microsoft Corporation|
-|4|198.199.86.11|3128|United States|North Bergen|DigitalOcean, LLC|
-|5|43.161.205.36|80|Hong Kong|Hong Kong|Shenzhen Tencent Computer Systems Company Limited|
-|6|159.203.61.169|3128|Canada|Toronto|DigitalOcean, LLC|
-|7|20.235.56.94|8080|India|Chennai|Microsoft Corporation|
-|8|20.98.234.24|8080|United States|Boydton|Microsoft Corporation|
-|9|34.43.46.91|80|United States|Mountain View|Google LLC|
-|10|8.210.169.124|3128|Hong Kong|Hong Kong|Alibaba (US) Technology Co., Ltd.|
-|11|171.253.91.148|2061|Vietnam|Hanoi|Viettel Corporation|
-|12|216.125.18.67|3128|United States|Brookfield|Illinois Century Network|
-|13|158.247.125.5|9443|Colombia|Bogotá|Oracle Corporation|
-|14|50.238.106.26|3128|United States|Atlanta|Comcast Cable Communications, LLC|
-|15|124.6.164.13|3128|Philippines|Lahug|INNOVE|
-|16|173.212.207.102|1214|France|Lauterbourg|Contabo GmbH|
-|17|49.231.230.126|3128|Thailand|Bangkok|Advanced Wireless Network Company Limited|
-|18|182.53.197.41|3128|Thailand|Chiang Mai|TOT Public Company Limited|
-|19|129.153.97.250|9443|United States|Phoenix|Oracle Corporation|
-|20|4.144.146.21|80|Singapore|Singapore|Microsoft Corporation|
+|1|154.92.133.66|8080|Japan|Tokyo|Stacks Inc|
+|2|112.198.128.171|8083|Philippines|Nasugbu|Globe Telecom|
+|3|113.22.125.173|80|Vietnam|Ho Chi Minh City|FPT Telecom Company|
+|4|4.144.146.21|80|Singapore|Singapore|Microsoft Corporation|
+|5|159.203.61.169|3128|Canada|Toronto|DigitalOcean, LLC|
+|6|198.199.86.11|3128|United States|North Bergen|DigitalOcean, LLC|
+|7|123.24.119.227|3128|Vietnam|Hanoi|VietNam Post and Telecom Corporation|
+|8|43.161.205.36|80|Hong Kong|Hong Kong|Shenzhen Tencent Computer Systems Company Limited|
+|9|49.146.155.183|8082|Philippines|Bacolod City|Philippine Long Distance Telephone Co.|
+|10|112.211.134.23|3128|Philippines|Taguig|Philippine Long Distance Telephone Co.|
+|11|129.153.97.250|9443|United States|Phoenix|Oracle Corporation|
+|12|20.235.56.94|8080|India|Chennai|Microsoft Corporation|
+|13|20.98.234.24|8080|United States|Boydton|Microsoft Corporation|
+|14|101.53.9.226|3128|Vietnam|Ho Chi Minh City|NetNam Corporation|
+|15|50.238.106.26|3128|United States|Atlanta|Comcast Cable Communications, LLC|
+|16|59.145.184.190|80|India|Ghaziabad|Bharti Airtel Limited|
+|17|8.210.169.124|3128|Hong Kong|Hong Kong|Alibaba (US) Technology Co., Ltd.|
+|18|4.144.146.21|80|Singapore|Singapore|Microsoft Corporation|
+|19|45.194.3.132|8080|India|Noida|CtrlS|
+|20|216.125.18.67|3128|United States|Brookfield|Illinois Century Network|
 
 
 
