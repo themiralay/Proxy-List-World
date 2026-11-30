@@ -13,9 +13,9 @@ Click the file format that you want and copy the URL.
 
 |File|Content|Count|
 |----|-------|-----|
-|[data.txt](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.txt)|`ip_address:port` combined (seperated new line)|595|
-|[data.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.json)|`ip, port`|595|
-|[data-with-geolocation.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data-with-geolocation.json)|`ip, port, geolocation`|595|
+|[data.txt](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.txt)|`ip_address:port` combined (seperated new line)|677|
+|[data.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.json)|`ip, port`|677|
+|[data-with-geolocation.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data-with-geolocation.json)|`ip, port, geolocation`|677|
 
 ## Sources
 
@@ -40,25 +40,25 @@ Click the file format that you want and copy the URL.
 |#|Ip|Port|Country|City|Internet Service Provider|
 |-|--|----|-------|----|-------------------------|
 |1|158.101.152.7|7890|Japan|Tokyo|Oracle Corporation|
-|2|198.199.86.11|3128|United States|North Bergen|DigitalOcean, LLC|
+|2|42.118.14.190|3128|Vietnam|Hanoi|FPT Telecom Company|
 |3|159.203.61.169|3128|Canada|Toronto|DigitalOcean, LLC|
-|4|50.238.106.26|3128|United States|Atlanta|Comcast Cable Communications, LLC|
-|5|4.144.146.21|80|Singapore|Singapore|Microsoft Corporation|
-|6|20.235.56.94|8080|India|Chennai|Microsoft Corporation|
-|7|103.90.67.170|8080|Indonesia|Belawan|PT Rajawali Bintang Cemerlang Telkomedia|
+|4|198.199.86.11|3128|United States|North Bergen|DigitalOcean, LLC|
+|5|171.5.133.119|8080|Thailand|Khu Khan|TRIPLETNET|
+|6|101.255.211.46|8181|Indonesia|Depok|PT Remala Abadi|
+|7|58.69.208.243|8081|Philippines|San Pedro|Philippine Long Distance Telephone Co.|
 |8|144.124.251.24|10878|The Netherlands|Amsterdam|Servers Tech Fzco|
 |9|144.124.251.24|10878|The Netherlands|Amsterdam|Servers Tech Fzco|
-|10|144.124.251.24|10878|The Netherlands|Amsterdam|Servers Tech Fzco|
+|10|38.7.20.200|999|Mexico|Morelia|Internet Telefonia Y TV De Michoacan SA De CV|
 |11|144.124.251.24|10878|The Netherlands|Amsterdam|Servers Tech Fzco|
-|12|144.124.251.24|10878|The Netherlands|Amsterdam|Servers Tech Fzco|
+|12|158.247.125.5|9443|Colombia|Bogotá|Oracle Corporation|
 |13|144.124.251.24|10878|The Netherlands|Amsterdam|Servers Tech Fzco|
-|14|144.124.251.24|10878|The Netherlands|Amsterdam|Servers Tech Fzco|
-|15|157.66.239.17|8080|Indonesia|Ponorogo|ADILINKINA|
+|14|49.151.12.242|8080|Philippines|Baguio City|Philippine Long Distance Telephone Co.|
+|15|144.124.251.24|10878|The Netherlands|Amsterdam|Servers Tech Fzco|
 |16|144.124.251.24|10878|The Netherlands|Amsterdam|Servers Tech Fzco|
-|17|115.79.70.69|8470|Vietnam|Ho Chi Minh City|VIETELftth|
-|18|158.247.125.5|9443|Colombia|Bogotá|Oracle Corporation|
-|19|206.135.47.107|999|Mexico|Puebla City|Ientc S De RL De CV|
-|20|49.146.230.252|9999|Philippines|Cebu City|Philippine Long Distance Telephone Co.|
+|17|144.124.251.24|10878|The Netherlands|Amsterdam|Servers Tech Fzco|
+|18|102.244.78.61|8090|Cameroon|Maroua|Orange CAM INTERNET|
+|19|144.124.251.24|10878|The Netherlands|Amsterdam|Servers Tech Fzco|
+|20|120.136.23.176|8800|China|Beijing|China Unicom Beijing Province Network|
 
 
 
