@@ -13,9 +13,9 @@ Click the file format that you want and copy the URL.
 
 |File|Content|Count|
 |----|-------|-----|
-|[data.txt](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.txt)|`ip_address:port` combined (seperated new line)|785|
-|[data.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.json)|`ip, port`|785|
-|[data-with-geolocation.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data-with-geolocation.json)|`ip, port, geolocation`|785|
+|[data.txt](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.txt)|`ip_address:port` combined (seperated new line)|829|
+|[data.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.json)|`ip, port`|829|
+|[data-with-geolocation.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data-with-geolocation.json)|`ip, port, geolocation`|829|
 
 ## Sources
 
@@ -39,26 +39,26 @@ Click the file format that you want and copy the URL.
 
 |#|Ip|Port|Country|City|Internet Service Provider|
 |-|--|----|-------|----|-------------------------|
-|1|45.198.20.252|8080|Indonesia|Bekasi|PT IKHLAS CIPTA TEKNOLOGI|
-|2|129.153.97.250|9443|United States|Phoenix|Oracle Corporation|
-|3|161.49.229.3|3128|Philippines|Tarlac City|Converge Information and Communications Technology Solutions|
-|4|38.58.117.72|8080|Indonesia|Batam|PT Lintas Jaringan Nusantara|
-|5|159.203.61.169|3128|Canada|Toronto|DigitalOcean, LLC|
-|6|180.180.156.126|80|Thailand|Khwaeng Thung Song Hong|TOT Public Company Limited|
+|1|182.253.221.147|8080|Indonesia|Surabaya|Biznet Networks|
+|2|8.210.169.124|3128|Hong Kong|Hong Kong|Alibaba (US) Technology Co., Ltd.|
+|3|43.161.205.36|80|Hong Kong|Hong Kong|Shenzhen Tencent Computer Systems Company Limited|
+|4|129.153.97.250|9443|United States|Phoenix|Oracle Corporation|
+|5|180.191.232.182|3128|Philippines|Marilao|Globe Telecom|
+|6|113.162.211.46|3128|Vietnam|Hanoi|VietNam Post and Telecom Corporation|
 |7|198.199.86.11|3128|United States|North Bergen|DigitalOcean, LLC|
-|8|183.88.218.225|8080|Thailand|Kanchanaburi|Triple T Broadband Public Company Limited|
-|9|130.250.199.73|999|Mexico|Hermosillo|NGX Networks|
-|10|113.53.29.245|80|Thailand|Phuket|TOT Public Company Limited|
-|11|8.219.97.248|80|Singapore|Singapore|Alibaba Cloud (Singapore) Private Limited|
-|12|8.210.169.124|3128|Hong Kong|Hong Kong|Alibaba (US) Technology Co., Ltd.|
-|13|113.53.29.143|8080|Thailand|Phuket|TOT Public Company Limited|
-|14|113.167.180.120|3128|Vietnam|Thai Nguyen|VietNam Post and Telecom Corporation|
-|15|171.5.133.119|8080|Thailand|Khu Khan|TRIPLETNET|
+|8|159.203.61.169|3128|Canada|Toronto|DigitalOcean, LLC|
+|9|202.152.134.202|8071|Indonesia|Yogyakarta|PT Jembatan Citra Nusantara|
+|10|45.127.205.10|7777|Indonesia|Bogor|FORPRO|
+|11|182.52.136.44|80|Thailand|Bangkok|TOT Public Company Limited|
+|12|222.127.76.123|8082|Philippines|Lahug|INNOVE|
+|13|49.0.79.138|8080|Thailand|Bangkok|AIS-Fibre|
+|14|124.217.109.153|8082|Philippines|Manila|Philippine Long Distance Telephone Co.|
+|15|20.98.234.24|8080|United States|Boydton|Microsoft Corporation|
 |16|20.235.56.94|8080|India|Chennai|Microsoft Corporation|
-|17|45.55.139.13|5533|United States|Clifton|DigitalOcean, LLC|
-|18|20.98.234.24|8080|United States|Boydton|Microsoft Corporation|
-|19|38.7.20.200|999|Mexico|Morelia|Internet Telefonia Y TV De Michoacan SA De CV|
-|20|124.106.83.244|8083|Philippines|Quezon City|Philippine Long Distance Telephone Co.|
+|17|1.20.101.21|80|Thailand|Phibun Mangsahan|TOT Public Company Limited|
+|18|45.55.139.13|5533|United States|Clifton|DigitalOcean, LLC|
+|19|222.127.167.169|8085|Philippines|Iloilo City|Globe Telecom|
+|20|112.198.128.171|8083|Philippines|Nasugbu|Globe Telecom|
 
 
 
