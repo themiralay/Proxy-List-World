@@ -4,7 +4,7 @@
 It is a lightweight project that, every 10 minutes, scrapes lots of free-proxy sites, validates if it works, and serves a clean proxy list.
 
 
-> Scraper found **4625** proxies at the latest update. Usable proxies are below.
+> Scraper found **4577** proxies at the latest update. Usable proxies are below.
 
 ## Usage
 
@@ -29,7 +29,7 @@ Click the file format that you want and copy the URL.
 |[vpnoverview.com](https://vpnoverview.com/privacy/anonymous-browsing/free-proxy-servers)|0|🚫|
 |[proxyscan.io](https://www.proxyscan.io)|0|🚫|
 |[proxylist.geonode.com](https://proxylist.geonode.com/api/proxy-list?limit=300&page=1&sort_by=lastChecked&sort_type=desc&protocols=http,https)|300|✅|
-|[proxyscrape.com](https://api.proxyscrape.com/v2/?request=displayproxies&protocol=http&timeout=10000&country=all&ssl=all&anonymity=all)|719|✅|
+|[proxyscrape.com](https://api.proxyscrape.com/v2/?request=displayproxies&protocol=http&timeout=10000&country=all&ssl=all&anonymity=all)|671|✅|
 |[github.com/clarketm/proxy-list](https://raw.githubusercontent.com/clarketm/proxy-list/master/proxy-list-raw.txt)|400|✅|
 |[github.com/monosans/proxy-list](https://raw.githubusercontent.com/monosans/proxy-list/main/proxies/http.txt)|1387|✅|
 |[github.com/TheSpeedX/PROXY-List](https://raw.githubusercontent.com/TheSpeedX/PROXY-List/master/http.txt)|1793|✅|
@@ -39,26 +39,26 @@ Click the file format that you want and copy the URL.
 
 |#|Ip|Port|Country|City|Internet Service Provider|
 |-|--|----|-------|----|-------------------------|
-|1|198.199.86.11|3128|United States|North Bergen|DigitalOcean, LLC|
-|2|159.203.61.169|3128|Canada|Toronto|DigitalOcean, LLC|
-|3|4.144.146.21|80|Singapore|Singapore|Microsoft Corporation|
-|4|165.154.7.156|8888|Hong Kong|Hong Kong|UCLOUD INFORMATION TECHNOLOGY (HK) LIMITED|
-|5|45.55.139.13|5533|United States|Clifton|DigitalOcean, LLC|
-|6|20.98.234.24|8080|United States|Boydton|Microsoft Corporation|
-|7|103.237.102.191|11111|Germany|Frankfurt am Main|Zenlayer Inc|
-|8|43.161.205.36|80|Hong Kong|Hong Kong|Shenzhen Tencent Computer Systems Company Limited|
-|9|178.92.120.194|5000|India|Bengaluru|OVH SAS|
-|10|1.10.248.249|80|Thailand|Khwaeng Thung Song Hong|TOT Public Company Limited|
+|1|4.144.146.21|80|Singapore|Singapore|Microsoft Corporation|
+|2|198.199.86.11|3128|United States|North Bergen|DigitalOcean, LLC|
+|3|159.203.61.169|3128|Canada|Toronto|DigitalOcean, LLC|
+|4|180.180.95.248|8080|Thailand|Rayong|TOT Public Company Limited|
+|5|45.43.60.220|8080|Japan|Tokyo|Zenlayer Inc|
+|6|103.237.102.191|11111|Germany|Frankfurt am Main|Zenlayer Inc|
+|7|181.119.111.59|999|Guatemala|Guatemala City|Ufinet Panama S.A.|
+|8|103.237.102.191|11111|Germany|Frankfurt am Main|Zenlayer Inc|
+|9|129.153.97.250|9443|United States|Phoenix|Oracle Corporation|
+|10|94.130.50.22|3129|Germany|Falkenstein|Hetzner Online GmbH|
 |11|125.25.167.208|80|Thailand|Bangkok|TOT Public Company Limited|
-|12|102.244.78.61|8083|Cameroon|Maroua|Orange CAM INTERNET|
-|13|102.244.78.61|8083|Cameroon|Maroua|Orange CAM INTERNET|
-|14|102.244.78.61|8083|Cameroon|Maroua|Orange CAM INTERNET|
-|15|161.22.33.29|999|Venezuela|Caracas|THUNDERNET, C.A|
-|16|124.83.116.153|8081|Philippines|Meycauayan|Philippine Long Distance Telephone Co.|
-|17|102.244.78.61|8083|Cameroon|Maroua|Orange CAM INTERNET|
-|18|23.132.28.60|3129|Canada|Montreal|Technologies Elixior|
-|19|177.234.217.85|999|Ecuador|Quito|Ufinet Panama S.A.|
-|20|177.70.8.202|3128|Brazil|São Paulo|Under Servicos de Internet Ltda|
+|12|189.1.14.130|3128|Brazil|Recife|Hotlink Internet Ltda|
+|13|58.69.208.243|8081|Philippines|San Pedro|Philippine Long Distance Telephone Co.|
+|14|125.25.167.164|80|Thailand|Bangkok|TOT Public Company Limited|
+|15|98.153.152.141|7070|United States|Los Angeles|Charter Communications Inc|
+|16|180.34.95.17|8080|Japan|Yokohama|NTT Communications Corporation|
+|17|45.225.207.165|999|Chile|Las Cabras|Netdelsur Telecomunicaciones SPA|
+|18|43.161.205.36|80|Hong Kong|Hong Kong|Shenzhen Tencent Computer Systems Company Limited|
+|19|189.90.248.95|8080|Brazil|João Monlevade|Companhia Itabirana Telecomunica??es Ltda|
+|20|190.237.238.65|999|Peru|Lima|TDP-GRS|
 
 
 
