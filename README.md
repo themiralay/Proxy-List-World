@@ -13,9 +13,9 @@ Click the file format that you want and copy the URL.
 
 |File|Content|Count|
 |----|-------|-----|
-|[data.txt](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.txt)|`ip_address:port` combined (seperated new line)|348|
-|[data.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.json)|`ip, port`|348|
-|[data-with-geolocation.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data-with-geolocation.json)|`ip, port, geolocation`|348|
+|[data.txt](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.txt)|`ip_address:port` combined (seperated new line)|321|
+|[data.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.json)|`ip, port`|321|
+|[data-with-geolocation.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data-with-geolocation.json)|`ip, port, geolocation`|321|
 
 ## Sources
 
@@ -39,26 +39,26 @@ Click the file format that you want and copy the URL.
 
 |#|Ip|Port|Country|City|Internet Service Provider|
 |-|--|----|-------|----|-------------------------|
-|1|43.161.205.36|80|Hong Kong|Hong Kong|Shenzhen Tencent Computer Systems Company Limited|
-|2|4.144.146.21|80|Singapore|Singapore|Microsoft Corporation|
-|3|159.203.61.169|3128|Canada|Toronto|DigitalOcean, LLC|
-|4|20.235.56.94|8080|India|Chennai|Microsoft Corporation|
+|1|180.34.95.17|8080|Japan|Yokohama|NTT Communications Corporation|
+|2|203.86.122.227|3128|Hong Kong|Hong Kong|China Telecom Global Limited|
+|3|43.161.205.36|80|Hong Kong|Hong Kong|Shenzhen Tencent Computer Systems Company Limited|
+|4|4.144.146.21|80|Singapore|Singapore|Microsoft Corporation|
 |5|198.199.86.11|3128|United States|North Bergen|DigitalOcean, LLC|
-|6|4.144.146.21|80|Singapore|Singapore|Microsoft Corporation|
-|7|180.34.95.17|8080|Japan|Yokohama|NTT Communications Corporation|
-|8|120.136.23.176|8800|China|Beijing|China Unicom Beijing Province Network|
-|9|203.86.122.227|3128|Hong Kong|Hong Kong|China Telecom Global Limited|
-|10|103.237.102.191|11111|Germany|Frankfurt am Main|Zenlayer Inc|
-|11|20.235.56.94|8080|India|Chennai|Microsoft Corporation|
-|12|145.220.227.24|8080|The Netherlands|Utrecht|SURFnet III d|
-|13|145.220.227.67|8080|The Netherlands|Utrecht|SURFnet III d|
-|14|178.92.120.194|5000|India|Bengaluru|OVH SAS|
-|15|206.135.47.108|999|Mexico|Puebla City|Ientc S De RL De CV|
-|16|206.135.47.110|999|Mexico|Puebla City|Ientc S De RL De CV|
-|17|103.237.102.191|11111|Germany|Frankfurt am Main|Zenlayer Inc|
-|18|20.98.234.24|8080|United States|Boydton|Microsoft Corporation|
-|19|158.247.125.5|9443|Colombia|Bogotá|Oracle Corporation|
-|20|42.112.14.230|2087|Vietnam|Hanoi|Vietnam Internet Network Information Center|
+|6|20.235.56.94|8080|India|Chennai|Microsoft Corporation|
+|7|159.203.61.169|3128|Canada|Toronto|DigitalOcean, LLC|
+|8|20.98.234.24|8080|United States|Boydton|Microsoft Corporation|
+|9|4.144.146.21|80|Singapore|Singapore|Microsoft Corporation|
+|10|20.235.56.94|8080|India|Chennai|Microsoft Corporation|
+|11|145.220.227.24|8080|The Netherlands|Utrecht|SURFnet III d|
+|12|145.220.227.67|8080|The Netherlands|Utrecht|SURFnet III d|
+|13|178.92.120.194|5000|India|Bengaluru|OVH SAS|
+|14|103.237.102.191|11111|Germany|Frankfurt am Main|Zenlayer Inc|
+|15|115.146.242.194|3128|Philippines|Arayat|Philippine Long Distance Telephone Co.|
+|16|1.20.101.33|80|Thailand|Phibun Mangsahan|TOT Public Company Limited|
+|17|20.98.234.24|8080|United States|Boydton|Microsoft Corporation|
+|18|34.43.46.91|80|United States|Mountain View|Google LLC|
+|19|38.172.181.51|999|Venezuela|Barquisimeto|RED SERVITEL, CA|
+|20|158.247.125.5|9443|Colombia|Bogotá|Oracle Corporation|
 
 
 
