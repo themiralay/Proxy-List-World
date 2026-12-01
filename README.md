@@ -13,9 +13,9 @@ Click the file format that you want and copy the URL.
 
 |File|Content|Count|
 |----|-------|-----|
-|[data.txt](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.txt)|`ip_address:port` combined (seperated new line)|371|
-|[data.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.json)|`ip, port`|371|
-|[data-with-geolocation.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data-with-geolocation.json)|`ip, port, geolocation`|371|
+|[data.txt](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.txt)|`ip_address:port` combined (seperated new line)|415|
+|[data.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.json)|`ip, port`|415|
+|[data-with-geolocation.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data-with-geolocation.json)|`ip, port, geolocation`|415|
 
 ## Sources
 
@@ -39,26 +39,26 @@ Click the file format that you want and copy the URL.
 
 |#|Ip|Port|Country|City|Internet Service Provider|
 |-|--|----|-------|----|-------------------------|
-|1|180.34.95.17|8080|Japan|Yokohama|NTT Communications Corporation|
-|2|4.144.146.21|80|Singapore|Singapore|Microsoft Corporation|
-|3|198.199.86.11|3128|United States|North Bergen|DigitalOcean, LLC|
-|4|159.203.61.169|3128|Canada|Toronto|DigitalOcean, LLC|
-|5|4.144.146.21|80|Singapore|Singapore|Microsoft Corporation|
-|6|20.98.234.24|8080|United States|Boydton|Microsoft Corporation|
-|7|45.55.139.13|5533|United States|Clifton|DigitalOcean, LLC|
-|8|103.237.102.191|11111|Germany|Frankfurt am Main|Zenlayer Inc|
-|9|34.43.46.91|443|United States|Mountain View|Google LLC|
+|1|4.144.146.21|80|Singapore|Singapore|Microsoft Corporation|
+|2|198.199.86.11|3128|United States|North Bergen|DigitalOcean, LLC|
+|3|159.203.61.169|3128|Canada|Toronto|DigitalOcean, LLC|
+|4|4.144.146.21|80|Singapore|Singapore|Microsoft Corporation|
+|5|20.98.234.24|8080|United States|Boydton|Microsoft Corporation|
+|6|45.55.139.13|5533|United States|Clifton|DigitalOcean, LLC|
+|7|103.237.102.191|11111|Germany|Frankfurt am Main|Zenlayer Inc|
+|8|34.43.46.91|80|United States|Mountain View|Google LLC|
+|9|154.201.127.230|8080|India|Noida|Real Time Data Services Private Limited|
 |10|103.237.102.191|11111|Germany|Frankfurt am Main|Zenlayer Inc|
 |11|173.212.207.102|1214|France|Lauterbourg|Contabo GmbH|
-|12|165.154.162.73|8888|United States|Los Angeles|UCLOUD INFORMATION TECHNOLOGY (HK) LIMITED|
+|12|31.77.18.217|10000|Sweden|Stockholm|Play2go - Fzco|
 |13|178.92.120.194|5000|India|Bengaluru|OVH SAS|
 |14|102.244.78.61|8089|Cameroon|Maroua|Orange CAM INTERNET|
 |15|102.244.78.61|8089|Cameroon|Maroua|Orange CAM INTERNET|
-|16|102.244.78.61|8089|Cameroon|Maroua|Orange CAM INTERNET|
-|17|38.210.201.144|999|Mexico|Aguascalientes|Soluciones de Tecnologia Jah sa de Cv|
-|18|161.49.229.3|3128|Philippines|Tarlac City|Converge Information and Communications Technology Solutions|
-|19|31.77.18.217|10000|Sweden|Stockholm|Play2go - Fzco|
-|20|190.121.4.157|999|Chile|Rauco|Telefonica del Sur S.A.|
+|16|182.253.21.26|46977|Indonesia|West Jakarta|Biznet Networks|
+|17|102.244.78.61|8089|Cameroon|Maroua|Orange CAM INTERNET|
+|18|38.226.243.95|8080|Indonesia|Randudongkal|PT Putra Garsel Interkoneksi|
+|19|139.59.59.122|8118|India|Bengaluru|DigitalOcean, LLC|
+|20|165.154.162.73|8888|United States|Los Angeles|UCLOUD INFORMATION TECHNOLOGY (HK) LIMITED|
 
 
 
