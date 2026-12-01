@@ -13,9 +13,9 @@ Click the file format that you want and copy the URL.
 
 |File|Content|Count|
 |----|-------|-----|
-|[data.txt](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.txt)|`ip_address:port` combined (seperated new line)|650|
-|[data.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.json)|`ip, port`|650|
-|[data-with-geolocation.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data-with-geolocation.json)|`ip, port, geolocation`|650|
+|[data.txt](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.txt)|`ip_address:port` combined (seperated new line)|621|
+|[data.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.json)|`ip, port`|621|
+|[data-with-geolocation.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data-with-geolocation.json)|`ip, port, geolocation`|621|
 
 ## Sources
 
@@ -40,25 +40,25 @@ Click the file format that you want and copy the URL.
 |#|Ip|Port|Country|City|Internet Service Provider|
 |-|--|----|-------|----|-------------------------|
 |1|180.34.95.17|8080|Japan|Yokohama|NTT Communications Corporation|
-|2|159.203.61.169|3128|Canada|Toronto|DigitalOcean, LLC|
-|3|198.199.86.11|3128|United States|North Bergen|DigitalOcean, LLC|
-|4|34.43.46.91|80|United States|Mountain View|Google LLC|
-|5|20.98.234.24|8080|United States|Boydton|Microsoft Corporation|
-|6|49.151.176.245|8082|Philippines|Clark Freeport Zone|Philippine Long Distance Telephone Co.|
-|7|171.252.33.109|3128|Vietnam|Ho Chi Minh City|Viettel Corporation|
-|8|34.96.238.40|8080|Hong Kong|Hong Kong|Google LLC|
-|9|171.5.23.152|8080|Thailand|Phuket|TRIPLETNET|
-|10|49.151.176.245|8082|Philippines|Clark Freeport Zone|Philippine Long Distance Telephone Co.|
-|11|49.249.173.254|3128|India|Chennai|TTL GSM|
-|12|139.135.77.166|8085|Philippines|Tibigan|Dito Telecommunity Corp.|
-|13|180.190.80.200|3128|Philippines|Cagayan de Oro|Globe Telecom|
-|14|180.211.161.26|8080|Bangladesh|Dhaka|Bangladesh Telegraph & Telephone Board|
-|15|103.168.210.122|80|India|Delhi|ATC INFOCOM SOLUTIONS|
-|16|38.75.80.32|999|Dominican Republic|Santo Domingo Este|Cogent Communications|
-|17|165.154.162.73|8888|United States|Los Angeles|UCLOUD INFORMATION TECHNOLOGY (HK) LIMITED|
-|18|103.97.141.40|8080|Indonesia|Cianjur|PT Jembatan Data Pangrango|
-|19|101.255.45.44|8080|Indonesia|East Jakarta|PT Remala Abadi|
-|20|181.78.95.73|999|Paraguay|Asunción|Ufinet Panama S.A.|
+|2|198.199.86.11|3128|United States|North Bergen|DigitalOcean, LLC|
+|3|159.203.61.169|3128|Canada|Toronto|DigitalOcean, LLC|
+|4|34.96.238.40|8080|Hong Kong|Hong Kong|Google LLC|
+|5|202.29.215.78|8080|Thailand|Sai Buri|Office of Info.Tech. Admin. for Educational Development|
+|6|161.22.33.29|999|Venezuela|Caracas|THUNDERNET, C.A|
+|7|195.226.213.254|8888|Ukraine|Fontanka|Private Enterprise KTV AIDA|
+|8|158.58.187.50|8080|Iran|Tehran|Faraso Samaneh Pasargad Ltd.|
+|9|165.154.162.73|8888|United States|Los Angeles|UCLOUD INFORMATION TECHNOLOGY (HK) LIMITED|
+|10|180.190.80.200|3128|Philippines|Cagayan de Oro|Globe Telecom|
+|11|5.104.174.199|23500|Bulgaria|Sofia|DobrudjaCable Ltd.|
+|12|103.168.210.122|80|India|Delhi|ATC INFOCOM SOLUTIONS|
+|13|79.98.32.82|8080|Turkey|Adana|High Speed For Internet Services L.L.C|
+|14|202.93.245.54|8080|Indonesia|Tambakrejo|DWPNAP|
+|15|165.22.99.36|8013|Singapore|Singapore|DigitalOcean, LLC|
+|16|45.55.139.13|5533|United States|Clifton|DigitalOcean, LLC|
+|17|167.99.8.113|8009|United States|North Bergen|DigitalOcean, LLC|
+|18|124.6.164.13|3128|Philippines|Lahug|INNOVE|
+|19|180.190.24.163|9999|Philippines|Marikina City|Globe Telecom|
+|20|154.201.127.198|8080|India|Noida|Real Time Data Services Private Limited|
 
 
 
