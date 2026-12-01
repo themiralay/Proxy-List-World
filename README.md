@@ -13,9 +13,9 @@ Click the file format that you want and copy the URL.
 
 |File|Content|Count|
 |----|-------|-----|
-|[data.txt](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.txt)|`ip_address:port` combined (seperated new line)|325|
-|[data.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.json)|`ip, port`|325|
-|[data-with-geolocation.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data-with-geolocation.json)|`ip, port, geolocation`|325|
+|[data.txt](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.txt)|`ip_address:port` combined (seperated new line)|359|
+|[data.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.json)|`ip, port`|359|
+|[data-with-geolocation.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data-with-geolocation.json)|`ip, port, geolocation`|359|
 
 ## Sources
 
@@ -39,26 +39,26 @@ Click the file format that you want and copy the URL.
 
 |#|Ip|Port|Country|City|Internet Service Provider|
 |-|--|----|-------|----|-------------------------|
-|1|159.203.61.169|3128|Canada|Toronto|DigitalOcean, LLC|
-|2|34.96.238.40|8080|Hong Kong|Hong Kong|Google LLC|
-|3|20.235.56.94|8080|India|Chennai|Microsoft Corporation|
-|4|20.98.234.24|8080|United States|Boydton|Microsoft Corporation|
+|1|34.96.238.40|8080|Hong Kong|Hong Kong|Google LLC|
+|2|159.203.61.169|3128|Canada|Toronto|DigitalOcean, LLC|
+|3|43.161.205.36|80|Hong Kong|Hong Kong|Shenzhen Tencent Computer Systems Company Limited|
+|4|103.82.20.76|8080|Vietnam|Dich Vong|INETACADEMY|
 |5|20.98.234.24|8080|United States|Boydton|Microsoft Corporation|
-|6|43.161.205.36|80|Hong Kong|Hong Kong|Shenzhen Tencent Computer Systems Company Limited|
-|7|198.199.86.11|3128|United States|North Bergen|DigitalOcean, LLC|
-|8|120.28.117.92|8081|Philippines|San Juan|Globe Telecom|
+|6|20.235.56.94|8080|India|Chennai|Microsoft Corporation|
+|7|137.31.54.25|9480|United States|San Jose|ZSCALER, INC.|
+|8|198.199.86.11|3128|United States|North Bergen|DigitalOcean, LLC|
 |9|137.31.54.25|9480|United States|San Jose|ZSCALER, INC.|
-|10|137.31.54.25|9480|United States|San Jose|ZSCALER, INC.|
-|11|158.58.187.50|8080|Iran|Tehran|Faraso Samaneh Pasargad Ltd.|
-|12|103.134.222.170|8888|Indonesia|Boyolali|PT GLOBAL MEDIA PRATAMA SOLUSINDO|
-|13|167.99.8.113|8013|United States|North Bergen|DigitalOcean, LLC|
-|14|179.1.182.28|999|Colombia|Medellín|Internexa S.a. E.S.P|
-|15|120.136.23.170|8800|China|Beijing|China Unicom Beijing Province Network|
-|16|43.161.205.36|80|Hong Kong|Hong Kong|Shenzhen Tencent Computer Systems Company Limited|
-|17|177.234.217.83|999|Ecuador|Quito|Ufinet Panama S.A.|
-|18|103.56.80.57|8080|Indonesia|Padalarang|PT Jaringan Citra Mandiri|
-|19|175.145.12.9|3128|Malaysia|Kuala Lumpur|STREAMYXBUSINESS-NORTHERN|
-|20|102.244.78.61|8089|Cameroon|Maroua|Orange CAM INTERNET|
+|10|158.58.187.50|8081|Iran|Tehran|Faraso Samaneh Pasargad Ltd.|
+|11|203.190.53.177|8080|Indonesia|West Jakarta|PT POWER TELECOM|
+|12|182.252.89.130|8080|Bangladesh|Dhaka|Agni Systems Limited|
+|13|181.78.195.137|999|Ecuador|Naranjito|Ufinet Panama S.A.|
+|14|102.244.78.61|8082|Cameroon|Maroua|Orange CAM INTERNET|
+|15|180.34.95.17|8080|Japan|Yokohama|NTT Communications Corporation|
+|16|113.53.29.142|80|Thailand|Phuket|TOT Public Company Limited|
+|17|103.208.103.41|80|Indonesia|Baranti|PT Tidar Lintas Nusa|
+|18|45.179.200.118|999|Colombia|Bogotá|NET&COM LTDA.|
+|19|112.203.200.123|8082|Philippines|Quezon City|Philippine Long Distance Telephone Co.|
+|20|102.244.78.61|8082|Cameroon|Maroua|Orange CAM INTERNET|
 
 
 
