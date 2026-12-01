@@ -13,9 +13,9 @@ Click the file format that you want and copy the URL.
 
 |File|Content|Count|
 |----|-------|-----|
-|[data.txt](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.txt)|`ip_address:port` combined (seperated new line)|431|
-|[data.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.json)|`ip, port`|431|
-|[data-with-geolocation.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data-with-geolocation.json)|`ip, port, geolocation`|431|
+|[data.txt](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.txt)|`ip_address:port` combined (seperated new line)|337|
+|[data.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.json)|`ip, port`|337|
+|[data-with-geolocation.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data-with-geolocation.json)|`ip, port, geolocation`|337|
 
 ## Sources
 
@@ -42,23 +42,23 @@ Click the file format that you want and copy the URL.
 |1|198.199.86.11|3128|United States|North Bergen|DigitalOcean, LLC|
 |2|159.203.61.169|3128|Canada|Toronto|DigitalOcean, LLC|
 |3|20.235.56.94|8080|India|Chennai|Microsoft Corporation|
-|4|58.187.97.254|2069|Vietnam|Ho Chi Minh City|FPT Telecom Company|
-|5|120.136.23.170|8800|China|Beijing|China Unicom Beijing Province Network|
-|6|68.183.60.51|3129|United States|Clifton|DigitalOcean, LLC|
-|7|34.43.46.91|80|United States|Mountain View|Google LLC|
-|8|103.237.102.191|11111|Germany|Frankfurt am Main|Zenlayer Inc|
-|9|20.235.56.94|8080|India|Chennai|Microsoft Corporation|
-|10|145.220.227.67|8080|The Netherlands|Utrecht|SURFnet III d|
-|11|145.220.227.24|8080|The Netherlands|Utrecht|SURFnet III d|
-|12|103.25.79.178|4700|Myanmar|Yangon|Global Technology Co|
-|13|113.53.29.144|80|Thailand|Phuket|TOT Public Company Limited|
+|4|20.235.56.94|8080|India|Chennai|Microsoft Corporation|
+|5|103.237.102.191|11111|Germany|Frankfurt am Main|Zenlayer Inc|
+|6|145.220.227.24|8080|The Netherlands|Utrecht|SURFnet III d|
+|7|145.220.227.67|8080|The Netherlands|Utrecht|SURFnet III d|
+|8|137.31.54.25|9443|United States|San Jose|ZSCALER, INC.|
+|9|178.92.120.194|5000|India|Bengaluru|OVH SAS|
+|10|102.244.78.61|8089|Cameroon|Maroua|Orange CAM INTERNET|
+|11|102.244.78.61|8089|Cameroon|Maroua|Orange CAM INTERNET|
+|12|102.244.78.61|8089|Cameroon|Maroua|Orange CAM INTERNET|
+|13|181.66.181.58|3128|Peru|Lima|Telefonica del Peru S.A.A.|
 |14|193.202.11.126|20000|United States|Atlanta|Global Connectivity Solutions LLP|
-|15|120.28.117.92|8081|Philippines|San Juan|Globe Telecom|
-|16|79.98.32.85|8080|Turkey|Adana|High Speed For Internet Services L.L.C|
-|17|103.46.11.129|8090|Indonesia|Sukoanyar|Lintas Data Prima, PT|
-|18|5.200.72.62|3128|Iran|Tehran|Bahar Samaneh Shargh|
-|19|178.92.120.194|5000|India|Bengaluru|OVH SAS|
-|20|43.161.205.36|80|Hong Kong|Hong Kong|Shenzhen Tencent Computer Systems Company Limited|
+|15|187.251.224.167|80|Mexico|León|TOTAL PLAY TELECOMUNICACIONES, S.A.P.I. DE C.V.|
+|16|120.136.23.70|8800|China|Beijing|China Unicom Beijing Province Network|
+|17|158.247.125.5|9443|Colombia|Bogotá|Oracle Corporation|
+|18|161.22.33.93|999|Venezuela|Caracas|THUNDERNET, C.A|
+|19|38.226.243.191|8080|Indonesia|Randudongkal|PT Putra Garsel Interkoneksi|
+|20|103.25.79.178|4700|Myanmar|Yangon|Global Technology Co|
 
 
 
