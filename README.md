@@ -13,9 +13,9 @@ Click the file format that you want and copy the URL.
 
 |File|Content|Count|
 |----|-------|-----|
-|[data.txt](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.txt)|`ip_address:port` combined (seperated new line)|538|
-|[data.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.json)|`ip, port`|538|
-|[data-with-geolocation.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data-with-geolocation.json)|`ip, port, geolocation`|538|
+|[data.txt](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.txt)|`ip_address:port` combined (seperated new line)|488|
+|[data.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.json)|`ip, port`|488|
+|[data-with-geolocation.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data-with-geolocation.json)|`ip, port, geolocation`|488|
 
 ## Sources
 
@@ -39,26 +39,26 @@ Click the file format that you want and copy the URL.
 
 |#|Ip|Port|Country|City|Internet Service Provider|
 |-|--|----|-------|----|-------------------------|
-|1|180.34.95.17|8080|Japan|Yokohama|NTT Communications Corporation|
-|2|4.144.146.21|80|Singapore|Singapore|Microsoft Corporation|
-|3|198.199.86.11|3128|United States|North Bergen|DigitalOcean, LLC|
-|4|159.203.61.169|3128|Canada|Toronto|DigitalOcean, LLC|
-|5|20.235.56.94|8080|India|Chennai|Microsoft Corporation|
+|1|4.144.146.21|80|Singapore|Singapore|Microsoft Corporation|
+|2|180.34.95.17|8080|Japan|Yokohama|NTT Communications Corporation|
+|3|165.154.7.156|8888|Hong Kong|Hong Kong|UCLOUD INFORMATION TECHNOLOGY (HK) LIMITED|
+|4|198.199.86.11|3128|United States|North Bergen|DigitalOcean, LLC|
+|5|159.203.61.169|3128|Canada|Toronto|DigitalOcean, LLC|
 |6|103.226.138.230|1009|Indonesia|Cicurug|PT Cloud Hosting Indonesia|
-|7|165.154.7.156|8888|Hong Kong|Hong Kong|UCLOUD INFORMATION TECHNOLOGY (HK) LIMITED|
-|8|103.237.102.191|11111|Germany|Frankfurt am Main|Zenlayer Inc|
-|9|45.194.3.132|8080|India|Noida|CtrlS|
-|10|34.43.46.91|80|United States|Mountain View|Google LLC|
-|11|173.212.207.102|1214|France|Lauterbourg|Contabo GmbH|
-|12|58.69.208.243|8081|Philippines|San Pedro|Philippine Long Distance Telephone Co.|
-|13|113.53.29.142|80|Thailand|Phuket|TOT Public Company Limited|
-|14|178.92.120.194|5000|India|Bengaluru|OVH SAS|
-|15|36.50.92.164|8080|Indonesia|Gombong|PT Ring Media Nusantara|
-|16|61.19.30.194|8188|Thailand|Khlong San|Data Comm. Dept. National Telecom Public Company Limited|
-|17|125.25.167.135|80|Thailand|Bangkok|TOT Public Company Limited|
-|18|58.187.97.254|2049|Vietnam|Ho Chi Minh City|FPT Telecom Company|
-|19|102.244.78.61|8089|Cameroon|Maroua|Orange CAM INTERNET|
-|20|102.244.78.61|8089|Cameroon|Maroua|Orange CAM INTERNET|
+|7|20.235.56.94|8080|India|Chennai|Microsoft Corporation|
+|8|45.55.139.13|5533|United States|Clifton|DigitalOcean, LLC|
+|9|34.43.46.91|80|United States|Mountain View|Google LLC|
+|10|87.106.70.153|8118|Germany|Berlin|IONOS SE|
+|11|58.187.97.254|2049|Vietnam|Ho Chi Minh City|FPT Telecom Company|
+|12|173.212.207.102|1214|France|Lauterbourg|Contabo GmbH|
+|13|178.92.120.194|5000|India|Bengaluru|OVH SAS|
+|14|103.97.141.111|8085|Indonesia|Cianjur|PT Jembatan Data Pangrango|
+|15|43.161.205.36|80|Hong Kong|Hong Kong|Shenzhen Tencent Computer Systems Company Limited|
+|16|102.244.78.61|8089|Cameroon|Maroua|Orange CAM INTERNET|
+|17|189.90.248.95|8080|Brazil|João Monlevade|Companhia Itabirana Telecomunica??es Ltda|
+|18|177.234.217.83|999|Ecuador|Quito|Ufinet Panama S.A.|
+|19|182.253.69.95|8080|Indonesia|Ciputat|BIZNET|
+|20|36.50.92.164|8080|Indonesia|Gombong|PT Ring Media Nusantara|
 
 
 
