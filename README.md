@@ -13,9 +13,9 @@ Click the file format that you want and copy the URL.
 
 |File|Content|Count|
 |----|-------|-----|
-|[data.txt](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.txt)|`ip_address:port` combined (seperated new line)|538|
-|[data.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.json)|`ip, port`|538|
-|[data-with-geolocation.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data-with-geolocation.json)|`ip, port, geolocation`|538|
+|[data.txt](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.txt)|`ip_address:port` combined (seperated new line)|554|
+|[data.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.json)|`ip, port`|554|
+|[data-with-geolocation.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data-with-geolocation.json)|`ip, port, geolocation`|554|
 
 ## Sources
 
@@ -39,26 +39,26 @@ Click the file format that you want and copy the URL.
 
 |#|Ip|Port|Country|City|Internet Service Provider|
 |-|--|----|-------|----|-------------------------|
-|1|159.203.61.169|3128|Canada|Toronto|DigitalOcean, LLC|
-|2|38.226.243.191|8080|Indonesia|Randudongkal|PT Putra Garsel Interkoneksi|
-|3|198.199.86.11|3128|United States|North Bergen|DigitalOcean, LLC|
-|4|180.232.127.250|3128|Philippines|Manila|Eastern Telecommunications Philippines, Inc.|
-|5|34.96.238.40|8080|Hong Kong|Hong Kong|Google LLC|
-|6|180.93.35.192|3128|Vietnam|Quận Bốn|SPT|
-|7|58.8.255.175|8080|Thailand|Bangkok|True Internet Corporation CO. Ltd.|
-|8|1.10.248.249|80|Thailand|Khwaeng Thung Song Hong|TOT Public Company Limited|
-|9|20.235.56.94|8080|India|Chennai|Microsoft Corporation|
-|10|45.194.3.119|8080|India|Noida|CtrlS|
-|11|80.211.24.177|3128|Italy|Arezzo|Aruba S.p.A.|
-|12|103.244.243.155|3128|India|Kolkata|Meghbela Entertainment Ltd|
-|13|49.146.231.205|8081|Philippines|Cebu City|Philippine Long Distance Telephone Co.|
-|14|173.212.207.102|1214|France|Lauterbourg|Contabo GmbH|
-|15|210.213.119.28|3128|Philippines|Makati City|Philippine Long Distance Telephone Co.|
-|16|80.225.231.172|9090|India|Mumbai|Oracle Corporation|
-|17|187.251.224.167|80|Mexico|León|TOTAL PLAY TELECOMUNICACIONES, S.A.P.I. DE C.V.|
-|18|9.154.240.122|8085|Indonesia|Surabaya|PT Mora Telematika Indonesia TBK|
-|19|65.109.184.151|8443|Finland|Helsinki|Hetzner Online GmbH|
-|20|102.244.78.61|8090|Cameroon|Maroua|Orange CAM INTERNET|
+|1|198.199.86.11|3128|United States|North Bergen|DigitalOcean, LLC|
+|2|159.203.61.169|3128|Canada|Toronto|DigitalOcean, LLC|
+|3|34.96.238.40|8080|Hong Kong|Hong Kong|Google LLC|
+|4|203.81.81.226|8055|Myanmar|Yangon|Myanma Post & Telecommunication|
+|5|103.97.141.142|8080|Indonesia|Cianjur|PT Jembatan Data Pangrango|
+|6|20.235.56.94|8080|India|Chennai|Microsoft Corporation|
+|7|80.78.243.231|3128|Russia|St Petersburg|"Domain names registrar REG.RU", Ltd|
+|8|173.212.207.102|1214|France|Lauterbourg|Contabo GmbH|
+|9|103.244.243.155|3128|India|Kolkata|Meghbela Entertainment Ltd|
+|10|65.109.184.151|8443|Finland|Helsinki|Hetzner Online GmbH|
+|11|87.106.70.153|8118|Germany|Berlin|IONOS SE|
+|12|202.62.67.209|53281|India|Rasapūdipalem|CityOnline Services|
+|13|103.247.14.138|7778|Indonesia|Temanggung|TERABIT|
+|14|102.244.78.61|8090|Cameroon|Maroua|Orange CAM INTERNET|
+|15|180.191.142.241|8081|Philippines|Makati City|Globe Telecom|
+|16|154.88.129.11|999|Dominican Republic|Santiago de los Caballeros|DOMINICAN CABLE GROUP DCG, S.R.L.|
+|17|103.151.17.209|8080|India|Aurangabad|Riyaz Internet Service Private Limited|
+|18|201.87.250.16|5050|Brazil|Brasília|Allrede Telecom Ltda|
+|19|103.172.196.122|8080|Indonesia|Pakis Krajan|CSNET|
+|20|200.118.238.71|8080|Colombia|Bogotá|Telmex Colombia S.A.|
 
 
 
