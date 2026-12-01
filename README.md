@@ -4,7 +4,7 @@
 It is a lightweight project that, every 10 minutes, scrapes lots of free-proxy sites, validates if it works, and serves a clean proxy list.
 
 
-> Scraper found **5045** proxies at the latest update. Usable proxies are below.
+> Scraper found **5012** proxies at the latest update. Usable proxies are below.
 
 ## Usage
 
@@ -13,9 +13,9 @@ Click the file format that you want and copy the URL.
 
 |File|Content|Count|
 |----|-------|-----|
-|[data.txt](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.txt)|`ip_address:port` combined (seperated new line)|477|
-|[data.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.json)|`ip, port`|477|
-|[data-with-geolocation.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data-with-geolocation.json)|`ip, port, geolocation`|477|
+|[data.txt](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.txt)|`ip_address:port` combined (seperated new line)|503|
+|[data.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.json)|`ip, port`|503|
+|[data-with-geolocation.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data-with-geolocation.json)|`ip, port, geolocation`|503|
 
 ## Sources
 
@@ -29,7 +29,7 @@ Click the file format that you want and copy the URL.
 |[vpnoverview.com](https://vpnoverview.com/privacy/anonymous-browsing/free-proxy-servers)|0|🚫|
 |[proxyscan.io](https://www.proxyscan.io)|0|🚫|
 |[proxylist.geonode.com](https://proxylist.geonode.com/api/proxy-list?limit=300&page=1&sort_by=lastChecked&sort_type=desc&protocols=http,https)|300|✅|
-|[proxyscrape.com](https://api.proxyscrape.com/v2/?request=displayproxies&protocol=http&timeout=10000&country=all&ssl=all&anonymity=all)|625|✅|
+|[proxyscrape.com](https://api.proxyscrape.com/v2/?request=displayproxies&protocol=http&timeout=10000&country=all&ssl=all&anonymity=all)|592|✅|
 |[github.com/clarketm/proxy-list](https://raw.githubusercontent.com/clarketm/proxy-list/master/proxy-list-raw.txt)|400|✅|
 |[github.com/monosans/proxy-list](https://raw.githubusercontent.com/monosans/proxy-list/main/proxies/http.txt)|1585|✅|
 |[github.com/TheSpeedX/PROXY-List](https://raw.githubusercontent.com/TheSpeedX/PROXY-List/master/http.txt)|2109|✅|
@@ -39,26 +39,26 @@ Click the file format that you want and copy the URL.
 
 |#|Ip|Port|Country|City|Internet Service Provider|
 |-|--|----|-------|----|-------------------------|
-|1|34.96.238.40|8080|Hong Kong|Hong Kong|Google LLC|
-|2|198.199.86.11|3128|United States|North Bergen|DigitalOcean, LLC|
+|1|198.199.86.11|3128|United States|North Bergen|DigitalOcean, LLC|
+|2|159.203.61.169|3128|Canada|Toronto|DigitalOcean, LLC|
 |3|149.104.29.39|20000|Hong Kong|Hong Kong|Cogent Communications|
-|4|159.203.61.169|3128|Canada|Toronto|DigitalOcean, LLC|
-|5|20.98.234.24|8080|United States|Boydton|Microsoft Corporation|
-|6|117.6.254.201|3128|Vietnam|Hanoi|VIETTEL|
-|7|34.43.46.91|443|United States|Mountain View|Google LLC|
-|8|103.244.243.155|3128|India|Kolkata|Meghbela Entertainment Ltd|
-|9|4.144.146.21|80|Singapore|Singapore|Microsoft Corporation|
-|10|173.212.207.102|1214|France|Lauterbourg|Contabo GmbH|
-|11|160.22.134.77|1111|Indonesia|Tangerang|PT GALAXY SINERGI NETWORK|
-|12|103.120.175.243|9191|Indonesia|Bekasi|PT. Eka Mas Republik|
-|13|125.25.167.196|8080|Thailand|Bangkok|TOT Public Company Limited|
-|14|38.156.23.41|999|Dominican Republic|Santo Domingo Este|Visnetwork SRL|
-|15|103.125.15.69|8080|Indonesia|Medan|PT. RACKH LINTAS ASIA|
-|16|190.9.109.122|999|Mexico|Juárez|Megabit Telecomunicaciones SA De CV|
-|17|171.4.64.133|8080|Thailand|Lampang|Triple T Broadband Public Company Limited|
-|18|112.210.130.189|8082|Philippines|General Trias|Philippine Long Distance Telephone Co.|
-|19|129.153.97.250|9443|United States|Phoenix|Oracle Corporation|
-|20|126.209.105.227|5050|Philippines|Manila|Infinivan Incorporated|
+|4|117.6.254.201|3128|Vietnam|Hanoi|VIETTEL|
+|5|103.102.12.105|8080|Indonesia|Rembang|FISNET|
+|6|103.244.243.155|3128|India|Kolkata|Meghbela Entertainment Ltd|
+|7|65.108.203.35|28080|Finland|Helsinki|Hetzner Online GmbH|
+|8|173.212.207.102|1214|France|Lauterbourg|Contabo GmbH|
+|9|112.205.218.84|3128|Philippines|Marikina City|Philippine Long Distance Telephone Co.|
+|10|65.109.184.151|8443|Finland|Helsinki|Hetzner Online GmbH|
+|11|179.1.182.25|999|Colombia|Villavieja|Internexa S.a. E.S.P|
+|12|103.147.77.212|8080|Indonesia|Madiun|TRIDATA|
+|13|49.146.231.205|8081|Philippines|Cebu City|Philippine Long Distance Telephone Co.|
+|14|185.202.165.1|53281|Spain|Mijas|AVATEL TELECOM, SA|
+|15|190.60.39.231|999|Colombia|San Alberto|Ufinet Panama S.A.|
+|16|42.112.14.230|2059|Vietnam|Hanoi|Vietnam Internet Network Information Center|
+|17|181.119.111.59|999|Guatemala|Guatemala City|Ufinet Panama S.A.|
+|18|38.156.23.41|999|Dominican Republic|Santo Domingo Este|Visnetwork SRL|
+|19|157.20.253.187|80|Indonesia|Jakarta|PT.Global Media Data Prima|
+|20|36.64.193.226|8080|Indonesia|West Bandung Regency|PT. Telekomunikasi Indonesia|
 
 
 
