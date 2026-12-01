@@ -13,9 +13,9 @@ Click the file format that you want and copy the URL.
 
 |File|Content|Count|
 |----|-------|-----|
-|[data.txt](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.txt)|`ip_address:port` combined (seperated new line)|382|
-|[data.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.json)|`ip, port`|382|
-|[data-with-geolocation.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data-with-geolocation.json)|`ip, port, geolocation`|382|
+|[data.txt](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.txt)|`ip_address:port` combined (seperated new line)|394|
+|[data.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.json)|`ip, port`|394|
+|[data-with-geolocation.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data-with-geolocation.json)|`ip, port, geolocation`|394|
 
 ## Sources
 
@@ -39,26 +39,26 @@ Click the file format that you want and copy the URL.
 
 |#|Ip|Port|Country|City|Internet Service Provider|
 |-|--|----|-------|----|-------------------------|
-|1|34.96.238.40|8080|Hong Kong|Hong Kong|Google LLC|
+|1|157.66.50.125|1111|Indonesia|Rengasdengklok|PT BARAYA TELEKOMUNIKASI INDONESIA|
 |2|34.96.238.40|8080|Hong Kong|Hong Kong|Google LLC|
-|3|159.203.61.169|3128|Canada|Toronto|DigitalOcean, LLC|
-|4|198.199.86.11|3128|United States|North Bergen|DigitalOcean, LLC|
+|3|198.199.86.11|3128|United States|North Bergen|DigitalOcean, LLC|
+|4|159.203.61.169|3128|Canada|Toronto|DigitalOcean, LLC|
 |5|20.235.56.94|8080|India|Chennai|Microsoft Corporation|
-|6|45.195.105.20|8080|India|Mumbai|Real Time Data Services Private Limited|
-|7|145.220.227.67|8080|The Netherlands|Utrecht|SURFnet III d|
-|8|103.237.102.191|11111|Germany|Frankfurt am Main|Zenlayer Inc|
-|9|182.52.113.57|80|Thailand|Bangkok|TOT Public Company Limited|
-|10|165.154.162.73|8888|United States|Los Angeles|UCLOUD INFORMATION TECHNOLOGY (HK) LIMITED|
-|11|118.175.201.100|8080|Thailand|Chana|TOT Public Company Limited|
-|12|103.247.23.238|1111|Indonesia|Cilacap|PT wifian Solution|
-|13|49.0.79.138|8080|Thailand|Bangkok|AIS-Fibre|
-|14|120.136.23.176|8800|China|Beijing|China Unicom Beijing Province Network|
-|15|120.136.23.70|8800|China|Beijing|China Unicom Beijing Province Network|
-|16|1.20.101.26|80|Thailand|Phibun Mangsahan|TOT Public Company Limited|
-|17|178.92.120.194|5000|India|Bengaluru|OVH SAS|
-|18|58.254.153.146|17981|China|Shanwei|CNC Group CHINA169 Guangdong Province Network|
-|19|45.198.20.173|8080|Indonesia|Bekasi|PT IKHLAS CIPTA TEKNOLOGI|
-|20|180.191.98.117|8080|Philippines|Makati City|Globe Telecom|
+|6|145.220.227.67|8080|The Netherlands|Utrecht|SURFnet III d|
+|7|178.92.120.194|5000|India|Bengaluru|OVH SAS|
+|8|120.136.23.176|80|China|Beijing|China Unicom Beijing Province Network|
+|9|1.20.101.24|80|Thailand|Phibun Mangsahan|TOT Public Company Limited|
+|10|118.175.201.100|8080|Thailand|Chana|TOT Public Company Limited|
+|11|120.136.23.70|8800|China|Beijing|China Unicom Beijing Province Network|
+|12|202.93.245.54|8080|Indonesia|Tambakrejo|DWPNAP|
+|13|103.227.187.23|8080|Indonesia|Wirodayan|PT Master Star Network|
+|14|179.1.182.27|999|Colombia|Medellín|Internexa S.a. E.S.P|
+|15|49.48.96.48|8080|Thailand|Nakhon Ratchasima|Advanced Wireless Network Company Limited|
+|16|38.252.145.15|999|Mexico|Actopan|Osbaldo Tovar Campero|
+|17|116.104.52.59|2030|Vietnam|Nam Định|Viettel Group|
+|18|8.219.97.248|80|Singapore|Singapore|Alibaba Cloud (Singapore) Private Limited|
+|19|49.0.79.138|8080|Thailand|Bangkok|AIS-Fibre|
+|20|154.88.132.50|8080|Dominican Republic|Santiago de los Caballeros|DOMINICAN CABLE GROUP DCG, S.R.L.|
 
 
 
