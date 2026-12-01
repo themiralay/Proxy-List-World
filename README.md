@@ -4,7 +4,7 @@
 It is a lightweight project that, every 10 minutes, scrapes lots of free-proxy sites, validates if it works, and serves a clean proxy list.
 
 
-> Scraper found **5284** proxies at the latest update. Usable proxies are below.
+> Scraper found **5256** proxies at the latest update. Usable proxies are below.
 
 ## Usage
 
@@ -13,9 +13,9 @@ Click the file format that you want and copy the URL.
 
 |File|Content|Count|
 |----|-------|-----|
-|[data.txt](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.txt)|`ip_address:port` combined (seperated new line)|688|
-|[data.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.json)|`ip, port`|688|
-|[data-with-geolocation.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data-with-geolocation.json)|`ip, port, geolocation`|688|
+|[data.txt](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.txt)|`ip_address:port` combined (seperated new line)|666|
+|[data.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.json)|`ip, port`|666|
+|[data-with-geolocation.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data-with-geolocation.json)|`ip, port, geolocation`|666|
 
 ## Sources
 
@@ -29,7 +29,7 @@ Click the file format that you want and copy the URL.
 |[vpnoverview.com](https://vpnoverview.com/privacy/anonymous-browsing/free-proxy-servers)|0|🚫|
 |[proxyscan.io](https://www.proxyscan.io)|0|🚫|
 |[proxylist.geonode.com](https://proxylist.geonode.com/api/proxy-list?limit=300&page=1&sort_by=lastChecked&sort_type=desc&protocols=http,https)|300|✅|
-|[proxyscrape.com](https://api.proxyscrape.com/v2/?request=displayproxies&protocol=http&timeout=10000&country=all&ssl=all&anonymity=all)|1087|✅|
+|[proxyscrape.com](https://api.proxyscrape.com/v2/?request=displayproxies&protocol=http&timeout=10000&country=all&ssl=all&anonymity=all)|1059|✅|
 |[github.com/clarketm/proxy-list](https://raw.githubusercontent.com/clarketm/proxy-list/master/proxy-list-raw.txt)|400|✅|
 |[github.com/monosans/proxy-list](https://raw.githubusercontent.com/monosans/proxy-list/main/proxies/http.txt)|1678|✅|
 |[github.com/TheSpeedX/PROXY-List](https://raw.githubusercontent.com/TheSpeedX/PROXY-List/master/http.txt)|1793|✅|
@@ -40,25 +40,25 @@ Click the file format that you want and copy the URL.
 |#|Ip|Port|Country|City|Internet Service Provider|
 |-|--|----|-------|----|-------------------------|
 |1|43.128.144.133|18080|South Korea|Seoul|Shenzhen Tencent Computer Systems Company Limited|
-|2|180.34.95.17|8080|Japan|Yokohama|NTT Communications Corporation|
-|3|198.199.86.11|3128|United States|North Bergen|DigitalOcean, LLC|
-|4|159.203.61.169|3128|Canada|Toronto|DigitalOcean, LLC|
-|5|1.10.248.235|80|Thailand|Khwaeng Thung Song Hong|TOT Public Company Limited|
-|6|187.249.37.227|2024|Mexico|Reynosa|Transtelco Inc|
-|7|182.253.21.26|46977|Indonesia|West Jakarta|Biznet Networks|
-|8|38.226.242.61|8080|Indonesia|Jakarta|PT Putra Garsel Interkoneksi|
-|9|158.58.187.50|3128|Iran|Tehran|Faraso Samaneh Pasargad Ltd.|
-|10|157.10.226.93|8080|Pakistan|Lahore|ROUTE 1 DIGITAL (PVT.) LIMITED|
-|11|203.9.195.102|9000|Philippines|Zamboanga City|Go Wiser Corporation|
-|12|103.150.12.175|8080|Indonesia|Margahayukencana|PT Primacom Interbuana -ISP|
-|13|38.9.184.137|999|Venezuela|Ocumare|Cogent Communications|
-|14|182.253.69.95|8080|Indonesia|Ciputat|BIZNET|
-|15|177.234.217.84|999|Ecuador|Quito|Ufinet Panama S.A.|
-|16|177.234.217.85|999|Ecuador|Quito|Ufinet Panama S.A.|
-|17|1.20.101.17|80|Thailand|Phibun Mangsahan|TOT Public Company Limited|
-|18|101.255.151.89|8181|Indonesia|Central Jakarta|PT Remala Abadi|
-|19|187.251.224.167|80|Mexico|León|TOTAL PLAY TELECOMUNICACIONES, S.A.P.I. DE C.V.|
-|20|165.101.231.152|8080|Indonesia|Arjawinangun|PT Anugerah Cimanuk Raya|
+|2|198.199.86.11|3128|United States|North Bergen|DigitalOcean, LLC|
+|3|159.203.61.169|3128|Canada|Toronto|DigitalOcean, LLC|
+|4|20.98.234.24|8080|United States|Boydton|Microsoft Corporation|
+|5|80.78.243.231|3128|Russia|St Petersburg|"Domain names registrar REG.RU", Ltd|
+|6|182.253.221.147|8080|Indonesia|Surabaya|Biznet Networks|
+|7|125.24.130.26|8080|Thailand|Bangkok|TOT Public Company Limited|
+|8|182.253.109.25|8080|Indonesia|Semarang|Biznet Networks|
+|9|202.154.17.18|8080|Indonesia|Krian|PT Eno Cyber Sentinel|
+|10|164.92.105.30|1080|United States|Santa Clara|DigitalOcean, LLC|
+|11|58.69.124.137|8080|Philippines|Antipolo City|Philippine Long Distance Telephone Co.|
+|12|24.172.82.94|53281|United States|Charlotte|Spectrum|
+|13|177.234.217.84|999|Ecuador|Quito|Ufinet Panama S.A.|
+|14|118.137.63.115|8080|Indonesia|Surabaya|Linknet-Fastnet ASN|
+|15|38.253.85.3|999|Dominican Republic|Maimón|Cogent Communications|
+|16|1.4.141.40|80|Thailand|Khon Kaen|TOT Public Company Limited|
+|17|102.244.78.61|8089|Cameroon|Maroua|Orange CAM INTERNET|
+|18|177.229.193.69|999|Mexico|José María Morelos|Mega Cable, S.A. de C.V.|
+|19|103.86.135.98|8080|Pakistan|Multan|Mian Internet Services (Pvt) Ltd|
+|20|193.33.157.81|8080|Syria|Aleppo|High Speed For Internet Services L.L.C|
 
 
 
