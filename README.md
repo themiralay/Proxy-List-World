@@ -4,7 +4,7 @@
 It is a lightweight project that, every 10 minutes, scrapes lots of free-proxy sites, validates if it works, and serves a clean proxy list.
 
 
-> Scraper found **4659** proxies at the latest update. Usable proxies are below.
+> Scraper found **4745** proxies at the latest update. Usable proxies are below.
 
 ## Usage
 
@@ -13,9 +13,9 @@ Click the file format that you want and copy the URL.
 
 |File|Content|Count|
 |----|-------|-----|
-|[data.txt](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.txt)|`ip_address:port` combined (seperated new line)|413|
-|[data.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.json)|`ip, port`|413|
-|[data-with-geolocation.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data-with-geolocation.json)|`ip, port, geolocation`|413|
+|[data.txt](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.txt)|`ip_address:port` combined (seperated new line)|422|
+|[data.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.json)|`ip, port`|422|
+|[data-with-geolocation.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data-with-geolocation.json)|`ip, port, geolocation`|422|
 
 ## Sources
 
@@ -29,7 +29,7 @@ Click the file format that you want and copy the URL.
 |[vpnoverview.com](https://vpnoverview.com/privacy/anonymous-browsing/free-proxy-servers)|0|🚫|
 |[proxyscan.io](https://www.proxyscan.io)|0|🚫|
 |[proxylist.geonode.com](https://proxylist.geonode.com/api/proxy-list?limit=300&page=1&sort_by=lastChecked&sort_type=desc&protocols=http,https)|300|✅|
-|[proxyscrape.com](https://api.proxyscrape.com/v2/?request=displayproxies&protocol=http&timeout=10000&country=all&ssl=all&anonymity=all)|705|✅|
+|[proxyscrape.com](https://api.proxyscrape.com/v2/?request=displayproxies&protocol=http&timeout=10000&country=all&ssl=all&anonymity=all)|791|✅|
 |[github.com/clarketm/proxy-list](https://raw.githubusercontent.com/clarketm/proxy-list/master/proxy-list-raw.txt)|400|✅|
 |[github.com/monosans/proxy-list](https://raw.githubusercontent.com/monosans/proxy-list/main/proxies/http.txt)|1103|✅|
 |[github.com/TheSpeedX/PROXY-List](https://raw.githubusercontent.com/TheSpeedX/PROXY-List/master/http.txt)|2125|✅|
@@ -40,25 +40,25 @@ Click the file format that you want and copy the URL.
 |#|Ip|Port|Country|City|Internet Service Provider|
 |-|--|----|-------|----|-------------------------|
 |1|180.34.95.17|8080|Japan|Yokohama|NTT Communications Corporation|
-|2|34.96.238.40|8080|Hong Kong|Hong Kong|Google LLC|
-|3|203.86.122.227|3128|Hong Kong|Hong Kong|China Telecom Global Limited|
-|4|159.203.61.169|3128|Canada|Toronto|DigitalOcean, LLC|
-|5|4.144.146.21|80|Singapore|Singapore|Microsoft Corporation|
-|6|198.199.86.11|3128|United States|North Bergen|DigitalOcean, LLC|
-|7|20.98.234.24|8080|United States|Boydton|Microsoft Corporation|
-|8|34.43.46.91|443|United States|Mountain View|Google LLC|
+|2|203.86.122.227|3128|Hong Kong|Hong Kong|China Telecom Global Limited|
+|3|8.210.169.124|3128|Hong Kong|Hong Kong|Alibaba (US) Technology Co., Ltd.|
+|4|198.199.86.11|3128|United States|North Bergen|DigitalOcean, LLC|
+|5|159.203.61.169|3128|Canada|Toronto|DigitalOcean, LLC|
+|6|4.144.146.21|80|Singapore|Singapore|Microsoft Corporation|
+|7|34.43.46.91|443|United States|Mountain View|Google LLC|
+|8|20.98.234.24|8080|United States|Boydton|Microsoft Corporation|
 |9|20.235.56.94|8080|India|Chennai|Microsoft Corporation|
-|10|45.55.139.13|5533|United States|Clifton|DigitalOcean, LLC|
-|11|34.105.252.3|3128|United Kingdom|London|Google LLC|
-|12|4.144.146.21|80|Singapore|Singapore|Microsoft Corporation|
-|13|103.237.102.191|11111|Germany|Frankfurt am Main|Zenlayer Inc|
-|14|34.43.46.91|443|United States|Mountain View|Google LLC|
-|15|45.55.139.13|5533|United States|Clifton|DigitalOcean, LLC|
-|16|182.160.101.54|3128|Bangladesh|Dhaka|Aamra Networks Limited|
-|17|180.191.232.182|3128|Philippines|Marilao|Globe Telecom|
-|18|103.237.102.191|11111|Germany|Frankfurt am Main|Zenlayer Inc|
-|19|103.244.243.155|3128|India|Kolkata|Meghbela Entertainment Ltd|
-|20|158.247.125.5|9443|Colombia|Bogotá|Oracle Corporation|
+|10|180.34.95.17|8080|Japan|Yokohama|NTT Communications Corporation|
+|11|45.55.139.13|5533|United States|Clifton|DigitalOcean, LLC|
+|12|158.247.125.5|9443|Colombia|Bogotá|Oracle Corporation|
+|13|103.82.20.76|8080|Vietnam|Dich Vong|INETACADEMY|
+|14|34.105.252.3|3128|United Kingdom|London|Google LLC|
+|15|103.237.102.191|11111|Germany|Frankfurt am Main|Zenlayer Inc|
+|16|45.55.139.13|5533|United States|Clifton|DigitalOcean, LLC|
+|17|103.244.243.155|3128|India|Kolkata|Meghbela Entertainment Ltd|
+|18|206.135.47.109|999|Mexico|Puebla City|Ientc S De RL De CV|
+|19|112.198.128.171|8083|Philippines|Nasugbu|Globe Telecom|
+|20|89.43.132.219|8080|Syria|Ad Dānā|High Speed For Internet Services L.L.C|
 
 
 
