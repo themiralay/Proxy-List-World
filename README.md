@@ -13,9 +13,9 @@ Click the file format that you want and copy the URL.
 
 |File|Content|Count|
 |----|-------|-----|
-|[data.txt](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.txt)|`ip_address:port` combined (seperated new line)|359|
-|[data.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.json)|`ip, port`|359|
-|[data-with-geolocation.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data-with-geolocation.json)|`ip, port, geolocation`|359|
+|[data.txt](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.txt)|`ip_address:port` combined (seperated new line)|494|
+|[data.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.json)|`ip, port`|494|
+|[data-with-geolocation.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data-with-geolocation.json)|`ip, port, geolocation`|494|
 
 ## Sources
 
@@ -39,26 +39,26 @@ Click the file format that you want and copy the URL.
 
 |#|Ip|Port|Country|City|Internet Service Provider|
 |-|--|----|-------|----|-------------------------|
-|1|180.34.95.17|8080|Japan|Yokohama|NTT Communications Corporation|
+|1|14.177.5.217|3128|Vietnam|Hanoi|VNPT|
 |2|159.203.61.169|3128|Canada|Toronto|DigitalOcean, LLC|
-|3|198.199.86.11|3128|United States|North Bergen|DigitalOcean, LLC|
-|4|20.235.56.94|8080|India|Chennai|Microsoft Corporation|
-|5|27.147.142.156|12051|Bangladesh|Dhaka|Link3 Technologies Limited|
-|6|116.104.55.217|2073|Vietnam|Hanoi|Viettel Group|
-|7|145.220.227.67|8080|The Netherlands|Utrecht|SURFnet III d|
-|8|58.187.97.254|2075|Vietnam|Ho Chi Minh City|FPT Telecom Company|
-|9|27.69.70.18|2052|Vietnam|Hanoi|Viettel Group|
-|10|102.244.78.61|8090|Cameroon|Garoua|Orange CAM INTERNET|
-|11|103.97.141.116|8085|Indonesia|Cianjur|PT Jembatan Data Pangrango|
-|12|201.238.242.38|999|Chile|Santiago|Gtd Internet S.A|
-|13|38.19.43.106|999|Colombia|Bogotá|Super Redes S.A.S|
-|14|103.164.229.149|8080|Indonesia|Pecangaan|PT Muria Data Utama|
-|15|122.52.110.142|5050|Philippines|Mandaluyong|Philippine Long Distance Telephone Co.|
-|16|1.20.101.21|80|Thailand|Phibun Mangsahan|TOT Public Company Limited|
-|17|113.53.29.204|80|Thailand|Khwaeng Thung Song Hong|TOT Public Company Limited|
-|18|43.252.238.102|8080|Indonesia|Bogor|PT Usaha Adi Sanggoro|
-|19|138.0.143.119|8080|Brazil|Valparaíso|F.B. BABETO ME|
-|20|111.118.149.40|8080|Cambodia|Phnom Penh|VIETTEL (CAMBODIA) PTE., LTD|
+|3|157.15.0.152|7778|Indonesia|Ngawi|Gopalnet|
+|4|198.199.86.11|3128|United States|North Bergen|DigitalOcean, LLC|
+|5|68.183.60.51|3129|United States|Clifton|DigitalOcean, LLC|
+|6|45.43.60.220|8080|Japan|Tokyo|Zenlayer Inc|
+|7|103.51.204.190|8080|Indonesia|Gatak|Lintas Data Prima, PT|
+|8|163.245.222.247|3128|United States|Secaucus|Interserver, Inc|
+|9|137.31.55.106|9480|United States|San Jose|ZSCALER, INC.|
+|10|137.31.54.25|9443|United States|San Jose|ZSCALER, INC.|
+|11|167.99.8.113|8011|United States|North Bergen|DigitalOcean, LLC|
+|12|137.31.55.105|80|United States|San Jose|ZSCALER, INC.|
+|13|125.24.42.7|8080|Thailand|Hom Kret|TOT Public Company Limited|
+|14|43.161.205.36|80|Hong Kong|Hong Kong|Shenzhen Tencent Computer Systems Company Limited|
+|15|173.205.202.241|8181|United States|Frankton|Swayzee Telephone Company, Inc.|
+|16|43.161.205.36|80|Hong Kong|Hong Kong|Shenzhen Tencent Computer Systems Company Limited|
+|17|45.198.20.246|8080|Indonesia|Bekasi|PT IKHLAS CIPTA TEKNOLOGI|
+|18|2.26.234.87|8080|Indonesia|Jakarta|PT. Fiber Networks Indonesia|
+|19|38.191.204.26|999|Colombia|Villavicencio|Hola Telecomunicacines Colombia S.A.S|
+|20|180.191.231.112|8082|Philippines|Talisay City|Globe Telecom|
 
 
 
