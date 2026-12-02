@@ -13,9 +13,9 @@ Click the file format that you want and copy the URL.
 
 |File|Content|Count|
 |----|-------|-----|
-|[data.txt](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.txt)|`ip_address:port` combined (seperated new line)|498|
-|[data.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.json)|`ip, port`|498|
-|[data-with-geolocation.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data-with-geolocation.json)|`ip, port, geolocation`|498|
+|[data.txt](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.txt)|`ip_address:port` combined (seperated new line)|442|
+|[data.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.json)|`ip, port`|442|
+|[data-with-geolocation.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data-with-geolocation.json)|`ip, port, geolocation`|442|
 
 ## Sources
 
@@ -39,26 +39,26 @@ Click the file format that you want and copy the URL.
 
 |#|Ip|Port|Country|City|Internet Service Provider|
 |-|--|----|-------|----|-------------------------|
-|1|180.34.95.17|8080|Japan|Yokohama|NTT Communications Corporation|
+|1|159.203.61.169|3128|Canada|Toronto|DigitalOcean, LLC|
 |2|198.199.86.11|3128|United States|North Bergen|DigitalOcean, LLC|
 |3|20.98.234.24|8080|United States|Boydton|Microsoft Corporation|
-|4|159.203.61.169|3128|Canada|Toronto|DigitalOcean, LLC|
-|5|103.90.67.148|8080|Indonesia|Belawan|PT Rajawali Bintang Cemerlang Telkomedia|
-|6|42.112.14.230|2075|Vietnam|Hanoi|Vietnam Internet Network Information Center|
-|7|187.250.1.203|999|Mexico|Tijuana|Uninet S.A. de C.V.|
-|8|14.224.183.185|8080|Vietnam|Hanoi|VNPT|
-|9|58.187.97.254|2115|Vietnam|Ho Chi Minh City|FPT Telecom Company|
-|10|180.191.121.151|8080|Philippines|Quezon City|Globe Telecom|
-|11|20.235.56.94|8080|India|Chennai|Microsoft Corporation|
-|12|145.220.227.24|8080|The Netherlands|Utrecht|SURFnet III d|
-|13|113.53.29.133|80|Thailand|Khwaeng Thung Song Hong|TOT Public Company Limited|
-|14|103.54.43.131|8080|Bangladesh|Dhaka|THE NET HEADS|
-|15|103.88.237.97|82|India|Hyderabad|Mana Communications|
-|16|103.31.235.226|8080|Indonesia|Cicurug|PT Usaha Adi Sanggoro|
-|17|103.244.243.155|3128|India|Kolkata|Meghbela Entertainment Ltd|
-|18|103.178.21.104|3125|Indonesia|Malang|PT Trisna Mega Abadi|
-|19|103.237.102.191|11111|Germany|Frankfurt am Main|Zenlayer Inc|
-|20|42.116.226.92|8080|Vietnam|Ho Chi Minh City|FPT Telecom Company|
+|4|20.235.56.94|8080|India|Chennai|Microsoft Corporation|
+|5|42.112.14.230|2115|Vietnam|Hanoi|Vietnam Internet Network Information Center|
+|6|145.220.227.24|8080|The Netherlands|Utrecht|SURFnet III d|
+|7|103.54.43.131|8080|Bangladesh|Dhaka|THE NET HEADS|
+|8|103.237.102.191|11111|Germany|Frankfurt am Main|Zenlayer Inc|
+|9|43.161.205.36|80|Hong Kong|Hong Kong|Shenzhen Tencent Computer Systems Company Limited|
+|10|103.125.148.146|3128|Philippines|Bagong Sikat|NewMountainView Satellite Corporation|
+|11|180.191.229.193|5050|Philippines|Talisay City|Globe Telecom|
+|12|113.53.29.159|80|Thailand|Khwaeng Thung Song Hong|TOT Public Company Limited|
+|13|179.1.126.46|999|Colombia|Quibdó|Internexa S.a. E.S.P|
+|14|158.58.187.50|3128|Iran|Tehran|Faraso Samaneh Pasargad Ltd.|
+|15|202.125.72.149|3128|Bangladesh|Dhaka|Grameen Cybernet|
+|16|102.244.78.61|8090|Cameroon|Garoua|Orange CAM INTERNET|
+|17|165.225.66.38|11588|Switzerland|Zurich|Zscaler Switzerland GmbH|
+|18|138.118.107.29|999|Guatemala|Santa María de Jesús|ONNO NETWORKS, SOCIEDAD ANÓNIMA|
+|19|187.250.1.203|999|Mexico|Tijuana|Uninet S.A. de C.V.|
+|20|1.10.248.249|80|Thailand|Bangkok|TOT Public Company Limited|
 
 
 
