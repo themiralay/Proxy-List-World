@@ -13,9 +13,9 @@ Click the file format that you want and copy the URL.
 
 |File|Content|Count|
 |----|-------|-----|
-|[data.txt](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.txt)|`ip_address:port` combined (seperated new line)|319|
-|[data.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.json)|`ip, port`|319|
-|[data-with-geolocation.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data-with-geolocation.json)|`ip, port, geolocation`|319|
+|[data.txt](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.txt)|`ip_address:port` combined (seperated new line)|342|
+|[data.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.json)|`ip, port`|342|
+|[data-with-geolocation.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data-with-geolocation.json)|`ip, port, geolocation`|342|
 
 ## Sources
 
@@ -39,26 +39,26 @@ Click the file format that you want and copy the URL.
 
 |#|Ip|Port|Country|City|Internet Service Provider|
 |-|--|----|-------|----|-------------------------|
-|1|180.34.95.17|8080|Japan|Yokohama|NTT Communications Corporation|
+|1|198.199.86.11|3128|United States|North Bergen|DigitalOcean, LLC|
 |2|159.203.61.169|3128|Canada|Toronto|DigitalOcean, LLC|
-|3|198.199.86.11|3128|United States|North Bergen|DigitalOcean, LLC|
-|4|20.98.234.24|8080|United States|Boydton|Microsoft Corporation|
-|5|20.98.234.24|8080|United States|Boydton|Microsoft Corporation|
-|6|34.43.46.91|443|United States|Mountain View|Google LLC|
-|7|4.144.146.21|80|Singapore|Singapore|Microsoft Corporation|
-|8|34.43.46.91|443|United States|Mountain View|Google LLC|
-|9|185.21.142.40|3128|Russia|Novosibirsk|MT FINANCE LLC|
-|10|137.31.54.25|80|United States|San Jose|ZSCALER, INC.|
+|3|20.235.56.94|8080|India|Chennai|Microsoft Corporation|
+|4|45.55.139.13|5533|United States|Clifton|DigitalOcean, LLC|
+|5|4.144.146.21|80|Singapore|Singapore|Microsoft Corporation|
+|6|20.98.234.24|8080|United States|Boydton|Microsoft Corporation|
+|7|43.161.205.36|80|Hong Kong|Hong Kong|Shenzhen Tencent Computer Systems Company Limited|
+|8|137.31.54.25|9443|United States|San Jose|ZSCALER, INC.|
+|9|45.55.139.13|5533|United States|Clifton|DigitalOcean, LLC|
+|10|129.153.97.250|9443|United States|Phoenix|Oracle Corporation|
 |11|34.43.46.91|443|United States|Mountain View|Google LLC|
-|12|43.161.205.36|80|Hong Kong|Hong Kong|Shenzhen Tencent Computer Systems Company Limited|
-|13|187.251.224.167|80|Mexico|León|TOTAL PLAY TELECOMUNICACIONES, S.A.P.I. DE C.V.|
-|14|182.53.202.218|80|Thailand|Chiang Mai|TOT Public Company Limited|
-|15|45.55.139.13|5533|United States|Clifton|DigitalOcean, LLC|
-|16|137.31.54.25|80|United States|San Jose|ZSCALER, INC.|
-|17|124.105.196.148|8081|Philippines|Paco|Philippine Long Distance Telephone Co.|
-|18|65.109.190.30|8080|Finland|Helsinki|Hetzner Online GmbH|
-|19|177.234.217.83|999|Ecuador|Quito|Ufinet Panama S.A.|
-|20|79.98.32.137|8080|Turkey|Adana|High Speed For Internet Services L.L.C|
+|12|34.43.46.91|443|United States|Mountain View|Google LLC|
+|13|8.219.97.248|80|Singapore|Singapore|Alibaba Cloud (Singapore) Private Limited|
+|14|120.28.82.207|8082|Philippines|Caloocan|Globe Telecom|
+|15|206.135.47.106|999|Mexico|Puebla City|Ientc S De RL De CV|
+|16|65.109.190.30|8080|Finland|Helsinki|Hetzner Online GmbH|
+|17|38.156.23.250|999|Dominican Republic|Santo Domingo Este|Visnetwork SRL|
+|18|137.31.54.25|9443|United States|San Jose|ZSCALER, INC.|
+|19|103.230.150.58|8080|India|Mharal Bk|Zess Networks Private Limited|
+|20|27.147.28.73|8080|Taiwan|Xindian District|Extra-Lan Technologies Co., LTD|
 
 
 
