@@ -4,7 +4,7 @@
 It is a lightweight project that, every 10 minutes, scrapes lots of free-proxy sites, validates if it works, and serves a clean proxy list.
 
 
-> Scraper found **5526** proxies at the latest update. Usable proxies are below.
+> Scraper found **5317** proxies at the latest update. Usable proxies are below.
 
 ## Usage
 
@@ -13,9 +13,9 @@ Click the file format that you want and copy the URL.
 
 |File|Content|Count|
 |----|-------|-----|
-|[data.txt](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.txt)|`ip_address:port` combined (seperated new line)|789|
-|[data.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.json)|`ip, port`|789|
-|[data-with-geolocation.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data-with-geolocation.json)|`ip, port, geolocation`|789|
+|[data.txt](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.txt)|`ip_address:port` combined (seperated new line)|680|
+|[data.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.json)|`ip, port`|680|
+|[data-with-geolocation.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data-with-geolocation.json)|`ip, port, geolocation`|680|
 
 ## Sources
 
@@ -29,7 +29,7 @@ Click the file format that you want and copy the URL.
 |[vpnoverview.com](https://vpnoverview.com/privacy/anonymous-browsing/free-proxy-servers)|0|🚫|
 |[proxyscan.io](https://www.proxyscan.io)|0|🚫|
 |[proxylist.geonode.com](https://proxylist.geonode.com/api/proxy-list?limit=300&page=1&sort_by=lastChecked&sort_type=desc&protocols=http,https)|300|✅|
-|[proxyscrape.com](https://api.proxyscrape.com/v2/?request=displayproxies&protocol=http&timeout=10000&country=all&ssl=all&anonymity=all)|1053|✅|
+|[proxyscrape.com](https://api.proxyscrape.com/v2/?request=displayproxies&protocol=http&timeout=10000&country=all&ssl=all&anonymity=all)|844|✅|
 |[github.com/clarketm/proxy-list](https://raw.githubusercontent.com/clarketm/proxy-list/master/proxy-list-raw.txt)|400|✅|
 |[github.com/monosans/proxy-list](https://raw.githubusercontent.com/monosans/proxy-list/main/proxies/http.txt)|1622|✅|
 |[github.com/TheSpeedX/PROXY-List](https://raw.githubusercontent.com/TheSpeedX/PROXY-List/master/http.txt)|2125|✅|
@@ -40,25 +40,25 @@ Click the file format that you want and copy the URL.
 |#|Ip|Port|Country|City|Internet Service Provider|
 |-|--|----|-------|----|-------------------------|
 |1|203.86.122.227|3128|Hong Kong|Hong Kong|China Telecom Global Limited|
-|2|4.144.146.21|80|Singapore|Singapore|Microsoft Corporation|
-|3|34.96.238.40|8080|Hong Kong|Hong Kong|Google LLC|
-|4|159.203.61.169|3128|Canada|Toronto|DigitalOcean, LLC|
-|5|198.199.86.11|3128|United States|North Bergen|DigitalOcean, LLC|
-|6|110.92.72.204|8081|Indonesia|Bojonegoro|NEXIS|
-|7|165.101.43.125|8080|Indonesia|Surulangun Rawas|PT Lintas Jaringan Nusantara|
-|8|129.153.97.250|9443|United States|Phoenix|Oracle Corporation|
-|9|58.69.119.69|8080|Philippines|Makati City|Philippine Long Distance Telephone Co.|
-|10|20.235.56.94|8080|India|Chennai|Microsoft Corporation|
-|11|165.154.162.73|8888|United States|Los Angeles|UCLOUD INFORMATION TECHNOLOGY (HK) LIMITED|
-|12|103.237.102.191|11111|Germany|Frankfurt am Main|Zenlayer Inc|
-|13|137.31.54.25|9443|United States|San Jose|ZSCALER, INC.|
-|14|145.220.227.24|8080|The Netherlands|Utrecht|SURFnet III d|
-|15|137.31.54.25|9443|United States|San Jose|ZSCALER, INC.|
-|16|38.44.17.142|999|Dominican Republic|Yamasá|REYNOSO, S.R.L.|
-|17|122.52.107.138|8082|Philippines|Mandaluyong|Philippine Long Distance Telephone Co.|
-|18|173.212.207.102|1214|France|Lauterbourg|Contabo GmbH|
-|19|1.20.101.19|443|Thailand|Phibun Mangsahan|TOT Public Company Limited|
-|20|58.187.171.24|3128|Vietnam|Hanoi|FPT Telecom Company|
+|2|180.34.95.17|8080|Japan|Yokohama|NTT Communications Corporation|
+|3|159.203.61.169|3128|Canada|Toronto|DigitalOcean, LLC|
+|4|198.199.86.11|3128|United States|North Bergen|DigitalOcean, LLC|
+|5|20.235.56.94|8080|India|Chennai|Microsoft Corporation|
+|6|103.237.102.191|11111|Germany|Frankfurt am Main|Zenlayer Inc|
+|7|145.220.227.24|8080|The Netherlands|Utrecht|SURFnet III d|
+|8|36.67.194.162|8042|Indonesia|North Jakarta|PT. Telekomunikasi Indonesia|
+|9|118.175.201.100|8080|Thailand|Hat Yai|TOT Public Company Limited|
+|10|144.124.251.24|10180|The Netherlands|Amsterdam|Servers Tech Fzco|
+|11|144.124.251.24|10180|The Netherlands|Amsterdam|Servers Tech Fzco|
+|12|137.31.54.25|9443|United States|San Jose|ZSCALER, INC.|
+|13|95.85.24.83|8118|The Netherlands|Amsterdam|DigitalOcean, LLC|
+|14|144.124.251.24|10180|The Netherlands|Amsterdam|Servers Tech Fzco|
+|15|158.247.125.5|9443|Colombia|Bogotá|Oracle Corporation|
+|16|122.54.139.32|5050|Philippines|Manila|Philippine Long Distance Telephone Co.|
+|17|137.31.54.25|9443|United States|San Jose|ZSCALER, INC.|
+|18|144.124.251.24|10180|The Netherlands|Amsterdam|Servers Tech Fzco|
+|19|137.31.54.25|9443|United States|San Jose|ZSCALER, INC.|
+|20|110.76.145.118|1111|Indonesia|Krajan|PT Pika Media Komunika|
 
 
 
