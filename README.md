@@ -13,9 +13,9 @@ Click the file format that you want and copy the URL.
 
 |File|Content|Count|
 |----|-------|-----|
-|[data.txt](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.txt)|`ip_address:port` combined (seperated new line)|595|
-|[data.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.json)|`ip, port`|595|
-|[data-with-geolocation.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data-with-geolocation.json)|`ip, port, geolocation`|595|
+|[data.txt](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.txt)|`ip_address:port` combined (seperated new line)|680|
+|[data.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.json)|`ip, port`|680|
+|[data-with-geolocation.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data-with-geolocation.json)|`ip, port, geolocation`|680|
 
 ## Sources
 
@@ -40,25 +40,25 @@ Click the file format that you want and copy the URL.
 |#|Ip|Port|Country|City|Internet Service Provider|
 |-|--|----|-------|----|-------------------------|
 |1|159.203.61.169|3128|Canada|Toronto|DigitalOcean, LLC|
-|2|103.56.80.57|8080|Indonesia|Banjaran|PT Jaringan Citra Mandiri|
-|3|198.199.86.11|3128|United States|North Bergen|DigitalOcean, LLC|
-|4|34.43.46.91|443|United States|Mountain View|Google LLC|
-|5|120.136.23.70|8800|China|Beijing|China Unicom Beijing Province Network|
-|6|103.156.75.243|3125|Indonesia|Gianyar|PT Trika Global Media|
-|7|180.180.156.111|80|Thailand|Khwaeng Thung Song Hong|TOT Public Company Limited|
-|8|1.10.248.241|443|Thailand|Bangkok|TOT Public Company Limited|
-|9|103.237.102.191|11111|Germany|Frankfurt am Main|Zenlayer Inc|
-|10|158.247.125.5|9443|Colombia|Bogotá|Oracle Corporation|
-|11|123.24.119.227|3128|Vietnam|Hanoi|VietNam Post and Telecom Corporation|
-|12|145.220.227.24|8080|The Netherlands|Utrecht|SURFnet III d|
-|13|180.191.142.241|8081|Philippines|Santa Rita|Globe Telecom|
-|14|171.5.23.152|8080|Thailand|Phuket|Advanced Wireless Network Company Limited|
-|15|1.10.248.195|80|Thailand|Bangkok|TOT Public Company Limited|
-|16|113.53.29.176|80|Thailand|Khwaeng Thung Song Hong|TOT Public Company Limited|
-|17|180.191.142.206|8081|Philippines|Santa Rita|Globe Telecom|
-|18|120.136.23.70|8800|China|Beijing|China Unicom Beijing Province Network|
-|19|47.254.213.60|1081|Malaysia|Kuala Lumpur|Alibaba Cloud LLC|
-|20|24.172.82.94|53281|United States|Charlotte|Spectrum|
+|2|198.199.86.11|3128|United States|North Bergen|DigitalOcean, LLC|
+|3|34.43.46.91|443|United States|Mountain View|Google LLC|
+|4|120.136.23.70|8800|China|Beijing|China Unicom Beijing Province Network|
+|5|145.220.227.24|8080|The Netherlands|Utrecht|SURFnet III d|
+|6|103.237.102.191|11111|Germany|Frankfurt am Main|Zenlayer Inc|
+|7|103.90.67.148|8080|Indonesia|Belawan|PT Rajawali Bintang Cemerlang Telkomedia|
+|8|1.10.248.249|80|Thailand|Bangkok|TOT Public Company Limited|
+|9|122.54.119.79|8080|Philippines|Makati City|Philippine Long Distance Telephone Co.|
+|10|103.244.243.155|3128|India|Kolkata|Meghbela Entertainment Ltd|
+|11|181.66.181.58|3128|Peru|Lima|Telefonica del Peru S.A.A.|
+|12|58.187.97.254|2076|Vietnam|Ho Chi Minh City|FPT Telecom Company|
+|13|120.136.23.70|8800|China|Beijing|China Unicom Beijing Province Network|
+|14|116.104.55.217|2075|Vietnam|Hanoi|Viettel Group|
+|15|101.108.220.181|3128|Thailand|Phuket|TOT Public Company Limited|
+|16|158.247.125.5|9443|Colombia|Bogotá|Oracle Corporation|
+|17|181.232.190.121|999|Dominican Republic|Santo Domingo Este|Airtime Technology SRL|
+|18|113.53.29.135|80|Thailand|Khwaeng Thung Song Hong|TOT Public Company Limited|
+|19|163.227.87.123|5050|Philippines|Mabini|Clian Internet and I.T. Services|
+|20|180.148.25.46|8181|Indonesia|Ngamprah|PT GIGA NETWORK INDONESIA|
 
 
 
