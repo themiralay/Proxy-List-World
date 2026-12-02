@@ -4,7 +4,7 @@
 It is a lightweight project that, every 10 minutes, scrapes lots of free-proxy sites, validates if it works, and serves a clean proxy list.
 
 
-> Scraper found **4232** proxies at the latest update. Usable proxies are below.
+> Scraper found **4274** proxies at the latest update. Usable proxies are below.
 
 ## Usage
 
@@ -13,9 +13,9 @@ Click the file format that you want and copy the URL.
 
 |File|Content|Count|
 |----|-------|-----|
-|[data.txt](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.txt)|`ip_address:port` combined (seperated new line)|259|
-|[data.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.json)|`ip, port`|259|
-|[data-with-geolocation.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data-with-geolocation.json)|`ip, port, geolocation`|259|
+|[data.txt](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.txt)|`ip_address:port` combined (seperated new line)|249|
+|[data.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.json)|`ip, port`|249|
+|[data-with-geolocation.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data-with-geolocation.json)|`ip, port, geolocation`|249|
 
 ## Sources
 
@@ -29,7 +29,7 @@ Click the file format that you want and copy the URL.
 |[vpnoverview.com](https://vpnoverview.com/privacy/anonymous-browsing/free-proxy-servers)|0|🚫|
 |[proxyscan.io](https://www.proxyscan.io)|0|🚫|
 |[proxylist.geonode.com](https://proxylist.geonode.com/api/proxy-list?limit=300&page=1&sort_by=lastChecked&sort_type=desc&protocols=http,https)|300|✅|
-|[proxyscrape.com](https://api.proxyscrape.com/v2/?request=displayproxies&protocol=http&timeout=10000&country=all&ssl=all&anonymity=all)|421|✅|
+|[proxyscrape.com](https://api.proxyscrape.com/v2/?request=displayproxies&protocol=http&timeout=10000&country=all&ssl=all&anonymity=all)|463|✅|
 |[github.com/clarketm/proxy-list](https://raw.githubusercontent.com/clarketm/proxy-list/master/proxy-list-raw.txt)|400|✅|
 |[github.com/monosans/proxy-list](https://raw.githubusercontent.com/monosans/proxy-list/main/proxies/http.txt)|960|✅|
 |[github.com/TheSpeedX/PROXY-List](https://raw.githubusercontent.com/TheSpeedX/PROXY-List/master/http.txt)|2125|✅|
@@ -39,26 +39,26 @@ Click the file format that you want and copy the URL.
 
 |#|Ip|Port|Country|City|Internet Service Provider|
 |-|--|----|-------|----|-------------------------|
-|1|159.203.61.169|3128|Canada|Toronto|DigitalOcean, LLC|
+|1|34.96.238.40|8080|Hong Kong|Hong Kong|Google LLC|
 |2|4.144.146.21|80|Singapore|Singapore|Microsoft Corporation|
-|3|198.199.86.11|3128|United States|North Bergen|DigitalOcean, LLC|
-|4|20.98.234.24|8080|United States|Boydton|Microsoft Corporation|
-|5|173.212.207.102|1214|France|Lauterbourg|Contabo GmbH|
-|6|120.136.23.170|3128|China|Beijing|China Unicom Beijing Province Network|
-|7|178.92.120.194|5000|India|Bengaluru|OVH SAS|
-|8|171.5.23.152|8080|Thailand|Phuket|TRIPLETNET|
-|9|34.43.46.91|443|United States|Mountain View|Google LLC|
-|10|129.153.97.250|9443|United States|Phoenix|Oracle Corporation|
-|11|212.175.50.85|8085|Türkiye|Ankara|Turk Telekomunikasyon Anonim Sirketi|
-|12|34.43.46.91|443|United States|Mountain View|Google LLC|
-|13|42.112.14.230|2085|Vietnam|Hanoi|Vietnam Internet Network Information Center|
-|14|103.189.249.143|1111|Indonesia|Jepara|PT Berkah Media Kusuma Vision|
-|15|180.34.95.17|8080|Japan|Yokohama|NTT Communications Corporation|
-|16|45.55.139.13|5533|United States|Clifton|DigitalOcean, LLC|
-|17|161.22.33.93|999|Venezuela|Caracas|THUNDERNET, C.A|
-|18|8.219.94.23|7890|Singapore|Singapore|Alibaba Cloud (Singapore) Private Limited|
-|19|103.82.20.76|8080|Vietnam|Dich Vong|INETACADEMY|
-|20|185.146.138.151|8080|Syria|Al Ḩaffah|Abdul Rahman Mustafa trading as Alfateh Company for Communications|
+|3|159.203.61.169|3128|Canada|Toronto|DigitalOcean, LLC|
+|4|198.199.86.11|3128|United States|North Bergen|DigitalOcean, LLC|
+|5|20.235.56.94|8080|India|Chennai|Microsoft Corporation|
+|6|20.98.234.24|8080|United States|Boydton|Microsoft Corporation|
+|7|45.55.139.13|5533|United States|Clifton|DigitalOcean, LLC|
+|8|62.60.186.155|8080|Sweden|Stockholm|Aeza Group LLC|
+|9|38.226.243.129|8080|Indonesia|Kubang|PT Putra Garsel Interkoneksi|
+|10|178.92.120.194|5000|India|Bengaluru|OVH SAS|
+|11|37.187.109.70|10111|France|Roubaix|OVH SAS|
+|12|177.73.155.246|999|Colombia|Cali|Dobleclick Software E Ingeneria|
+|13|158.247.125.5|9443|Colombia|Bogotá|Oracle Corporation|
+|14|103.172.42.221|1111|Indonesia|Cikampek|PT Media Solusi Sukses|
+|15|101.96.96.241|8080|Vietnam|Hanoi|NetNam Corporation|
+|16|154.88.136.50|999|Dominican Republic|Santiago de los Caballeros|DOMINICAN CABLE GROUP DCG, S.R.L.|
+|17|201.4.68.81|8080|Turkey|Kilis|High Speed For Internet Services L.L.C|
+|18|171.5.23.152|8080|Thailand|Phuket|TRIPLETNET|
+|19|180.34.95.17|8080|Japan|Yokohama|NTT Communications Corporation|
+|20|107.191.40.150|2011|United States|Piscataway|The Constant Company|
 
 
 
