@@ -4,7 +4,7 @@
 It is a lightweight project that, every 10 minutes, scrapes lots of free-proxy sites, validates if it works, and serves a clean proxy list.
 
 
-> Scraper found **4509** proxies at the latest update. Usable proxies are below.
+> Scraper found **4635** proxies at the latest update. Usable proxies are below.
 
 ## Usage
 
@@ -13,9 +13,9 @@ Click the file format that you want and copy the URL.
 
 |File|Content|Count|
 |----|-------|-----|
-|[data.txt](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.txt)|`ip_address:port` combined (seperated new line)|305|
-|[data.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.json)|`ip, port`|305|
-|[data-with-geolocation.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data-with-geolocation.json)|`ip, port, geolocation`|305|
+|[data.txt](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.txt)|`ip_address:port` combined (seperated new line)|327|
+|[data.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.json)|`ip, port`|327|
+|[data-with-geolocation.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data-with-geolocation.json)|`ip, port, geolocation`|327|
 
 ## Sources
 
@@ -31,7 +31,7 @@ Click the file format that you want and copy the URL.
 |[proxylist.geonode.com](https://proxylist.geonode.com/api/proxy-list?limit=300&page=1&sort_by=lastChecked&sort_type=desc&protocols=http,https)|300|✅|
 |[proxyscrape.com](https://api.proxyscrape.com/v2/?request=displayproxies&protocol=http&timeout=10000&country=all&ssl=all&anonymity=all)|471|✅|
 |[github.com/clarketm/proxy-list](https://raw.githubusercontent.com/clarketm/proxy-list/master/proxy-list-raw.txt)|400|✅|
-|[github.com/monosans/proxy-list](https://raw.githubusercontent.com/monosans/proxy-list/main/proxies/http.txt)|1187|✅|
+|[github.com/monosans/proxy-list](https://raw.githubusercontent.com/monosans/proxy-list/main/proxies/http.txt)|1313|✅|
 |[github.com/TheSpeedX/PROXY-List](https://raw.githubusercontent.com/TheSpeedX/PROXY-List/master/http.txt)|2125|✅|
 
 
@@ -39,26 +39,26 @@ Click the file format that you want and copy the URL.
 
 |#|Ip|Port|Country|City|Internet Service Provider|
 |-|--|----|-------|----|-------------------------|
-|1|159.203.61.169|3128|Canada|Toronto|DigitalOcean, LLC|
-|2|129.153.97.250|9443|United States|Phoenix|Oracle Corporation|
+|1|129.153.97.250|9443|United States|Phoenix|Oracle Corporation|
+|2|159.203.61.169|3128|Canada|Toronto|DigitalOcean, LLC|
 |3|198.199.86.11|3128|United States|North Bergen|DigitalOcean, LLC|
-|4|103.82.20.76|8080|Vietnam|Dich Vong|INETACADEMY|
-|5|4.144.146.21|80|Singapore|Singapore|Microsoft Corporation|
+|4|4.144.146.21|80|Singapore|Singapore|Microsoft Corporation|
+|5|129.153.97.250|9443|United States|Phoenix|Oracle Corporation|
 |6|20.235.56.94|8080|India|Chennai|Microsoft Corporation|
-|7|139.99.121.31|18080|Singapore|Singapore|OVH SAS|
+|7|45.55.139.13|5533|United States|Clifton|DigitalOcean, LLC|
 |8|45.55.139.13|5533|United States|Clifton|DigitalOcean, LLC|
-|9|20.98.234.24|8080|United States|Boydton|Microsoft Corporation|
-|10|45.55.139.13|5533|United States|Clifton|DigitalOcean, LLC|
-|11|20.235.56.94|8080|India|Chennai|Microsoft Corporation|
-|12|31.135.214.17|8026|Uzbekistan|Tashkent|Inform-Service TV Ltd|
-|13|65.109.190.30|8080|Finland|Helsinki|Hetzner Online GmbH|
-|14|43.161.205.36|80|Hong Kong|Hong Kong|Shenzhen Tencent Computer Systems Company Limited|
-|15|165.154.162.73|8888|United States|Los Angeles|UCLOUD INFORMATION TECHNOLOGY (HK) LIMITED|
-|16|161.22.33.226|999|Venezuela|Caracas|THUNDERNET, C.A|
-|17|34.43.46.91|443|United States|Mountain View|Google LLC|
-|18|45.90.163.5|8080|France|Paris|Sapinet SAS|
-|19|115.79.70.69|8470|Vietnam|Ho Chi Minh City|VIETELftth|
-|20|45.126.250.122|8080|Indonesia|Ciruas|PT WIFIKCB LINTAS DATA|
+|9|34.43.46.91|443|United States|Mountain View|Google LLC|
+|10|20.98.234.24|8080|United States|Boydton|Microsoft Corporation|
+|11|43.161.205.36|80|Hong Kong|Hong Kong|Shenzhen Tencent Computer Systems Company Limited|
+|12|20.235.56.94|8080|India|Chennai|Microsoft Corporation|
+|13|103.82.20.76|8080|Vietnam|Dich Vong|INETACADEMY|
+|14|202.169.229.139|53281|Indonesia|Yogyakarta|IP JMN Soho|
+|15|125.25.167.202|80|Thailand|Bangkok|TOT Public Company Limited|
+|16|158.247.125.5|9443|Colombia|Bogotá|Oracle Corporation|
+|17|65.109.190.30|8080|Finland|Helsinki|Hetzner Online GmbH|
+|18|165.154.162.73|8888|United States|Los Angeles|UCLOUD INFORMATION TECHNOLOGY (HK) LIMITED|
+|19|158.101.152.7|7890|Japan|Tokyo|Oracle Corporation|
+|20|45.194.90.225|8080|India|Noida|Shanxi Liyun Breeding Co|
 
 
 
