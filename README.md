@@ -4,7 +4,7 @@
 It is a lightweight project that, every 10 minutes, scrapes lots of free-proxy sites, validates if it works, and serves a clean proxy list.
 
 
-> Scraper found **5350** proxies at the latest update. Usable proxies are below.
+> Scraper found **5500** proxies at the latest update. Usable proxies are below.
 
 ## Usage
 
@@ -13,9 +13,9 @@ Click the file format that you want and copy the URL.
 
 |File|Content|Count|
 |----|-------|-----|
-|[data.txt](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.txt)|`ip_address:port` combined (seperated new line)|585|
-|[data.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.json)|`ip, port`|585|
-|[data-with-geolocation.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data-with-geolocation.json)|`ip, port, geolocation`|585|
+|[data.txt](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.txt)|`ip_address:port` combined (seperated new line)|559|
+|[data.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.json)|`ip, port`|559|
+|[data-with-geolocation.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data-with-geolocation.json)|`ip, port, geolocation`|559|
 
 ## Sources
 
@@ -29,7 +29,7 @@ Click the file format that you want and copy the URL.
 |[vpnoverview.com](https://vpnoverview.com/privacy/anonymous-browsing/free-proxy-servers)|0|🚫|
 |[proxyscan.io](https://www.proxyscan.io)|0|🚫|
 |[proxylist.geonode.com](https://proxylist.geonode.com/api/proxy-list?limit=300&page=1&sort_by=lastChecked&sort_type=desc&protocols=http,https)|300|✅|
-|[proxyscrape.com](https://api.proxyscrape.com/v2/?request=displayproxies&protocol=http&timeout=10000&country=all&ssl=all&anonymity=all)|898|✅|
+|[proxyscrape.com](https://api.proxyscrape.com/v2/?request=displayproxies&protocol=http&timeout=10000&country=all&ssl=all&anonymity=all)|1048|✅|
 |[github.com/clarketm/proxy-list](https://raw.githubusercontent.com/clarketm/proxy-list/master/proxy-list-raw.txt)|400|✅|
 |[github.com/monosans/proxy-list](https://raw.githubusercontent.com/monosans/proxy-list/main/proxies/http.txt)|1601|✅|
 |[github.com/TheSpeedX/PROXY-List](https://raw.githubusercontent.com/TheSpeedX/PROXY-List/master/http.txt)|2125|✅|
@@ -39,26 +39,26 @@ Click the file format that you want and copy the URL.
 
 |#|Ip|Port|Country|City|Internet Service Provider|
 |-|--|----|-------|----|-------------------------|
-|1|180.34.95.17|8080|Japan|Yokohama|NTT Communications Corporation|
-|2|203.86.122.227|3128|Hong Kong|Hong Kong|China Telecom Global Limited|
+|1|203.86.122.227|3128|Hong Kong|Hong Kong|China Telecom Global Limited|
+|2|34.96.238.40|8080|Hong Kong|Hong Kong|Google LLC|
 |3|159.203.61.169|3128|Canada|Toronto|DigitalOcean, LLC|
 |4|198.199.86.11|3128|United States|North Bergen|DigitalOcean, LLC|
-|5|187.250.191.244|999|Mexico|Tijuana|Uninet S.A. de C.V.|
-|6|20.235.56.94|8080|India|Chennai|Microsoft Corporation|
-|7|103.237.102.191|11111|Germany|Frankfurt am Main|Zenlayer Inc|
-|8|113.53.29.143|8080|Thailand|Khwaeng Thung Song Hong|TOT Public Company Limited|
-|9|116.254.113.85|8080|Indonesia|Semarang|PT Media Sarana Data|
-|10|20.235.56.94|8080|India|Chennai|Microsoft Corporation|
-|11|145.220.227.24|8080|The Netherlands|Utrecht|SURFnet III d|
-|12|171.253.93.127|2087|Vietnam|Hanoi|Viettel Corporation|
-|13|112.202.47.34|3128|Philippines|Santa Barbara|Philippine Long Distance Telephone Co.|
-|14|161.22.37.17|999|Venezuela|Los Dos Caminos|THUNDERNET, C.A.|
-|15|103.124.226.80|3128|Bangladesh|Netrakona|Level3|
-|16|161.22.37.18|999|Venezuela|Los Dos Caminos|THUNDERNET, C.A.|
-|17|27.69.70.18|2081|Vietnam|Hanoi|Viettel Group|
-|18|110.92.72.204|8081|Indonesia|Bojonegoro|NEXIS|
-|19|113.53.29.159|80|Thailand|Khwaeng Thung Song Hong|TOT Public Company Limited|
-|20|118.175.201.100|8080|Thailand|Hat Yai|TOT Public Company Limited|
+|5|20.235.56.94|8080|India|Chennai|Microsoft Corporation|
+|6|171.253.90.204|2049|Vietnam|Hanoi|Viettel Corporation|
+|7|42.112.14.230|2059|Vietnam|Hanoi|Vietnam Internet Network Information Center|
+|8|103.237.102.191|11111|Germany|Frankfurt am Main|Zenlayer Inc|
+|9|145.220.227.24|8080|The Netherlands|Utrecht|SURFnet III d|
+|10|180.191.235.172|8080|Philippines|Davao City|Globe Telecom|
+|11|116.104.52.124|2090|Vietnam|Hanoi|Viettel Group|
+|12|38.44.17.142|999|Dominican Republic|Yamasá|REYNOSO, S.R.L.|
+|13|185.174.208.195|8080|Kosovo|Vushtrri|Podujeve-Broadband|
+|14|118.175.201.100|8080|Thailand|Hat Yai|TOT Public Company Limited|
+|15|110.92.72.204|8081|Indonesia|Bojonegoro|NEXIS|
+|16|103.125.15.69|8080|Indonesia|Medan|PT. RACKH LINTAS ASIA|
+|17|160.19.18.216|8080|Indonesia|Kresek|PT Indo Telemedia Solusi|
+|18|202.62.67.89|53281|India|Rasapūdipalem|CityOnline Services|
+|19|5.200.72.62|3128|Iran|Tehran|Bahar Samaneh Shargh|
+|20|58.254.153.146|17981|China|Guangzhou|CNC Group CHINA169 Guangdong Province Network|
 
 
 
