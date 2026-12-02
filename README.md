@@ -13,9 +13,9 @@ Click the file format that you want and copy the URL.
 
 |File|Content|Count|
 |----|-------|-----|
-|[data.txt](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.txt)|`ip_address:port` combined (seperated new line)|266|
-|[data.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.json)|`ip, port`|266|
-|[data-with-geolocation.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data-with-geolocation.json)|`ip, port, geolocation`|266|
+|[data.txt](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.txt)|`ip_address:port` combined (seperated new line)|270|
+|[data.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.json)|`ip, port`|270|
+|[data-with-geolocation.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data-with-geolocation.json)|`ip, port, geolocation`|270|
 
 ## Sources
 
@@ -44,21 +44,21 @@ Click the file format that you want and copy the URL.
 |3|4.144.146.21|80|Singapore|Singapore|Microsoft Corporation|
 |4|198.199.86.11|3128|United States|North Bergen|DigitalOcean, LLC|
 |5|116.104.52.124|2076|Vietnam|Hanoi|Viettel Group|
-|6|102.244.78.61|8090|Cameroon|Garoua|Orange CAM INTERNET|
-|7|102.244.78.61|8090|Cameroon|Garoua|Orange CAM INTERNET|
-|8|103.244.243.155|3128|India|Kolkata|Meghbela Entertainment Ltd|
-|9|217.154.195.87|8888|Germany|Berlin|IONOS SE|
-|10|157.66.50.125|1111|Indonesia|Rengasdengklok|PT BARAYA TELEKOMUNIKASI INDONESIA|
-|11|163.227.248.81|8818|Indonesia|Sukabumi|PT Rajasa Sinergi Komunikasi|
-|12|171.252.33.109|3128|Vietnam|Ho Chi Minh City|Viettel Corporation|
-|13|158.101.152.7|7890|Japan|Tokyo|Oracle Corporation|
-|14|180.34.95.17|8080|Japan|Yokohama|NTT Communications Corporation|
-|15|167.99.8.113|8017|United States|North Bergen|DigitalOcean, LLC|
-|16|20.235.56.94|8080|India|Chennai|Microsoft Corporation|
-|17|20.98.234.24|8080|United States|Boydton|Microsoft Corporation|
-|18|167.99.8.113|8017|United States|North Bergen|DigitalOcean, LLC|
-|19|42.112.14.230|2087|Vietnam|Hanoi|Vietnam Internet Network Information Center|
-|20|103.237.102.191|11111|Germany|Frankfurt am Main|Zenlayer Inc|
+|6|8.219.97.248|80|Singapore|Singapore|Alibaba Cloud (Singapore) Private Limited|
+|7|103.244.243.155|3128|India|Kolkata|Meghbela Entertainment Ltd|
+|8|103.125.174.83|8080|Indonesia|Sunggal|PT Trinity Teknologi Nusantara|
+|9|102.244.78.61|8090|Cameroon|Garoua|Orange CAM INTERNET|
+|10|102.244.78.61|8090|Cameroon|Garoua|Orange CAM INTERNET|
+|11|113.53.29.222|80|Thailand|Khwaeng Thung Song Hong|TOT Public Company Limited|
+|12|177.3.207.6|80|Singapore|Singapore|Baxet Group Inc.|
+|13|206.42.12.58|3132|Brazil|Fortaleza|Brisanet Prestacao De Servicos De Internet Ltda|
+|14|58.69.208.243|8081|Philippines|San Luis|Philippine Long Distance Telephone Co.|
+|15|190.61.44.92|999|Colombia|Nueva Granada|Ufinet Panama S.A.|
+|16|180.34.95.17|8080|Japan|Yokohama|NTT Communications Corporation|
+|17|158.101.152.7|7890|Japan|Tokyo|Oracle Corporation|
+|18|171.252.33.109|3128|Vietnam|Ho Chi Minh City|Viettel Corporation|
+|19|103.82.20.76|8080|Vietnam|Dich Vong|INETACADEMY|
+|20|20.235.56.94|8080|India|Chennai|Microsoft Corporation|
 
 
 
