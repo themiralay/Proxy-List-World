@@ -4,7 +4,7 @@
 It is a lightweight project that, every 10 minutes, scrapes lots of free-proxy sites, validates if it works, and serves a clean proxy list.
 
 
-> Scraper found **4360** proxies at the latest update. Usable proxies are below.
+> Scraper found **4316** proxies at the latest update. Usable proxies are below.
 
 ## Usage
 
@@ -13,9 +13,9 @@ Click the file format that you want and copy the URL.
 
 |File|Content|Count|
 |----|-------|-----|
-|[data.txt](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.txt)|`ip_address:port` combined (seperated new line)|290|
-|[data.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.json)|`ip, port`|290|
-|[data-with-geolocation.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data-with-geolocation.json)|`ip, port, geolocation`|290|
+|[data.txt](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.txt)|`ip_address:port` combined (seperated new line)|246|
+|[data.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.json)|`ip, port`|246|
+|[data-with-geolocation.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data-with-geolocation.json)|`ip, port, geolocation`|246|
 
 ## Sources
 
@@ -29,7 +29,7 @@ Click the file format that you want and copy the URL.
 |[vpnoverview.com](https://vpnoverview.com/privacy/anonymous-browsing/free-proxy-servers)|0|🚫|
 |[proxyscan.io](https://www.proxyscan.io)|0|🚫|
 |[proxylist.geonode.com](https://proxylist.geonode.com/api/proxy-list?limit=300&page=1&sort_by=lastChecked&sort_type=desc&protocols=http,https)|300|✅|
-|[proxyscrape.com](https://api.proxyscrape.com/v2/?request=displayproxies&protocol=http&timeout=10000&country=all&ssl=all&anonymity=all)|647|✅|
+|[proxyscrape.com](https://api.proxyscrape.com/v2/?request=displayproxies&protocol=http&timeout=10000&country=all&ssl=all&anonymity=all)|603|✅|
 |[github.com/clarketm/proxy-list](https://raw.githubusercontent.com/clarketm/proxy-list/master/proxy-list-raw.txt)|400|✅|
 |[github.com/monosans/proxy-list](https://raw.githubusercontent.com/monosans/proxy-list/main/proxies/http.txt)|1172|✅|
 |[github.com/TheSpeedX/PROXY-List](https://raw.githubusercontent.com/TheSpeedX/PROXY-List/master/http.txt)|1815|✅|
@@ -40,25 +40,25 @@ Click the file format that you want and copy the URL.
 |#|Ip|Port|Country|City|Internet Service Provider|
 |-|--|----|-------|----|-------------------------|
 |1|159.203.61.169|3128|Canada|Toronto|DigitalOcean, LLC|
-|2|47.254.213.60|1082|Malaysia|Kuala Lumpur|Alibaba Cloud LLC|
+|2|47.254.213.60|1081|Malaysia|Kuala Lumpur|Alibaba Cloud LLC|
 |3|198.199.86.11|3128|United States|North Bergen|DigitalOcean, LLC|
-|4|58.187.97.254|2066|Vietnam|Ho Chi Minh City|FPT Telecom Company|
-|5|116.104.52.124|2112|Vietnam|Hanoi|Viettel Group|
-|6|103.237.102.191|11111|Germany|Frankfurt am Main|Zenlayer Inc|
-|7|182.252.89.134|8080|Bangladesh|Dhaka|Agni Systems Limited|
-|8|158.247.125.5|9443|Colombia|Bogotá|Oracle Corporation|
-|9|102.244.78.61|8084|Cameroon|Garoua|Orange CAM INTERNET|
-|10|185.167.120.183|8080|Russia|Moscow|Maloe Innovacionnoe Predpriyatie Bonch IT LLC|
-|11|179.63.6.239|999|Peru|Lima|RED AMONES S.A.C.|
-|12|103.193.144.251|8080|Indonesia|Batam|PT Lintas Jaringan Nusantara|
-|13|103.27.177.187|808|Hong Kong|Mong Kok|HONG KONG KOWLOON TELECOMMUNICATIONS CO., LIMITED|
-|14|154.27.196.249|999|Mexico|Ciudad de Villa de Álvarez|Cogent Communications|
-|15|47.254.213.60|1082|Malaysia|Kuala Lumpur|Alibaba Cloud LLC|
-|16|212.175.50.76|8085|Turkey|Sanliurfa|Turk Telekomunikasyon Anonim Sirketi|
-|17|129.153.97.250|9443|United States|Phoenix|Oracle Corporation|
-|18|20.98.234.24|8080|United States|Boydton|Microsoft Corporation|
-|19|45.198.20.252|8080|Indonesia|Bekasi|PT IKHLAS CIPTA TEKNOLOGI|
-|20|181.48.39.89|8080|Colombia|Bogotá|Telmex Colombia S.A.|
+|4|103.27.177.187|808|Hong Kong|Mong Kok|HONG KONG KOWLOON TELECOMMUNICATIONS CO., LIMITED|
+|5|158.247.125.5|9443|Colombia|Bogotá|Oracle Corporation|
+|6|34.43.46.91|443|United States|Mountain View|Google LLC|
+|7|158.247.125.5|9443|Colombia|Bogotá|Oracle Corporation|
+|8|182.52.113.109|80|Thailand|Bangkok|TOT Public Company Limited|
+|9|85.92.127.42|999|Mexico|Huixtla|Roger Edwin Monzon Mejia|
+|10|47.254.213.60|1081|Malaysia|Kuala Lumpur|Alibaba Cloud LLC|
+|11|49.48.100.48|8080|Thailand|Nakhon Ratchasima|Advanced Wireless Network Company Limited|
+|12|58.187.97.254|2091|Vietnam|Ho Chi Minh City|FPT Telecom Company|
+|13|180.34.95.17|8080|Japan|Yokohama|NTT Communications Corporation|
+|14|116.104.52.59|2079|Vietnam|Hanoi|Viettel Group|
+|15|118.175.201.100|8080|Thailand|Hat Yai|TOT Public Company Limited|
+|16|58.187.97.254|2091|Vietnam|Ho Chi Minh City|FPT Telecom Company|
+|17|20.235.56.94|8080|India|Chennai|Microsoft Corporation|
+|18|67.20.129.199|8080|United States|Beaufort|Hargray Communications Group, Inc.|
+|19|103.112.44.197|8085|Indonesia|Simpang|PT.Globalnet Multi Data|
+|20|116.104.52.124|2109|Vietnam|Hanoi|Viettel Group|
 
 
 
