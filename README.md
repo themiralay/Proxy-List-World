@@ -13,9 +13,9 @@ Click the file format that you want and copy the URL.
 
 |File|Content|Count|
 |----|-------|-----|
-|[data.txt](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.txt)|`ip_address:port` combined (seperated new line)|204|
-|[data.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.json)|`ip, port`|204|
-|[data-with-geolocation.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data-with-geolocation.json)|`ip, port, geolocation`|204|
+|[data.txt](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.txt)|`ip_address:port` combined (seperated new line)|174|
+|[data.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.json)|`ip, port`|174|
+|[data-with-geolocation.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data-with-geolocation.json)|`ip, port, geolocation`|174|
 
 ## Sources
 
@@ -43,22 +43,22 @@ Click the file format that you want and copy the URL.
 |2|198.199.86.11|3128|United States|North Bergen|DigitalOcean, LLC|
 |3|20.235.56.94|8080|India|Chennai|Microsoft Corporation|
 |4|20.235.56.94|8080|India|Chennai|Microsoft Corporation|
-|5|38.194.224.26|999|Mexico|Molino los Arcos|Cogent Communications|
-|6|116.104.52.124|2077|Vietnam|Hanoi|Viettel Group|
-|7|103.237.102.191|11111|Germany|Frankfurt am Main|Zenlayer Inc|
-|8|116.104.52.124|2077|Vietnam|Hanoi|Viettel Group|
-|9|125.25.167.129|80|Thailand|Bangkok|TOT Public Company Limited|
-|10|102.244.78.61|8083|Cameroon|Garoua|Orange CAM INTERNET|
-|11|118.175.201.100|8080|Thailand|Hat Yai|TOT Public Company Limited|
-|12|103.97.141.111|8085|Indonesia|Margahayukencana|PT Jembatan Data Pangrango|
-|13|165.225.66.38|11588|Switzerland|Zurich|Zscaler Switzerland GmbH|
-|14|112.207.166.195|8082|Philippines|Paranaque City|Philippine Long Distance Telephone Co.|
-|15|43.161.205.36|80|Hong Kong|Hong Kong|Shenzhen Tencent Computer Systems Company Limited|
-|16|13.140.178.224|3128|France|Lauterbourg|Contabo GmbH|
-|17|38.19.43.74|999|Colombia|Bogotá|Super Redes S.A.S|
-|18|161.22.33.169|999|Venezuela|Caracas|THUNDERNET, C.A|
-|19|47.254.213.60|1081|Malaysia|Kuala Lumpur|Alibaba Cloud LLC|
-|20|87.76.138.166|8080|Turkey|Kilis|High Speed For Internet Services L.L.C|
+|5|103.237.102.191|11111|Germany|Frankfurt am Main|Zenlayer Inc|
+|6|58.187.97.254|2064|Vietnam|Ho Chi Minh City|FPT Telecom Company|
+|7|165.225.66.38|11588|Switzerland|Zurich|Zscaler Switzerland GmbH|
+|8|102.244.78.61|8084|Cameroon|Garoua|Orange CAM INTERNET|
+|9|103.242.105.31|8080|Indonesia|Cikampek|PT Lintas Jaringan Nusantara|
+|10|43.161.205.36|80|Hong Kong|Hong Kong|Shenzhen Tencent Computer Systems Company Limited|
+|11|47.254.213.60|1081|Malaysia|Kuala Lumpur|Alibaba Cloud LLC|
+|12|168.110.106.228|20202|South Korea|Chuncheon|Oracle Corporation|
+|13|182.253.40.39|8080|Indonesia|Surabaya|BIZNET|
+|14|4.144.146.21|80|Singapore|Singapore|Microsoft Corporation|
+|15|20.98.234.24|8080|United States|Boydton|Microsoft Corporation|
+|16|47.254.213.60|1081|Malaysia|Kuala Lumpur|Alibaba Cloud LLC|
+|17|104.232.25.101|80|United States|Los Gatos|Google LLC|
+|18|116.104.52.124|2077|Vietnam|Hanoi|Viettel Group|
+|19|58.187.97.254|2064|Vietnam|Ho Chi Minh City|FPT Telecom Company|
+|20|102.244.78.61|8084|Cameroon|Garoua|Orange CAM INTERNET|
 
 
 
