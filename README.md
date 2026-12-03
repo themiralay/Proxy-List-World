@@ -13,9 +13,9 @@ Click the file format that you want and copy the URL.
 
 |File|Content|Count|
 |----|-------|-----|
-|[data.txt](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.txt)|`ip_address:port` combined (seperated new line)|255|
-|[data.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.json)|`ip, port`|255|
-|[data-with-geolocation.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data-with-geolocation.json)|`ip, port, geolocation`|255|
+|[data.txt](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.txt)|`ip_address:port` combined (seperated new line)|299|
+|[data.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.json)|`ip, port`|299|
+|[data-with-geolocation.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data-with-geolocation.json)|`ip, port, geolocation`|299|
 
 ## Sources
 
@@ -39,26 +39,26 @@ Click the file format that you want and copy the URL.
 
 |#|Ip|Port|Country|City|Internet Service Provider|
 |-|--|----|-------|----|-------------------------|
-|1|159.203.61.169|3128|Canada|Toronto|DigitalOcean, LLC|
-|2|198.199.86.11|3128|United States|North Bergen|DigitalOcean, LLC|
-|3|20.235.56.94|8080|India|Chennai|Microsoft Corporation|
-|4|177.3.207.6|80|Singapore|Singapore|Baxet Group Inc.|
-|5|175.100.103.170|1256|Cambodia|Phnom Penh|VIETTEL (CAMBODIA) PTE., LTD|
-|6|203.202.241.37|3128|Bangladesh|Dhaka|Aamra Networks Limited|
+|1|43.161.205.36|80|Hong Kong|Hong Kong|Shenzhen Tencent Computer Systems Company Limited|
+|2|4.144.146.21|80|Singapore|Singapore|Microsoft Corporation|
+|3|159.203.61.169|3128|Canada|Toronto|DigitalOcean, LLC|
+|4|198.199.86.11|3128|United States|North Bergen|DigitalOcean, LLC|
+|5|43.161.205.36|80|Hong Kong|Hong Kong|Shenzhen Tencent Computer Systems Company Limited|
+|6|20.235.56.94|8080|India|Chennai|Microsoft Corporation|
 |7|58.187.97.254|2056|Vietnam|Ho Chi Minh City|FPT Telecom Company|
-|8|103.193.144.101|8080|Indonesia|Batam|PT Lintas Jaringan Nusantara|
-|9|102.23.234.104|8080|South Africa|Emalahleni|JENNY SZ Network|
-|10|102.244.78.61|8084|Cameroon|Garoua|Orange CAM INTERNET|
-|11|102.244.78.61|8084|Cameroon|Garoua|Orange CAM INTERNET|
-|12|116.104.52.124|2083|Vietnam|Hanoi|Viettel Group|
-|13|116.204.166.148|8080|Turkey|Antakya|High Speed For Internet Services L.L.C|
-|14|159.196.182.72|8080|Australia|St Helena|Aussie Fibre Pty Ltd|
-|15|165.225.66.38|11588|Switzerland|Zurich|Zscaler Switzerland GmbH|
-|16|148.224.12.147|999|Mexico|Uruapan|Jorge Luis Torres Fernandez|
-|17|58.187.97.254|2056|Vietnam|Ho Chi Minh City|FPT Telecom Company|
-|18|113.197.55.156|8080|Pakistan|Islamabad|National Telecom Corporation|
-|19|4.144.146.21|80|Singapore|Singapore|Microsoft Corporation|
-|20|20.98.234.24|8080|United States|Boydton|Microsoft Corporation|
+|8|103.233.207.34|8080|Myanmar|Yangon|Global technology|
+|9|120.136.23.70|8800|China|Beijing|China Unicom Beijing Province Network|
+|10|177.3.207.6|80|Singapore|Singapore|Baxet Group Inc.|
+|11|120.136.23.170|3128|China|Beijing|China Unicom Beijing Province Network|
+|12|165.225.66.38|11588|Switzerland|Zurich|Zscaler Switzerland GmbH|
+|13|177.234.217.235|999|Ecuador|Quito|Ufinet Panama S.A.|
+|14|116.104.52.124|2067|Vietnam|Hanoi|Viettel Group|
+|15|165.154.162.73|8888|United States|Los Angeles|UCLOUD INFORMATION TECHNOLOGY (HK) LIMITED|
+|16|124.158.164.150|8080|Indonesia|Bekasi|ICON+|
+|17|1.20.178.200|80|Thailand|Pattaya|TOT Public Company Limited|
+|18|1.20.101.22|80|Thailand|Phibun Mangsahan|TOT Public Company Limited|
+|19|190.237.238.65|999|Peru|Lima|TDP-GRS|
+|20|113.53.29.176|80|Thailand|Khwaeng Thung Song Hong|TOT Public Company Limited|
 
 
 
