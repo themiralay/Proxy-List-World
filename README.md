@@ -13,9 +13,9 @@ Click the file format that you want and copy the URL.
 
 |File|Content|Count|
 |----|-------|-----|
-|[data.txt](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.txt)|`ip_address:port` combined (seperated new line)|830|
-|[data.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.json)|`ip, port`|830|
-|[data-with-geolocation.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data-with-geolocation.json)|`ip, port, geolocation`|830|
+|[data.txt](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.txt)|`ip_address:port` combined (seperated new line)|523|
+|[data.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.json)|`ip, port`|523|
+|[data-with-geolocation.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data-with-geolocation.json)|`ip, port, geolocation`|523|
 
 ## Sources
 
@@ -41,24 +41,24 @@ Click the file format that you want and copy the URL.
 |-|--|----|-------|----|-------------------------|
 |1|180.34.95.17|8080|Japan|Yokohama|NTT Communications Corporation|
 |2|4.144.146.21|80|Singapore|Singapore|Microsoft Corporation|
-|3|159.203.61.169|3128|Canada|Toronto|DigitalOcean, LLC|
-|4|198.199.86.11|3128|United States|North Bergen|DigitalOcean, LLC|
-|5|116.104.52.124|2052|Vietnam|Hanoi|Viettel Group|
-|6|206.135.63.146|999|Mexico|Huamantla|GTT Americas|
-|7|42.112.14.230|2031|Vietnam|Hanoi|Vietnam Internet Network Information Center|
-|8|47.254.122.220|5443|United States|Minkler|Alibaba Cloud LLC|
-|9|42.115.115.26|3128|Vietnam|Hanoi|FPT Telecom Company|
-|10|101.255.137.49|80|Indonesia|West Jakarta|PT Remala Abadi|
-|11|203.190.53.177|8080|Indonesia|Bandung|PT POWER TELECOM|
-|12|161.49.87.222|8095|Philippines|Pasig|Converge ICT Solution Inc|
-|13|115.147.47.214|3128|Philippines|Mandaluyong|Philippine Long Distance Telephone Co.|
-|14|121.101.129.103|8080|Indonesia|Muntilan|PT SELARAS CITRA TERABIT|
-|15|101.255.137.2|80|Indonesia|West Jakarta|PT Remala Abadi|
-|16|42.112.14.230|2031|Vietnam|Hanoi|Vietnam Internet Network Information Center|
-|17|38.253.240.183|9191|Indonesia|Klaten|Cogent Communications|
-|18|103.76.91.110|8080|Indonesia|Bekasi|PT Kampung Dua Net|
-|19|129.153.97.250|9443|United States|Phoenix|Oracle Corporation|
-|20|38.49.138.197|999|Mexico|Zacualpan|IENTC S de RL de CV|
+|3|198.199.86.11|3128|United States|North Bergen|DigitalOcean, LLC|
+|4|159.203.61.169|3128|Canada|Toronto|DigitalOcean, LLC|
+|5|47.254.122.220|5443|United States|Minkler|Alibaba Cloud LLC|
+|6|5.59.205.193|8080|Russia|Moscow|Kviktel LLC|
+|7|9.154.240.122|8085|Indonesia|Surabaya|PT Mora Telematika Indonesia TBK|
+|8|1.20.101.33|80|Thailand|Phibun Mangsahan|TOT Public Company Limited|
+|9|1.10.248.240|80|Thailand|Bangkok|TOT Public Company Limited|
+|10|115.147.47.214|3128|Philippines|Mandaluyong|Philippine Long Distance Telephone Co.|
+|11|102.244.78.61|8084|Cameroon|Garoua|Orange CAM INTERNET|
+|12|201.165.164.22|999|Mexico|Othón P. Blanco|Mega Cable, S.A. de C.V.|
+|13|45.143.108.115|8080|Georgia|Tbilisi|Airmax LLC|
+|14|180.180.156.111|80|Thailand|Khwaeng Thung Song Hong|TOT Public Company Limited|
+|15|187.190.58.152|8081|Mexico|Culiacán|TOTAL PLAY TELECOMUNICACIONES, S.A.P.I. DE C.V.|
+|16|103.102.12.105|8080|Indonesia|Rembang|FISNET|
+|17|38.188.63.195|8080|Indonesia|Margasari|PT Nesta Indo Media|
+|18|129.153.97.250|9443|United States|Phoenix|Oracle Corporation|
+|19|200.94.24.47|999|Mexico|Nacajuca|Alestra, S. de R.L. de C.V.|
+|20|58.187.97.254|2056|Vietnam|Ho Chi Minh City|FPT Telecom Company|
 
 
 
