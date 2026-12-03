@@ -13,9 +13,9 @@ Click the file format that you want and copy the URL.
 
 |File|Content|Count|
 |----|-------|-----|
-|[data.txt](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.txt)|`ip_address:port` combined (seperated new line)|175|
-|[data.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.json)|`ip, port`|175|
-|[data-with-geolocation.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data-with-geolocation.json)|`ip, port, geolocation`|175|
+|[data.txt](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.txt)|`ip_address:port` combined (seperated new line)|137|
+|[data.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.json)|`ip, port`|137|
+|[data-with-geolocation.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data-with-geolocation.json)|`ip, port, geolocation`|137|
 
 ## Sources
 
@@ -41,24 +41,24 @@ Click the file format that you want and copy the URL.
 |-|--|----|-------|----|-------------------------|
 |1|159.203.61.169|3128|Canada|Toronto|DigitalOcean, LLC|
 |2|198.199.86.11|3128|United States|North Bergen|DigitalOcean, LLC|
-|3|177.3.207.6|80|Singapore|Singapore|Baxet Group Inc.|
-|4|58.187.97.254|2118|Vietnam|Ho Chi Minh City|FPT Telecom Company|
-|5|34.43.46.91|80|United States|Mountain View|Google LLC|
-|6|58.187.97.254|2118|Vietnam|Ho Chi Minh City|FPT Telecom Company|
-|7|103.237.102.191|11111|Germany|Frankfurt am Main|Zenlayer Inc|
-|8|163.128.183.221|8818|Indonesia|Pamanukan|PT Sinergi Multidata Utama|
-|9|129.153.97.250|9443|United States|Phoenix|Oracle Corporation|
-|10|5.59.205.193|8080|Russia|Moscow|Kviktel LLC|
-|11|182.252.89.134|8080|Bangladesh|Dhaka|Agni Systems Limited|
-|12|165.154.162.73|8888|United States|Los Angeles|UCLOUD INFORMATION TECHNOLOGY (HK) LIMITED|
-|13|158.247.125.5|9443|Colombia|Bogotá|Oracle Corporation|
-|14|58.187.97.254|2118|Vietnam|Ho Chi Minh City|FPT Telecom Company|
-|15|102.244.78.61|8084|Cameroon|Garoua|Orange CAM INTERNET|
-|16|103.246.109.114|8080|Pakistan|Quetta|Connect Communication|
-|17|158.58.187.50|3128|Iran|Tehran|Faraso Samaneh Pasargad Ltd.|
+|3|20.98.234.24|8080|United States|Boydton|Microsoft Corporation|
+|4|103.237.102.191|11111|Germany|Frankfurt am Main|Zenlayer Inc|
+|5|1.20.101.24|80|Thailand|Phibun Mangsahan|TOT Public Company Limited|
+|6|77.42.95.221|8889|Finland|Helsinki|Hetzner Online GmbH|
+|7|102.244.78.61|8084|Cameroon|Garoua|Orange CAM INTERNET|
+|8|5.59.205.193|8080|Russia|Moscow|Kviktel LLC|
+|9|158.58.187.50|8080|Iran|Tehran|Faraso Samaneh Pasargad Ltd.|
+|10|177.3.207.6|80|Singapore|Singapore|Baxet Group Inc.|
+|11|103.187.23.29|40000|Bangladesh|Rajnagar|MD Abu Bakkar|
+|12|158.247.125.5|9443|Colombia|Bogotá|Oracle Corporation|
+|13|116.104.52.124|2083|Vietnam|Hanoi|Viettel Group|
+|14|222.127.54.16|8080|Philippines|Lahug|INNOVE|
+|15|47.254.213.60|1081|Malaysia|Kuala Lumpur|Alibaba Cloud LLC|
+|16|111.63.44.38|1081|China|Shijiazhuang|China Mobile communications corporation|
+|17|20.235.56.94|8080|India|Chennai|Microsoft Corporation|
 |18|118.175.201.100|8080|Thailand|Hat Yai|TOT Public Company Limited|
-|19|116.104.52.124|2095|Vietnam|Hanoi|Viettel Group|
-|20|116.104.52.124|2095|Vietnam|Hanoi|Viettel Group|
+|19|38.253.85.3|999|Dominican Republic|Maimón|Cogent Communications|
+|20|102.244.78.61|8084|Cameroon|Garoua|Orange CAM INTERNET|
 
 
 
