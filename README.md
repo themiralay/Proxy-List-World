@@ -13,9 +13,9 @@ Click the file format that you want and copy the URL.
 
 |File|Content|Count|
 |----|-------|-----|
-|[data.txt](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.txt)|`ip_address:port` combined (seperated new line)|268|
-|[data.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.json)|`ip, port`|268|
-|[data-with-geolocation.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data-with-geolocation.json)|`ip, port, geolocation`|268|
+|[data.txt](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.txt)|`ip_address:port` combined (seperated new line)|167|
+|[data.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.json)|`ip, port`|167|
+|[data-with-geolocation.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data-with-geolocation.json)|`ip, port, geolocation`|167|
 
 ## Sources
 
@@ -42,23 +42,23 @@ Click the file format that you want and copy the URL.
 |1|198.199.86.11|3128|United States|North Bergen|DigitalOcean, LLC|
 |2|159.203.61.169|3128|Canada|Toronto|DigitalOcean, LLC|
 |3|180.34.95.17|8080|Japan|Yokohama|NTT Communications Corporation|
-|4|192.3.23.54|8080|United States|Los Angeles|HostPapa|
-|5|20.98.234.24|8080|United States|Boydton|Microsoft Corporation|
-|6|116.104.52.124|2053|Vietnam|Hanoi|Viettel Group|
-|7|177.3.207.6|80|Singapore|Singapore|Baxet Group Inc.|
-|8|116.104.52.124|2053|Vietnam|Hanoi|Viettel Group|
-|9|103.98.118.14|8080|Indonesia|Mamuju|TESOLCITYNET|
-|10|154.201.127.230|8080|India|Noida|Real Time Data Services Private Limited|
-|11|42.112.14.230|2099|Vietnam|Hanoi|Vietnam Internet Network Information Center|
-|12|204.168.225.55|8888|Finland|Helsinki|Hetzner Online GmbH|
-|13|158.247.125.5|9443|Colombia|Bogotá|Oracle Corporation|
-|14|120.136.23.170|443|China|Beijing|China Unicom Beijing Province Network|
-|15|139.135.77.166|8085|Philippines|Calbayog City|Dito Telecommunity Corp.|
-|16|222.252.144.246|8080|Vietnam|Hanoi|VietNam Post and Telecom Corporation|
-|17|102.244.78.61|8084|Cameroon|Garoua|Orange CAM INTERNET|
-|18|102.244.78.61|8084|Cameroon|Garoua|Orange CAM INTERNET|
-|19|114.130.153.122|58080|Bangladesh|Dhaka|Bangladesh Telegraph & Telephone Board|
-|20|165.154.162.73|8888|United States|Los Angeles|UCLOUD INFORMATION TECHNOLOGY (HK) LIMITED|
+|4|20.98.234.24|8080|United States|Boydton|Microsoft Corporation|
+|5|177.3.207.6|80|Singapore|Singapore|Baxet Group Inc.|
+|6|103.53.184.186|8080|Indonesia|Makassar|BOSOWA|
+|7|154.201.127.230|8080|India|Noida|Real Time Data Services Private Limited|
+|8|102.244.78.61|8083|Cameroon|Garoua|Orange CAM INTERNET|
+|9|102.244.78.61|8083|Cameroon|Garoua|Orange CAM INTERNET|
+|10|102.244.78.61|8083|Cameroon|Garoua|Orange CAM INTERNET|
+|11|154.88.136.187|999|Dominican Republic|Santiago de los Caballeros|DOMINICAN CABLE GROUP DCG, S.R.L.|
+|12|113.53.29.144|80|Thailand|Khwaeng Thung Song Hong|TOT Public Company Limited|
+|13|116.104.52.124|2120|Vietnam|Hanoi|Viettel Group|
+|14|171.253.91.148|2033|Vietnam|Hanoi|Viettel Corporation|
+|15|45.43.60.220|8080|Japan|Tokyo|Zenlayer Inc|
+|16|103.237.102.191|11111|Germany|Frankfurt am Main|Zenlayer Inc|
+|17|120.136.23.170|443|China|Beijing|China Unicom Beijing Province Network|
+|18|102.244.78.61|8083|Cameroon|Garoua|Orange CAM INTERNET|
+|19|102.244.78.61|8083|Cameroon|Garoua|Orange CAM INTERNET|
+|20|120.136.23.170|443|China|Beijing|China Unicom Beijing Province Network|
 
 
 
