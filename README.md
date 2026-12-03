@@ -13,9 +13,9 @@ Click the file format that you want and copy the URL.
 
 |File|Content|Count|
 |----|-------|-----|
-|[data.txt](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.txt)|`ip_address:port` combined (seperated new line)|490|
-|[data.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.json)|`ip, port`|490|
-|[data-with-geolocation.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data-with-geolocation.json)|`ip, port, geolocation`|490|
+|[data.txt](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.txt)|`ip_address:port` combined (seperated new line)|554|
+|[data.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.json)|`ip, port`|554|
+|[data-with-geolocation.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data-with-geolocation.json)|`ip, port, geolocation`|554|
 
 ## Sources
 
@@ -39,26 +39,26 @@ Click the file format that you want and copy the URL.
 
 |#|Ip|Port|Country|City|Internet Service Provider|
 |-|--|----|-------|----|-------------------------|
-|1|43.128.144.133|18080|South Korea|Seoul|Shenzhen Tencent Computer Systems Company Limited|
-|2|159.203.61.169|3128|Canada|Toronto|DigitalOcean, LLC|
+|1|159.203.61.169|3128|Canada|Toronto|DigitalOcean, LLC|
+|2|165.154.7.156|8888|Hong Kong|Hong Kong|UCLOUD INFORMATION TECHNOLOGY (HK) LIMITED|
 |3|198.199.86.11|3128|United States|North Bergen|DigitalOcean, LLC|
 |4|4.144.146.21|80|Singapore|Singapore|Microsoft Corporation|
 |5|20.98.234.24|8080|United States|Boydton|Microsoft Corporation|
-|6|165.154.7.156|8888|Hong Kong|Hong Kong|UCLOUD INFORMATION TECHNOLOGY (HK) LIMITED|
-|7|103.237.102.191|11111|Germany|Frankfurt am Main|Zenlayer Inc|
-|8|182.52.136.44|80|Thailand|Bangkok|TOT Public Company Limited|
-|9|206.135.12.154|999|Mexico|Ciudad Manuel Doblado|GTT Americas|
-|10|103.125.174.83|8080|Indonesia|Sunggal|PT Trinity Teknologi Nusantara|
-|11|111.119.162.248|10919|Pakistan|Tando Adam|Connect Communication|
-|12|160.19.19.227|8080|Indonesia|Pamanukan|PT Indo Telemedia Solusi|
-|13|124.105.79.237|8080|Philippines|Makati City|Philippine Long Distance Telephone Co.|
-|14|116.204.166.151|8080|Turkey|Antakya|High Speed For Internet Services L.L.C|
-|15|112.211.134.23|3128|Philippines|Taguig|Philippine Long Distance Telephone Co.|
-|16|182.52.113.57|80|Thailand|Bangkok|TOT Public Company Limited|
-|17|20.235.56.94|8080|India|Chennai|Microsoft Corporation|
-|18|121.101.130.135|8181|Indonesia|Temanggung|PT SELARAS CITRA TERABIT|
-|19|103.139.98.118|8080|Indonesia|Bandar Lampung|Digital Network Setiawan|
-|20|158.101.152.7|7890|Japan|Tokyo|Oracle Corporation|
+|6|43.128.144.133|18080|South Korea|Seoul|Shenzhen Tencent Computer Systems Company Limited|
+|7|182.52.113.57|80|Thailand|Bangkok|TOT Public Company Limited|
+|8|132.145.50.180|80|United Kingdom|London|Oracle Corporation|
+|9|112.211.134.23|3128|Philippines|Taguig|Philippine Long Distance Telephone Co.|
+|10|185.174.208.195|8080|Kosovo|Vushtrri|Podujeve-Broadband|
+|11|206.135.12.154|999|Mexico|Ciudad Manuel Doblado|GTT Americas|
+|12|122.176.158.103|80|India|Ghaziabad|Bharti Airtel|
+|13|103.193.145.1|8080|Indonesia|Batam|PT Lintas Jaringan Nusantara|
+|14|103.148.45.51|8080|Indonesia|Jambi City|PT BUANA VISUALNET SENTRA|
+|15|165.154.162.73|8888|United States|Los Angeles|UCLOUD INFORMATION TECHNOLOGY (HK) LIMITED|
+|16|160.19.19.9|8080|Indonesia|Pamanukan|PT Indo Telemedia Solusi|
+|17|152.32.64.43|8095|Philippines|Mandaluyong|Converge ICT Solution Inc|
+|18|38.226.242.61|8080|Indonesia|Jakarta|PT Putra Garsel Interkoneksi|
+|19|41.79.9.229|8080|Kenya|Nairobi|Frontier Optical Networks Ltd|
+|20|116.104.52.124|2058|Vietnam|Hanoi|Viettel Group|
 
 
 
