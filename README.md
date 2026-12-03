@@ -4,7 +4,7 @@
 It is a lightweight project that, every 10 minutes, scrapes lots of free-proxy sites, validates if it works, and serves a clean proxy list.
 
 
-> Scraper found **3453** proxies at the latest update. Usable proxies are below.
+> Scraper found **3500** proxies at the latest update. Usable proxies are below.
 
 ## Usage
 
@@ -13,9 +13,9 @@ Click the file format that you want and copy the URL.
 
 |File|Content|Count|
 |----|-------|-----|
-|[data.txt](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.txt)|`ip_address:port` combined (seperated new line)|140|
-|[data.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.json)|`ip, port`|140|
-|[data-with-geolocation.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data-with-geolocation.json)|`ip, port, geolocation`|140|
+|[data.txt](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.txt)|`ip_address:port` combined (seperated new line)|184|
+|[data.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.json)|`ip, port`|184|
+|[data-with-geolocation.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data-with-geolocation.json)|`ip, port, geolocation`|184|
 
 ## Sources
 
@@ -29,7 +29,7 @@ Click the file format that you want and copy the URL.
 |[vpnoverview.com](https://vpnoverview.com/privacy/anonymous-browsing/free-proxy-servers)|0|🚫|
 |[proxyscan.io](https://www.proxyscan.io)|0|🚫|
 |[proxylist.geonode.com](https://proxylist.geonode.com/api/proxy-list?limit=300&page=1&sort_by=lastChecked&sort_type=desc&protocols=http,https)|300|✅|
-|[proxyscrape.com](https://api.proxyscrape.com/v2/?request=displayproxies&protocol=http&timeout=10000&country=all&ssl=all&anonymity=all)|301|✅|
+|[proxyscrape.com](https://api.proxyscrape.com/v2/?request=displayproxies&protocol=http&timeout=10000&country=all&ssl=all&anonymity=all)|348|✅|
 |[github.com/clarketm/proxy-list](https://raw.githubusercontent.com/clarketm/proxy-list/master/proxy-list-raw.txt)|400|✅|
 |[github.com/monosans/proxy-list](https://raw.githubusercontent.com/monosans/proxy-list/main/proxies/http.txt)|611|✅|
 |[github.com/TheSpeedX/PROXY-List](https://raw.githubusercontent.com/TheSpeedX/PROXY-List/master/http.txt)|1815|✅|
@@ -39,26 +39,26 @@ Click the file format that you want and copy the URL.
 
 |#|Ip|Port|Country|City|Internet Service Provider|
 |-|--|----|-------|----|-------------------------|
-|1|159.203.61.169|3128|Canada|Toronto|DigitalOcean, LLC|
-|2|198.199.86.11|3128|United States|North Bergen|DigitalOcean, LLC|
-|3|158.101.152.7|7890|Japan|Tokyo|Oracle Corporation|
-|4|157.66.239.17|8080|Indonesia|Ponorogo|ADILINKINA|
-|5|20.235.56.94|8080|India|Chennai|Microsoft Corporation|
+|1|198.199.86.11|3128|United States|North Bergen|DigitalOcean, LLC|
+|2|159.203.61.169|3128|Canada|Toronto|DigitalOcean, LLC|
+|3|4.144.146.21|80|Singapore|Singapore|Microsoft Corporation|
+|4|58.187.97.254|2056|Vietnam|Ho Chi Minh City|FPT Telecom Company|
+|5|116.104.52.124|2052|Vietnam|Hanoi|Viettel Group|
 |6|20.98.234.24|8080|United States|Boydton|Microsoft Corporation|
-|7|34.43.46.91|443|United States|Mountain View|Google LLC|
-|8|141.133.172.92|3390|Czechia|Veselí nad Lužnicí|SmartApe OU|
-|9|102.244.78.61|8084|Cameroon|Garoua|Orange CAM INTERNET|
-|10|177.3.207.6|80|Singapore|Singapore|Baxet Group Inc.|
-|11|118.175.201.100|8080|Thailand|Hat Yai|TOT Public Company Limited|
-|12|120.136.23.170|8800|China|Beijing|China Unicom Beijing Province Network|
-|13|180.191.34.111|8081|Philippines|Cabanatuan City|Globe Telecom|
-|14|103.18.78.229|8080|Indonesia|Bogor|PT Usaha Adi Sanggoro|
-|15|120.136.23.170|8800|China|Beijing|China Unicom Beijing Province Network|
-|16|120.136.23.70|8800|China|Beijing|China Unicom Beijing Province Network|
-|17|4.144.146.21|80|Singapore|Singapore|Microsoft Corporation|
-|18|158.247.125.5|9443|Colombia|Bogotá|Oracle Corporation|
-|19|38.58.76.201|999|Mexico|Zapopan|Cogent Communications|
-|20|58.187.97.254|2064|Vietnam|Ho Chi Minh City|FPT Telecom Company|
+|7|58.187.97.254|2056|Vietnam|Ho Chi Minh City|FPT Telecom Company|
+|8|120.136.23.70|8800|China|Beijing|China Unicom Beijing Province Network|
+|9|20.235.56.94|8080|India|Chennai|Microsoft Corporation|
+|10|158.247.125.5|9443|Colombia|Bogotá|Oracle Corporation|
+|11|8.219.97.248|80|Singapore|Singapore|Alibaba Cloud (Singapore) Private Limited|
+|12|34.43.46.91|80|United States|Mountain View|Google LLC|
+|13|129.153.97.250|9443|United States|Phoenix|Oracle Corporation|
+|14|116.104.52.124|2052|Vietnam|Hanoi|Viettel Group|
+|15|158.247.125.5|9443|Colombia|Bogotá|Oracle Corporation|
+|16|120.136.23.170|8800|China|Beijing|China Unicom Beijing Province Network|
+|17|181.176.2.246|8443|Peru|San Francisco De Borja|VIETTEL PERÚ S.A.C.|
+|18|102.244.78.61|8084|Cameroon|Garoua|Orange CAM INTERNET|
+|19|45.43.60.220|8080|Japan|Tokyo|Zenlayer Inc|
+|20|43.161.205.36|80|Hong Kong|Hong Kong|Shenzhen Tencent Computer Systems Company Limited|
 
 
 
