@@ -13,9 +13,9 @@ Click the file format that you want and copy the URL.
 
 |File|Content|Count|
 |----|-------|-----|
-|[data.txt](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.txt)|`ip_address:port` combined (seperated new line)|357|
-|[data.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.json)|`ip, port`|357|
-|[data-with-geolocation.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data-with-geolocation.json)|`ip, port, geolocation`|357|
+|[data.txt](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.txt)|`ip_address:port` combined (seperated new line)|362|
+|[data.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.json)|`ip, port`|362|
+|[data-with-geolocation.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data-with-geolocation.json)|`ip, port, geolocation`|362|
 
 ## Sources
 
@@ -39,26 +39,26 @@ Click the file format that you want and copy the URL.
 
 |#|Ip|Port|Country|City|Internet Service Provider|
 |-|--|----|-------|----|-------------------------|
-|1|45.43.60.220|8080|Japan|Tokyo|Zenlayer Inc|
+|1|198.199.86.11|3128|United States|North Bergen|DigitalOcean, LLC|
 |2|159.203.61.169|3128|Canada|Toronto|DigitalOcean, LLC|
-|3|198.199.86.11|3128|United States|North Bergen|DigitalOcean, LLC|
-|4|192.232.48.21|8181|Indonesia|Pringsewu|PT Axindo Infinitas Network|
-|5|103.82.20.76|8080|Vietnam|Dich Vong|INETACADEMY|
-|6|145.220.227.24|8080|The Netherlands|Utrecht|SURFnet III d|
-|7|164.52.11.194|18080|Taiwan|Taipei|CDS Global Cloud Co., Ltd|
-|8|158.58.187.50|8080|Iran|Tehran|Faraso Samaneh Pasargad Ltd.|
-|9|117.203.166.161|8080|India|Tezpur|BSNL Internet|
-|10|102.244.78.61|8083|Cameroon|Garoua|Orange CAM INTERNET|
-|11|45.198.11.165|8080|Indonesia|Colomadu|PT Jaringan Lintas Artha|
-|12|125.26.227.237|8080|Thailand|Uttaradit|TOT Public Company Limited|
-|13|103.80.99.204|8080|Indonesia|Madiun|Advertise via PT Menaksopal|
-|14|177.229.193.69|999|Mexico|José María Morelos|Mega Cable, S.A. de C.V.|
-|15|20.235.56.94|8080|India|Chennai|Microsoft Corporation|
-|16|112.207.166.195|8082|Philippines|Paranaque City|Philippine Long Distance Telephone Co.|
-|17|43.128.144.133|18080|South Korea|Seoul|Shenzhen Tencent Computer Systems Company Limited|
-|18|102.216.117.18|8080|Kenya|Marsabit|Savenet Networks|
-|19|177.93.48.137|999|Colombia|Pore|TV AZTECA SUCURSAL COLOMBIA|
-|20|182.191.73.9|8080|Pakistan|Sialkot|Pakistan Telecommuication company limited|
+|3|45.43.60.220|8080|Japan|Tokyo|Zenlayer Inc|
+|4|145.220.227.24|8080|The Netherlands|Utrecht|SURFnet III d|
+|5|102.244.78.61|8084|Cameroon|Garoua|Orange CAM INTERNET|
+|6|102.244.78.61|8084|Cameroon|Garoua|Orange CAM INTERNET|
+|7|170.245.132.83|999|Paraguay|Asunción|MACHADO BAEZ, NERY JAVIER|
+|8|101.36.112.205|1081|Hong Kong|Hong Kong|UCLOUD INFORMATION TECHNOLOGY (HK) LIMITED|
+|9|41.90.103.85|8080|Kenya|Nairobi|Safaricom Limited|
+|10|117.203.166.161|8080|India|Tezpur|BSNL Internet|
+|11|202.125.155.121|8080|Pakistan|Kharian|Micronet|
+|12|183.236.232.160|8080|China|Guangzhou|China Mobile communications corporation|
+|13|20.235.56.94|8080|India|Chennai|Microsoft Corporation|
+|14|1.10.248.235|80|Thailand|Bangkok|TOT Public Company Limited|
+|15|181.204.81.179|999|Colombia|Pereira|EPM Telecomunicaciones S.A. E.S.P.|
+|16|151.237.86.78|8080|Bulgaria|Kardzhali|Netroniks EOOD|
+|17|222.127.76.123|8082|Philippines|Lahug|INNOVE|
+|18|34.43.46.91|80|United States|Mountain View|Google LLC|
+|19|163.227.146.38|8080|Indonesia|Cianjur|PT EXA TELEKOMUNIKASI NUSANTARA|
+|20|180.34.95.17|8080|Japan|Yokohama|NTT Communications Corporation|
 
 
 
