@@ -13,9 +13,9 @@ Click the file format that you want and copy the URL.
 
 |File|Content|Count|
 |----|-------|-----|
-|[data.txt](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.txt)|`ip_address:port` combined (seperated new line)|522|
-|[data.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.json)|`ip, port`|522|
-|[data-with-geolocation.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data-with-geolocation.json)|`ip, port, geolocation`|522|
+|[data.txt](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.txt)|`ip_address:port` combined (seperated new line)|447|
+|[data.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.json)|`ip, port`|447|
+|[data-with-geolocation.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data-with-geolocation.json)|`ip, port, geolocation`|447|
 
 ## Sources
 
@@ -39,26 +39,26 @@ Click the file format that you want and copy the URL.
 
 |#|Ip|Port|Country|City|Internet Service Provider|
 |-|--|----|-------|----|-------------------------|
-|1|39.109.76.241|8080|Hong Kong|Hong Kong|Union FU WAH Digital Technology Limited|
+|1|43.128.144.133|18080|South Korea|Seoul|Shenzhen Tencent Computer Systems Company Limited|
 |2|159.203.61.169|3128|Canada|Toronto|DigitalOcean, LLC|
-|3|43.128.144.133|18080|South Korea|Seoul|Shenzhen Tencent Computer Systems Company Limited|
-|4|180.180.156.53|80|Thailand|Khwaeng Thung Song Hong|TOT Public Company Limited|
-|5|198.199.86.11|3128|United States|North Bergen|DigitalOcean, LLC|
-|6|103.61.226.182|8080|Indonesia|Cikampek|PT Pusat Fiber Indonesia|
-|7|167.99.8.113|8017|United States|North Bergen|DigitalOcean, LLC|
-|8|42.112.14.230|2079|Vietnam|Hanoi|Vietnam Internet Network Information Center|
-|9|20.235.56.94|8080|India|Chennai|Microsoft Corporation|
-|10|186.7.88.155|8080|Dominican Republic|Santiago de los Caballeros|Compañía Dominicana de Teléfonos S. A.|
-|11|182.53.197.41|3128|Thailand|Chiang Mai|TOT Public Company Limited|
-|12|101.255.211.46|8181|Indonesia|West Jakarta|PT Remala Abadi|
-|13|103.82.20.76|8080|Vietnam|Dich Vong|INETACADEMY|
-|14|202.47.188.205|1111|Indonesia|Madiun|Lintas Data Prima, PT|
-|15|103.251.153.75|8282|Indonesia|Ponorogo|APEXNET|
-|16|90.146.196.18|8080|Austria|Ansfelden|LIWEST Kabelmedien GmbH|
-|17|124.105.196.148|8081|Philippines|Malabon|Philippine Long Distance Telephone Co.|
-|18|111.68.122.154|8080|Indonesia|Jakarta|Varnion Technology Semesta, PT|
-|19|180.232.127.250|3128|Philippines|Manila|Eastern Telecommunications Philippines, Inc.|
-|20|222.252.97.26|8008|Vietnam|Phú Thương|VietNam Post and Telecom Corporation|
+|3|198.199.86.11|3128|United States|North Bergen|DigitalOcean, LLC|
+|4|20.235.56.94|8080|India|Chennai|Microsoft Corporation|
+|5|118.172.43.253|80|Thailand|Khwaeng Thung Song Hong|TOT Public Company Limited|
+|6|103.46.8.85|8080|Indonesia|Denpasar|PT JARINGANKU SARANA NUSANTARA|
+|7|103.213.131.106|9090|Indonesia|Jakarta|PT. MNC Kabel Mediacom|
+|8|138.84.65.187|9090|Philippines|Marilao|Globe Telecom|
+|9|122.54.141.104|5050|Philippines|Manila|Philippine Long Distance Telephone Co.|
+|10|161.49.84.3|8081|Philippines|Pasig|Converge ICT Solution Inc|
+|11|154.57.208.127|8080|Pakistan|Lahore|Trans World Enterprise Services (Private) Limited|
+|12|102.244.78.61|8085|Cameroon|Garoua|Orange CAM INTERNET|
+|13|180.190.222.184|8080|Philippines|Lahug|Globe Telecom|
+|14|64.76.73.131|999|Peru|Lima|Fiberlink E.I.R.L.|
+|15|1.4.141.66|80|Thailand|Khwaeng Thung Song Hong|TOT Public Company Limited|
+|16|187.243.251.254|999|Mexico|Ahome|Mega Cable, S.A. de C.V.|
+|17|98.153.152.141|7070|United States|Palm Desert|Charter Communications Inc|
+|18|173.212.207.102|1214|France|Lauterbourg|Contabo GmbH|
+|19|200.236.76.219|999|Mexico|Carichí|Alestra, S. de R.L. de C.V.|
+|20|93.185.68.82|8080|Kazakhstan|Atyrau|JSC "KazTransCom"|
 
 
 
