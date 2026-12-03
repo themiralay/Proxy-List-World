@@ -4,7 +4,7 @@
 It is a lightweight project that, every 10 minutes, scrapes lots of free-proxy sites, validates if it works, and serves a clean proxy list.
 
 
-> Scraper found **4590** proxies at the latest update. Usable proxies are below.
+> Scraper found **4559** proxies at the latest update. Usable proxies are below.
 
 ## Usage
 
@@ -13,9 +13,9 @@ Click the file format that you want and copy the URL.
 
 |File|Content|Count|
 |----|-------|-----|
-|[data.txt](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.txt)|`ip_address:port` combined (seperated new line)|325|
-|[data.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.json)|`ip, port`|325|
-|[data-with-geolocation.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data-with-geolocation.json)|`ip, port, geolocation`|325|
+|[data.txt](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.txt)|`ip_address:port` combined (seperated new line)|331|
+|[data.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.json)|`ip, port`|331|
+|[data-with-geolocation.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data-with-geolocation.json)|`ip, port, geolocation`|331|
 
 ## Sources
 
@@ -29,7 +29,7 @@ Click the file format that you want and copy the URL.
 |[vpnoverview.com](https://vpnoverview.com/privacy/anonymous-browsing/free-proxy-servers)|0|🚫|
 |[proxyscan.io](https://www.proxyscan.io)|0|🚫|
 |[proxylist.geonode.com](https://proxylist.geonode.com/api/proxy-list?limit=300&page=1&sort_by=lastChecked&sort_type=desc&protocols=http,https)|300|✅|
-|[proxyscrape.com](https://api.proxyscrape.com/v2/?request=displayproxies&protocol=http&timeout=10000&country=all&ssl=all&anonymity=all)|769|✅|
+|[proxyscrape.com](https://api.proxyscrape.com/v2/?request=displayproxies&protocol=http&timeout=10000&country=all&ssl=all&anonymity=all)|738|✅|
 |[github.com/clarketm/proxy-list](https://raw.githubusercontent.com/clarketm/proxy-list/master/proxy-list-raw.txt)|400|✅|
 |[github.com/monosans/proxy-list](https://raw.githubusercontent.com/monosans/proxy-list/main/proxies/http.txt)|1280|✅|
 |[github.com/TheSpeedX/PROXY-List](https://raw.githubusercontent.com/TheSpeedX/PROXY-List/master/http.txt)|1815|✅|
@@ -39,26 +39,26 @@ Click the file format that you want and copy the URL.
 
 |#|Ip|Port|Country|City|Internet Service Provider|
 |-|--|----|-------|----|-------------------------|
-|1|180.34.95.17|8080|Japan|Yokohama|NTT Communications Corporation|
-|2|180.191.142.241|8081|Philippines|Santa Rita|Globe Telecom|
-|3|159.203.61.169|3128|Canada|Toronto|DigitalOcean, LLC|
-|4|20.98.234.24|8080|United States|Boydton|Microsoft Corporation|
-|5|198.199.86.11|3128|United States|North Bergen|DigitalOcean, LLC|
-|6|20.235.56.94|8080|India|Chennai|Microsoft Corporation|
-|7|103.237.102.191|11111|Germany|Frankfurt am Main|Zenlayer Inc|
-|8|157.15.64.181|8080|Indonesia|Kendal|PT Cynet Indonesia Networks|
-|9|101.96.122.196|8080|Vietnam|Hanoi|NetNam Corporation|
-|10|102.244.78.61|8084|Cameroon|Garoua|Orange CAM INTERNET|
-|11|182.53.202.238|80|Thailand|Songkhla|TOT Public Company Limited|
-|12|103.195.142.250|8180|Indonesia|Makassar|Universitas Hasanuddin|
-|13|8.219.97.248|80|Singapore|Singapore|Alibaba Cloud (Singapore) Private Limited|
-|14|182.71.123.38|80|India|Gurugram|Bharti Airtel|
-|15|103.124.136.70|8080|Indonesia|Subang|Global Media Data Prima|
-|16|14.224.181.172|8080|Vietnam|Hanoi|VNPT|
-|17|193.43.140.240|8080|Syria|Damascus|Syrian Telecom|
-|18|42.112.14.230|2065|Vietnam|Hanoi|Vietnam Internet Network Information Center|
-|19|36.64.101.106|3128|Indonesia|Depok|PT. Telekomunikasi Indonesia|
-|20|173.212.207.102|1214|France|Lauterbourg|Contabo GmbH|
+|1|203.86.122.227|3128|Hong Kong|Hong Kong|China Telecom Global Limited|
+|2|180.34.95.17|8080|Japan|Yokohama|NTT Communications Corporation|
+|3|43.161.205.36|80|Hong Kong|Hong Kong|Shenzhen Tencent Computer Systems Company Limited|
+|4|158.101.152.7|7890|Japan|Tokyo|Oracle Corporation|
+|5|159.203.61.169|3128|Canada|Toronto|DigitalOcean, LLC|
+|6|198.199.86.11|3128|United States|North Bergen|DigitalOcean, LLC|
+|7|47.254.122.220|5443|United States|Minkler|Alibaba Cloud LLC|
+|8|118.99.86.124|8080|Indonesia|Jakarta|Biznet Metronet|
+|9|113.53.29.74|8080|Thailand|Khwaeng Thung Song Hong|TOT Public Company Limited|
+|10|20.98.234.24|8080|United States|Boydton|Microsoft Corporation|
+|11|103.237.102.191|11111|Germany|Frankfurt am Main|Zenlayer Inc|
+|12|165.225.66.38|11588|Switzerland|Zurich|Zscaler Switzerland GmbH|
+|13|116.104.52.124|2058|Vietnam|Hanoi|Viettel Group|
+|14|43.161.205.36|80|Hong Kong|Hong Kong|Shenzhen Tencent Computer Systems Company Limited|
+|15|157.100.63.247|999|Ecuador|Quito|Ufinet Panama S.A.|
+|16|206.135.47.107|999|Mexico|Los Ramírez|GTT Americas|
+|17|157.15.212.38|8080|Indonesia|Pagerwojo|PT Griya Akses Teknologi|
+|18|4.144.146.21|80|Singapore|Singapore|Microsoft Corporation|
+|19|42.112.14.230|2031|Vietnam|Hanoi|Vietnam Internet Network Information Center|
+|20|38.47.185.111|8080|Indonesia|Depok|PT Herza Digital Indonesia|
 
 
 
