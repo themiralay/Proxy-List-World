@@ -13,9 +13,9 @@ Click the file format that you want and copy the URL.
 
 |File|Content|Count|
 |----|-------|-----|
-|[data.txt](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.txt)|`ip_address:port` combined (seperated new line)|806|
-|[data.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.json)|`ip, port`|806|
-|[data-with-geolocation.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data-with-geolocation.json)|`ip, port, geolocation`|806|
+|[data.txt](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.txt)|`ip_address:port` combined (seperated new line)|758|
+|[data.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.json)|`ip, port`|758|
+|[data-with-geolocation.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data-with-geolocation.json)|`ip, port, geolocation`|758|
 
 ## Sources
 
@@ -39,26 +39,26 @@ Click the file format that you want and copy the URL.
 
 |#|Ip|Port|Country|City|Internet Service Provider|
 |-|--|----|-------|----|-------------------------|
-|1|198.199.86.11|3128|United States|North Bergen|DigitalOcean, LLC|
-|2|159.203.61.169|3128|Canada|Toronto|DigitalOcean, LLC|
-|3|49.146.155.183|8082|Philippines|Bacolod City|Philippine Long Distance Telephone Co.|
-|4|116.104.52.124|2028|Vietnam|Hanoi|Viettel Group|
-|5|36.92.199.158|8080|Indonesia|Bekasi|PT. Telekomunikasi Indonesia|
-|6|160.19.145.103|3127|Indonesia|Demak|Lintas Data Prima, PT|
-|7|58.187.97.254|2083|Vietnam|Ho Chi Minh City|FPT Telecom Company|
-|8|43.161.205.36|80|Hong Kong|Hong Kong|Shenzhen Tencent Computer Systems Company Limited|
-|9|113.53.29.115|80|Thailand|Khwaeng Thung Song Hong|TOT Public Company Limited|
-|10|202.166.220.40|8080|Nepal|Kathmandu|WorldLink Communications|
-|11|157.15.0.152|7778|Indonesia|Ngawi|Gopalnet|
-|12|103.134.222.170|8888|Indonesia|Boyolali|PT GLOBAL MEDIA PRATAMA SOLUSINDO|
+|1|43.128.144.133|18080|South Korea|Seoul|Shenzhen Tencent Computer Systems Company Limited|
+|2|43.161.205.36|80|Hong Kong|Hong Kong|Shenzhen Tencent Computer Systems Company Limited|
+|3|159.203.61.169|3128|Canada|Toronto|DigitalOcean, LLC|
+|4|198.199.86.11|3128|United States|North Bergen|DigitalOcean, LLC|
+|5|180.180.156.111|8080|Thailand|Khwaeng Thung Song Hong|TOT Public Company Limited|
+|6|36.92.199.158|8080|Indonesia|Bekasi|PT. Telekomunikasi Indonesia|
+|7|142.93.159.33|10000|Canada|Toronto|DigitalOcean, LLC|
+|8|113.53.29.74|8080|Thailand|Khwaeng Thung Song Hong|TOT Public Company Limited|
+|9|180.191.233.16|8085|Philippines|Davao City|Globe Telecom|
+|10|222.127.54.16|8080|Philippines|Lahug|INNOVE|
+|11|24.173.217.114|55443|United States|Balch Springs|Spectrum|
+|12|124.106.107.229|3128|Philippines|Mandaluyong|Philippine Long Distance Telephone Co.|
 |13|112.203.60.86|3128|Philippines|Quezon City|Philippine Long Distance Telephone Co.|
-|14|103.89.27.32|8080|Bangladesh|Narayanganj|Skyview Online Ltd|
-|15|42.119.35.186|3128|Vietnam|Hanoi|FPT Telecom Company|
-|16|58.187.97.254|2083|Vietnam|Ho Chi Minh City|FPT Telecom Company|
-|17|126.209.2.2|8081|Philippines|Manila|Infinivan Incorporated|
-|18|49.48.84.198|8080|Thailand|Nakhon Ratchasima|Advanced Wireless Network Company Limited|
-|19|180.180.156.111|80|Thailand|Khwaeng Thung Song Hong|TOT Public Company Limited|
-|20|67.206.213.202|3120|Puerto Rico|San Juan|Liberty Mobile Puerto Rico Inc.|
+|14|116.104.55.217|2073|Vietnam|Hanoi|Viettel Group|
+|15|154.88.129.12|999|Dominican Republic|Santiago de los Caballeros|DOMINICAN CABLE GROUP DCG, S.R.L.|
+|16|154.88.129.10|999|Dominican Republic|Santiago de los Caballeros|DOMINICAN CABLE GROUP DCG, S.R.L.|
+|17|165.225.66.38|11588|Switzerland|Zurich|Zscaler Switzerland GmbH|
+|18|210.87.124.28|1111|Indonesia|Krajan Wetan Wonojoyo|CV Brawijaya Giga Network|
+|19|103.18.205.162|8080|Bangladesh|Dhaka|Circle Network|
+|20|197.248.59.159|8082|Kenya|Nairobi|Safaricom Limited|
 
 
 
