@@ -4,7 +4,7 @@
 It is a lightweight project that, every 10 minutes, scrapes lots of free-proxy sites, validates if it works, and serves a clean proxy list.
 
 
-> Scraper found **5167** proxies at the latest update. Usable proxies are below.
+> Scraper found **5135** proxies at the latest update. Usable proxies are below.
 
 ## Usage
 
@@ -13,9 +13,9 @@ Click the file format that you want and copy the URL.
 
 |File|Content|Count|
 |----|-------|-----|
-|[data.txt](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.txt)|`ip_address:port` combined (seperated new line)|468|
-|[data.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.json)|`ip, port`|468|
-|[data-with-geolocation.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data-with-geolocation.json)|`ip, port, geolocation`|468|
+|[data.txt](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.txt)|`ip_address:port` combined (seperated new line)|309|
+|[data.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.json)|`ip, port`|309|
+|[data-with-geolocation.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data-with-geolocation.json)|`ip, port, geolocation`|309|
 
 ## Sources
 
@@ -29,7 +29,7 @@ Click the file format that you want and copy the URL.
 |[vpnoverview.com](https://vpnoverview.com/privacy/anonymous-browsing/free-proxy-servers)|0|🚫|
 |[proxyscan.io](https://www.proxyscan.io)|0|🚫|
 |[proxylist.geonode.com](https://proxylist.geonode.com/api/proxy-list?limit=300&page=1&sort_by=lastChecked&sort_type=desc&protocols=http,https)|300|✅|
-|[proxyscrape.com](https://api.proxyscrape.com/v2/?request=displayproxies&protocol=http&timeout=10000&country=all&ssl=all&anonymity=all)|753|✅|
+|[proxyscrape.com](https://api.proxyscrape.com/v2/?request=displayproxies&protocol=http&timeout=10000&country=all&ssl=all&anonymity=all)|721|✅|
 |[github.com/clarketm/proxy-list](https://raw.githubusercontent.com/clarketm/proxy-list/master/proxy-list-raw.txt)|400|✅|
 |[github.com/monosans/proxy-list](https://raw.githubusercontent.com/monosans/proxy-list/main/proxies/http.txt)|1533|✅|
 |[github.com/TheSpeedX/PROXY-List](https://raw.githubusercontent.com/TheSpeedX/PROXY-List/master/http.txt)|2155|✅|
@@ -41,24 +41,24 @@ Click the file format that you want and copy the URL.
 |-|--|----|-------|----|-------------------------|
 |1|159.203.61.169|3128|Canada|Toronto|DigitalOcean, LLC|
 |2|198.199.86.11|3128|United States|North Bergen|DigitalOcean, LLC|
-|3|27.69.71.254|2113|Vietnam|Cẩm Thủy|Viettel Group|
-|4|34.43.46.91|443|United States|Mountain View|Google LLC|
-|5|142.93.159.33|10000|Canada|Toronto|DigitalOcean, LLC|
-|6|103.237.102.191|11111|Germany|Frankfurt am Main|Zenlayer Inc|
-|7|58.187.97.254|2078|Vietnam|Ho Chi Minh City|FPT Telecom Company|
-|8|187.250.161.28|999|Mexico|Tijuana|Uninet S.A. de C.V.|
-|9|58.187.97.254|2078|Vietnam|Ho Chi Minh City|FPT Telecom Company|
-|10|102.244.78.61|8084|Cameroon|Garoua|Orange CAM INTERNET|
-|11|180.34.95.17|8080|Japan|Yokohama|NTT Communications Corporation|
-|12|96.9.94.69|8080|Cambodia|Phnom Penh|SIGROUPS|
-|13|124.106.107.229|3128|Philippines|Mandaluyong|Philippine Long Distance Telephone Co.|
-|14|181.78.1.229|999|Colombia|Bogotá|Ufinet Panama S.A.|
-|15|103.193.144.251|8080|Indonesia|Batam|PT Lintas Jaringan Nusantara|
-|16|102.244.78.61|8084|Cameroon|Garoua|Orange CAM INTERNET|
-|17|103.89.85.42|3128|Vietnam|Mai Dich|TPCOMSHN|
-|18|103.213.131.79|8085|Indonesia|Jakarta|PT. MNC Kabel Mediacom|
-|19|38.226.243.129|8080|Indonesia|Kubang|PT Putra Garsel Interkoneksi|
-|20|182.253.121.79|8080|Indonesia|Bandung|BIZNET|
+|3|165.154.162.73|8888|United States|Los Angeles|UCLOUD INFORMATION TECHNOLOGY (HK) LIMITED|
+|4|58.187.97.254|2032|Vietnam|Ho Chi Minh City|FPT Telecom Company|
+|5|34.43.46.91|80|United States|Mountain View|Google LLC|
+|6|171.5.23.152|8080|Thailand|Phuket|Advanced Wireless Network Company Limited|
+|7|116.104.52.124|2028|Vietnam|Hanoi|Viettel Group|
+|8|9.154.240.122|8085|Indonesia|Surabaya|PT Mora Telematika Indonesia TBK|
+|9|20.98.234.24|8080|United States|Boydton|Microsoft Corporation|
+|10|1.10.248.235|80|Thailand|Bangkok|TOT Public Company Limited|
+|11|113.53.29.159|80|Thailand|Khwaeng Thung Song Hong|TOT Public Company Limited|
+|12|116.104.52.124|2028|Vietnam|Hanoi|Viettel Group|
+|13|116.104.52.124|2028|Vietnam|Hanoi|Viettel Group|
+|14|180.180.156.92|443|Thailand|Khwaeng Thung Song Hong|TOT Public Company Limited|
+|15|24.173.217.114|55443|United States|Balch Springs|Spectrum|
+|16|103.53.184.186|8080|Indonesia|Makassar|BOSOWA|
+|17|182.52.149.42|80|Thailand|Bangkok|TOT Public Company Limited|
+|18|103.89.85.42|3128|Vietnam|Mai Dich|TPCOMSHN|
+|19|161.22.33.29|999|Venezuela|Caracas|THUNDERNET, C.A|
+|20|27.69.71.254|2089|Vietnam|Cẩm Thủy|Viettel Group|
 
 
 
