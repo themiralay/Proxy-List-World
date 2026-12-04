@@ -13,9 +13,9 @@ Click the file format that you want and copy the URL.
 
 |File|Content|Count|
 |----|-------|-----|
-|[data.txt](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.txt)|`ip_address:port` combined (seperated new line)|327|
-|[data.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.json)|`ip, port`|327|
-|[data-with-geolocation.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data-with-geolocation.json)|`ip, port, geolocation`|327|
+|[data.txt](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.txt)|`ip_address:port` combined (seperated new line)|310|
+|[data.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.json)|`ip, port`|310|
+|[data-with-geolocation.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data-with-geolocation.json)|`ip, port, geolocation`|310|
 
 ## Sources
 
@@ -39,26 +39,26 @@ Click the file format that you want and copy the URL.
 
 |#|Ip|Port|Country|City|Internet Service Provider|
 |-|--|----|-------|----|-------------------------|
-|1|43.161.205.36|80|Hong Kong|Hong Kong|Shenzhen Tencent Computer Systems Company Limited|
-|2|159.203.61.169|3128|Canada|Toronto|DigitalOcean, LLC|
-|3|198.199.86.11|3128|United States|North Bergen|DigitalOcean, LLC|
+|1|159.203.61.169|3128|Canada|Toronto|DigitalOcean, LLC|
+|2|198.199.86.11|3128|United States|North Bergen|DigitalOcean, LLC|
+|3|103.82.20.76|8080|Vietnam|Dich Vong|INETACADEMY|
 |4|34.43.46.91|80|United States|Mountain View|Google LLC|
-|5|58.187.97.254|2097|Vietnam|Ho Chi Minh City|FPT Telecom Company|
-|6|180.191.34.111|8081|Philippines|Cabanatuan City|Globe Telecom|
-|7|151.243.153.157|8118|United States|Seattle|Black Apple|
-|8|182.53.197.41|3128|Thailand|Chiang Mai|TOT Public Company Limited|
-|9|173.212.207.102|1214|France|Lauterbourg|Contabo GmbH|
-|10|111.119.162.248|10919|Pakistan|Tando Adam|Connect Communication|
-|11|38.19.43.76|999|Colombia|Bogotá|Super Redes S.A.S|
-|12|121.101.129.131|8080|Indonesia|Muntilan|PT SELARAS CITRA TERABIT|
-|13|181.37.240.89|999|Dominican Republic|Santo Domingo|Altice Dominicana S.A.|
-|14|34.65.99.32|3128|Switzerland|Zurich|Google LLC|
-|15|182.191.73.9|8080|Pakistan|Sialkot|Pakistan Telecommuication company limited|
-|16|142.93.159.33|10000|Canada|Toronto|DigitalOcean, LLC|
-|17|45.194.90.225|8080|India|Noida|Shanxi Liyun Breeding Co|
-|18|58.187.97.254|2097|Vietnam|Ho Chi Minh City|FPT Telecom Company|
-|19|201.20.79.182|8088|Brazil|Fortaleza|DB3 SERVICOS DE TELECOMUNICACOES S.A|
-|20|45.238.56.249|2010|Ecuador|Guayaquil|Ufinet Panama S.A.|
+|5|58.187.97.254|2112|Vietnam|Ho Chi Minh City|FPT Telecom Company|
+|6|58.137.12.15|8080|Thailand|Bangkok|CS Loxinfo Public Company Limited|
+|7|14.241.133.207|8080|Vietnam|Ho Chi Minh City|VNPT|
+|8|173.212.207.102|1214|France|Lauterbourg|Contabo GmbH|
+|9|38.211.24.26|8091|Indonesia|Bandung|PT Putra Garsel Interkoneksi|
+|10|165.154.162.73|8888|United States|Los Angeles|UCLOUD INFORMATION TECHNOLOGY (HK) LIMITED|
+|11|109.252.226.30|8080|Russia|Moscow|Moscow Local Telephone Network (OAO MGTS)|
+|12|201.4.68.236|8080|Turkey|Adana|High Speed For Internet Services L.L.C|
+|13|103.68.215.93|8080|Indonesia|Sepatan|PT Media Grasi Internet|
+|14|113.53.29.222|80|Thailand|Khwaeng Thung Song Hong|TOT Public Company Limited|
+|15|111.119.162.248|10943|Pakistan|Tando Adam|Connect Communication|
+|16|103.120.175.243|9191|Indonesia|Bekasi|PT. Eka Mas Republik|
+|17|161.22.33.29|999|Venezuela|Caracas|THUNDERNET, C.A|
+|18|128.0.7.11|8080|Syria|Jarābulus|High Speed For Internet Services L.L.C|
+|19|158.101.152.7|7890|Japan|Tokyo|Oracle Corporation|
+|20|58.187.97.254|2112|Vietnam|Ho Chi Minh City|FPT Telecom Company|
 
 
 
