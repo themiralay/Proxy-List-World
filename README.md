@@ -13,9 +13,9 @@ Click the file format that you want and copy the URL.
 
 |File|Content|Count|
 |----|-------|-----|
-|[data.txt](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.txt)|`ip_address:port` combined (seperated new line)|451|
-|[data.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.json)|`ip, port`|451|
-|[data-with-geolocation.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data-with-geolocation.json)|`ip, port, geolocation`|451|
+|[data.txt](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.txt)|`ip_address:port` combined (seperated new line)|399|
+|[data.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.json)|`ip, port`|399|
+|[data-with-geolocation.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data-with-geolocation.json)|`ip, port, geolocation`|399|
 
 ## Sources
 
@@ -39,26 +39,26 @@ Click the file format that you want and copy the URL.
 
 |#|Ip|Port|Country|City|Internet Service Provider|
 |-|--|----|-------|----|-------------------------|
-|1|180.191.51.69|8082|Philippines|Tarlac City|Globe Telecom|
-|2|43.128.144.133|18080|South Korea|Seoul|Shenzhen Tencent Computer Systems Company Limited|
-|3|139.135.170.12|8082|Philippines|Tarlac City|Converge Information and Communications Technology Solutions|
-|4|159.203.61.169|3128|Canada|Toronto|DigitalOcean, LLC|
-|5|20.98.234.24|8080|United States|Boydton|Microsoft Corporation|
-|6|198.199.86.11|3128|United States|North Bergen|DigitalOcean, LLC|
-|7|20.235.56.94|8080|India|Chennai|Microsoft Corporation|
-|8|122.52.110.142|5050|Philippines|Mandaluyong|Philippine Long Distance Telephone Co.|
-|9|34.105.252.3|3128|United Kingdom|London|Google LLC|
-|10|158.58.187.50|3128|Iran|Tehran|Faraso Samaneh Pasargad Ltd.|
-|11|102.244.78.61|8084|Cameroon|Garoua|Orange CAM INTERNET|
-|12|180.191.230.115|3128|Philippines|Talisay City|Globe Telecom|
-|13|177.234.217.85|999|Ecuador|Quito|Ufinet Panama S.A.|
-|14|116.104.52.124|2067|Vietnam|Hanoi|Viettel Group|
-|15|91.107.186.23|8081|Germany|Frankfurt Am Main|Hetzner Online AG|
-|16|165.154.7.156|8888|Hong Kong|Hong Kong|UCLOUD INFORMATION TECHNOLOGY (HK) LIMITED|
-|17|116.104.52.124|2067|Vietnam|Hanoi|Viettel Group|
-|18|49.231.230.126|3128|Thailand|Bangkok|Advanced Wireless Network Company Limited|
-|19|201.165.162.194|999|Mexico|Tapachula|Mega Cable, S.A. de C.V.|
-|20|180.191.125.45|8081|Philippines|San Jose del Monte|Globe Telecom|
+|1|180.34.95.17|8080|Japan|Yokohama|NTT Communications Corporation|
+|2|203.86.122.227|3128|Hong Kong|Hong Kong|China Telecom Global Limited|
+|3|43.161.205.36|80|Hong Kong|Hong Kong|Shenzhen Tencent Computer Systems Company Limited|
+|4|112.211.134.23|3128|Philippines|Taguig|Philippine Long Distance Telephone Co.|
+|5|14.177.151.158|3128|Vietnam|Hanoi|VNPT|
+|6|159.203.61.169|3128|Canada|Toronto|DigitalOcean, LLC|
+|7|165.154.7.156|8888|Hong Kong|Hong Kong|UCLOUD INFORMATION TECHNOLOGY (HK) LIMITED|
+|8|20.98.234.24|8080|United States|Boydton|Microsoft Corporation|
+|9|198.199.86.11|3128|United States|North Bergen|DigitalOcean, LLC|
+|10|20.235.56.94|8080|India|Chennai|Microsoft Corporation|
+|11|20.98.234.24|8080|United States|Boydton|Microsoft Corporation|
+|12|104.168.132.240|3128|United States|Seattle|HostPapa|
+|13|103.237.102.191|11111|Germany|Frankfurt am Main|Zenlayer Inc|
+|14|24.172.82.94|53281|United States|Charlotte|Spectrum|
+|15|38.210.160.159|8080|Costa Rica|San José|Comunicaciones Metropolitanas METROCOM, S.A.|
+|16|34.105.252.3|3128|United Kingdom|London|Google LLC|
+|17|34.65.99.32|3128|Switzerland|Zurich|Google LLC|
+|18|49.151.188.197|3128|Philippines|Clark Freeport Zone|Philippine Long Distance Telephone Co.|
+|19|129.153.97.250|9443|United States|Phoenix|Oracle Corporation|
+|20|218.207.164.174|7890|China|Guangzhou|China Mobile communications corporation|
 
 
 
