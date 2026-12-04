@@ -13,9 +13,9 @@ Click the file format that you want and copy the URL.
 
 |File|Content|Count|
 |----|-------|-----|
-|[data.txt](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.txt)|`ip_address:port` combined (seperated new line)|356|
-|[data.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.json)|`ip, port`|356|
-|[data-with-geolocation.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data-with-geolocation.json)|`ip, port, geolocation`|356|
+|[data.txt](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.txt)|`ip_address:port` combined (seperated new line)|274|
+|[data.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.json)|`ip, port`|274|
+|[data-with-geolocation.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data-with-geolocation.json)|`ip, port, geolocation`|274|
 
 ## Sources
 
@@ -39,26 +39,26 @@ Click the file format that you want and copy the URL.
 
 |#|Ip|Port|Country|City|Internet Service Provider|
 |-|--|----|-------|----|-------------------------|
-|1|165.154.7.156|8888|Hong Kong|Hong Kong|UCLOUD INFORMATION TECHNOLOGY (HK) LIMITED|
-|2|159.203.61.169|3128|Canada|Toronto|DigitalOcean, LLC|
-|3|198.199.86.11|3128|United States|North Bergen|DigitalOcean, LLC|
+|1|159.203.61.169|3128|Canada|Toronto|DigitalOcean, LLC|
+|2|198.199.86.11|3128|United States|North Bergen|DigitalOcean, LLC|
+|3|165.154.7.156|8888|Hong Kong|Hong Kong|UCLOUD INFORMATION TECHNOLOGY (HK) LIMITED|
 |4|43.161.205.36|80|Hong Kong|Hong Kong|Shenzhen Tencent Computer Systems Company Limited|
-|5|20.98.234.24|8080|United States|Boydton|Microsoft Corporation|
-|6|4.144.146.21|80|Singapore|Singapore|Microsoft Corporation|
-|7|20.235.56.94|8080|India|Chennai|Microsoft Corporation|
-|8|34.43.46.91|443|United States|Mountain View|Google LLC|
-|9|116.104.52.124|2108|Vietnam|Hanoi|Viettel Group|
-|10|27.69.70.18|2106|Vietnam|Hanoi|Viettel Group|
-|11|183.236.232.160|8080|China|Guangzhou|China Mobile communications corporation|
-|12|165.225.66.38|11588|Switzerland|Zurich|Zscaler Switzerland GmbH|
-|13|177.234.217.83|999|Ecuador|Quito|Ufinet Panama S.A.|
-|14|118.175.201.100|8080|Thailand|Hat Yai|TOT Public Company Limited|
-|15|89.43.132.239|8080|Syria|Ad Dānā|High Speed For Internet Services L.L.C|
-|16|161.49.84.3|8081|Philippines|Pasig|Converge ICT Solution Inc|
-|17|1.4.141.66|80|Thailand|Khwaeng Thung Song Hong|TOT Public Company Limited|
-|18|202.69.38.82|8080|Pakistan|Karachi|Gerrys Information Technology (PVT) Ltd|
-|19|158.247.125.5|9443|Colombia|Bogotá|Oracle Corporation|
-|20|158.101.152.7|7890|Japan|Tokyo|Oracle Corporation|
+|5|27.69.70.18|2106|Vietnam|Hanoi|Viettel Group|
+|6|116.104.52.124|2108|Vietnam|Hanoi|Viettel Group|
+|7|20.98.234.24|8080|United States|Boydton|Microsoft Corporation|
+|8|20.235.56.94|8080|India|Chennai|Microsoft Corporation|
+|9|4.144.146.21|80|Singapore|Singapore|Microsoft Corporation|
+|10|45.198.11.165|8080|Indonesia|Colomadu|PT Jaringan Lintas Artha|
+|11|180.191.127.7|8082|Philippines|Cagayan de Oro|Globe Telecom|
+|12|103.139.98.118|8080|Indonesia|Bandar Lampung|Digital Network Setiawan|
+|13|202.5.47.60|1080|Bangladesh|Chittagong|BBTS-NEW|
+|14|177.234.217.85|999|Ecuador|Quito|Ufinet Panama S.A.|
+|15|34.43.46.91|443|United States|Mountain View|Google LLC|
+|16|82.41.42.140|8181|Singapore|Singapore|PT Perwira Media Solusi|
+|17|122.3.87.41|8080|Philippines|Tarlac City|Philippine Long Distance Telephone Co.|
+|18|165.225.66.38|11588|Switzerland|Zurich|Zscaler Switzerland GmbH|
+|19|165.16.30.101|9999|Libya|Umm ar Rizam|Aljeel Aljadeed For Technology|
+|20|103.101.98.145|8080|Bangladesh|Gulshan|BD Max Online|
 
 
 
