@@ -13,9 +13,9 @@ Click the file format that you want and copy the URL.
 
 |File|Content|Count|
 |----|-------|-----|
-|[data.txt](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.txt)|`ip_address:port` combined (seperated new line)|520|
-|[data.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.json)|`ip, port`|520|
-|[data-with-geolocation.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data-with-geolocation.json)|`ip, port, geolocation`|520|
+|[data.txt](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.txt)|`ip_address:port` combined (seperated new line)|560|
+|[data.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.json)|`ip, port`|560|
+|[data-with-geolocation.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data-with-geolocation.json)|`ip, port, geolocation`|560|
 
 ## Sources
 
@@ -39,26 +39,26 @@ Click the file format that you want and copy the URL.
 
 |#|Ip|Port|Country|City|Internet Service Provider|
 |-|--|----|-------|----|-------------------------|
-|1|158.101.152.7|7890|Japan|Tokyo|Oracle Corporation|
-|2|159.203.61.169|3128|Canada|Toronto|DigitalOcean, LLC|
-|3|129.153.97.250|9443|United States|Phoenix|Oracle Corporation|
-|4|198.199.86.11|3128|United States|North Bergen|DigitalOcean, LLC|
-|5|58.187.97.254|2118|Vietnam|Ho Chi Minh City|FPT Telecom Company|
-|6|4.144.146.21|80|Singapore|Singapore|Microsoft Corporation|
-|7|144.24.72.155|20202|South Korea|Chuncheon|Oracle Corporation|
-|8|38.7.17.83|999|Mexico|Zacapu|Internet Telefonia Y TV De Michoacan SA De CV|
-|9|20.98.234.24|8080|United States|Boydton|Microsoft Corporation|
-|10|137.220.146.244|20000|Japan|Tokyo|CTG Server Ltd.|
-|11|58.187.97.254|2118|Vietnam|Ho Chi Minh City|FPT Telecom Company|
-|12|45.198.20.252|8080|Indonesia|Bekasi|PT IKHLAS CIPTA TEKNOLOGI|
-|13|182.53.202.218|80|Thailand|Songkhla|TOT Public Company Limited|
-|14|38.49.138.202|999|Mexico|Pachuquilla|IENTC S de RL de CV|
-|15|124.158.164.150|8080|Indonesia|Bekasi|ICON+|
-|16|182.52.113.57|80|Thailand|Bangkok|TOT Public Company Limited|
-|17|115.147.47.214|3128|Philippines|Mandaluyong|Philippine Long Distance Telephone Co.|
-|18|102.244.78.61|8082|Cameroon|Garoua|Orange CAM INTERNET|
-|19|38.226.243.185|8080|Indonesia|Cikampek|PT Putra Garsel Interkoneksi|
-|20|130.250.199.73|999|Mexico|Hermosillo|NGX Networks|
+|1|159.203.61.169|3128|Canada|Toronto|DigitalOcean, LLC|
+|2|158.101.152.7|7890|Japan|Tokyo|Oracle Corporation|
+|3|198.199.86.11|3128|United States|North Bergen|DigitalOcean, LLC|
+|4|58.187.97.254|2118|Vietnam|Ho Chi Minh City|FPT Telecom Company|
+|5|4.144.146.21|80|Singapore|Singapore|Microsoft Corporation|
+|6|58.187.97.254|2118|Vietnam|Ho Chi Minh City|FPT Telecom Company|
+|7|20.98.234.24|8080|United States|Boydton|Microsoft Corporation|
+|8|167.99.3.26|7728|United States|North Bergen|DigitalOcean, LLC|
+|9|102.244.78.61|8082|Cameroon|Garoua|Orange CAM INTERNET|
+|10|38.156.141.96|999|Mexico|Espinal|Digy Networks S.a. De C.V|
+|11|24.173.217.114|55443|United States|Balch Springs|Spectrum|
+|12|38.226.243.191|8080|Indonesia|Cikampek|PT Putra Garsel Interkoneksi|
+|13|49.151.188.197|3128|Philippines|Clark Freeport Zone|Philippine Long Distance Telephone Co.|
+|14|160.25.35.206|8181|Indonesia|Pandeglang|PT AURORA SENTRAL INFORMATIKA|
+|15|222.252.97.26|8008|Vietnam|Phú Thương|VietNam Post and Telecom Corporation|
+|16|79.98.32.94|8080|Turkey|Adana|High Speed For Internet Services L.L.C|
+|17|182.52.136.44|8080|Thailand|Bangkok|TOT Public Company Limited|
+|18|103.97.46.10|8080|India|New Delhi|Esto Media Private Limited|
+|19|38.44.17.142|999|Dominican Republic|Yamasá|REYNOSO, S.R.L.|
+|20|116.104.52.124|2063|Vietnam|Hanoi|Viettel Group|
 
 
 
