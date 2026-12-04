@@ -4,7 +4,7 @@
 It is a lightweight project that, every 10 minutes, scrapes lots of free-proxy sites, validates if it works, and serves a clean proxy list.
 
 
-> Scraper found **5127** proxies at the latest update. Usable proxies are below.
+> Scraper found **4810** proxies at the latest update. Usable proxies are below.
 
 ## Usage
 
@@ -13,9 +13,9 @@ Click the file format that you want and copy the URL.
 
 |File|Content|Count|
 |----|-------|-----|
-|[data.txt](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.txt)|`ip_address:port` combined (seperated new line)|415|
-|[data.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.json)|`ip, port`|415|
-|[data-with-geolocation.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data-with-geolocation.json)|`ip, port, geolocation`|415|
+|[data.txt](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.txt)|`ip_address:port` combined (seperated new line)|449|
+|[data.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.json)|`ip, port`|449|
+|[data-with-geolocation.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data-with-geolocation.json)|`ip, port, geolocation`|449|
 
 ## Sources
 
@@ -29,7 +29,7 @@ Click the file format that you want and copy the URL.
 |[vpnoverview.com](https://vpnoverview.com/privacy/anonymous-browsing/free-proxy-servers)|0|🚫|
 |[proxyscan.io](https://www.proxyscan.io)|0|🚫|
 |[proxylist.geonode.com](https://proxylist.geonode.com/api/proxy-list?limit=300&page=1&sort_by=lastChecked&sort_type=desc&protocols=http,https)|300|✅|
-|[proxyscrape.com](https://api.proxyscrape.com/v2/?request=displayproxies&protocol=http&timeout=10000&country=all&ssl=all&anonymity=all)|1202|✅|
+|[proxyscrape.com](https://api.proxyscrape.com/v2/?request=displayproxies&protocol=http&timeout=10000&country=all&ssl=all&anonymity=all)|885|✅|
 |[github.com/clarketm/proxy-list](https://raw.githubusercontent.com/clarketm/proxy-list/master/proxy-list-raw.txt)|400|✅|
 |[github.com/monosans/proxy-list](https://raw.githubusercontent.com/monosans/proxy-list/main/proxies/http.txt)|1162|✅|
 |[github.com/TheSpeedX/PROXY-List](https://raw.githubusercontent.com/TheSpeedX/PROXY-List/master/http.txt)|2037|✅|
@@ -40,25 +40,25 @@ Click the file format that you want and copy the URL.
 |#|Ip|Port|Country|City|Internet Service Provider|
 |-|--|----|-------|----|-------------------------|
 |1|203.86.122.227|3128|Hong Kong|Hong Kong|China Telecom Global Limited|
-|2|180.34.95.17|8080|Japan|Yokohama|NTT Communications Corporation|
-|3|159.203.61.169|3128|Canada|Toronto|DigitalOcean, LLC|
-|4|198.199.86.11|3128|United States|North Bergen|DigitalOcean, LLC|
-|5|158.247.125.5|9443|Colombia|Bogotá|Oracle Corporation|
-|6|117.6.254.201|3128|Vietnam|Hanoi|VIETTEL|
-|7|182.253.121.79|8080|Indonesia|Bandung|BIZNET|
-|8|38.211.24.26|8091|Indonesia|Bandung|PT Putra Garsel Interkoneksi|
-|9|38.226.243.145|8080|Indonesia|Santosa|PT Putra Garsel Interkoneksi|
-|10|104.234.138.14|8443|Canada|Toronto|WorldStream B.V.|
-|11|116.104.52.124|2063|Vietnam|Hanoi|Viettel Group|
-|12|38.49.142.174|999|Mexico|Rincón de Centeno|IENTC S de RL de CV|
-|13|158.247.125.5|9443|Colombia|Bogotá|Oracle Corporation|
-|14|14.184.54.53|3128|Vietnam|Trà Cú|VNPT|
-|15|165.101.231.153|8080|Indonesia|Weru|PT Anugerah Cimanuk Raya|
-|16|34.96.238.40|8080|Hong Kong|Hong Kong|Google LLC|
-|17|5.59.205.193|8080|Russia|Moscow|Kviktel LLC|
-|18|5.59.205.193|8080|Russia|Moscow|Kviktel LLC|
-|19|203.81.81.226|8055|Myanmar|Yangon|Myanma Post & Telecommunication|
-|20|180.190.80.200|3128|Philippines|Cagayan de Oro|Globe Telecom|
+|2|159.203.61.169|3128|Canada|Toronto|DigitalOcean, LLC|
+|3|47.254.213.60|1082|Malaysia|Kuala Lumpur|Alibaba Cloud LLC|
+|4|116.104.52.124|2108|Vietnam|Hanoi|Viettel Group|
+|5|198.199.86.11|3128|United States|North Bergen|DigitalOcean, LLC|
+|6|14.184.54.53|3128|Vietnam|Trà Cú|VNPT|
+|7|45.194.3.119|8080|India|Noida|CtrlS|
+|8|203.201.190.41|8080|Indonesia|Tulang Bawang Regency|PT WIRA HASTA JITU|
+|9|158.247.125.5|9443|Colombia|Bogotá|Oracle Corporation|
+|10|218.207.164.174|7890|China|Guangzhou|China Mobile communications corporation|
+|11|178.92.120.194|5000|India|Mumbai|OVH SAS|
+|12|58.187.97.254|2053|Vietnam|Ho Chi Minh City|FPT Telecom Company|
+|13|82.22.54.135|5050|Philippines|Ormoc City|Code Asset LTD|
+|14|182.160.101.54|3128|Bangladesh|Dhaka|Aamra Networks Limited|
+|15|180.191.124.206|8081|Philippines|Cagayan de Oro|Globe Telecom|
+|16|165.16.30.101|9999|Libya|Umm ar Rizam|Aljeel Aljadeed For Technology|
+|17|34.43.46.91|443|United States|Mountain View|Google LLC|
+|18|201.7.31.179|8080|Turkey|Adana|High Speed For Internet Services L.L.C|
+|19|182.16.171.230|8080|Indonesia|Jakarta|PT iForte Global Internet|
+|20|103.82.246.93|6080|Indonesia|Surakarta|PT Master Star Network|
 
 
 
