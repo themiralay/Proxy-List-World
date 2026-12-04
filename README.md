@@ -13,9 +13,9 @@ Click the file format that you want and copy the URL.
 
 |File|Content|Count|
 |----|-------|-----|
-|[data.txt](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.txt)|`ip_address:port` combined (seperated new line)|427|
-|[data.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.json)|`ip, port`|427|
-|[data-with-geolocation.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data-with-geolocation.json)|`ip, port, geolocation`|427|
+|[data.txt](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.txt)|`ip_address:port` combined (seperated new line)|304|
+|[data.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.json)|`ip, port`|304|
+|[data-with-geolocation.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data-with-geolocation.json)|`ip, port, geolocation`|304|
 
 ## Sources
 
@@ -39,26 +39,26 @@ Click the file format that you want and copy the URL.
 
 |#|Ip|Port|Country|City|Internet Service Provider|
 |-|--|----|-------|----|-------------------------|
-|1|159.203.61.169|3128|Canada|Toronto|DigitalOcean, LLC|
-|2|198.199.86.11|3128|United States|North Bergen|DigitalOcean, LLC|
-|3|20.235.56.94|8080|India|Chennai|Microsoft Corporation|
+|1|38.226.243.61|8080|Indonesia|Cikampek|PT Putra Garsel Interkoneksi|
+|2|159.203.61.169|3128|Canada|Toronto|DigitalOcean, LLC|
+|3|198.199.86.11|3128|United States|North Bergen|DigitalOcean, LLC|
 |4|20.235.56.94|8080|India|Chennai|Microsoft Corporation|
-|5|27.147.142.156|12051|Bangladesh|Dhaka|Link3 Technologies Limited|
-|6|27.69.71.254|2087|Vietnam|Cẩm Thủy|Viettel Group|
-|7|158.101.152.7|7890|Japan|Tokyo|Oracle Corporation|
-|8|180.190.84.78|8082|Philippines|Makati City|Globe Telecom|
-|9|177.66.42.70|999|Brazil|Santo Cristo|Magnos A. Both e Cia Ltda|
-|10|101.255.210.11|3125|Indonesia|West Jakarta|PT Remala Abadi|
-|11|98.153.152.141|7070|United States|Palm Desert|Charter Communications Inc|
-|12|158.247.125.5|9443|Colombia|Bogotá|Oracle Corporation|
-|13|45.225.206.248|999|Chile|Las Cabras|Netdelsur Telecomunicaciones SPA|
-|14|175.158.40.224|1616|Indonesia|North Jakarta|Indonesia Network Information Center|
-|15|112.203.60.86|3128|Philippines|Quezon City|Philippine Long Distance Telephone Co.|
-|16|103.161.162.102|1111|Indonesia|Caringin|PT Orbit Eka Semesta|
-|17|103.146.17.148|8080|Bangladesh|Sonargaon|Md. Shohag Mia|
-|18|201.165.162.194|999|Mexico|Tapachula|Mega Cable, S.A. de C.V.|
-|19|180.34.95.17|8080|Japan|Yokohama|NTT Communications Corporation|
-|20|185.222.30.155|31623|India|Mumbai|Anton Levin|
+|5|158.101.152.7|7890|Japan|Tokyo|Oracle Corporation|
+|6|20.235.56.94|8080|India|Chennai|Microsoft Corporation|
+|7|165.154.162.73|8888|United States|Los Angeles|UCLOUD INFORMATION TECHNOLOGY (HK) LIMITED|
+|8|27.147.142.156|12051|Bangladesh|Dhaka|Link3 Technologies Limited|
+|9|158.247.125.5|9443|Colombia|Bogotá|Oracle Corporation|
+|10|171.5.23.152|8080|Thailand|Phuket|Advanced Wireless Network Company Limited|
+|11|45.43.60.220|8080|Japan|Tokyo|Zenlayer Inc|
+|12|178.251.111.21|8080|Ukraine|Konotop|Dataline LLC|
+|13|36.253.25.10|8181|Nepal|Kathmandu|Ncell Pty. Ltd.|
+|14|123.253.137.172|8082|Philippines|Sorsogon City|ComClark Network & Technology Corp|
+|15|38.7.20.200|999|Mexico|Ciudad Hidalgo|Internet Telefonia Y TV De Michoacan SA De CV|
+|16|205.234.123.22|8080|Türkiye|Istanbul|High Speed For Internet Services L.L.C|
+|17|177.234.217.43|999|Ecuador|Quito|Ufinet Panama S.A.|
+|18|110.93.244.217|8080|Pakistan|Karachi|Trans World Enterprise Services (Private) Limited|
+|19|180.190.84.78|8082|Philippines|Makati City|Globe Telecom|
+|20|4.144.146.21|80|Singapore|Singapore|Microsoft Corporation|
 
 
 
