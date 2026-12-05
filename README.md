@@ -4,7 +4,7 @@
 It is a lightweight project that, every 10 minutes, scrapes lots of free-proxy sites, validates if it works, and serves a clean proxy list.
 
 
-> Scraper found **4855** proxies at the latest update. Usable proxies are below.
+> Scraper found **4336** proxies at the latest update. Usable proxies are below.
 
 ## Usage
 
@@ -13,9 +13,9 @@ Click the file format that you want and copy the URL.
 
 |File|Content|Count|
 |----|-------|-----|
-|[data.txt](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.txt)|`ip_address:port` combined (seperated new line)|399|
-|[data.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.json)|`ip, port`|399|
-|[data-with-geolocation.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data-with-geolocation.json)|`ip, port, geolocation`|399|
+|[data.txt](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.txt)|`ip_address:port` combined (seperated new line)|397|
+|[data.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.json)|`ip, port`|397|
+|[data-with-geolocation.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data-with-geolocation.json)|`ip, port, geolocation`|397|
 
 ## Sources
 
@@ -28,8 +28,8 @@ Click the file format that you want and copy the URL.
 |[proxy-list.download](https://www.proxy-list.download/HTTP)|26|✅|
 |[vpnoverview.com](https://vpnoverview.com/privacy/anonymous-browsing/free-proxy-servers)|0|🚫|
 |[proxyscan.io](https://www.proxyscan.io)|0|🚫|
-|[proxylist.geonode.com](https://proxylist.geonode.com/api/proxy-list?limit=300&page=1&sort_by=lastChecked&sort_type=desc&protocols=http,https)|300|✅|
-|[proxyscrape.com](https://api.proxyscrape.com/v2/?request=displayproxies&protocol=http&timeout=10000&country=all&ssl=all&anonymity=all)|889|✅|
+|[proxylist.geonode.com](https://proxylist.geonode.com/api/proxy-list?limit=300&page=1&sort_by=lastChecked&sort_type=desc&protocols=http,https)|0|🚫|
+|[proxyscrape.com](https://api.proxyscrape.com/v2/?request=displayproxies&protocol=http&timeout=10000&country=all&ssl=all&anonymity=all)|670|✅|
 |[github.com/clarketm/proxy-list](https://raw.githubusercontent.com/clarketm/proxy-list/master/proxy-list-raw.txt)|400|✅|
 |[github.com/monosans/proxy-list](https://raw.githubusercontent.com/monosans/proxy-list/main/proxies/http.txt)|1195|✅|
 |[github.com/TheSpeedX/PROXY-List](https://raw.githubusercontent.com/TheSpeedX/PROXY-List/master/http.txt)|2045|✅|
@@ -39,26 +39,26 @@ Click the file format that you want and copy the URL.
 
 |#|Ip|Port|Country|City|Internet Service Provider|
 |-|--|----|-------|----|-------------------------|
-|1|43.161.205.36|80|Hong Kong|Hong Kong|Shenzhen Tencent Computer Systems Company Limited|
-|2|203.86.122.227|3128|Hong Kong|Hong Kong|China Telecom Global Limited|
+|1|34.96.238.40|8080|Hong Kong|Hong Kong|Google LLC|
+|2|47.254.213.60|1082|Malaysia|Kuala Lumpur|Alibaba Cloud LLC|
 |3|159.203.61.169|3128|Canada|Toronto|DigitalOcean, LLC|
-|4|198.199.86.11|3128|United States|North Bergen|DigitalOcean, LLC|
-|5|103.69.107.70|8181|Indonesia|Ciruas|PT. Berkat Dunia Digital Cikande|
-|6|20.98.234.24|8080|United States|Boydton|Microsoft Corporation|
-|7|20.235.56.94|8080|India|Chennai|Microsoft Corporation|
-|8|103.124.226.80|3128|Bangladesh|Netrakona|Level3|
-|9|180.191.234.124|8080|Philippines|Davao City|Globe Telecom|
-|10|122.176.158.103|80|India|Ghaziabad|Bharti Airtel|
-|11|34.105.252.3|3128|United Kingdom|London|Google LLC|
-|12|103.193.144.41|8080|Indonesia|Batam|PT Lintas Jaringan Nusantara|
-|13|20.235.56.94|8080|India|Chennai|Microsoft Corporation|
-|14|38.188.63.195|8080|Indonesia|Margasari|PT Nesta Indo Media|
-|15|187.251.224.167|80|Mexico|San José de Durán|TOTAL PLAY TELECOMUNICACIONES, S.A.P.I. DE C.V.|
-|16|20.98.234.24|8080|United States|Boydton|Microsoft Corporation|
-|17|103.244.243.155|3128|India|Kolkata|Meghbela Entertainment Ltd|
-|18|36.82.228.249|80|Indonesia|Purwokerto|PT. TELKOM INDONESIA|
-|19|113.53.29.159|80|Thailand|Khwaeng Thung Song Hong|TOT Public Company Limited|
-|20|103.102.14.48|1111|Indonesia|Rembang|FISNET|
+|4|58.187.97.254|2033|Vietnam|Ho Chi Minh City|FPT Telecom Company|
+|5|198.199.86.11|3128|United States|North Bergen|DigitalOcean, LLC|
+|6|45.194.2.104|8080|India|Noida|Infinivan Inc|
+|7|58.187.97.254|2033|Vietnam|Ho Chi Minh City|FPT Telecom Company|
+|8|20.98.234.24|8080|United States|Boydton|Microsoft Corporation|
+|9|34.43.46.91|80|United States|Mountain View|Google LLC|
+|10|20.235.56.94|8080|India|Chennai|Microsoft Corporation|
+|11|180.34.95.17|8080|Japan|Yokohama|NTT Communications Corporation|
+|12|165.154.7.156|8888|Hong Kong|Hong Kong|UCLOUD INFORMATION TECHNOLOGY (HK) LIMITED|
+|13|171.253.90.204|2090|Vietnam|Hanoi|Viettel Corporation|
+|14|112.207.166.195|8082|Philippines|Paranaque City|Philippine Long Distance Telephone Co.|
+|15|103.82.246.23|6080|Indonesia|Ciputat|PT Master Star Network|
+|16|129.153.97.250|9443|United States|Phoenix|Oracle Corporation|
+|17|175.100.35.103|8080|Cambodia|Phnom Penh|VIETTEL (CAMBODIA) PTE., LTD|
+|18|45.198.10.41|9191|Indonesia|Colomadu|PT Jaringan Lintas Artha|
+|19|34.43.46.91|80|United States|Mountain View|Google LLC|
+|20|158.101.152.7|7890|Japan|Tokyo|Oracle Corporation|
 
 
 
