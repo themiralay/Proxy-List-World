@@ -13,9 +13,9 @@ Click the file format that you want and copy the URL.
 
 |File|Content|Count|
 |----|-------|-----|
-|[data.txt](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.txt)|`ip_address:port` combined (seperated new line)|313|
-|[data.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.json)|`ip, port`|313|
-|[data-with-geolocation.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data-with-geolocation.json)|`ip, port, geolocation`|313|
+|[data.txt](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.txt)|`ip_address:port` combined (seperated new line)|229|
+|[data.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.json)|`ip, port`|229|
+|[data-with-geolocation.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data-with-geolocation.json)|`ip, port, geolocation`|229|
 
 ## Sources
 
@@ -43,22 +43,22 @@ Click the file format that you want and copy the URL.
 |2|4.144.146.21|80|Singapore|Singapore|Microsoft Corporation|
 |3|198.199.86.11|3128|United States|North Bergen|DigitalOcean, LLC|
 |4|20.98.234.24|8080|United States|Boydton|Microsoft Corporation|
-|5|158.101.152.7|7890|Japan|Tokyo|Oracle Corporation|
-|6|103.172.71.165|9191|Indonesia|Colomadu|AZNET|
-|7|91.228.186.241|18443|Türkiye|Istanbul|BitCommand LLC|
-|8|109.202.17.155|8090|Russia|Novosibirsk|JSC Avantel. Novosibirsk network|
-|9|109.202.17.151|8090|Russia|Novosibirsk|JSC Avantel. Novosibirsk network|
-|10|106.104.177.158|60808|Taiwan|Houli|Digital United Inc.|
-|11|173.212.207.102|1214|France|Lauterbourg|Contabo GmbH|
-|12|103.4.76.237|1111|Indonesia|Bogor|PT Khazanah Net Indonesia|
-|13|38.158.83.65|999|Peru|Arequipa|Fiberred SAC|
-|14|102.38.30.24|8080|Libya|Tripoli|Giga for Telecommunication and Technology Limited|
-|15|45.198.11.164|9191|Indonesia|Colomadu|PT Jaringan Lintas Artha|
-|16|38.196.216.19|999|Dominican Republic|Boca Chica|Cogent Communications|
-|17|157.100.63.247|999|Ecuador|Quito|Ufinet Panama S.A.|
-|18|170.254.228.90|999|Colombia|Zipaquirá|Media Commerce Partners S.A|
-|19|79.106.33.26|8079|Albania|Tirana|ONE ALBANIA SH.A.|
-|20|103.69.106.78|8181|Indonesia|Serang|PT. Berkat Dunia Digital Cikande|
+|5|203.190.44.148|1111|Indonesia|Ponorogo|PT Jaring Lintas Utara|
+|6|223.205.59.191|8080|Thailand|Hat Yai|TRIPLETNET|
+|7|173.212.207.102|1214|France|Lauterbourg|Contabo GmbH|
+|8|177.234.217.43|999|Ecuador|Quito|Ufinet Panama S.A.|
+|9|101.53.9.226|3128|Vietnam|Ho Chi Minh City|NetNam Corporation|
+|10|96.3.60.222|80|United States|Bismarck|Midcontinent Communications|
+|11|103.172.71.165|9191|Indonesia|Colomadu|AZNET|
+|12|158.101.152.7|7890|Japan|Tokyo|Oracle Corporation|
+|13|167.99.8.113|8018|United States|North Bergen|DigitalOcean, LLC|
+|14|109.202.17.151|8090|Russia|Novosibirsk|JSC Avantel. Novosibirsk network|
+|15|109.202.17.155|8090|Russia|Novosibirsk|JSC Avantel. Novosibirsk network|
+|16|103.147.134.203|8080|Indonesia|Probolinggo|PT.MURNI MAKMUR ABADI|
+|17|170.254.228.90|999|Colombia|Zipaquirá|Media Commerce Partners S.A|
+|18|45.198.10.73|9191|Indonesia|Cikampek|PT Jaringan Lintas Artha|
+|19|158.58.187.50|3128|Iran|Tehran|Faraso Samaneh Pasargad Ltd.|
+|20|165.154.162.73|8888|United States|Los Angeles|UCLOUD INFORMATION TECHNOLOGY (HK) LIMITED|
 
 
 
