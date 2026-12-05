@@ -13,9 +13,9 @@ Click the file format that you want and copy the URL.
 
 |File|Content|Count|
 |----|-------|-----|
-|[data.txt](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.txt)|`ip_address:port` combined (seperated new line)|135|
-|[data.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.json)|`ip, port`|135|
-|[data-with-geolocation.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data-with-geolocation.json)|`ip, port, geolocation`|135|
+|[data.txt](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.txt)|`ip_address:port` combined (seperated new line)|148|
+|[data.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.json)|`ip, port`|148|
+|[data-with-geolocation.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data-with-geolocation.json)|`ip, port, geolocation`|148|
 
 ## Sources
 
@@ -39,26 +39,26 @@ Click the file format that you want and copy the URL.
 
 |#|Ip|Port|Country|City|Internet Service Provider|
 |-|--|----|-------|----|-------------------------|
-|1|198.199.86.11|3128|United States|North Bergen|DigitalOcean, LLC|
-|2|159.203.61.169|3128|Canada|Toronto|DigitalOcean, LLC|
-|3|49.48.84.198|8080|Thailand|Nakhon Ratchasima|Advanced Wireless Network Company Limited|
-|4|158.58.187.50|3128|Iran|Tehran|Faraso Samaneh Pasargad Ltd.|
-|5|102.244.78.61|8086|Cameroon|Garoua|Orange CAM INTERNET|
-|6|102.244.78.61|8086|Cameroon|Garoua|Orange CAM INTERNET|
-|7|102.244.78.61|8086|Cameroon|Garoua|Orange CAM INTERNET|
-|8|102.244.78.61|8086|Cameroon|Garoua|Orange CAM INTERNET|
-|9|102.244.78.61|8086|Cameroon|Garoua|Orange CAM INTERNET|
-|10|102.244.78.61|8086|Cameroon|Garoua|Orange CAM INTERNET|
-|11|34.43.46.91|80|United States|Mountain View|Google LLC|
-|12|109.202.17.155|8090|Russia|Novosibirsk|JSC Avantel. Novosibirsk network|
-|13|109.202.17.151|8090|Russia|Novosibirsk|JSC Avantel. Novosibirsk network|
-|14|45.127.205.10|7777|Indonesia|Bogor|FORPRO|
-|15|116.104.52.124|2091|Vietnam|Hanoi|Viettel Group|
-|16|20.98.234.24|8080|United States|Boydton|Microsoft Corporation|
-|17|20.235.56.94|8080|India|Chennai|Microsoft Corporation|
-|18|171.253.91.148|2085|Vietnam|Hanoi|Viettel Corporation|
-|19|122.3.87.41|8080|Philippines|Tarlac City|Philippine Long Distance Telephone Co.|
-|20|193.33.157.24|8080|Syria|Aleppo|High Speed For Internet Services L.L.C|
+|1|43.161.205.36|80|Hong Kong|Hong Kong|Shenzhen Tencent Computer Systems Company Limited|
+|2|198.199.86.11|3128|United States|North Bergen|DigitalOcean, LLC|
+|3|159.203.61.169|3128|Canada|Toronto|DigitalOcean, LLC|
+|4|58.187.97.254|2115|Vietnam|Ho Chi Minh City|FPT Telecom Company|
+|5|58.187.97.254|2115|Vietnam|Ho Chi Minh City|FPT Telecom Company|
+|6|42.112.14.230|2116|Vietnam|Hanoi|Vietnam Internet Network Information Center|
+|7|20.235.56.94|8080|India|Chennai|Microsoft Corporation|
+|8|42.112.14.230|2116|Vietnam|Hanoi|Vietnam Internet Network Information Center|
+|9|145.220.227.24|8080|The Netherlands|Utrecht|SURFnet III d|
+|10|58.187.97.254|2115|Vietnam|Ho Chi Minh City|FPT Telecom Company|
+|11|178.62.10.54|10000|United Kingdom|Slough|DigitalOcean, LLC|
+|12|161.49.87.222|8095|Philippines|Pasig|Converge ICT Solution Inc|
+|13|20.235.56.94|8080|India|Chennai|Microsoft Corporation|
+|14|102.244.78.61|8081|Cameroon|Garoua|Orange CAM INTERNET|
+|15|102.244.78.61|8081|Cameroon|Garoua|Orange CAM INTERNET|
+|16|222.127.54.16|8080|Philippines|Lahug|INNOVE|
+|17|117.6.254.201|3128|Vietnam|Hanoi|VIETTEL|
+|18|158.101.152.7|7890|Japan|Tokyo|Oracle Corporation|
+|19|157.15.139.13|8080|Indonesia|Purworejo|PT Ring Media Nusantara|
+|20|113.11.179.98|8080|Indonesia|Kudus|BIZNET|
 
 
 
