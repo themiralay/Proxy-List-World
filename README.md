@@ -4,7 +4,7 @@
 It is a lightweight project that, every 10 minutes, scrapes lots of free-proxy sites, validates if it works, and serves a clean proxy list.
 
 
-> Scraper found **3835** proxies at the latest update. Usable proxies are below.
+> Scraper found **3802** proxies at the latest update. Usable proxies are below.
 
 ## Usage
 
@@ -29,7 +29,7 @@ Click the file format that you want and copy the URL.
 |[vpnoverview.com](https://vpnoverview.com/privacy/anonymous-browsing/free-proxy-servers)|0|🚫|
 |[proxyscan.io](https://www.proxyscan.io)|0|🚫|
 |[proxylist.geonode.com](https://proxylist.geonode.com/api/proxy-list?limit=300&page=1&sort_by=lastChecked&sort_type=desc&protocols=http,https)|300|✅|
-|[proxyscrape.com](https://api.proxyscrape.com/v2/?request=displayproxies&protocol=http&timeout=10000&country=all&ssl=all&anonymity=all)|402|✅|
+|[proxyscrape.com](https://api.proxyscrape.com/v2/?request=displayproxies&protocol=http&timeout=10000&country=all&ssl=all&anonymity=all)|369|✅|
 |[github.com/clarketm/proxy-list](https://raw.githubusercontent.com/clarketm/proxy-list/master/proxy-list-raw.txt)|400|✅|
 |[github.com/monosans/proxy-list](https://raw.githubusercontent.com/monosans/proxy-list/main/proxies/http.txt)|582|✅|
 |[github.com/TheSpeedX/PROXY-List](https://raw.githubusercontent.com/TheSpeedX/PROXY-List/master/http.txt)|2125|✅|
@@ -42,23 +42,23 @@ Click the file format that you want and copy the URL.
 |1|159.203.61.169|3128|Canada|Toronto|DigitalOcean, LLC|
 |2|198.199.86.11|3128|United States|North Bergen|DigitalOcean, LLC|
 |3|20.98.234.24|8080|United States|Boydton|Microsoft Corporation|
-|4|20.235.56.94|8080|India|Chennai|Microsoft Corporation|
-|5|187.190.114.59|999|Mexico|Poza Rica|TOTAL PLAY TELECOMUNICACIONES, S.A.P.I. DE C.V.|
-|6|171.253.91.148|2037|Vietnam|Hanoi|Viettel Corporation|
-|7|36.92.199.158|8080|Indonesia|Bekasi|PT. Telekomunikasi Indonesia|
-|8|180.191.234.124|8080|Philippines|Davao City|Globe Telecom|
-|9|171.5.23.152|8080|Thailand|Phuket|Advanced Wireless Network Company Limited|
-|10|102.244.78.61|8086|Cameroon|Garoua|Orange CAM INTERNET|
-|11|102.244.78.61|8086|Cameroon|Garoua|Orange CAM INTERNET|
-|12|34.43.46.91|443|United States|Mountain View|Google LLC|
-|13|119.93.64.216|8082|Philippines|Makati City|Philippine Long Distance Telephone Co.|
-|14|102.244.78.61|8086|Cameroon|Garoua|Orange CAM INTERNET|
-|15|200.59.191.146|999|Venezuela|Trujillo|TotalCom Venezuela C.A.|
-|16|103.160.41.8|8080|Indonesia|Ciruas|WISTEL|
-|17|103.145.176.162|8080|Indonesia|South Tangerang|PT. Indonesia Comnets Plus|
-|18|103.134.222.182|8888|Indonesia|Boyolali|PT GLOBAL MEDIA PRATAMA SOLUSINDO|
-|19|180.180.156.68|80|Thailand|Khwaeng Thung Song Hong|TOT Public Company Limited|
-|20|43.245.136.225|8080|India|Chennai|Nextra|
+|4|102.244.78.61|8081|Cameroon|Garoua|Orange CAM INTERNET|
+|5|162.4.219.110|8080|Indonesia|Cikarang|PT Nexzet Network Digital|
+|6|104.168.132.240|3128|United States|Seattle|HostPapa|
+|7|102.244.78.61|8081|Cameroon|Garoua|Orange CAM INTERNET|
+|8|180.191.121.151|8080|Philippines|Quezon City|Globe Telecom|
+|9|102.244.78.61|8081|Cameroon|Garoua|Orange CAM INTERNET|
+|10|139.255.74.124|8080|Indonesia|Jakarta|PT. LINKNET|
+|11|95.165.97.185|8080|Russia|Moscow|Moscow Local Telephone Network (OAO MGTS)|
+|12|20.235.56.94|8080|India|Chennai|Microsoft Corporation|
+|13|157.100.52.7|999|Ecuador|Guayaquil|Ufinet Panama S.A.|
+|14|58.187.97.254|2097|Vietnam|Ho Chi Minh City|FPT Telecom Company|
+|15|158.247.125.5|9443|Colombia|Bogotá|Oracle Corporation|
+|16|58.187.97.254|2097|Vietnam|Ho Chi Minh City|FPT Telecom Company|
+|17|102.244.78.61|8081|Cameroon|Garoua|Orange CAM INTERNET|
+|18|1.20.101.15|80|Thailand|Phibun Mangsahan|TOT Public Company Limited|
+|19|49.146.57.200|8082|Philippines|Tantangan|Philippine Long Distance Telephone Co.|
+|20|171.235.168.147|8080|Vietnam|Ho Chi Minh City|Viettel Corporation|
 
 
 
