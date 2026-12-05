@@ -13,9 +13,9 @@ Click the file format that you want and copy the URL.
 
 |File|Content|Count|
 |----|-------|-----|
-|[data.txt](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.txt)|`ip_address:port` combined (seperated new line)|418|
-|[data.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.json)|`ip, port`|418|
-|[data-with-geolocation.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data-with-geolocation.json)|`ip, port, geolocation`|418|
+|[data.txt](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.txt)|`ip_address:port` combined (seperated new line)|368|
+|[data.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.json)|`ip, port`|368|
+|[data-with-geolocation.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data-with-geolocation.json)|`ip, port, geolocation`|368|
 
 ## Sources
 
@@ -39,26 +39,26 @@ Click the file format that you want and copy the URL.
 
 |#|Ip|Port|Country|City|Internet Service Provider|
 |-|--|----|-------|----|-------------------------|
-|1|159.203.61.169|3128|Canada|Toronto|DigitalOcean, LLC|
-|2|198.199.86.11|3128|United States|North Bergen|DigitalOcean, LLC|
-|3|8.219.97.248|80|Singapore|Singapore|Alibaba Cloud (Singapore) Private Limited|
-|4|58.187.97.254|2057|Vietnam|Ho Chi Minh City|FPT Telecom Company|
-|5|20.98.234.24|8080|United States|Boydton|Microsoft Corporation|
-|6|113.53.29.159|80|Thailand|Khwaeng Thung Song Hong|TOT Public Company Limited|
-|7|36.92.24.12|9100|Indonesia|Tangerang|PT. Telekomunikasi Indonesia|
-|8|180.191.229.193|5050|Philippines|Talisay City|Globe Telecom|
-|9|58.187.97.254|2057|Vietnam|Ho Chi Minh City|FPT Telecom Company|
-|10|96.3.60.222|80|United States|Bismarck|Midcontinent Communications|
-|11|129.153.97.250|9443|United States|Phoenix|Oracle Corporation|
-|12|206.135.38.38|999|Mexico|San Cristóbal de las Casas|GTT Americas|
-|13|102.244.78.61|8086|Cameroon|Garoua|Orange CAM INTERNET|
-|14|102.244.78.61|8086|Cameroon|Garoua|Orange CAM INTERNET|
-|15|103.193.144.251|8080|Indonesia|Batam|PT Lintas Jaringan Nusantara|
-|16|206.135.47.108|999|Mexico|Los Ramírez|GTT Americas|
-|17|38.19.43.76|999|Colombia|Bogotá|Super Redes S.A.S|
-|18|31.210.37.146|3310|Türkiye|Istanbul|Datema Bilisim Ticaret Anonim Sirketi|
-|19|103.224.65.82|8080|Indonesia|Jember|BLAMBANGAN|
-|20|38.19.43.187|999|Colombia|Bogotá|Super Redes S.A.S|
+|1|198.199.86.11|3128|United States|North Bergen|DigitalOcean, LLC|
+|2|159.203.61.169|3128|Canada|Toronto|DigitalOcean, LLC|
+|3|20.98.234.24|8080|United States|Boydton|Microsoft Corporation|
+|4|185.196.182.29|8080|Albania|Krume|shqiponjaisp.al LLC|
+|5|58.187.97.254|2057|Vietnam|Ho Chi Minh City|FPT Telecom Company|
+|6|103.224.65.82|8080|Indonesia|Jember|BLAMBANGAN|
+|7|157.15.40.222|8080|Indonesia|Madiun|PT Trisari Data Indonusa|
+|8|171.253.90.204|2047|Vietnam|Hanoi|Viettel Corporation|
+|9|38.44.17.142|999|Dominican Republic|Yamasá|REYNOSO, S.R.L.|
+|10|171.252.33.109|3128|Vietnam|Ho Chi Minh City|Viettel Corporation|
+|11|61.19.30.194|8188|Thailand|Khlong San|Data Comm. Dept. National Telecom Public Company Limited|
+|12|137.220.146.140|20000|Japan|Tokyo|CTG Server Ltd.|
+|13|8.219.97.248|80|Singapore|Singapore|Alibaba Cloud (Singapore) Private Limited|
+|14|103.89.85.42|3128|Vietnam|Mai Dich|TPCOMSHN|
+|15|177.234.217.235|999|Ecuador|Quito|Ufinet Panama S.A.|
+|16|118.97.164.19|8080|Indonesia|Karawang|Telekomunikasi Indonesia|
+|17|1.10.248.237|8080|Thailand|Bangkok|TOT Public Company Limited|
+|18|203.202.241.37|3128|Bangladesh|Dhaka|Aamra Networks Limited|
+|19|58.187.97.254|2057|Vietnam|Ho Chi Minh City|FPT Telecom Company|
+|20|180.232.127.250|3128|Philippines|Manila|Eastern Telecommunications Philippines, Inc.|
 
 
 
