@@ -13,9 +13,9 @@ Click the file format that you want and copy the URL.
 
 |File|Content|Count|
 |----|-------|-----|
-|[data.txt](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.txt)|`ip_address:port` combined (seperated new line)|271|
-|[data.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.json)|`ip, port`|271|
-|[data-with-geolocation.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data-with-geolocation.json)|`ip, port, geolocation`|271|
+|[data.txt](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.txt)|`ip_address:port` combined (seperated new line)|218|
+|[data.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.json)|`ip, port`|218|
+|[data-with-geolocation.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data-with-geolocation.json)|`ip, port, geolocation`|218|
 
 ## Sources
 
@@ -40,25 +40,25 @@ Click the file format that you want and copy the URL.
 |#|Ip|Port|Country|City|Internet Service Provider|
 |-|--|----|-------|----|-------------------------|
 |1|180.34.95.17|8080|Japan|Yokohama|NTT Communications Corporation|
-|2|180.34.95.17|8080|Japan|Yokohama|NTT Communications Corporation|
-|3|163.227.146.38|8080|Indonesia|Cianjur|PT EXA TELEKOMUNIKASI NUSANTARA|
-|4|159.203.61.169|3128|Canada|Toronto|DigitalOcean, LLC|
-|5|198.199.86.11|3128|United States|North Bergen|DigitalOcean, LLC|
-|6|20.235.56.94|8080|India|Chennai|Microsoft Corporation|
-|7|45.195.105.20|8080|India|Mumbai|Real Time Data Services Private Limited|
-|8|45.194.2.104|8080|India|Noida|Infinivan Inc|
-|9|116.254.113.83|8080|Indonesia|Semarang|PT Media Sarana Data|
-|10|34.43.46.91|80|United States|Mountain View|Google LLC|
-|11|145.220.227.24|8080|The Netherlands|Utrecht|SURFnet III d|
-|12|151.242.116.35|8080|Singapore|Singapore|PT Perwira Media Solusi|
-|13|203.177.85.162|8080|Philippines|Pakiad|Globe Telecom|
-|14|34.43.46.91|80|United States|Mountain View|Google LLC|
-|15|119.93.151.254|8081|Philippines|Palian|Philippine Long Distance Telephone Co.|
-|16|203.201.190.41|8080|Indonesia|Tulang Bawang Regency|PT WIRA HASTA JITU|
-|17|34.43.46.91|80|United States|Mountain View|Google LLC|
-|18|49.48.84.198|8080|Thailand|Nakhon Ratchasima|Advanced Wireless Network Company Limited|
-|19|181.78.1.230|999|Colombia|Bogotá|Ufinet Panama S.A.|
-|20|103.76.91.110|8080|Indonesia|Bekasi|PT Kampung Dua Net|
+|2|198.199.86.11|3128|United States|North Bergen|DigitalOcean, LLC|
+|3|159.203.61.169|3128|Canada|Toronto|DigitalOcean, LLC|
+|4|180.34.95.17|8080|Japan|Yokohama|NTT Communications Corporation|
+|5|34.43.46.91|80|United States|Mountain View|Google LLC|
+|6|20.98.234.24|8080|United States|Boydton|Microsoft Corporation|
+|7|34.43.46.91|80|United States|Mountain View|Google LLC|
+|8|145.220.227.24|8080|The Netherlands|Utrecht|SURFnet III d|
+|9|223.207.94.164|8080|Thailand|Loei|Triple T Broadband Public Company Limited|
+|10|1.20.101.34|80|Thailand|Phibun Mangsahan|TOT Public Company Limited|
+|11|165.101.43.241|8080|Indonesia|Panaragan|PT Lintas Jaringan Nusantara|
+|12|113.53.29.68|80|Thailand|Khwaeng Thung Song Hong|TOT Public Company Limited|
+|13|154.18.255.118|1111|Indonesia|Karawang|PT Media Solusi Sukses|
+|14|157.15.62.50|8080|Indonesia|Malang|AMAN ISP Customer Malang|
+|15|49.48.84.198|8080|Thailand|Nakhon Ratchasima|Advanced Wireless Network Company Limited|
+|16|45.70.52.248|8080|Brazil|Rio de Janeiro|NC BRASIL TELECOM E SERVICOS LTDA- ME|
+|17|185.196.182.22|8080|Albania|Krume|shqiponjaisp.al LLC|
+|18|20.235.56.94|8080|India|Chennai|Microsoft Corporation|
+|19|4.144.146.21|80|Singapore|Singapore|Microsoft Corporation|
+|20|103.69.59.38|8080|Bangladesh|Sātkania|MD ABDUR RAHMAN SAHIN|
 
 
 
