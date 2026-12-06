@@ -13,9 +13,9 @@ Click the file format that you want and copy the URL.
 
 |File|Content|Count|
 |----|-------|-----|
-|[data.txt](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.txt)|`ip_address:port` combined (seperated new line)|478|
-|[data.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.json)|`ip, port`|478|
-|[data-with-geolocation.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data-with-geolocation.json)|`ip, port, geolocation`|478|
+|[data.txt](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.txt)|`ip_address:port` combined (seperated new line)|363|
+|[data.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.json)|`ip, port`|363|
+|[data-with-geolocation.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data-with-geolocation.json)|`ip, port, geolocation`|363|
 
 ## Sources
 
@@ -39,26 +39,26 @@ Click the file format that you want and copy the URL.
 
 |#|Ip|Port|Country|City|Internet Service Provider|
 |-|--|----|-------|----|-------------------------|
-|1|47.254.122.220|5443|United States|Minkler|Alibaba Cloud LLC|
-|2|180.148.25.78|8080|Indonesia|Ngamprah|PT GIGA NETWORK INDONESIA|
-|3|165.154.7.156|8888|Hong Kong|Hong Kong|UCLOUD INFORMATION TECHNOLOGY (HK) LIMITED|
-|4|182.52.113.54|80|Thailand|Bangkok|TOT Public Company Limited|
-|5|167.99.3.26|6205|United States|North Bergen|DigitalOcean, LLC|
-|6|45.198.20.252|8080|Indonesia|Bekasi|PT IKHLAS CIPTA TEKNOLOGI|
-|7|38.156.145.128|999|Mexico|Naranjos|Digy Networks S.a. De C.V|
-|8|89.42.71.35|999|Mexico|La Barca|Optical Line Terminal SAS De CV|
-|9|182.160.101.54|3128|Bangladesh|Dhaka|Aamra Networks Limited|
-|10|102.244.78.61|8090|Cameroon|Garoua|Orange CAM INTERNET|
-|11|102.244.78.61|8090|Cameroon|Garoua|Orange CAM INTERNET|
-|12|102.244.78.61|8090|Cameroon|Garoua|Orange CAM INTERNET|
+|1|198.199.86.11|3128|United States|North Bergen|DigitalOcean, LLC|
+|2|47.254.122.220|5443|United States|Minkler|Alibaba Cloud LLC|
+|3|159.203.61.169|3128|Canada|Toronto|DigitalOcean, LLC|
+|4|121.101.129.103|8080|Indonesia|Muntilan|PT SELARAS CITRA TERABIT|
+|5|158.58.187.50|3128|Iran|Tehran|Faraso Samaneh Pasargad Ltd.|
+|6|102.244.78.61|8090|Cameroon|Garoua|Orange CAM INTERNET|
+|7|102.244.78.61|8090|Cameroon|Garoua|Orange CAM INTERNET|
+|8|102.244.78.61|8090|Cameroon|Garoua|Orange CAM INTERNET|
+|9|102.244.78.61|8090|Cameroon|Garoua|Orange CAM INTERNET|
+|10|38.9.184.177|999|Venezuela|Ocumare|INVERSIONES RED NET 2030, C.A|
+|11|38.188.63.169|8080|Indonesia|Margasari|PT Nesta Indo Media|
+|12|223.25.110.76|3125|Indonesia|Banyumas|SinergiNet|
 |13|102.244.78.61|8090|Cameroon|Garoua|Orange CAM INTERNET|
-|14|102.244.78.61|8090|Cameroon|Garoua|Orange CAM INTERNET|
-|15|103.183.8.243|8080|Indonesia|Cilaja|PT Cepat Multi Data|
-|16|148.224.12.147|999|Mexico|Uruapan|Jorge Luis Torres Fernandez|
-|17|31.210.37.198|3310|Türkiye|Istanbul|Datema Bilisim Ticaret Anonim Sirketi|
-|18|200.110.173.240|999|Colombia|Suárez|Media Commerce Partners S.A|
-|19|185.194.121.232|8085|France|Roppenheim|Netcom Group SAS|
-|20|201.7.31.232|8080|Turkey|Adana|High Speed For Internet Services L.L.C|
+|14|157.15.64.181|8080|Indonesia|Kendal|PT Cynet Indonesia Networks|
+|15|179.61.110.253|999|Chile|Talca|SOC. TELEVISIVA CABLE SANTA JUANA LIMITADA.|
+|16|45.170.131.218|999|Paraguay|Ciudad del Este|Yassin Jaber|
+|17|20.235.56.94|8080|India|Chennai|Microsoft Corporation|
+|18|103.124.138.70|8090|Indonesia|Pasarkemis|Global Media Data Prima|
+|19|45.198.20.246|8080|Indonesia|Bekasi|PT IKHLAS CIPTA TEKNOLOGI|
+|20|125.25.167.187|80|Thailand|Bangkok|TOT Public Company Limited|
 
 
 
