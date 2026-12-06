@@ -13,9 +13,9 @@ Click the file format that you want and copy the URL.
 
 |File|Content|Count|
 |----|-------|-----|
-|[data.txt](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.txt)|`ip_address:port` combined (seperated new line)|207|
-|[data.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.json)|`ip, port`|207|
-|[data-with-geolocation.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data-with-geolocation.json)|`ip, port, geolocation`|207|
+|[data.txt](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.txt)|`ip_address:port` combined (seperated new line)|154|
+|[data.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.json)|`ip, port`|154|
+|[data-with-geolocation.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data-with-geolocation.json)|`ip, port, geolocation`|154|
 
 ## Sources
 
@@ -41,24 +41,24 @@ Click the file format that you want and copy the URL.
 |-|--|----|-------|----|-------------------------|
 |1|159.203.61.169|3128|Canada|Toronto|DigitalOcean, LLC|
 |2|198.199.86.11|3128|United States|North Bergen|DigitalOcean, LLC|
-|3|43.161.205.36|80|Hong Kong|Hong Kong|Shenzhen Tencent Computer Systems Company Limited|
-|4|4.144.146.21|80|Singapore|Singapore|Microsoft Corporation|
-|5|34.43.46.91|80|United States|Mountain View|Google LLC|
-|6|129.153.97.250|9443|United States|Phoenix|Oracle Corporation|
-|7|34.43.46.91|80|United States|Mountain View|Google LLC|
-|8|20.98.234.24|8080|United States|Boydton|Microsoft Corporation|
-|9|20.235.56.94|8080|India|Chennai|Microsoft Corporation|
-|10|34.43.46.91|80|United States|Mountain View|Google LLC|
-|11|145.220.227.24|8080|The Netherlands|Utrecht|SURFnet III d|
-|12|163.227.146.38|8080|Indonesia|Cianjur|PT EXA TELEKOMUNIKASI NUSANTARA|
-|13|165.154.162.73|8888|United States|Los Angeles|UCLOUD INFORMATION TECHNOLOGY (HK) LIMITED|
-|14|154.19.39.214|8080|Indonesia|Tangerang|PT Lintas Network Solusi|
-|15|113.53.29.68|80|Thailand|Khwaeng Thung Song Hong|TOT Public Company Limited|
-|16|203.96.224.95|8080|Bangladesh|Ashuganj City|IP Communications Limited|
-|17|203.142.71.54|8080|Indonesia|South Tangerang|BIZNET|
-|18|118.173.233.203|80|Thailand|Bangkok|TOT Public Company Limited|
-|19|180.190.24.163|9999|Philippines|Marikina City|Globe Telecom|
-|20|103.102.144.26|8080|India|Bhuj|Multicraft Digital Technologies Private Limited|
+|3|4.144.146.21|80|Singapore|Singapore|Microsoft Corporation|
+|4|20.98.234.24|8080|United States|Boydton|Microsoft Corporation|
+|5|145.220.227.24|8080|The Netherlands|Utrecht|SURFnet III d|
+|6|34.43.46.91|80|United States|Mountain View|Google LLC|
+|7|43.161.205.36|80|Hong Kong|Hong Kong|Shenzhen Tencent Computer Systems Company Limited|
+|8|34.43.46.91|80|United States|Mountain View|Google LLC|
+|9|34.43.46.91|80|United States|Mountain View|Google LLC|
+|10|158.58.187.50|3128|Iran|Tehran|Faraso Samaneh Pasargad Ltd.|
+|11|77.42.95.221|8889|Finland|Helsinki|Hetzner Online GmbH|
+|12|8.219.97.248|80|Singapore|Singapore|Alibaba Cloud (Singapore) Private Limited|
+|13|173.212.207.102|1214|France|Lauterbourg|Contabo GmbH|
+|14|165.154.162.73|8888|United States|Los Angeles|UCLOUD INFORMATION TECHNOLOGY (HK) LIMITED|
+|15|129.153.97.250|9443|United States|Phoenix|Oracle Corporation|
+|16|103.27.177.186|808|Hong Kong|Mong Kok|HONG KONG KOWLOON TELECOMMUNICATIONS CO., LIMITED|
+|17|151.237.86.78|8080|Bulgaria|Kardzhali|Netroniks EOOD|
+|18|20.235.56.94|8080|India|Chennai|Microsoft Corporation|
+|19|181.78.94.238|999|Paraguay|Asunción|Ufinet Panama S.A.|
+|20|101.53.9.226|3128|Vietnam|Ho Chi Minh City|NetNam Corporation|
 
 
 
