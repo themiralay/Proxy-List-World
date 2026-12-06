@@ -13,9 +13,9 @@ Click the file format that you want and copy the URL.
 
 |File|Content|Count|
 |----|-------|-----|
-|[data.txt](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.txt)|`ip_address:port` combined (seperated new line)|214|
-|[data.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.json)|`ip, port`|214|
-|[data-with-geolocation.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data-with-geolocation.json)|`ip, port, geolocation`|214|
+|[data.txt](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.txt)|`ip_address:port` combined (seperated new line)|262|
+|[data.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.json)|`ip, port`|262|
+|[data-with-geolocation.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data-with-geolocation.json)|`ip, port, geolocation`|262|
 
 ## Sources
 
@@ -40,25 +40,25 @@ Click the file format that you want and copy the URL.
 |#|Ip|Port|Country|City|Internet Service Provider|
 |-|--|----|-------|----|-------------------------|
 |1|159.203.61.169|3128|Canada|Toronto|DigitalOcean, LLC|
-|2|43.161.205.36|80|Hong Kong|Hong Kong|Shenzhen Tencent Computer Systems Company Limited|
-|3|198.199.86.11|3128|United States|North Bergen|DigitalOcean, LLC|
+|2|198.199.86.11|3128|United States|North Bergen|DigitalOcean, LLC|
+|3|43.161.205.36|80|Hong Kong|Hong Kong|Shenzhen Tencent Computer Systems Company Limited|
 |4|34.43.46.91|80|United States|Mountain View|Google LLC|
 |5|34.43.46.91|80|United States|Mountain View|Google LLC|
 |6|34.43.46.91|80|United States|Mountain View|Google LLC|
 |7|20.235.56.94|8080|India|Chennai|Microsoft Corporation|
-|8|158.101.95.172|7890|Japan|Tokyo|Oracle Corporation|
-|9|103.68.213.51|7789|Indonesia|Malang|PT Mars Data Telekomunikasi|
-|10|4.144.146.21|80|Singapore|Singapore|Microsoft Corporation|
-|11|20.98.234.24|8080|United States|Boydton|Microsoft Corporation|
-|12|158.58.187.50|3128|Iran|Tehran|Faraso Samaneh Pasargad Ltd.|
-|13|182.16.171.230|8080|Indonesia|Jakarta|PT iForte Global Internet|
-|14|204.168.225.55|8888|Finland|Helsinki|Hetzner Online GmbH|
-|15|109.202.17.151|8090|Russia|Novosibirsk|JSC Avantel. Novosibirsk network|
-|16|158.247.125.5|9443|Colombia|Bogotá|Oracle Corporation|
-|17|45.167.125.62|999|Colombia|Popayán|Sepcom Comunicaciones SAS|
-|18|109.202.17.155|8090|Russia|Novosibirsk|JSC Avantel. Novosibirsk network|
-|19|129.203.193.157|9000|Japan|Tokyo|Oracle Corporation|
-|20|113.192.31.79|8099|Indonesia|South Jakarta|PT Indo Telemedia Solusi|
+|8|206.135.47.107|999|Mexico|Los Ramírez|GTT Americas|
+|9|129.153.97.250|9443|United States|Phoenix|Oracle Corporation|
+|10|38.7.20.200|999|Mexico|Ciudad Hidalgo|Internet Telefonia Y TV De Michoacan SA De CV|
+|11|122.54.226.216|8082|Philippines|Pasay|Philippine Long Distance Telephone Co.|
+|12|103.213.131.79|8085|Indonesia|Jakarta|PT. MNC Kabel Mediacom|
+|13|41.90.103.85|8080|Kenya|Nairobi|Safaricom Limited|
+|14|41.33.203.117|1981|Egypt|Cairo|TE Data|
+|15|112.198.128.171|8083|Philippines|Nasugbu|Globe Telecom|
+|16|186.33.42.171|999|Ecuador|Guayaquil|Ufinet Panama S.A.|
+|17|116.204.166.151|8080|Turkey|Antakya|High Speed For Internet Services L.L.C|
+|18|103.97.141.142|8080|Indonesia|Cianjur|PT Jembatan Data Pangrango|
+|19|103.25.79.178|4700|Myanmar|Yangon|Global Technology Co|
+|20|148.224.14.198|999|Mexico|Uruapan|Jorge Luis Torres Fernandez|
 
 
 
