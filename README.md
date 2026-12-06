@@ -13,9 +13,9 @@ Click the file format that you want and copy the URL.
 
 |File|Content|Count|
 |----|-------|-----|
-|[data.txt](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.txt)|`ip_address:port` combined (seperated new line)|182|
-|[data.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.json)|`ip, port`|182|
-|[data-with-geolocation.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data-with-geolocation.json)|`ip, port, geolocation`|182|
+|[data.txt](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.txt)|`ip_address:port` combined (seperated new line)|198|
+|[data.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.json)|`ip, port`|198|
+|[data-with-geolocation.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data-with-geolocation.json)|`ip, port, geolocation`|198|
 
 ## Sources
 
@@ -42,23 +42,23 @@ Click the file format that you want and copy the URL.
 |1|198.199.86.11|3128|United States|North Bergen|DigitalOcean, LLC|
 |2|20.98.234.24|8080|United States|Boydton|Microsoft Corporation|
 |3|159.203.61.169|3128|Canada|Toronto|DigitalOcean, LLC|
-|4|158.140.181.116|8080|Indonesia|South Tangerang|MYREPUBLIC|
+|4|20.235.56.94|8080|India|Chennai|Microsoft Corporation|
 |5|158.58.187.50|3128|Iran|Tehran|Faraso Samaneh Pasargad Ltd.|
-|6|20.235.56.94|8080|India|Chennai|Microsoft Corporation|
-|7|102.244.78.61|8090|Cameroon|Garoua|Orange CAM INTERNET|
-|8|102.244.78.61|8090|Cameroon|Garoua|Orange CAM INTERNET|
-|9|102.244.78.61|8090|Cameroon|Garoua|Orange CAM INTERNET|
-|10|36.93.163.219|8080|Indonesia|West Jakarta|Telekomunikasi Indonesia|
-|11|151.242.156.243|1080|Indonesia|Banyuwangi|PT Wahyu Adidaya Network|
-|12|203.81.81.226|8055|Myanmar|Yangon|Myanma Post & Telecommunication|
-|13|180.190.187.41|5050|Philippines|Lahug|Globe Telecom|
-|14|124.105.110.243|8181|Philippines|Makati City|Philippine Long Distance Telephone Co.|
-|15|206.135.47.107|999|Mexico|Los Ramírez|GTT Americas|
-|16|103.174.23.104|8091|Bangladesh|Mātuail|DIGITALBD.NET|
-|17|34.43.46.91|80|United States|Mountain View|Google LLC|
-|18|102.244.78.61|8090|Cameroon|Garoua|Orange CAM INTERNET|
-|19|102.244.78.61|8090|Cameroon|Garoua|Orange CAM INTERNET|
-|20|102.244.78.61|8090|Cameroon|Garoua|Orange CAM INTERNET|
+|6|102.244.78.61|8085|Cameroon|Garoua|Orange CAM INTERNET|
+|7|180.191.32.166|8081|Philippines|Cabanatuan City|Globe Telecom|
+|8|102.244.78.61|8085|Cameroon|Garoua|Orange CAM INTERNET|
+|9|38.194.246.34|999|Mexico|Los Ramírez|Cogent Communications|
+|10|102.244.78.61|8085|Cameroon|Garoua|Orange CAM INTERNET|
+|11|36.93.163.219|8080|Indonesia|West Jakarta|Telekomunikasi Indonesia|
+|12|124.105.20.100|8082|Philippines|Biñan|Philippine Long Distance Telephone Co.|
+|13|212.175.50.80|8085|Turkey|Sanliurfa|Turk Telekomunikasyon Anonim Sirketi|
+|14|45.70.52.248|8080|Brazil|Rio de Janeiro|NC BRASIL TELECOM E SERVICOS LTDA- ME|
+|15|77.42.95.221|8888|Finland|Helsinki|Hetzner Online GmbH|
+|16|38.19.43.187|999|Colombia|Bogotá|Super Redes S.A.S|
+|17|102.244.78.61|8085|Cameroon|Garoua|Orange CAM INTERNET|
+|18|213.217.34.2|8080|Syria|Ālbū Kamāl|ISP-TARASSUL|
+|19|102.244.78.61|8085|Cameroon|Garoua|Orange CAM INTERNET|
+|20|102.244.78.61|8085|Cameroon|Garoua|Orange CAM INTERNET|
 
 
 
