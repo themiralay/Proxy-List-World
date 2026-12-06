@@ -13,9 +13,9 @@ Click the file format that you want and copy the URL.
 
 |File|Content|Count|
 |----|-------|-----|
-|[data.txt](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.txt)|`ip_address:port` combined (seperated new line)|371|
-|[data.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.json)|`ip, port`|371|
-|[data-with-geolocation.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data-with-geolocation.json)|`ip, port, geolocation`|371|
+|[data.txt](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.txt)|`ip_address:port` combined (seperated new line)|385|
+|[data.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.json)|`ip, port`|385|
+|[data-with-geolocation.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data-with-geolocation.json)|`ip, port, geolocation`|385|
 
 ## Sources
 
@@ -40,25 +40,25 @@ Click the file format that you want and copy the URL.
 |#|Ip|Port|Country|City|Internet Service Provider|
 |-|--|----|-------|----|-------------------------|
 |1|47.254.213.60|1082|Malaysia|Kuala Lumpur|Alibaba Cloud LLC|
-|2|89.42.71.35|999|Mexico|La Barca|Optical Line Terminal SAS De CV|
-|3|101.36.112.205|1081|Hong Kong|Hong Kong|UCLOUD INFORMATION TECHNOLOGY (HK) LIMITED|
-|4|20.235.56.94|8080|India|Chennai|Microsoft Corporation|
-|5|103.195.142.250|8180|Indonesia|Makassar|Universitas Hasanuddin|
-|6|102.244.78.61|8081|Cameroon|Garoua|Orange CAM INTERNET|
-|7|102.244.78.61|8081|Cameroon|Garoua|Orange CAM INTERNET|
-|8|102.244.78.61|8081|Cameroon|Garoua|Orange CAM INTERNET|
-|9|103.177.8.118|1111|Indonesia|Rengasdengklok|PT Helium Sinergi Telekomunikasi|
-|10|171.247.238.119|8080|Vietnam|Ho Chi Minh City|Viettel Corporation|
-|11|181.119.185.194|999|Ecuador|Guayaquil|Ufinet Panama S.A.|
-|12|38.9.184.137|999|Venezuela|Ocumare|INVERSIONES RED NET 2030, C.A|
-|13|113.53.29.135|80|Thailand|Khwaeng Thung Song Hong|TOT Public Company Limited|
-|14|103.87.149.133|8080|Indonesia|Tipar|Lintas Data Prima, PT|
-|15|36.112.125.156|3226|China|Beijing|China Networks Inter-Exchange|
-|16|180.34.95.17|8080|Japan|Yokohama|NTT Communications Corporation|
-|17|180.191.16.9|8085|Philippines|Cabanatuan City|Globe Telecom|
-|18|41.33.203.117|1981|Egypt|Cairo|TE Data|
-|19|198.199.86.11|3128|United States|North Bergen|DigitalOcean, LLC|
-|20|38.80.12.142|999|Dominican Republic|San Cristobal|Cogent Communications|
+|2|20.235.56.94|8080|India|Chennai|Microsoft Corporation|
+|3|124.106.107.229|3128|Philippines|Mandaluyong|Philippine Long Distance Telephone Co.|
+|4|164.52.11.194|18080|Taiwan|Taipei|CDS Global Cloud Co., Ltd|
+|5|102.244.78.61|8090|Cameroon|Garoua|Orange CAM INTERNET|
+|6|198.199.86.11|3128|United States|North Bergen|DigitalOcean, LLC|
+|7|102.244.78.61|8090|Cameroon|Garoua|Orange CAM INTERNET|
+|8|103.87.149.133|8080|Indonesia|Tipar|Lintas Data Prima, PT|
+|9|171.247.238.119|8080|Vietnam|Ho Chi Minh City|Viettel Corporation|
+|10|206.135.47.106|999|Mexico|Los Ramírez|GTT Americas|
+|11|113.53.29.135|80|Thailand|Khwaeng Thung Song Hong|TOT Public Company Limited|
+|12|102.244.78.61|8090|Cameroon|Garoua|Orange CAM INTERNET|
+|13|103.147.134.133|8080|Indonesia|Waru|PT.MURNI MAKMUR ABADI|
+|14|114.5.97.150|8080|Indonesia|Surabaya|PT. INDOSAT Tbk|
+|15|38.80.12.142|999|Dominican Republic|San Cristobal|Cogent Communications|
+|16|159.203.61.169|3128|Canada|Toronto|DigitalOcean, LLC|
+|17|180.180.156.53|80|Thailand|Khwaeng Thung Song Hong|TOT Public Company Limited|
+|18|180.34.95.17|8080|Japan|Yokohama|NTT Communications Corporation|
+|19|49.151.193.233|8080|Philippines|Baguio City|Philippine Long Distance Telephone Co.|
+|20|103.125.148.146|3128|Philippines|Bagong Sikat|NewMountainView Satellite Corporation|
 
 
 
