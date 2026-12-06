@@ -13,9 +13,9 @@ Click the file format that you want and copy the URL.
 
 |File|Content|Count|
 |----|-------|-----|
-|[data.txt](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.txt)|`ip_address:port` combined (seperated new line)|210|
-|[data.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.json)|`ip, port`|210|
-|[data-with-geolocation.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data-with-geolocation.json)|`ip, port, geolocation`|210|
+|[data.txt](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.txt)|`ip_address:port` combined (seperated new line)|271|
+|[data.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.json)|`ip, port`|271|
+|[data-with-geolocation.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data-with-geolocation.json)|`ip, port, geolocation`|271|
 
 ## Sources
 
@@ -39,26 +39,26 @@ Click the file format that you want and copy the URL.
 
 |#|Ip|Port|Country|City|Internet Service Provider|
 |-|--|----|-------|----|-------------------------|
-|1|198.199.86.11|3128|United States|North Bergen|DigitalOcean, LLC|
-|2|159.203.61.169|3128|Canada|Toronto|DigitalOcean, LLC|
-|3|45.195.105.20|8080|India|Mumbai|Real Time Data Services Private Limited|
-|4|34.43.46.91|80|United States|Mountain View|Google LLC|
-|5|145.220.227.24|8080|The Netherlands|Utrecht|SURFnet III d|
-|6|180.232.127.250|3128|Philippines|Manila|Eastern Telecommunications Philippines, Inc.|
-|7|158.101.95.172|7890|Japan|Tokyo|Oracle Corporation|
-|8|165.154.162.73|8888|United States|Los Angeles|UCLOUD INFORMATION TECHNOLOGY (HK) LIMITED|
-|9|124.217.109.153|8082|Philippines|Manila|Philippine Long Distance Telephone Co.|
-|10|129.153.97.250|9443|United States|Phoenix|Oracle Corporation|
-|11|101.255.137.2|80|Indonesia|West Jakarta|PT Remala Abadi|
-|12|203.201.190.41|8080|Indonesia|Tulang Bawang Regency|PT WIRA HASTA JITU|
-|13|106.51.185.233|8080|India|Bengaluru|ACT Fibernet|
-|14|79.98.32.90|8080|Turkey|Adana|High Speed For Internet Services L.L.C|
-|15|20.98.234.24|8080|United States|Boydton|Microsoft Corporation|
-|16|110.76.147.22|3128|Indonesia|Kutoarjo|PT Pika Media Komunika|
-|17|4.144.146.21|80|Singapore|Singapore|Microsoft Corporation|
-|18|43.161.205.36|80|Hong Kong|Hong Kong|Shenzhen Tencent Computer Systems Company Limited|
-|19|130.250.199.73|999|Mexico|Hermosillo|NGX Networks|
-|20|45.43.60.220|8080|Japan|Tokyo|Zenlayer Inc|
+|1|180.34.95.17|8080|Japan|Yokohama|NTT Communications Corporation|
+|2|180.34.95.17|8080|Japan|Yokohama|NTT Communications Corporation|
+|3|163.227.146.38|8080|Indonesia|Cianjur|PT EXA TELEKOMUNIKASI NUSANTARA|
+|4|159.203.61.169|3128|Canada|Toronto|DigitalOcean, LLC|
+|5|198.199.86.11|3128|United States|North Bergen|DigitalOcean, LLC|
+|6|20.235.56.94|8080|India|Chennai|Microsoft Corporation|
+|7|45.195.105.20|8080|India|Mumbai|Real Time Data Services Private Limited|
+|8|45.194.2.104|8080|India|Noida|Infinivan Inc|
+|9|116.254.113.83|8080|Indonesia|Semarang|PT Media Sarana Data|
+|10|34.43.46.91|80|United States|Mountain View|Google LLC|
+|11|145.220.227.24|8080|The Netherlands|Utrecht|SURFnet III d|
+|12|151.242.116.35|8080|Singapore|Singapore|PT Perwira Media Solusi|
+|13|203.177.85.162|8080|Philippines|Pakiad|Globe Telecom|
+|14|34.43.46.91|80|United States|Mountain View|Google LLC|
+|15|119.93.151.254|8081|Philippines|Palian|Philippine Long Distance Telephone Co.|
+|16|203.201.190.41|8080|Indonesia|Tulang Bawang Regency|PT WIRA HASTA JITU|
+|17|34.43.46.91|80|United States|Mountain View|Google LLC|
+|18|49.48.84.198|8080|Thailand|Nakhon Ratchasima|Advanced Wireless Network Company Limited|
+|19|181.78.1.230|999|Colombia|Bogotá|Ufinet Panama S.A.|
+|20|103.76.91.110|8080|Indonesia|Bekasi|PT Kampung Dua Net|
 
 
 
