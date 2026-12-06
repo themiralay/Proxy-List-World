@@ -4,7 +4,7 @@
 It is a lightweight project that, every 10 minutes, scrapes lots of free-proxy sites, validates if it works, and serves a clean proxy list.
 
 
-> Scraper found **3838** proxies at the latest update. Usable proxies are below.
+> Scraper found **3800** proxies at the latest update. Usable proxies are below.
 
 ## Usage
 
@@ -13,9 +13,9 @@ Click the file format that you want and copy the URL.
 
 |File|Content|Count|
 |----|-------|-----|
-|[data.txt](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.txt)|`ip_address:port` combined (seperated new line)|161|
-|[data.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.json)|`ip, port`|161|
-|[data-with-geolocation.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data-with-geolocation.json)|`ip, port, geolocation`|161|
+|[data.txt](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.txt)|`ip_address:port` combined (seperated new line)|361|
+|[data.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.json)|`ip, port`|361|
+|[data-with-geolocation.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data-with-geolocation.json)|`ip, port, geolocation`|361|
 
 ## Sources
 
@@ -29,7 +29,7 @@ Click the file format that you want and copy the URL.
 |[vpnoverview.com](https://vpnoverview.com/privacy/anonymous-browsing/free-proxy-servers)|0|🚫|
 |[proxyscan.io](https://www.proxyscan.io)|0|🚫|
 |[proxylist.geonode.com](https://proxylist.geonode.com/api/proxy-list?limit=300&page=1&sort_by=lastChecked&sort_type=desc&protocols=http,https)|300|✅|
-|[proxyscrape.com](https://api.proxyscrape.com/v2/?request=displayproxies&protocol=http&timeout=10000&country=all&ssl=all&anonymity=all)|436|✅|
+|[proxyscrape.com](https://api.proxyscrape.com/v2/?request=displayproxies&protocol=http&timeout=10000&country=all&ssl=all&anonymity=all)|398|✅|
 |[github.com/clarketm/proxy-list](https://raw.githubusercontent.com/clarketm/proxy-list/master/proxy-list-raw.txt)|400|✅|
 |[github.com/monosans/proxy-list](https://raw.githubusercontent.com/monosans/proxy-list/main/proxies/http.txt)|672|✅|
 |[github.com/TheSpeedX/PROXY-List](https://raw.githubusercontent.com/TheSpeedX/PROXY-List/master/http.txt)|2004|✅|
@@ -41,24 +41,24 @@ Click the file format that you want and copy the URL.
 |-|--|----|-------|----|-------------------------|
 |1|198.199.86.11|3128|United States|North Bergen|DigitalOcean, LLC|
 |2|159.203.61.169|3128|Canada|Toronto|DigitalOcean, LLC|
-|3|165.154.7.156|8888|Hong Kong|Hong Kong|UCLOUD INFORMATION TECHNOLOGY (HK) LIMITED|
-|4|77.42.95.221|8889|Finland|Helsinki|Hetzner Online GmbH|
-|5|102.244.78.61|8090|Cameroon|Garoua|Orange CAM INTERNET|
+|3|20.98.234.24|8080|United States|Boydton|Microsoft Corporation|
+|4|20.235.56.94|8080|India|Chennai|Microsoft Corporation|
+|5|158.58.187.50|3128|Iran|Tehran|Faraso Samaneh Pasargad Ltd.|
 |6|102.244.78.61|8090|Cameroon|Garoua|Orange CAM INTERNET|
-|7|102.244.78.61|8090|Cameroon|Garoua|Orange CAM INTERNET|
-|8|158.140.181.116|8080|Indonesia|South Tangerang|MYREPUBLIC|
-|9|124.105.79.237|8080|Philippines|Makati City|Philippine Long Distance Telephone Co.|
-|10|38.7.23.105|999|Mexico|Ciudad Hidalgo|Internet Telefonia Y TV De Michoacan SA De CV|
-|11|82.41.42.243|8080|Singapore|Singapore|PT Perwira Media Solusi|
-|12|1.10.133.83|8081|Thailand|Chiang Mai|TOT Public Company Limited|
-|13|20.235.56.94|8080|India|Chennai|Microsoft Corporation|
-|14|20.98.234.24|8080|United States|Boydton|Microsoft Corporation|
-|15|125.25.33.137|8080|Thailand|Bangkok|TOT Public Company Limited|
-|16|177.234.192.15|999|Ecuador|Durán|Ufinet Panama S.A.|
-|17|161.22.33.80|999|Venezuela|Caracas|THUNDERNET, C.A|
-|18|181.78.1.230|999|Colombia|Bogotá|Ufinet Panama S.A.|
-|19|36.37.251.137|8080|Cambodia|Phnom Penh|VIETTEL (CAMBODIA) PTE., LTD|
-|20|200.59.191.146|999|Venezuela|Trujillo|TotalCom Venezuela C.A.|
+|7|43.242.47.180|3128|Hong Kong|Mong Kok|Xrui Technology Limited|
+|8|113.53.29.143|80|Thailand|Khwaeng Thung Song Hong|TOT Public Company Limited|
+|9|36.37.251.137|8080|Cambodia|Phnom Penh|VIETTEL (CAMBODIA) PTE., LTD|
+|10|103.4.76.237|1111|Indonesia|Bogor|PT Khazanah Net Indonesia|
+|11|1.20.178.221|80|Thailand|Pattaya|TOT Public Company Limited|
+|12|201.186.41.170|999|Chile|Castro|Telefonica del Sur S.A.|
+|13|79.98.32.73|8080|Turkey|Adana|High Speed For Internet Services L.L.C|
+|14|165.154.7.156|8888|Hong Kong|Hong Kong|UCLOUD INFORMATION TECHNOLOGY (HK) LIMITED|
+|15|115.147.47.214|3128|Philippines|Mandaluyong|Philippine Long Distance Telephone Co.|
+|16|31.131.248.48|3129|Russia|St Petersburg|JSC Selectel|
+|17|38.19.42.177|999|Colombia|Bucaramanga|Super Redes S.A.S|
+|18|94.179.153.218|8081|Ukraine|Ulyanivka|UKRTELECOM|
+|19|177.240.243.4|999|Mexico|León|Mega Cable, S.A. de C.V.|
+|20|206.135.47.107|999|Mexico|Los Ramírez|GTT Americas|
 
 
 
