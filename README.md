@@ -4,7 +4,7 @@
 It is a lightweight project that, every 10 minutes, scrapes lots of free-proxy sites, validates if it works, and serves a clean proxy list.
 
 
-> Scraper found **3811** proxies at the latest update. Usable proxies are below.
+> Scraper found **3831** proxies at the latest update. Usable proxies are below.
 
 ## Usage
 
@@ -29,7 +29,7 @@ Click the file format that you want and copy the URL.
 |[vpnoverview.com](https://vpnoverview.com/privacy/anonymous-browsing/free-proxy-servers)|0|🚫|
 |[proxyscan.io](https://www.proxyscan.io)|0|🚫|
 |[proxylist.geonode.com](https://proxylist.geonode.com/api/proxy-list?limit=300&page=1&sort_by=lastChecked&sort_type=desc&protocols=http,https)|300|✅|
-|[proxyscrape.com](https://api.proxyscrape.com/v2/?request=displayproxies&protocol=http&timeout=10000&country=all&ssl=all&anonymity=all)|409|✅|
+|[proxyscrape.com](https://api.proxyscrape.com/v2/?request=displayproxies&protocol=http&timeout=10000&country=all&ssl=all&anonymity=all)|429|✅|
 |[github.com/clarketm/proxy-list](https://raw.githubusercontent.com/clarketm/proxy-list/master/proxy-list-raw.txt)|400|✅|
 |[github.com/monosans/proxy-list](https://raw.githubusercontent.com/monosans/proxy-list/main/proxies/http.txt)|672|✅|
 |[github.com/TheSpeedX/PROXY-List](https://raw.githubusercontent.com/TheSpeedX/PROXY-List/master/http.txt)|2004|✅|
@@ -39,26 +39,26 @@ Click the file format that you want and copy the URL.
 
 |#|Ip|Port|Country|City|Internet Service Provider|
 |-|--|----|-------|----|-------------------------|
-|1|20.98.234.24|8080|United States|Boydton|Microsoft Corporation|
-|2|102.244.78.61|8090|Cameroon|Garoua|Orange CAM INTERNET|
-|3|38.194.246.34|999|Mexico|Los Ramírez|Cogent Communications|
-|4|102.244.78.61|8090|Cameroon|Garoua|Orange CAM INTERNET|
-|5|102.244.78.61|8090|Cameroon|Garoua|Orange CAM INTERNET|
-|6|102.244.78.61|8090|Cameroon|Garoua|Orange CAM INTERNET|
-|7|159.203.61.169|3128|Canada|Toronto|DigitalOcean, LLC|
-|8|188.132.150.51|8080|Turkey|Istanbul|High Speed For Internet Services L.L.C|
-|9|38.226.243.61|8080|Indonesia|Cikampek|PT Putra Garsel Interkoneksi|
-|10|198.199.86.11|3128|United States|North Bergen|DigitalOcean, LLC|
-|11|20.235.56.94|8080|India|Chennai|Microsoft Corporation|
-|12|158.58.187.50|3128|Iran|Tehran|Faraso Samaneh Pasargad Ltd.|
-|13|43.167.240.38|8118|Japan|Tokyo|Shenzhen Tencent Computer Systems Company Limited|
-|14|77.42.95.221|8889|Finland|Helsinki|Hetzner Online GmbH|
-|15|102.244.78.61|8090|Cameroon|Garoua|Orange CAM INTERNET|
+|1|198.199.86.11|3128|United States|North Bergen|DigitalOcean, LLC|
+|2|159.203.61.169|3128|Canada|Toronto|DigitalOcean, LLC|
+|3|20.98.234.24|8080|United States|Boydton|Microsoft Corporation|
+|4|20.235.56.94|8080|India|Chennai|Microsoft Corporation|
+|5|103.161.1.114|1111|Indonesia|Depok|METRO-RB|
+|6|82.41.42.243|8080|Singapore|Singapore|PT Perwira Media Solusi|
+|7|161.22.37.18|999|Venezuela|Los Dos Caminos|THUNDERNET, C.A.|
+|8|37.221.202.30|8080|Kazakhstan|Urzhar|Obit Telecommunications|
+|9|201.4.68.236|8080|Turkey|Adana|High Speed For Internet Services L.L.C|
+|10|177.234.217.235|999|Ecuador|Quito|Ufinet Panama S.A.|
+|11|102.244.78.61|8090|Cameroon|Garoua|Orange CAM INTERNET|
+|12|102.244.78.61|8090|Cameroon|Garoua|Orange CAM INTERNET|
+|13|102.244.78.61|8090|Cameroon|Garoua|Orange CAM INTERNET|
+|14|102.244.78.61|8090|Cameroon|Garoua|Orange CAM INTERNET|
+|15|158.58.187.50|8080|Iran|Tehran|Faraso Samaneh Pasargad Ltd.|
 |16|102.244.78.61|8090|Cameroon|Garoua|Orange CAM INTERNET|
-|17|102.244.78.61|8090|Cameroon|Garoua|Orange CAM INTERNET|
-|18|157.20.207.115|8080|Indonesia|Kudus|PT Erajaya Telco Indonesia|
-|19|152.231.25.24|999|Colombia|Yotoco|Colombiatel Telecomunicaciones|
-|20|192.147.114.47|1111|Indonesia|Surabaya|PT Global Asta Systelematika|
+|17|113.176.118.255|7654|Vietnam|Da Nang|VNPT|
+|18|103.227.187.11|6090|Indonesia|Wirodayan|PT Master Star Network|
+|19|45.65.226.40|999|Argentina|Buenos Aires|Solution LAN S.A|
+|20|103.155.196.178|8080|Indonesia|Sukabumi|JEMBATANDATA|
 
 
 
