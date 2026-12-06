@@ -13,9 +13,9 @@ Click the file format that you want and copy the URL.
 
 |File|Content|Count|
 |----|-------|-----|
-|[data.txt](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.txt)|`ip_address:port` combined (seperated new line)|439|
-|[data.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.json)|`ip, port`|439|
-|[data-with-geolocation.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data-with-geolocation.json)|`ip, port, geolocation`|439|
+|[data.txt](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.txt)|`ip_address:port` combined (seperated new line)|338|
+|[data.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.json)|`ip, port`|338|
+|[data-with-geolocation.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data-with-geolocation.json)|`ip, port, geolocation`|338|
 
 ## Sources
 
@@ -41,24 +41,24 @@ Click the file format that you want and copy the URL.
 |-|--|----|-------|----|-------------------------|
 |1|198.199.86.11|3128|United States|North Bergen|DigitalOcean, LLC|
 |2|159.203.61.169|3128|Canada|Toronto|DigitalOcean, LLC|
-|3|47.254.122.220|5443|United States|Minkler|Alibaba Cloud LLC|
-|4|36.64.101.106|3128|Indonesia|Depok|PT. Telekomunikasi Indonesia|
-|5|103.172.196.122|8080|Indonesia|Pakis Krajan|CSNET|
-|6|103.97.140.127|3125|Indonesia|Bandung|PT Jembatan Data Pangrango|
-|7|115.147.47.214|3128|Philippines|Mandaluyong|Philippine Long Distance Telephone Co.|
-|8|38.7.20.200|999|Mexico|Ciudad Hidalgo|Internet Telefonia Y TV De Michoacan SA De CV|
-|9|158.58.187.50|3128|Iran|Tehran|Faraso Samaneh Pasargad Ltd.|
-|10|177.242.147.118|999|Mexico|Puebla City|Mega Cable, S.A. de C.V.|
-|11|102.244.78.61|8090|Cameroon|Garoua|Orange CAM INTERNET|
-|12|38.191.149.221|999|Mexico|Santa Cruz de Rosales|GRIDNED|
-|13|166.1.24.249|999|Peru|Tacna|Grupo Powertel SAC|
-|14|193.33.157.18|8080|Syria|Aleppo|High Speed For Internet Services L.L.C|
-|15|1.10.133.83|8081|Thailand|Chiang Mai|TOT Public Company Limited|
-|16|154.88.129.12|999|Dominican Republic|Santiago de los Caballeros|DOMINICAN CABLE GROUP DCG, S.R.L.|
-|17|103.4.76.237|1111|Indonesia|Bogor|PT Khazanah Net Indonesia|
-|18|88.119.139.237|53281|Lithuania|Klaipėda|Telia Lietuva|
-|19|209.62.196.68|8080|United States|Cut Off|EATEL|
-|20|200.236.76.219|999|Mexico|Carichí|Alestra, S. de R.L. de C.V.|
+|3|20.98.234.24|8080|United States|Boydton|Microsoft Corporation|
+|4|165.154.7.156|8888|Hong Kong|Hong Kong|UCLOUD INFORMATION TECHNOLOGY (HK) LIMITED|
+|5|1.20.101.22|80|Thailand|Phibun Mangsahan|TOT Public Company Limited|
+|6|158.58.187.50|3128|Iran|Tehran|Faraso Samaneh Pasargad Ltd.|
+|7|103.124.226.80|3128|Bangladesh|Netrakona|Level3|
+|8|103.4.76.237|1111|Indonesia|Bogor|PT Khazanah Net Indonesia|
+|9|94.179.153.218|8081|Ukraine|Ulyanivka|UKRTELECOM|
+|10|177.53.153.168|999|Peru|Lima|Moreno Yanoc Nemias Bernardo|
+|11|203.81.81.226|8055|Myanmar|Yangon|Myanma Post & Telecommunication|
+|12|116.204.166.178|8080|Turkey|Antakya|High Speed For Internet Services L.L.C|
+|13|113.53.29.143|80|Thailand|Khwaeng Thung Song Hong|TOT Public Company Limited|
+|14|113.53.29.222|80|Thailand|Khwaeng Thung Song Hong|TOT Public Company Limited|
+|15|38.188.63.169|8080|Indonesia|Margasari|PT Nesta Indo Media|
+|16|103.124.136.219|8080|Indonesia|Subang|Global Media Data Prima|
+|17|47.254.122.220|5443|United States|Minkler|Alibaba Cloud LLC|
+|18|103.230.150.58|8080|India|Ulhasnagar|Zess Networks Private Limited|
+|19|36.92.24.12|9100|Indonesia|Tangerang|PT. Telekomunikasi Indonesia|
+|20|180.148.25.42|8181|Indonesia|Ngamprah|PT GIGA NETWORK INDONESIA|
 
 
 
