@@ -13,9 +13,9 @@ Click the file format that you want and copy the URL.
 
 |File|Content|Count|
 |----|-------|-----|
-|[data.txt](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.txt)|`ip_address:port` combined (seperated new line)|639|
-|[data.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.json)|`ip, port`|639|
-|[data-with-geolocation.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data-with-geolocation.json)|`ip, port, geolocation`|639|
+|[data.txt](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.txt)|`ip_address:port` combined (seperated new line)|529|
+|[data.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.json)|`ip, port`|529|
+|[data-with-geolocation.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data-with-geolocation.json)|`ip, port, geolocation`|529|
 
 ## Sources
 
@@ -40,25 +40,25 @@ Click the file format that you want and copy the URL.
 |#|Ip|Port|Country|City|Internet Service Provider|
 |-|--|----|-------|----|-------------------------|
 |1|34.96.238.40|8080|Hong Kong|Hong Kong|Google LLC|
-|2|36.64.241.218|8080|Indonesia|Jakarta|PT. Telekomunikasi Indonesia|
-|3|45.198.20.224|8080|Indonesia|Bekasi|PT IKHLAS CIPTA TEKNOLOGI|
-|4|36.92.199.158|8080|Indonesia|Bekasi|PT. Telekomunikasi Indonesia|
-|5|222.127.167.169|8085|Philippines|Iloilo City|Globe Telecom|
-|6|160.25.222.205|8181|Indonesia|Kurungannyawa|PT Telemedia Prima Nusantara|
-|7|49.231.230.126|3128|Thailand|Bangkok|Advanced Wireless Network Company Limited|
-|8|103.153.134.62|1111|Indonesia|Cikupa|WMINET|
-|9|20.235.56.94|8080|India|Chennai|Microsoft Corporation|
-|10|103.176.96.180|8090|Indonesia|Jakarta|PT Global Sarana Elektronika|
-|11|103.208.103.41|80|Indonesia|Bandung|PT Tidar Lintas Nusa|
-|12|101.53.9.226|3128|Vietnam|Ho Chi Minh City|NetNam Corporation|
-|13|96.9.94.69|8080|Cambodia|Phnom Penh|SIGROUPS|
-|14|160.19.19.100|8080|Indonesia|Pasanggrahan|PT Indo Telemedia Solusi|
-|15|103.156.249.19|8181|Indonesia|Tumpuk|Trans Media Telekomunikasi|
-|16|103.82.246.75|6080|Indonesia|Ciputat|PT Master Star Network|
-|17|103.155.167.230|8070|Indonesia|Cileungsir|PT. Network Lintas Fiberindo|
-|18|203.86.122.227|3128|Hong Kong|Hong Kong|China Telecom Global Limited|
-|19|103.124.136.70|8080|Indonesia|Subang|Global Media Data Prima|
-|20|38.76.138.46|999|Venezuela|Caracas|CORPORACIÓN GALA IT C.A|
+|2|159.203.61.169|3128|Canada|Toronto|DigitalOcean, LLC|
+|3|203.86.122.227|3128|Hong Kong|Hong Kong|China Telecom Global Limited|
+|4|198.199.86.11|3128|United States|North Bergen|DigitalOcean, LLC|
+|5|20.235.56.94|8080|India|Chennai|Microsoft Corporation|
+|6|157.66.50.125|1111|Indonesia|Rengasdengklok|PT BARAYA TELEKOMUNIKASI INDONESIA|
+|7|139.59.59.122|8118|India|Bengaluru|DigitalOcean, LLC|
+|8|75.109.189.86|8080|United States|Nacogdoches|Suddenlink Communications|
+|9|1.20.101.19|443|Thailand|Phibun Mangsahan|TOT Public Company Limited|
+|10|185.194.190.28|8080|Germany|Frankfurt am Main|NetConnect Innovations LLC|
+|11|38.226.243.191|8080|Indonesia|Cikampek|PT Putra Garsel Interkoneksi|
+|12|160.19.19.100|8080|Indonesia|Pasanggrahan|PT Indo Telemedia Solusi|
+|13|103.176.96.180|8090|Indonesia|Jakarta|PT Global Sarana Elektronika|
+|14|103.154.77.62|1111|Indonesia|Sleman|T2NET|
+|15|103.148.45.51|8080|Indonesia|Jambi City|PT BUANA VISUALNET SENTRA|
+|16|180.180.156.69|80|Thailand|Khwaeng Thung Song Hong|TOT Public Company Limited|
+|17|103.208.101.34|8080|Indonesia|South Jakarta|PT Tidar Lintas Nusa|
+|18|102.244.78.61|8090|Cameroon|Garoua|Orange CAM INTERNET|
+|19|183.236.232.160|8080|China|Guangzhou|China Mobile communications corporation|
+|20|37.187.109.70|10111|France|Roubaix|OVH SAS|
 
 
 
