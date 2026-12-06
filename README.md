@@ -4,7 +4,7 @@
 It is a lightweight project that, every 10 minutes, scrapes lots of free-proxy sites, validates if it works, and serves a clean proxy list.
 
 
-> Scraper found **5193** proxies at the latest update. Usable proxies are below.
+> Scraper found **5355** proxies at the latest update. Usable proxies are below.
 
 ## Usage
 
@@ -29,36 +29,36 @@ Click the file format that you want and copy the URL.
 |[vpnoverview.com](https://vpnoverview.com/privacy/anonymous-browsing/free-proxy-servers)|0|🚫|
 |[proxyscan.io](https://www.proxyscan.io)|0|🚫|
 |[proxylist.geonode.com](https://proxylist.geonode.com/api/proxy-list?limit=300&page=1&sort_by=lastChecked&sort_type=desc&protocols=http,https)|300|✅|
-|[proxyscrape.com](https://api.proxyscrape.com/v2/?request=displayproxies&protocol=http&timeout=10000&country=all&ssl=all&anonymity=all)|891|✅|
+|[proxyscrape.com](https://api.proxyscrape.com/v2/?request=displayproxies&protocol=http&timeout=10000&country=all&ssl=all&anonymity=all)|945|✅|
 |[github.com/clarketm/proxy-list](https://raw.githubusercontent.com/clarketm/proxy-list/master/proxy-list-raw.txt)|400|✅|
 |[github.com/monosans/proxy-list](https://raw.githubusercontent.com/monosans/proxy-list/main/proxies/http.txt)|1572|✅|
-|[github.com/TheSpeedX/PROXY-List](https://raw.githubusercontent.com/TheSpeedX/PROXY-List/master/http.txt)|2004|✅|
+|[github.com/TheSpeedX/PROXY-List](https://raw.githubusercontent.com/TheSpeedX/PROXY-List/master/http.txt)|2112|✅|
 
 
 ## Sample Proxies With Geolocation Info
 
 |#|Ip|Port|Country|City|Internet Service Provider|
 |-|--|----|-------|----|-------------------------|
-|1|180.34.95.17|8080|Japan|Yokohama|NTT Communications Corporation|
-|2|159.203.61.169|3128|Canada|Toronto|DigitalOcean, LLC|
-|3|198.199.86.11|3128|United States|North Bergen|DigitalOcean, LLC|
+|1|165.22.99.36|8013|Singapore|Singapore|DigitalOcean, LLC|
+|2|160.25.35.206|8181|Indonesia|Pandeglang|PT AURORA SENTRAL INFORMATIKA|
+|3|180.34.95.17|8080|Japan|Yokohama|NTT Communications Corporation|
 |4|20.98.234.24|8080|United States|Boydton|Microsoft Corporation|
-|5|49.231.230.126|3128|Thailand|Bangkok|Advanced Wireless Network Company Limited|
-|6|45.194.3.119|8080|India|Noida|CtrlS|
-|7|160.25.35.206|8181|Indonesia|Pandeglang|PT AURORA SENTRAL INFORMATIKA|
-|8|185.194.190.28|8080|Germany|Frankfurt am Main|NetConnect Innovations LLC|
-|9|102.244.78.61|8081|Cameroon|Garoua|Orange CAM INTERNET|
-|10|58.27.200.225|8080|Pakistan|Lahore|Wateen Telecom Limited|
-|11|124.217.0.75|8082|Philippines|Cebu City|Philippine Long Distance Telephone Co.|
-|12|138.84.65.187|9090|Philippines|Marilao|Globe Telecom|
-|13|38.49.138.197|999|Mexico|Zacualpan|IENTC S de RL de CV|
-|14|201.7.31.179|8080|Turkey|Adana|High Speed For Internet Services L.L.C|
-|15|103.193.144.91|8080|Indonesia|Batam|PT Lintas Jaringan Nusantara|
-|16|165.225.66.38|11588|Switzerland|Zurich|Zscaler Switzerland GmbH|
-|17|217.154.195.87|8888|Germany|Berlin|IONOS SE|
-|18|103.172.70.153|9191|Indonesia|Surakarta|AZNET|
-|19|194.124.36.132|8080|Türkiye|Antakya|High Speed Telekomunikasyon ve Hab. Hiz. Ltd. Sti.|
-|20|77.240.102.149|800|Czechia|Prague|Druzstvo EUROSIGNAL|
+|5|159.203.61.169|3128|Canada|Toronto|DigitalOcean, LLC|
+|6|103.133.24.5|8080|Indonesia|Bekasi|PT PHATRIA INTI PERSADA|
+|7|38.76.138.46|999|Venezuela|Caracas|CORPORACIÓN GALA IT C.A|
+|8|201.4.68.236|8080|Turkey|Adana|High Speed For Internet Services L.L.C|
+|9|102.244.78.61|8083|Cameroon|Garoua|Orange CAM INTERNET|
+|10|43.252.238.102|8080|Indonesia|Bogor|PT Usaha Adi Sanggoro|
+|11|102.244.78.61|8083|Cameroon|Garoua|Orange CAM INTERNET|
+|12|103.97.141.142|8080|Indonesia|Cianjur|PT Jembatan Data Pangrango|
+|13|165.225.66.38|11588|Switzerland|Zurich|Zscaler Switzerland GmbH|
+|14|101.255.151.89|8181|Indonesia|North Jakarta|PT Remala Abadi|
+|15|115.147.47.214|3128|Philippines|Mandaluyong|Philippine Long Distance Telephone Co.|
+|16|198.199.86.11|3128|United States|North Bergen|DigitalOcean, LLC|
+|17|180.211.161.26|8080|Bangladesh|Dhaka|Bangladesh Telegraph & Telephone Board|
+|18|181.79.89.140|999|Colombia|Saldaña|Ufinet Panama S.A.|
+|19|59.36.239.108|21133|China|Guangzhou|Chinanet|
+|20|38.191.149.127|999|Mexico|Santa Cruz de Rosales|GRIDNED|
 
 
 
