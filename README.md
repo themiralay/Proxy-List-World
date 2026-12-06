@@ -13,9 +13,9 @@ Click the file format that you want and copy the URL.
 
 |File|Content|Count|
 |----|-------|-----|
-|[data.txt](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.txt)|`ip_address:port` combined (seperated new line)|205|
-|[data.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.json)|`ip, port`|205|
-|[data-with-geolocation.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data-with-geolocation.json)|`ip, port, geolocation`|205|
+|[data.txt](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.txt)|`ip_address:port` combined (seperated new line)|192|
+|[data.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.json)|`ip, port`|192|
+|[data-with-geolocation.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data-with-geolocation.json)|`ip, port, geolocation`|192|
 
 ## Sources
 
@@ -39,26 +39,26 @@ Click the file format that you want and copy the URL.
 
 |#|Ip|Port|Country|City|Internet Service Provider|
 |-|--|----|-------|----|-------------------------|
-|1|198.199.86.11|3128|United States|North Bergen|DigitalOcean, LLC|
-|2|159.203.61.169|3128|Canada|Toronto|DigitalOcean, LLC|
-|3|165.154.162.73|8888|United States|Los Angeles|UCLOUD INFORMATION TECHNOLOGY (HK) LIMITED|
-|4|34.43.46.91|80|United States|Mountain View|Google LLC|
-|5|20.235.56.94|8080|India|Chennai|Microsoft Corporation|
-|6|145.220.227.24|8080|The Netherlands|Utrecht|SURFnet III d|
-|7|180.34.95.17|8080|Japan|Yokohama|NTT Communications Corporation|
-|8|181.188.238.196|999|Ecuador|Quito|Otecel S.A|
-|9|154.18.255.118|1111|Indonesia|Karawang|PT Media Solusi Sukses|
-|10|190.60.47.60|999|Colombia|Riohacha|Ufinet Panama S.A.|
-|11|177.234.217.235|999|Ecuador|Quito|Ufinet Panama S.A.|
-|12|43.161.205.36|80|Hong Kong|Hong Kong|Shenzhen Tencent Computer Systems Company Limited|
-|13|20.98.234.24|8080|United States|Boydton|Microsoft Corporation|
-|14|4.144.146.21|80|Singapore|Singapore|Microsoft Corporation|
-|15|129.153.97.250|9443|United States|Phoenix|Oracle Corporation|
-|16|34.43.46.91|80|United States|Mountain View|Google LLC|
-|17|38.199.250.2|999|Mexico|Pueblo Hidalgo|MAYSNET S.A. de C.V|
-|18|41.79.9.229|8080|Kenya|Nairobi|Frontier Optical Networks Ltd|
-|19|154.19.38.195|1111|Indonesia|Tangerang|PT Lintas Network Solusi|
-|20|183.88.218.225|8080|Thailand|Kanchanaburi|Triple T Broadband Public Company Limited|
+|1|159.203.61.169|3128|Canada|Toronto|DigitalOcean, LLC|
+|2|198.199.86.11|3128|United States|North Bergen|DigitalOcean, LLC|
+|3|34.43.46.91|80|United States|Mountain View|Google LLC|
+|4|4.144.146.21|80|Singapore|Singapore|Microsoft Corporation|
+|5|145.220.227.24|8080|The Netherlands|Utrecht|SURFnet III d|
+|6|103.69.59.38|8080|Bangladesh|Sātkania|MD ABDUR RAHMAN SAHIN|
+|7|103.174.123.5|8089|Indonesia|Sumedang|PT Jaya Sejahtra Nugraha|
+|8|20.98.234.24|8080|United States|Boydton|Microsoft Corporation|
+|9|158.58.187.50|8080|Iran|Tehran|Faraso Samaneh Pasargad Ltd.|
+|10|185.196.182.29|8080|Albania|Krume|shqiponjaisp.al LLC|
+|11|180.34.95.17|8080|Japan|Yokohama|NTT Communications Corporation|
+|12|109.202.17.155|8090|Russia|Novosibirsk|JSC Avantel. Novosibirsk network|
+|13|38.49.142.174|999|Mexico|Rincón de Centeno|IENTC S de RL de CV|
+|14|20.235.56.94|8080|India|Chennai|Microsoft Corporation|
+|15|34.43.46.91|80|United States|Mountain View|Google LLC|
+|16|197.248.210.41|8080|Kenya|Nairobi|Safaricom Limited|
+|17|45.43.60.220|8080|Japan|Tokyo|Zenlayer Inc|
+|18|45.198.11.162|9191|Indonesia|Colomadu|PT Jaringan Lintas Artha|
+|19|201.7.31.60|8080|Turkey|Adana|High Speed For Internet Services L.L.C|
+|20|158.247.125.5|9443|Colombia|Bogotá|Oracle Corporation|
 
 
 
