@@ -4,7 +4,7 @@
 It is a lightweight project that, every 10 minutes, scrapes lots of free-proxy sites, validates if it works, and serves a clean proxy list.
 
 
-> Scraper found **4423** proxies at the latest update. Usable proxies are below.
+> Scraper found **4364** proxies at the latest update. Usable proxies are below.
 
 ## Usage
 
@@ -29,7 +29,7 @@ Click the file format that you want and copy the URL.
 |[vpnoverview.com](https://vpnoverview.com/privacy/anonymous-browsing/free-proxy-servers)|0|🚫|
 |[proxyscan.io](https://www.proxyscan.io)|0|🚫|
 |[proxylist.geonode.com](https://proxylist.geonode.com/api/proxy-list?limit=300&page=1&sort_by=lastChecked&sort_type=desc&protocols=http,https)|300|✅|
-|[proxyscrape.com](https://api.proxyscrape.com/v2/?request=displayproxies&protocol=http&timeout=10000&country=all&ssl=all&anonymity=all)|571|✅|
+|[proxyscrape.com](https://api.proxyscrape.com/v2/?request=displayproxies&protocol=http&timeout=10000&country=all&ssl=all&anonymity=all)|512|✅|
 |[github.com/clarketm/proxy-list](https://raw.githubusercontent.com/clarketm/proxy-list/master/proxy-list-raw.txt)|400|✅|
 |[github.com/monosans/proxy-list](https://raw.githubusercontent.com/monosans/proxy-list/main/proxies/http.txt)|1020|✅|
 |[github.com/TheSpeedX/PROXY-List](https://raw.githubusercontent.com/TheSpeedX/PROXY-List/master/http.txt)|2106|✅|
@@ -39,26 +39,26 @@ Click the file format that you want and copy the URL.
 
 |#|Ip|Port|Country|City|Internet Service Provider|
 |-|--|----|-------|----|-------------------------|
-|1|198.199.86.11|3128|United States|North Bergen|DigitalOcean, LLC|
-|2|159.203.61.169|3128|Canada|Toronto|DigitalOcean, LLC|
-|3|34.43.46.91|80|United States|Mountain View|Google LLC|
-|4|34.43.46.91|80|United States|Mountain View|Google LLC|
-|5|34.43.46.91|80|United States|Mountain View|Google LLC|
-|6|31.210.37.198|3310|Türkiye|Istanbul|Datema Bilisim Ticaret Anonim Sirketi|
-|7|89.43.132.239|8080|Syria|Ad Dānā|High Speed For Internet Services L.L.C|
-|8|20.98.234.24|8080|United States|Boydton|Microsoft Corporation|
-|9|38.156.89.76|999|Dominican Republic|Esperanza|Openconnection Fernandez s.r.l|
-|10|58.69.248.180|8080|Philippines|Makati City|Philippine Long Distance Telephone Co.|
-|11|129.153.97.250|9443|United States|Phoenix|Oracle Corporation|
-|12|193.19.190.59|8095|Russia|Voronezh|Voronezh Telecom LLC|
-|13|103.213.131.79|8085|Indonesia|Jakarta|PT. MNC Kabel Mediacom|
-|14|140.245.127.234|12088|Singapore|Singapore|Oracle Corporation|
-|15|38.188.63.169|8080|Indonesia|Margasari|PT Nesta Indo Media|
-|16|202.51.121.59|8080|Indonesia|South Tangerang|PT iForte Global Internet|
-|17|4.144.146.21|80|Singapore|Singapore|Microsoft Corporation|
-|18|20.235.56.94|8080|India|Chennai|Microsoft Corporation|
-|19|181.119.84.134|8080|Colombia|Pradera|IFX Networks Argentina S.R.L|
-|20|201.7.31.179|8080|Turkey|Adana|High Speed For Internet Services L.L.C|
+|1|159.203.61.169|3128|Canada|Toronto|DigitalOcean, LLC|
+|2|198.199.86.11|3128|United States|North Bergen|DigitalOcean, LLC|
+|3|34.43.46.91|443|United States|Mountain View|Google LLC|
+|4|4.144.146.21|80|Singapore|Singapore|Microsoft Corporation|
+|5|34.43.46.91|443|United States|Mountain View|Google LLC|
+|6|158.101.152.7|7890|Japan|Tokyo|Oracle Corporation|
+|7|158.247.125.5|9443|Colombia|Bogotá|Oracle Corporation|
+|8|113.160.115.254|8080|Vietnam|Hanoi|VietNam Post and Telecom Corporation|
+|9|119.93.151.254|8081|Philippines|Palian|Philippine Long Distance Telephone Co.|
+|10|181.232.190.121|999|Dominican Republic|Santo Domingo Este|Airtime Technology SRL|
+|11|38.188.63.169|8080|Indonesia|Margasari|PT Nesta Indo Media|
+|12|103.213.131.79|8085|Indonesia|Jakarta|PT. MNC Kabel Mediacom|
+|13|42.117.87.239|8080|Vietnam|Ho Chi Minh City|FPT Telecom Company|
+|14|124.217.109.153|8082|Philippines|Manila|Philippine Long Distance Telephone Co.|
+|15|24.172.82.94|53281|United States|Charlotte|Spectrum|
+|16|182.52.113.54|80|Thailand|Bangkok|TOT Public Company Limited|
+|17|20.235.56.94|8080|India|Chennai|Microsoft Corporation|
+|18|182.52.113.57|80|Thailand|Bangkok|TOT Public Company Limited|
+|19|20.98.234.24|8080|United States|Boydton|Microsoft Corporation|
+|20|103.25.79.178|4700|Myanmar|Yangon|Global Technology Co|
 
 
 
