@@ -4,7 +4,7 @@
 It is a lightweight project that, every 10 minutes, scrapes lots of free-proxy sites, validates if it works, and serves a clean proxy list.
 
 
-> Scraper found **5274** proxies at the latest update. Usable proxies are below.
+> Scraper found **5196** proxies at the latest update. Usable proxies are below.
 
 ## Usage
 
@@ -13,9 +13,9 @@ Click the file format that you want and copy the URL.
 
 |File|Content|Count|
 |----|-------|-----|
-|[data.txt](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.txt)|`ip_address:port` combined (seperated new line)|715|
-|[data.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.json)|`ip, port`|715|
-|[data-with-geolocation.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data-with-geolocation.json)|`ip, port, geolocation`|715|
+|[data.txt](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.txt)|`ip_address:port` combined (seperated new line)|614|
+|[data.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.json)|`ip, port`|614|
+|[data-with-geolocation.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data-with-geolocation.json)|`ip, port, geolocation`|614|
 
 ## Sources
 
@@ -29,7 +29,7 @@ Click the file format that you want and copy the URL.
 |[vpnoverview.com](https://vpnoverview.com/privacy/anonymous-browsing/free-proxy-servers)|0|🚫|
 |[proxyscan.io](https://www.proxyscan.io)|0|🚫|
 |[proxylist.geonode.com](https://proxylist.geonode.com/api/proxy-list?limit=300&page=1&sort_by=lastChecked&sort_type=desc&protocols=http,https)|300|✅|
-|[proxyscrape.com](https://api.proxyscrape.com/v2/?request=displayproxies&protocol=http&timeout=10000&country=all&ssl=all&anonymity=all)|785|✅|
+|[proxyscrape.com](https://api.proxyscrape.com/v2/?request=displayproxies&protocol=http&timeout=10000&country=all&ssl=all&anonymity=all)|707|✅|
 |[github.com/clarketm/proxy-list](https://raw.githubusercontent.com/clarketm/proxy-list/master/proxy-list-raw.txt)|400|✅|
 |[github.com/monosans/proxy-list](https://raw.githubusercontent.com/monosans/proxy-list/main/proxies/http.txt)|1636|✅|
 |[github.com/TheSpeedX/PROXY-List](https://raw.githubusercontent.com/TheSpeedX/PROXY-List/master/http.txt)|2127|✅|
@@ -41,24 +41,24 @@ Click the file format that you want and copy the URL.
 |-|--|----|-------|----|-------------------------|
 |1|159.203.61.169|3128|Canada|Toronto|DigitalOcean, LLC|
 |2|198.199.86.11|3128|United States|North Bergen|DigitalOcean, LLC|
-|3|158.58.187.50|3128|Iran|Tehran|Faraso Samaneh Pasargad Ltd.|
-|4|102.244.78.61|8090|Cameroon|Garoua|Orange CAM INTERNET|
-|5|182.53.202.238|443|Thailand|Songkhla|TOT Public Company Limited|
-|6|181.209.108.218|999|Argentina|Campo Gallo|ARSAT - Empresa Argentina de Soluciones Satelitales S.A|
-|7|186.67.94.10|999|Chile|Santiago|Entel Chile S.A.|
-|8|110.168.29.109|8080|Thailand|Bangkok|TRUENET|
-|9|181.129.16.218|8080|Colombia|Medellín|EPM Telecomunicaciones S.A. E.S.P.|
-|10|102.244.78.61|8090|Cameroon|Garoua|Orange CAM INTERNET|
-|11|111.118.149.40|8080|Cambodia|Phnom Penh|VIETTEL (CAMBODIA) PTE., LTD|
-|12|124.106.107.229|3128|Philippines|Mandaluyong|Philippine Long Distance Telephone Co.|
-|13|177.234.217.83|999|Ecuador|Quito|Ufinet Panama S.A.|
+|3|104.168.132.89|3128|United States|Seattle|HostPapa|
+|4|20.98.234.24|8080|United States|Boydton|Microsoft Corporation|
+|5|20.235.56.94|8080|India|Chennai|Microsoft Corporation|
+|6|103.98.118.14|8080|Indonesia|Mamuju|TESOLCITYNET|
+|7|158.58.187.50|3128|Iran|Tehran|Faraso Samaneh Pasargad Ltd.|
+|8|103.125.174.83|8080|Indonesia|Sunggal|PT Trinity Teknologi Nusantara|
+|9|190.61.37.142|999|Honduras|La Entrada|Ufinet Panama S.A.|
+|10|180.191.124.206|8081|Philippines|Cagayan de Oro|Globe Telecom|
+|11|147.161.246.34|10941|Switzerland|Zurich|Zscaler Switzerland GmbH|
+|12|147.161.246.34|10941|Switzerland|Zurich|Zscaler Switzerland GmbH|
+|13|147.161.246.34|10941|Switzerland|Zurich|Zscaler Switzerland GmbH|
 |14|147.161.246.34|10941|Switzerland|Zurich|Zscaler Switzerland GmbH|
 |15|147.161.246.34|10941|Switzerland|Zurich|Zscaler Switzerland GmbH|
 |16|147.161.246.34|10941|Switzerland|Zurich|Zscaler Switzerland GmbH|
 |17|147.161.246.34|10941|Switzerland|Zurich|Zscaler Switzerland GmbH|
 |18|147.161.246.34|10941|Switzerland|Zurich|Zscaler Switzerland GmbH|
 |19|147.161.246.34|10941|Switzerland|Zurich|Zscaler Switzerland GmbH|
-|20|147.161.246.34|10941|Switzerland|Zurich|Zscaler Switzerland GmbH|
+|20|217.154.195.87|8888|Germany|Berlin|IONOS SE|
 
 
 
