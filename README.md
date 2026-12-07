@@ -13,9 +13,9 @@ Click the file format that you want and copy the URL.
 
 |File|Content|Count|
 |----|-------|-----|
-|[data.txt](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.txt)|`ip_address:port` combined (seperated new line)|364|
-|[data.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.json)|`ip, port`|364|
-|[data-with-geolocation.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data-with-geolocation.json)|`ip, port, geolocation`|364|
+|[data.txt](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.txt)|`ip_address:port` combined (seperated new line)|349|
+|[data.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.json)|`ip, port`|349|
+|[data-with-geolocation.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data-with-geolocation.json)|`ip, port, geolocation`|349|
 
 ## Sources
 
@@ -39,26 +39,26 @@ Click the file format that you want and copy the URL.
 
 |#|Ip|Port|Country|City|Internet Service Provider|
 |-|--|----|-------|----|-------------------------|
-|1|165.154.7.156|8888|Hong Kong|Hong Kong|UCLOUD INFORMATION TECHNOLOGY (HK) LIMITED|
-|2|20.235.56.94|8080|India|Chennai|Microsoft Corporation|
-|3|20.98.234.24|8080|United States|Boydton|Microsoft Corporation|
-|4|38.7.17.82|999|Mexico|Ururuta|Internet Telefonia Y TV De Michoacan SA De CV|
-|5|102.244.78.61|8083|Cameroon|Garoua|Orange CAM INTERNET|
+|1|20.235.56.94|8080|India|Chennai|Microsoft Corporation|
+|2|20.98.234.24|8080|United States|Boydton|Microsoft Corporation|
+|3|49.145.60.7|8080|Philippines|Mandaue City|Philippine Long Distance Telephone Co.|
+|4|181.232.190.121|999|Dominican Republic|Santo Domingo Este|Airtime Technology SRL|
+|5|181.119.103.237|999|Guatemala|San José Acatempa|Ufinet Panama S.A.|
 |6|102.244.78.61|8083|Cameroon|Garoua|Orange CAM INTERNET|
 |7|102.244.78.61|8083|Cameroon|Garoua|Orange CAM INTERNET|
 |8|102.244.78.61|8083|Cameroon|Garoua|Orange CAM INTERNET|
 |9|102.244.78.61|8083|Cameroon|Garoua|Orange CAM INTERNET|
-|10|170.244.91.1|999|Venezuela|San Francisco de Yare|WELLCOMM TECNOLOGÍA, C.A.|
-|11|165.225.66.38|11588|Switzerland|Zurich|Zscaler Switzerland GmbH|
-|12|38.226.243.95|8080|Indonesia|Soreang|PT Putra Garsel Interkoneksi|
+|10|102.244.78.61|8083|Cameroon|Garoua|Orange CAM INTERNET|
+|11|159.203.61.169|3128|Canada|Toronto|DigitalOcean, LLC|
+|12|198.199.86.11|3128|United States|North Bergen|DigitalOcean, LLC|
 |13|177.234.217.235|999|Ecuador|Quito|Ufinet Panama S.A.|
-|14|116.204.166.148|8080|Turkey|Antakya|High Speed For Internet Services L.L.C|
-|15|45.232.0.2|8080|Argentina|San Miguel de Tucumán|Sistemas Informaticos S.A.S.|
-|16|13.143.240.243|999|Venezuela|Maracaibo|MARATEL CA|
-|17|149.50.228.91|8080|Türkiye|Istanbul|Veganet Teknolojileri VE Hizmetleri Limited Sirketi|
-|18|4.144.146.21|80|Singapore|Singapore|Microsoft Corporation|
-|19|159.203.61.169|3128|Canada|Toronto|DigitalOcean, LLC|
-|20|213.217.34.2|8080|Syria|Ālbū Kamāl|ISP-TARASSUL|
+|14|103.172.17.51|8080|Indonesia|Cintaratu|PT Media Access Telematika|
+|15|103.173.100.213|8080|Bangladesh|Gazipur|Tomato Web (Pvt) Limited|
+|16|124.83.118.108|8082|Philippines|Meycauayan|Philippine Long Distance Telephone Co.|
+|17|181.78.234.82|999|Colombia|Santa Marta|Ufinet Panama S.A.|
+|18|45.195.91.59|8080|India|Noida|Real Time Data Services Private Limited|
+|19|38.58.66.173|999|Mexico|La Estanzuela|Velocom SA De CV|
+|20|202.148.13.182|8080|Indonesia|Mojosari|DNET-SBY|
 
 
 
