@@ -13,9 +13,9 @@ Click the file format that you want and copy the URL.
 
 |File|Content|Count|
 |----|-------|-----|
-|[data.txt](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.txt)|`ip_address:port` combined (seperated new line)|441|
-|[data.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.json)|`ip, port`|441|
-|[data-with-geolocation.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data-with-geolocation.json)|`ip, port, geolocation`|441|
+|[data.txt](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.txt)|`ip_address:port` combined (seperated new line)|485|
+|[data.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.json)|`ip, port`|485|
+|[data-with-geolocation.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data-with-geolocation.json)|`ip, port, geolocation`|485|
 
 ## Sources
 
@@ -40,25 +40,25 @@ Click the file format that you want and copy the URL.
 |#|Ip|Port|Country|City|Internet Service Provider|
 |-|--|----|-------|----|-------------------------|
 |1|203.86.122.227|3128|Hong Kong|Hong Kong|China Telecom Global Limited|
-|2|20.235.56.94|8080|India|Chennai|Microsoft Corporation|
-|3|103.208.101.34|8080|Indonesia|South Jakarta|PT Tidar Lintas Nusa|
-|4|103.102.12.105|8080|Indonesia|Rembang|FISNET|
-|5|110.92.72.204|8081|Indonesia|Bojonegoro|NEXIS|
-|6|38.156.141.96|999|Mexico|Espinal|Digy Networks S.a. De C.V|
-|7|165.154.7.156|8888|Hong Kong|Hong Kong|UCLOUD INFORMATION TECHNOLOGY (HK) LIMITED|
-|8|91.107.162.214|1080|Germany|Frankfurt Am Main|Hetzner Online AG|
-|9|103.46.11.129|8090|Indonesia|Sukoanyar|Lintas Data Prima, PT|
-|10|158.58.187.50|3128|Iran|Tehran|Faraso Samaneh Pasargad Ltd.|
-|11|36.37.251.137|8080|Cambodia|Phnom Penh|VIETTEL (CAMBODIA) PTE., LTD|
-|12|102.244.78.61|8083|Cameroon|Garoua|Orange CAM INTERNET|
-|13|163.227.87.123|5050|Philippines|Mabini|Clian Internet and I.T. Services|
-|14|36.67.194.162|8042|Indonesia|North Jakarta|PT. Telekomunikasi Indonesia|
-|15|201.4.68.236|8080|Turkey|Adana|High Speed For Internet Services L.L.C|
-|16|198.199.86.11|3128|United States|North Bergen|DigitalOcean, LLC|
-|17|200.236.76.219|999|Mexico|Carichí|Alestra, S. de R.L. de C.V.|
-|18|195.226.213.254|8888|Ukraine|Fontanka|Private Enterprise KTV AIDA|
-|19|38.191.149.127|999|Mexico|Santa Cruz de Rosales|GRIDNED|
-|20|183.236.232.160|8080|China|Guangzhou|China Mobile communications corporation|
+|2|103.193.144.101|8080|Indonesia|Batam|PT Lintas Jaringan Nusantara|
+|3|20.235.56.94|8080|India|Chennai|Microsoft Corporation|
+|4|182.253.121.79|8080|Indonesia|Bandung|BIZNET|
+|5|122.102.126.74|8080|India|Chennai|Arjun Wireless Solutions Private Limited|
+|6|165.154.7.156|8888|Hong Kong|Hong Kong|UCLOUD INFORMATION TECHNOLOGY (HK) LIMITED|
+|7|103.208.101.34|8080|Indonesia|South Jakarta|PT Tidar Lintas Nusa|
+|8|38.103.250.204|8080|Indonesia|Kudus|PT Erajaya Telco Indonesia / Eratel /Eratelindo|
+|9|103.125.148.146|3128|Philippines|Bagong Sikat|NewMountainView Satellite Corporation|
+|10|125.25.167.124|80|Thailand|Bangkok|TOT Public Company Limited|
+|11|102.244.78.61|8083|Cameroon|Garoua|Orange CAM INTERNET|
+|12|190.121.4.157|999|Chile|Rauco|Telefonica del Sur S.A.|
+|13|78.155.65.204|8080|Syria|Qadsayyā|ISP-TARASSUL|
+|14|195.158.8.123|3128|Uzbekistan|Tashkent|"Uzbektelekom" Joint Stock Company|
+|15|163.128.137.235|8080|Indonesia|Godean|PT DIGITAL MYFREND SOLUSINDO|
+|16|93.185.68.82|8080|Kazakhstan|Atyrau|JSC "KazTransCom"|
+|17|102.244.78.61|8083|Cameroon|Garoua|Orange CAM INTERNET|
+|18|38.19.106.44|999|Mexico|Progreso de Obregón|Hulux Telecomunicaciones|
+|19|202.159.35.84|9933|Indonesia|Jakarta|PT IndoInternet|
+|20|158.247.125.5|9443|Colombia|Bogotá|Oracle Corporation|
 
 
 
