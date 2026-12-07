@@ -4,7 +4,7 @@
 It is a lightweight project that, every 10 minutes, scrapes lots of free-proxy sites, validates if it works, and serves a clean proxy list.
 
 
-> Scraper found **4251** proxies at the latest update. Usable proxies are below.
+> Scraper found **4326** proxies at the latest update. Usable proxies are below.
 
 ## Usage
 
@@ -29,7 +29,7 @@ Click the file format that you want and copy the URL.
 |[vpnoverview.com](https://vpnoverview.com/privacy/anonymous-browsing/free-proxy-servers)|0|🚫|
 |[proxyscan.io](https://www.proxyscan.io)|0|🚫|
 |[proxylist.geonode.com](https://proxylist.geonode.com/api/proxy-list?limit=300&page=1&sort_by=lastChecked&sort_type=desc&protocols=http,https)|300|✅|
-|[proxyscrape.com](https://api.proxyscrape.com/v2/?request=displayproxies&protocol=http&timeout=10000&country=all&ssl=all&anonymity=all)|270|✅|
+|[proxyscrape.com](https://api.proxyscrape.com/v2/?request=displayproxies&protocol=http&timeout=10000&country=all&ssl=all&anonymity=all)|345|✅|
 |[github.com/clarketm/proxy-list](https://raw.githubusercontent.com/clarketm/proxy-list/master/proxy-list-raw.txt)|400|✅|
 |[github.com/monosans/proxy-list](https://raw.githubusercontent.com/monosans/proxy-list/main/proxies/http.txt)|1093|✅|
 |[github.com/TheSpeedX/PROXY-List](https://raw.githubusercontent.com/TheSpeedX/PROXY-List/master/http.txt)|2162|✅|
@@ -40,25 +40,25 @@ Click the file format that you want and copy the URL.
 |#|Ip|Port|Country|City|Internet Service Provider|
 |-|--|----|-------|----|-------------------------|
 |1|47.254.213.60|1081|Malaysia|Kuala Lumpur|Alibaba Cloud LLC|
-|2|198.199.86.11|3128|United States|North Bergen|DigitalOcean, LLC|
-|3|159.203.61.169|3128|Canada|Toronto|DigitalOcean, LLC|
-|4|158.101.152.7|7890|Japan|Tokyo|Oracle Corporation|
-|5|20.98.234.24|8080|United States|Boydton|Microsoft Corporation|
-|6|20.235.56.94|8080|India|Chennai|Microsoft Corporation|
-|7|158.58.187.50|8080|Iran|Tehran|Faraso Samaneh Pasargad Ltd.|
-|8|202.152.37.86|8080|Indonesia|Depok|PT Aplikanusa Lintasarta|
-|9|103.234.19.238|8080|Indonesia|Bandung|PT Widjaja Piranti Teknologi|
-|10|1.2.248.41|80|Thailand|Khwaeng Thung Song Hong|TOT Public Company Limited|
-|11|167.99.3.26|5786|United States|North Bergen|DigitalOcean, LLC|
-|12|201.219.194.114|8080|Colombia|Zona Bananera|ITELKOM|
-|13|110.232.92.49|8080|Indonesia|Bandung|PT. Media Antar Nusa|
-|14|177.234.217.235|999|Ecuador|Quito|Ufinet Panama S.A.|
-|15|113.53.29.143|80|Thailand|Khwaeng Thung Song Hong|TOT Public Company Limited|
-|16|46.197.137.173|8080|Türkiye|Denizli|Turksat Internet Services|
-|17|154.201.127.230|8080|India|Noida|Real Time Data Services Private Limited|
-|18|47.254.213.60|1081|Malaysia|Kuala Lumpur|Alibaba Cloud LLC|
-|19|83.118.60.147|8213|Thailand|Bangkok|Symphony Communication Public Company Limited|
-|20|157.100.63.247|999|Ecuador|Quito|Ufinet Panama S.A.|
+|2|159.203.61.169|3128|Canada|Toronto|DigitalOcean, LLC|
+|3|198.199.86.11|3128|United States|North Bergen|DigitalOcean, LLC|
+|4|20.235.56.94|8080|India|Chennai|Microsoft Corporation|
+|5|158.58.187.50|3128|Iran|Tehran|Faraso Samaneh Pasargad Ltd.|
+|6|5.200.72.61|3128|Iran|Tehran|Bahar Samaneh Shargh|
+|7|47.254.46.40|3128|United States|Minkler|Alibaba Cloud LLC|
+|8|102.244.78.61|8081|Cameroon|Garoua|Orange CAM INTERNET|
+|9|1.4.141.34|80|Thailand|Khwaeng Thung Song Hong|TOT Public Company Limited|
+|10|41.90.103.85|8080|Kenya|Nairobi|Safaricom Limited|
+|11|206.135.47.108|999|Mexico|Los Ramírez|GTT Americas|
+|12|189.46.228.84|9010|Brazil|São Paulo|Vivo|
+|13|38.226.243.129|8080|Indonesia|Kubang|PT Putra Garsel Interkoneksi|
+|14|38.211.24.26|8091|Indonesia|Bandung|PT Putra Garsel Interkoneksi|
+|15|201.139.183.210|999|Mexico|Puebla City|Computadoras y Servicios Especiales SA de CV|
+|16|206.135.47.106|999|Mexico|Los Ramírez|GTT Americas|
+|17|47.254.213.60|1081|Malaysia|Kuala Lumpur|Alibaba Cloud LLC|
+|18|157.20.35.34|8181|Indonesia|Jakarta|PT Desible Eradata Komunikasi|
+|19|157.230.219.85|8118|United States|North Bergen|DigitalOcean, LLC|
+|20|20.98.234.24|8080|United States|Boydton|Microsoft Corporation|
 
 
 
