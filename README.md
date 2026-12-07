@@ -13,9 +13,9 @@ Click the file format that you want and copy the URL.
 
 |File|Content|Count|
 |----|-------|-----|
-|[data.txt](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.txt)|`ip_address:port` combined (seperated new line)|529|
-|[data.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.json)|`ip, port`|529|
-|[data-with-geolocation.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data-with-geolocation.json)|`ip, port, geolocation`|529|
+|[data.txt](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.txt)|`ip_address:port` combined (seperated new line)|161|
+|[data.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.json)|`ip, port`|161|
+|[data-with-geolocation.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data-with-geolocation.json)|`ip, port, geolocation`|161|
 
 ## Sources
 
@@ -41,24 +41,24 @@ Click the file format that you want and copy the URL.
 |-|--|----|-------|----|-------------------------|
 |1|159.203.61.169|3128|Canada|Toronto|DigitalOcean, LLC|
 |2|198.199.86.11|3128|United States|North Bergen|DigitalOcean, LLC|
-|3|20.98.234.24|8080|United States|Boydton|Microsoft Corporation|
-|4|47.254.213.60|1081|Malaysia|Kuala Lumpur|Alibaba Cloud LLC|
-|5|158.58.187.50|8080|Iran|Tehran|Faraso Samaneh Pasargad Ltd.|
-|6|102.244.78.61|8083|Cameroon|Garoua|Orange CAM INTERNET|
-|7|1.2.248.41|80|Thailand|Khwaeng Thung Song Hong|TOT Public Company Limited|
-|8|36.50.92.164|8080|Indonesia|Rancamulya|PT Ring Media Nusantara|
-|9|102.244.78.61|8083|Cameroon|Garoua|Orange CAM INTERNET|
-|10|177.234.217.235|999|Ecuador|Quito|Ufinet Panama S.A.|
-|11|113.53.29.143|80|Thailand|Khwaeng Thung Song Hong|TOT Public Company Limited|
-|12|38.226.243.129|8080|Indonesia|Kubang|PT Putra Garsel Interkoneksi|
-|13|101.109.119.24|8080|Thailand|Chon Buri|TOT Public Company Limited|
+|3|47.254.213.60|1081|Malaysia|Kuala Lumpur|Alibaba Cloud LLC|
+|4|20.98.234.24|8080|United States|Boydton|Microsoft Corporation|
+|5|102.244.78.61|8084|Cameroon|Garoua|Orange CAM INTERNET|
+|6|157.66.0.68|3128|Indonesia|Malang|PT Zigma Teknologi Indonesia|
+|7|182.253.40.39|8080|Indonesia|Surabaya|BIZNET|
+|8|194.28.212.61|8118|Russia|Nevinnomyssk|MTREND|
+|9|206.135.47.108|999|Mexico|Los Ramírez|GTT Americas|
+|10|182.253.21.26|46977|Indonesia|Jakarta|Biznet Networks|
+|11|201.4.65.9|8080|Turkey|Adana|High Speed For Internet Services L.L.C|
+|12|47.254.213.60|1081|Malaysia|Kuala Lumpur|Alibaba Cloud LLC|
+|13|158.101.152.7|7890|Japan|Tokyo|Oracle Corporation|
 |14|20.235.56.94|8080|India|Chennai|Microsoft Corporation|
-|15|74.62.179.122|8080|United States|Anaheim|Charter Communications Inc|
-|16|180.74.105.95|8080|Malaysia|Malacca|TM TECHNOLOGY SERVICES SDN BHD|
-|17|103.251.232.2|8090|Bangladesh|Dhaka|Virtual American Companies (BD) Limited|
-|18|180.191.101.69|5050|Philippines|Makati City|Globe Telecom|
-|19|102.0.22.52|8080|Kenya|Nairobi|Airtel KE Mobile & Fixed Internet|
-|20|186.125.218.150|999|Argentina|Seclantás|CARDOZO JAVIER ALEJANDRO (KILLA INTERNET)|
+|15|38.253.240.183|9191|Indonesia|Klaten|Cogent Communications|
+|16|103.165.126.65|8080|Indonesia|East Jakarta|PT iForte Global Internet|
+|17|1.10.248.239|80|Thailand|Bangkok|TOT Public Company Limited|
+|18|2.63.65.254|2080|Russia|Krasnoyarsk|Rostelecom networks|
+|19|101.255.151.246|8080|Indonesia|North Jakarta|PT Remala Abadi|
+|20|216.243.112.164|999|Indonesia|South Tangerang|PT Integrasi Jaringan Ekosistem|
 
 
 
