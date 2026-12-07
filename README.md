@@ -40,25 +40,25 @@ Click the file format that you want and copy the URL.
 |#|Ip|Port|Country|City|Internet Service Provider|
 |-|--|----|-------|----|-------------------------|
 |1|20.235.56.94|8080|India|Chennai|Microsoft Corporation|
-|2|20.98.234.24|8080|United States|Boydton|Microsoft Corporation|
-|3|198.199.86.11|3128|United States|North Bergen|DigitalOcean, LLC|
-|4|145.220.227.24|8080|The Netherlands|Utrecht|SURFnet III d|
-|5|159.203.61.169|3128|Canada|Toronto|DigitalOcean, LLC|
-|6|101.255.151.89|8181|Indonesia|North Jakarta|PT Remala Abadi|
-|7|79.98.32.97|8080|Turkey|Adana|High Speed For Internet Services L.L.C|
-|8|124.121.69.29|8080|Thailand|Nonthaburi|TRUEBB|
-|9|86.125.19.21|8080|Romania|Craiova|RCS & RDS|
-|10|103.11.218.223|8787|Cambodia|Phnom Penh|M.A.T Co., Ltd.|
-|11|103.80.99.204|8080|Indonesia|Madiun|Advertise via PT Menaksopal|
-|12|180.191.34.111|8081|Philippines|Cabanatuan City|Globe Telecom|
-|13|34.101.229.7|80|Indonesia|Jakarta|Google LLC|
-|14|111.63.44.38|1081|China|Shijiazhuang|China Mobile communications corporation|
-|15|201.4.68.250|8080|Turkey|Adana|High Speed For Internet Services L.L.C|
-|16|157.15.62.173|8080|Indonesia|Malang|AMAN ISP Customer Malang|
-|17|223.205.59.191|8080|Thailand|Hat Yai|TRIPLETNET|
-|18|103.69.59.38|8080|Bangladesh|Sātkania|MD ABDUR RAHMAN SAHIN|
-|19|38.226.243.129|8080|Indonesia|Kubang|PT Putra Garsel Interkoneksi|
-|20|103.134.222.170|8888|Indonesia|Boyolali|PT GLOBAL MEDIA PRATAMA SOLUSINDO|
+|2|34.43.46.91|443|United States|Mountain View|Google LLC|
+|3|139.135.77.166|8085|Philippines|Calbayog City|Dito Telecommunity Corp.|
+|4|165.101.43.125|8080|Indonesia|Surulangun Rawas|PT Lintas Jaringan Nusantara|
+|5|158.58.187.50|3128|Iran|Tehran|Faraso Samaneh Pasargad Ltd.|
+|6|182.52.136.62|80|Thailand|Bangkok|TOT Public Company Limited|
+|7|77.42.95.221|8889|Finland|Helsinki|Hetzner Online GmbH|
+|8|103.51.204.190|8080|Indonesia|Gatak|Lintas Data Prima, PT|
+|9|20.98.234.24|8080|United States|Boydton|Microsoft Corporation|
+|10|180.191.229.193|5050|Philippines|Talisay City|Globe Telecom|
+|11|187.249.159.38|999|Mexico|Huimanguillo|Transtelco Inc|
+|12|103.122.66.221|8080|Indonesia|Jujur|PT. Jinom Network Indonesia|
+|13|198.199.86.11|3128|United States|North Bergen|DigitalOcean, LLC|
+|14|113.192.48.159|8080|Indonesia|Kresek|PT.Global Media Data Prima|
+|15|151.243.153.157|8118|United States|Seattle|Black Apple|
+|16|165.154.7.156|8888|Hong Kong|Hong Kong|UCLOUD INFORMATION TECHNOLOGY (HK) LIMITED|
+|17|180.191.120.247|5050|Philippines|Cagayan de Oro|Globe Telecom|
+|18|126.209.13.2|8085|Philippines|Manila|Infinivan Incorporated|
+|19|45.194.90.194|8080|India|Noida|Shanxi Liyun Breeding Co|
+|20|173.212.207.102|1214|France|Lauterbourg|Contabo GmbH|
 
 
 
