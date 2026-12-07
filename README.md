@@ -13,9 +13,9 @@ Click the file format that you want and copy the URL.
 
 |File|Content|Count|
 |----|-------|-----|
-|[data.txt](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.txt)|`ip_address:port` combined (seperated new line)|591|
-|[data.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.json)|`ip, port`|591|
-|[data-with-geolocation.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data-with-geolocation.json)|`ip, port, geolocation`|591|
+|[data.txt](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.txt)|`ip_address:port` combined (seperated new line)|623|
+|[data.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.json)|`ip, port`|623|
+|[data-with-geolocation.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data-with-geolocation.json)|`ip, port, geolocation`|623|
 
 ## Sources
 
@@ -44,21 +44,21 @@ Click the file format that you want and copy the URL.
 |3|20.98.234.24|8080|United States|Boydton|Microsoft Corporation|
 |4|198.199.86.11|3128|United States|North Bergen|DigitalOcean, LLC|
 |5|20.98.234.24|8080|United States|Boydton|Microsoft Corporation|
-|6|161.22.34.57|999|Venezuela|Caracas|THUNDERNET, C.A.|
-|7|187.251.224.167|80|Mexico|San José de Durán|TOTAL PLAY TELECOMUNICACIONES, S.A.P.I. DE C.V.|
-|8|147.161.246.34|10941|Switzerland|Zurich|Zscaler Switzerland GmbH|
-|9|147.161.246.34|10941|Switzerland|Zurich|Zscaler Switzerland GmbH|
-|10|147.161.246.34|10941|Switzerland|Zurich|Zscaler Switzerland GmbH|
-|11|147.161.246.34|10941|Switzerland|Zurich|Zscaler Switzerland GmbH|
-|12|147.161.246.34|10941|Switzerland|Zurich|Zscaler Switzerland GmbH|
+|6|181.232.190.121|999|Dominican Republic|Santo Domingo Este|Airtime Technology SRL|
+|7|123.253.137.172|8082|Philippines|Sorsogon City|ComClark Network & Technology Corp|
+|8|161.49.84.3|8081|Philippines|Pasig|Converge ICT Solution Inc|
+|9|1.4.141.42|80|Thailand|Khwaeng Thung Song Hong|TOT Public Company Limited|
+|10|103.242.107.19|3125|Indonesia|Karawang|PT Lintas Jaringan Nusantara|
+|11|182.52.149.68|80|Thailand|Bangkok|TOT Public Company Limited|
+|12|59.153.82.236|8080|Indonesia|North Jakarta|ATSINDO|
 |13|147.161.246.34|10941|Switzerland|Zurich|Zscaler Switzerland GmbH|
-|14|118.179.84.131|81|Bangladesh|Tangail|AmberIT Limited|
-|15|34.96.238.40|8080|Hong Kong|Hong Kong|Google LLC|
+|14|94.43.164.242|8080|Georgia|Batumi|JSC "Silknet"|
+|15|147.161.246.34|10941|Switzerland|Zurich|Zscaler Switzerland GmbH|
 |16|147.161.246.34|10941|Switzerland|Zurich|Zscaler Switzerland GmbH|
-|17|206.135.80.78|999|Mexico|Santa Catarina Villanueva|GTT Americas|
-|18|147.161.246.34|10941|Switzerland|Zurich|Zscaler Switzerland GmbH|
+|17|101.255.151.89|8181|Indonesia|North Jakarta|PT Remala Abadi|
+|18|89.175.174.210|8080|Russia|Moscow|Mobile TeleSystems PJSC|
 |19|147.161.246.34|10941|Switzerland|Zurich|Zscaler Switzerland GmbH|
-|20|103.97.140.127|3125|Indonesia|Bandung|PT Jembatan Data Pangrango|
+|20|147.161.246.34|10941|Switzerland|Zurich|Zscaler Switzerland GmbH|
 
 
 
