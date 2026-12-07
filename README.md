@@ -4,7 +4,7 @@
 It is a lightweight project that, every 10 minutes, scrapes lots of free-proxy sites, validates if it works, and serves a clean proxy list.
 
 
-> Scraper found **4194** proxies at the latest update. Usable proxies are below.
+> Scraper found **4264** proxies at the latest update. Usable proxies are below.
 
 ## Usage
 
@@ -13,9 +13,9 @@ Click the file format that you want and copy the URL.
 
 |File|Content|Count|
 |----|-------|-----|
-|[data.txt](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.txt)|`ip_address:port` combined (seperated new line)|137|
-|[data.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.json)|`ip, port`|137|
-|[data-with-geolocation.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data-with-geolocation.json)|`ip, port, geolocation`|137|
+|[data.txt](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.txt)|`ip_address:port` combined (seperated new line)|144|
+|[data.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.json)|`ip, port`|144|
+|[data-with-geolocation.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data-with-geolocation.json)|`ip, port, geolocation`|144|
 
 ## Sources
 
@@ -29,7 +29,7 @@ Click the file format that you want and copy the URL.
 |[vpnoverview.com](https://vpnoverview.com/privacy/anonymous-browsing/free-proxy-servers)|0|🚫|
 |[proxyscan.io](https://www.proxyscan.io)|0|🚫|
 |[proxylist.geonode.com](https://proxylist.geonode.com/api/proxy-list?limit=300&page=1&sort_by=lastChecked&sort_type=desc&protocols=http,https)|300|✅|
-|[proxyscrape.com](https://api.proxyscrape.com/v2/?request=displayproxies&protocol=http&timeout=10000&country=all&ssl=all&anonymity=all)|327|✅|
+|[proxyscrape.com](https://api.proxyscrape.com/v2/?request=displayproxies&protocol=http&timeout=10000&country=all&ssl=all&anonymity=all)|397|✅|
 |[github.com/clarketm/proxy-list](https://raw.githubusercontent.com/clarketm/proxy-list/master/proxy-list-raw.txt)|400|✅|
 |[github.com/monosans/proxy-list](https://raw.githubusercontent.com/monosans/proxy-list/main/proxies/http.txt)|979|✅|
 |[github.com/TheSpeedX/PROXY-List](https://raw.githubusercontent.com/TheSpeedX/PROXY-List/master/http.txt)|2162|✅|
@@ -41,24 +41,24 @@ Click the file format that you want and copy the URL.
 |-|--|----|-------|----|-------------------------|
 |1|198.199.86.11|3128|United States|North Bergen|DigitalOcean, LLC|
 |2|159.203.61.169|3128|Canada|Toronto|DigitalOcean, LLC|
-|3|20.98.234.24|8080|United States|Boydton|Microsoft Corporation|
-|4|158.58.187.50|8080|Iran|Tehran|Faraso Samaneh Pasargad Ltd.|
-|5|20.235.56.94|8080|India|Chennai|Microsoft Corporation|
-|6|43.251.215.2|8080|India|New Delhi|World Phone Infrastructure services private ltd|
-|7|1.20.178.251|80|Thailand|Pattaya|TOT Public Company Limited|
-|8|115.147.32.198|8082|Philippines|Makati City|Philippine Long Distance Telephone Co.|
-|9|125.209.77.50|8082|Pakistan|Gojra|Multinet 125-77/24|
-|10|101.255.104.54|8080|Indonesia|West Jakarta|PT Remala Abadi|
-|11|113.53.29.48|80|Thailand|Khwaeng Thung Song Hong|TOT Public Company Limited|
-|12|193.33.157.149|8085|Syria|Aleppo|High Speed For Internet Services L.L.C|
-|13|103.157.83.231|8080|Indonesia|Jakarta|PT. Fiber Networks Indonesia|
-|14|38.58.66.167|999|Mexico|La Estanzuela|Velocom SA De CV|
+|3|47.254.213.60|1081|Malaysia|Kuala Lumpur|Alibaba Cloud LLC|
+|4|47.254.213.60|1081|Malaysia|Kuala Lumpur|Alibaba Cloud LLC|
+|5|206.135.47.108|999|Mexico|Los Ramírez|GTT Americas|
+|6|206.135.47.106|999|Mexico|Los Ramírez|GTT Americas|
+|7|161.49.87.222|8095|Philippines|Pasig|Converge ICT Solution Inc|
+|8|20.98.234.24|8080|United States|Boydton|Microsoft Corporation|
+|9|158.58.187.50|8080|Iran|Tehran|Faraso Samaneh Pasargad Ltd.|
+|10|34.43.46.91|80|United States|Mountain View|Google LLC|
+|11|38.49.138.197|999|Mexico|Zacualpan|IENTC S de RL de CV|
+|12|34.43.46.91|80|United States|Mountain View|Google LLC|
+|13|154.18.255.118|1111|Indonesia|Karawang|PT Media Solusi Sukses|
+|14|165.101.231.92|8090|Indonesia|Arjawinangun|PT Anugerah Cimanuk Raya|
 |15|20.235.56.94|8080|India|Chennai|Microsoft Corporation|
-|16|137.31.54.52|9480|United States|San Jose|ZSCALER, INC.|
-|17|137.31.54.52|9480|United States|San Jose|ZSCALER, INC.|
-|18|43.99.60.244|8089|Hong Kong|Hong Kong|Alibaba (US) Technology Co., Ltd.|
-|19|154.201.127.230|8080|India|Noida|Real Time Data Services Private Limited|
-|20|154.201.127.158|8080|India|Noida|Real Time Data Services Private Limited|
+|16|158.101.152.7|7890|Japan|Tokyo|Oracle Corporation|
+|17|103.82.246.27|6080|Indonesia|Madiun|PT Master Star Network|
+|18|101.255.107.86|8085|Indonesia|West Jakarta|PT Remala Abadi|
+|19|116.204.166.151|8080|Turkey|Antakya|High Speed For Internet Services L.L.C|
+|20|37.59.138.176|8080|Spain|Madrid|OVH SAS|
 
 
 
