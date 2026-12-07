@@ -13,9 +13,9 @@ Click the file format that you want and copy the URL.
 
 |File|Content|Count|
 |----|-------|-----|
-|[data.txt](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.txt)|`ip_address:port` combined (seperated new line)|635|
-|[data.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.json)|`ip, port`|635|
-|[data-with-geolocation.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data-with-geolocation.json)|`ip, port, geolocation`|635|
+|[data.txt](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.txt)|`ip_address:port` combined (seperated new line)|579|
+|[data.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.json)|`ip, port`|579|
+|[data-with-geolocation.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data-with-geolocation.json)|`ip, port, geolocation`|579|
 
 ## Sources
 
@@ -39,26 +39,26 @@ Click the file format that you want and copy the URL.
 
 |#|Ip|Port|Country|City|Internet Service Provider|
 |-|--|----|-------|----|-------------------------|
-|1|159.203.61.169|3128|Canada|Toronto|DigitalOcean, LLC|
-|2|198.199.86.11|3128|United States|North Bergen|DigitalOcean, LLC|
-|3|145.220.227.67|8080|The Netherlands|Utrecht|SURFnet III d|
-|4|206.135.11.170|8080|Mexico|Tizayuca|GTT Americas|
-|5|103.242.105.31|8080|Indonesia|Cikampek|PT Lintas Jaringan Nusantara|
-|6|158.58.187.50|3128|Iran|Tehran|Faraso Samaneh Pasargad Ltd.|
-|7|38.196.216.19|999|Dominican Republic|Boca Chica|Cogent Communications|
-|8|102.244.78.61|8090|Cameroon|Garoua|Orange CAM INTERNET|
-|9|158.58.187.50|3128|Iran|Tehran|Faraso Samaneh Pasargad Ltd.|
-|10|177.234.217.85|999|Ecuador|Quito|Ufinet Panama S.A.|
-|11|116.204.166.178|8080|Turkey|Antakya|High Speed For Internet Services L.L.C|
-|12|101.109.119.24|8080|Thailand|Chon Buri|TOT Public Company Limited|
-|13|38.156.23.30|999|Dominican Republic|Santo Domingo Este|Visnetwork SRL|
-|14|103.134.222.170|8888|Indonesia|Boyolali|PT GLOBAL MEDIA PRATAMA SOLUSINDO|
-|15|38.255.25.36|999|Venezuela|San Diego|Cogent Communications|
-|16|188.132.249.99|8080|Turkey|Kilis|High Speed For Internet Services L.L.C|
-|17|79.98.32.90|8080|Turkey|Adana|High Speed For Internet Services L.L.C|
-|18|201.4.68.236|8080|Turkey|Adana|High Speed For Internet Services L.L.C|
-|19|43.161.205.36|80|Hong Kong|Hong Kong|Shenzhen Tencent Computer Systems Company Limited|
-|20|181.119.103.237|999|Guatemala|San José Acatempa|Ufinet Panama S.A.|
+|1|4.144.146.21|80|Singapore|Singapore|Microsoft Corporation|
+|2|159.203.61.169|3128|Canada|Toronto|DigitalOcean, LLC|
+|3|198.199.86.11|3128|United States|North Bergen|DigitalOcean, LLC|
+|4|102.244.78.61|8090|Cameroon|Garoua|Orange CAM INTERNET|
+|5|102.244.78.61|8090|Cameroon|Garoua|Orange CAM INTERNET|
+|6|102.244.78.61|8090|Cameroon|Garoua|Orange CAM INTERNET|
+|7|103.53.184.186|8080|Indonesia|Makassar|BOSOWA|
+|8|78.155.65.204|8080|Syria|Qadsayyā|ISP-TARASSUL|
+|9|37.230.57.238|999|Paraguay|Capiatá|Startelecom S.A.|
+|10|147.161.246.34|10941|Switzerland|Zurich|Zscaler Switzerland GmbH|
+|11|147.161.246.34|10941|Switzerland|Zurich|Zscaler Switzerland GmbH|
+|12|147.161.246.34|10941|Switzerland|Zurich|Zscaler Switzerland GmbH|
+|13|36.64.181.82|8080|Indonesia|Nabire|PT. Telekomunikasi Indonesia|
+|14|147.161.246.34|10941|Switzerland|Zurich|Zscaler Switzerland GmbH|
+|15|34.96.238.40|8080|Hong Kong|Hong Kong|Google LLC|
+|16|202.169.229.139|53281|Indonesia|Sleman|IP JMN Soho|
+|17|147.161.246.34|10941|Switzerland|Zurich|Zscaler Switzerland GmbH|
+|18|147.161.246.34|10941|Switzerland|Zurich|Zscaler Switzerland GmbH|
+|19|147.161.246.34|10941|Switzerland|Zurich|Zscaler Switzerland GmbH|
+|20|147.161.246.34|10941|Switzerland|Zurich|Zscaler Switzerland GmbH|
 
 
 
