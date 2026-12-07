@@ -13,9 +13,9 @@ Click the file format that you want and copy the URL.
 
 |File|Content|Count|
 |----|-------|-----|
-|[data.txt](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.txt)|`ip_address:port` combined (seperated new line)|548|
-|[data.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.json)|`ip, port`|548|
-|[data-with-geolocation.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data-with-geolocation.json)|`ip, port, geolocation`|548|
+|[data.txt](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.txt)|`ip_address:port` combined (seperated new line)|529|
+|[data.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.json)|`ip, port`|529|
+|[data-with-geolocation.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data-with-geolocation.json)|`ip, port, geolocation`|529|
 
 ## Sources
 
@@ -40,25 +40,25 @@ Click the file format that you want and copy the URL.
 |#|Ip|Port|Country|City|Internet Service Provider|
 |-|--|----|-------|----|-------------------------|
 |1|159.203.61.169|3128|Canada|Toronto|DigitalOcean, LLC|
-|2|34.96.238.40|8080|Hong Kong|Hong Kong|Google LLC|
+|2|198.199.86.11|3128|United States|North Bergen|DigitalOcean, LLC|
 |3|145.220.227.24|8080|The Netherlands|Utrecht|SURFnet III d|
-|4|147.161.246.34|10146|Switzerland|Zurich|Zscaler Switzerland GmbH|
-|5|198.199.86.11|3128|United States|North Bergen|DigitalOcean, LLC|
-|6|147.161.246.34|10146|Switzerland|Zurich|Zscaler Switzerland GmbH|
-|7|147.161.246.34|10146|Switzerland|Zurich|Zscaler Switzerland GmbH|
-|8|147.161.246.34|10146|Switzerland|Zurich|Zscaler Switzerland GmbH|
-|9|147.161.246.34|10146|Switzerland|Zurich|Zscaler Switzerland GmbH|
-|10|147.161.246.34|10146|Switzerland|Zurich|Zscaler Switzerland GmbH|
-|11|147.161.246.34|10146|Switzerland|Zurich|Zscaler Switzerland GmbH|
+|4|158.58.187.50|8080|Iran|Tehran|Faraso Samaneh Pasargad Ltd.|
+|5|180.190.80.200|3128|Philippines|Cagayan de Oro|Globe Telecom|
+|6|182.253.121.79|8080|Indonesia|Bandung|BIZNET|
+|7|102.244.78.61|8084|Cameroon|Garoua|Orange CAM INTERNET|
+|8|124.158.186.254|8080|Indonesia|Jakarta|PT Jala Lintas Media|
+|9|118.179.84.131|81|Bangladesh|Tangail|AmberIT Limited|
+|10|34.43.46.91|80|United States|Mountain View|Google LLC|
+|11|20.235.56.94|8080|India|Chennai|Microsoft Corporation|
 |12|34.43.46.91|80|United States|Mountain View|Google LLC|
-|13|177.234.217.235|999|Ecuador|Quito|Ufinet Panama S.A.|
-|14|34.43.46.91|80|United States|Mountain View|Google LLC|
-|15|147.161.246.34|10146|Switzerland|Zurich|Zscaler Switzerland GmbH|
-|16|34.43.46.91|80|United States|Mountain View|Google LLC|
-|17|20.235.56.94|8080|India|Chennai|Microsoft Corporation|
-|18|201.4.65.9|8080|Turkey|Adana|High Speed For Internet Services L.L.C|
-|19|47.254.213.60|1081|Malaysia|Kuala Lumpur|Alibaba Cloud LLC|
-|20|122.54.119.79|8080|Philippines|Makati City|Philippine Long Distance Telephone Co.|
+|13|38.226.243.145|8080|Indonesia|Santosa|PT Putra Garsel Interkoneksi|
+|14|177.234.217.235|999|Ecuador|Quito|Ufinet Panama S.A.|
+|15|129.153.97.250|9443|United States|Phoenix|Oracle Corporation|
+|16|38.211.24.26|8091|Indonesia|Bandung|PT Putra Garsel Interkoneksi|
+|17|20.98.234.24|8080|United States|Boydton|Microsoft Corporation|
+|18|110.168.29.109|8080|Thailand|Bangkok|TRUENET|
+|19|113.53.29.74|80|Thailand|Khwaeng Thung Song Hong|TOT Public Company Limited|
+|20|185.167.120.182|8080|Russia|Moscow|Maloe Innovacionnoe Predpriyatie Bonch IT LLC|
 
 
 
