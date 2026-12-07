@@ -4,7 +4,7 @@
 It is a lightweight project that, every 10 minutes, scrapes lots of free-proxy sites, validates if it works, and serves a clean proxy list.
 
 
-> Scraper found **4614** proxies at the latest update. Usable proxies are below.
+> Scraper found **4696** proxies at the latest update. Usable proxies are below.
 
 ## Usage
 
@@ -13,9 +13,9 @@ Click the file format that you want and copy the URL.
 
 |File|Content|Count|
 |----|-------|-----|
-|[data.txt](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.txt)|`ip_address:port` combined (seperated new line)|374|
-|[data.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.json)|`ip, port`|374|
-|[data-with-geolocation.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data-with-geolocation.json)|`ip, port, geolocation`|374|
+|[data.txt](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.txt)|`ip_address:port` combined (seperated new line)|363|
+|[data.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.json)|`ip, port`|363|
+|[data-with-geolocation.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data-with-geolocation.json)|`ip, port, geolocation`|363|
 
 ## Sources
 
@@ -29,7 +29,7 @@ Click the file format that you want and copy the URL.
 |[vpnoverview.com](https://vpnoverview.com/privacy/anonymous-browsing/free-proxy-servers)|0|🚫|
 |[proxyscan.io](https://www.proxyscan.io)|0|🚫|
 |[proxylist.geonode.com](https://proxylist.geonode.com/api/proxy-list?limit=300&page=1&sort_by=lastChecked&sort_type=desc&protocols=http,https)|300|✅|
-|[proxyscrape.com](https://api.proxyscrape.com/v2/?request=displayproxies&protocol=http&timeout=10000&country=all&ssl=all&anonymity=all)|612|✅|
+|[proxyscrape.com](https://api.proxyscrape.com/v2/?request=displayproxies&protocol=http&timeout=10000&country=all&ssl=all&anonymity=all)|694|✅|
 |[github.com/clarketm/proxy-list](https://raw.githubusercontent.com/clarketm/proxy-list/master/proxy-list-raw.txt)|400|✅|
 |[github.com/monosans/proxy-list](https://raw.githubusercontent.com/monosans/proxy-list/main/proxies/http.txt)|1164|✅|
 |[github.com/TheSpeedX/PROXY-List](https://raw.githubusercontent.com/TheSpeedX/PROXY-List/master/http.txt)|2112|✅|
@@ -39,26 +39,26 @@ Click the file format that you want and copy the URL.
 
 |#|Ip|Port|Country|City|Internet Service Provider|
 |-|--|----|-------|----|-------------------------|
-|1|151.243.153.157|8118|United States|Seattle|Black Apple|
-|2|47.254.46.40|3128|United States|Minkler|Alibaba Cloud LLC|
-|3|157.66.50.125|1111|Indonesia|Rengasdengklok|PT BARAYA TELEKOMUNIKASI INDONESIA|
-|4|20.98.234.24|8080|United States|Boydton|Microsoft Corporation|
-|5|203.201.190.67|8080|Indonesia|Tulang Bawang Regency|PT WIRA HASTA JITU|
-|6|20.235.56.94|8080|India|Chennai|Microsoft Corporation|
-|7|38.41.0.116|999|Venezuela|Mérida|MDS TELECOM C.A.|
-|8|190.116.183.178|999|Peru|Chiclayo|America Movil Peru S.A.C.|
-|9|163.227.146.38|8080|Indonesia|Cianjur|PT EXA TELEKOMUNIKASI NUSANTARA|
-|10|200.36.152.6|999|Venezuela|Maracaibo|NAVEGANTE NETWORK, C.A.|
-|11|217.76.46.230|8080|Russia|Moscow|OOO NIIR-RadioNet|
-|12|101.255.120.77|8085|Indonesia|Central Jakarta|PT Remala Abadi|
-|13|195.205.134.1|8080|Poland|Białka Tatrzańska|Orange Polska Spolka Akcyjna|
-|14|38.226.243.191|8080|Indonesia|Cikampek|PT Putra Garsel Interkoneksi|
-|15|125.209.77.50|8082|Pakistan|Gojra|Multinet 125-77/24|
-|16|103.233.207.34|8080|Myanmar|Yangon|Global technology|
-|17|177.234.217.85|999|Ecuador|Quito|Ufinet Panama S.A.|
-|18|157.15.139.13|8080|Indonesia|Purworejo|PT Ring Media Nusantara|
-|19|122.3.77.180|8082|Philippines|Makati City|Philippine Long Distance Telephone Co.|
-|20|201.165.164.22|999|Mexico|Othón P. Blanco|Mega Cable, S.A. de C.V.|
+|1|20.98.234.24|8080|United States|Boydton|Microsoft Corporation|
+|2|185.194.190.28|8080|Germany|Frankfurt am Main|NetConnect Innovations LLC|
+|3|171.252.33.109|3128|Vietnam|Ho Chi Minh City|Viettel Corporation|
+|4|103.102.14.48|1111|Indonesia|Rembang|FISNET|
+|5|101.255.120.77|8085|Indonesia|Central Jakarta|PT Remala Abadi|
+|6|103.156.71.57|8099|Indonesia|Banyuwangi|ONET|
+|7|206.135.80.78|999|Mexico|Santa Catarina Villanueva|GTT Americas|
+|8|159.203.61.169|3128|Canada|Toronto|DigitalOcean, LLC|
+|9|198.199.86.11|3128|United States|North Bergen|DigitalOcean, LLC|
+|10|161.22.33.129|999|Venezuela|Caracas|THUNDERNET, C.A|
+|11|45.229.16.35|999|Ecuador|San Juan|Turbonet S.A.|
+|12|201.165.164.22|999|Mexico|Othón P. Blanco|Mega Cable, S.A. de C.V.|
+|13|157.15.62.173|8080|Indonesia|Malang|AMAN ISP Customer Malang|
+|14|181.119.185.194|999|Ecuador|Guayaquil|Ufinet Panama S.A.|
+|15|173.212.207.102|1214|France|Lauterbourg|Contabo GmbH|
+|16|186.33.42.171|999|Ecuador|Guayaquil|Ufinet Panama S.A.|
+|17|168.243.77.81|999|Dominican Republic|Santiago de los Caballeros|CENTRIC MOBILITY (CEMO), S.R.L|
+|18|36.67.194.162|8042|Indonesia|North Jakarta|PT. Telekomunikasi Indonesia|
+|19|103.175.241.35|8080|Indonesia|Purbalingga|LDP|
+|20|182.253.121.79|8080|Indonesia|Bandung|BIZNET|
 
 
 
