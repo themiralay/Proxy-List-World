@@ -13,9 +13,9 @@ Click the file format that you want and copy the URL.
 
 |File|Content|Count|
 |----|-------|-----|
-|[data.txt](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.txt)|`ip_address:port` combined (seperated new line)|436|
-|[data.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.json)|`ip, port`|436|
-|[data-with-geolocation.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data-with-geolocation.json)|`ip, port, geolocation`|436|
+|[data.txt](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.txt)|`ip_address:port` combined (seperated new line)|591|
+|[data.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.json)|`ip, port`|591|
+|[data-with-geolocation.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data-with-geolocation.json)|`ip, port, geolocation`|591|
 
 ## Sources
 
@@ -39,26 +39,26 @@ Click the file format that you want and copy the URL.
 
 |#|Ip|Port|Country|City|Internet Service Provider|
 |-|--|----|-------|----|-------------------------|
-|1|203.86.122.227|3128|Hong Kong|Hong Kong|China Telecom Global Limited|
-|2|159.203.61.169|3128|Canada|Toronto|DigitalOcean, LLC|
-|3|20.98.234.24|8080|United States|Boydton|Microsoft Corporation|
+|1|154.92.133.66|8080|Japan|Tokyo|Stacks Inc|
+|2|203.86.122.227|3128|Hong Kong|Hong Kong|China Telecom Global Limited|
+|3|159.203.61.169|3128|Canada|Toronto|DigitalOcean, LLC|
 |4|198.199.86.11|3128|United States|North Bergen|DigitalOcean, LLC|
-|5|180.191.34.111|8081|Philippines|Cabanatuan City|Globe Telecom|
-|6|102.244.78.61|8084|Cameroon|Garoua|Orange CAM INTERNET|
-|7|180.191.101.69|5050|Philippines|Makati City|Globe Telecom|
-|8|102.244.78.61|8084|Cameroon|Garoua|Orange CAM INTERNET|
-|9|102.244.78.61|8084|Cameroon|Garoua|Orange CAM INTERNET|
-|10|103.180.123.49|8788|Indonesia|South Jakarta|PT Indo Telemedia Solusi|
-|11|102.244.78.61|8084|Cameroon|Garoua|Orange CAM INTERNET|
-|12|38.194.250.66|999|Mexico|Comonfort|Cogent Communications|
-|13|147.161.246.34|11746|Switzerland|Zurich|Zscaler Switzerland GmbH|
-|14|147.161.246.34|11746|Switzerland|Zurich|Zscaler Switzerland GmbH|
-|15|113.160.115.254|8080|Vietnam|Hanoi|VietNam Post and Telecom Corporation|
-|16|147.161.246.34|11746|Switzerland|Zurich|Zscaler Switzerland GmbH|
-|17|65.108.203.36|18080|Finland|Helsinki|Hetzner Online GmbH|
-|18|129.153.97.250|9443|United States|Phoenix|Oracle Corporation|
-|19|163.227.252.4|8080|Indonesia|Wiralaga Mulya|PT DASA INFRA INDONESIA|
-|20|20.98.234.24|8080|United States|Boydton|Microsoft Corporation|
+|5|20.98.234.24|8080|United States|Boydton|Microsoft Corporation|
+|6|177.229.193.69|999|Mexico|José María Morelos|Mega Cable, S.A. de C.V.|
+|7|145.220.227.67|8080|The Netherlands|Utrecht|SURFnet III d|
+|8|160.25.35.204|8181|Indonesia|Pandeglang|PT AURORA SENTRAL INFORMATIKA|
+|9|180.191.229.193|5050|Philippines|Talisay City|Globe Telecom|
+|10|38.7.17.83|999|Mexico|Zacapu|Internet Telefonia Y TV De Michoacan SA De CV|
+|11|86.125.19.21|8080|Romania|Craiova|RCS & RDS|
+|12|93.185.68.82|8080|Kazakhstan|Atyrau|JSC "KazTransCom"|
+|13|1.20.101.19|443|Thailand|Phibun Mangsahan|TOT Public Company Limited|
+|14|185.27.144.74|999|Dominican Republic|Santo Domingo Este|Airtime Technology SRL|
+|15|79.106.165.246|8989|Albania|Tirana|TEST0629|
+|16|195.158.8.123|3128|Uzbekistan|Tashkent|"Uzbektelekom" Joint Stock Company|
+|17|103.124.138.213|8090|Indonesia|Pasarkemis|Global Media Data Prima|
+|18|186.125.218.150|999|Argentina|Seclantás|CARDOZO JAVIER ALEJANDRO (KILLA INTERNET)|
+|19|222.167.236.73|8080|Turkey|Himmetdede|High Speed For Internet Services L.L.C|
+|20|147.161.246.34|12637|Switzerland|Zurich|Zscaler Switzerland GmbH|
 
 
 
