@@ -13,9 +13,9 @@ Click the file format that you want and copy the URL.
 
 |File|Content|Count|
 |----|-------|-----|
-|[data.txt](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.txt)|`ip_address:port` combined (seperated new line)|562|
-|[data.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.json)|`ip, port`|562|
-|[data-with-geolocation.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data-with-geolocation.json)|`ip, port, geolocation`|562|
+|[data.txt](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.txt)|`ip_address:port` combined (seperated new line)|528|
+|[data.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.json)|`ip, port`|528|
+|[data-with-geolocation.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data-with-geolocation.json)|`ip, port, geolocation`|528|
 
 ## Sources
 
@@ -41,24 +41,24 @@ Click the file format that you want and copy the URL.
 |-|--|----|-------|----|-------------------------|
 |1|159.203.61.169|3128|Canada|Toronto|DigitalOcean, LLC|
 |2|198.199.86.11|3128|United States|North Bergen|DigitalOcean, LLC|
-|3|103.125.15.69|8080|Indonesia|Medan|PT. RACKH LINTAS ASIA|
-|4|20.235.56.94|8080|India|Chennai|Microsoft Corporation|
-|5|20.98.234.24|8080|United States|Boydton|Microsoft Corporation|
-|6|157.230.219.85|8118|United States|North Bergen|DigitalOcean, LLC|
-|7|158.58.187.50|8080|Iran|Tehran|Faraso Samaneh Pasargad Ltd.|
-|8|206.135.47.108|999|Mexico|Los Ramírez|GTT Americas|
-|9|1.10.133.83|8081|Thailand|Chiang Mai|TOT Public Company Limited|
-|10|38.226.243.129|8080|Indonesia|Kubang|PT Putra Garsel Interkoneksi|
-|11|77.163.47.213|3128|The Netherlands|Krimpen aan den IJssel|KPN B.V.|
-|12|103.157.83.231|8080|Indonesia|Jakarta|PT. Fiber Networks Indonesia|
-|13|103.160.41.8|8080|Indonesia|Ciruas|WISTEL|
-|14|75.109.189.86|8080|United States|Nacogdoches|Suddenlink Communications|
-|15|147.161.246.34|10607|Switzerland|Zurich|Zscaler Switzerland GmbH|
-|16|147.161.246.34|10607|Switzerland|Zurich|Zscaler Switzerland GmbH|
-|17|147.161.246.34|10607|Switzerland|Zurich|Zscaler Switzerland GmbH|
-|18|182.252.89.130|8080|Bangladesh|Dhaka|Agni Systems Limited|
-|19|103.172.70.195|1111|Indonesia|Sragen|AZNET|
-|20|77.42.95.221|8889|Finland|Helsinki|Hetzner Online GmbH|
+|3|20.235.56.94|8080|India|Chennai|Microsoft Corporation|
+|4|20.98.234.24|8080|United States|Boydton|Microsoft Corporation|
+|5|36.50.92.164|8080|Indonesia|Rancamulya|PT Ring Media Nusantara|
+|6|41.90.103.85|8080|Kenya|Nairobi|Safaricom Limited|
+|7|181.188.203.40|999|Ecuador|Montalvo|Ufinet Panama S.A.|
+|8|1.4.141.34|80|Thailand|Khwaeng Thung Song Hong|TOT Public Company Limited|
+|9|74.62.179.122|8080|United States|Anaheim|Charter Communications Inc|
+|10|181.209.118.250|999|Argentina|General Guemes|ARSAT - Empresa Argentina de Soluciones Satelitales S.A|
+|11|161.49.87.222|8095|Philippines|Pasig|Converge ICT Solution Inc|
+|12|138.0.143.120|8080|Brazil|Valparaíso|F.B. BABETO ME|
+|13|14.177.151.158|3128|Vietnam|Hanoi|VNPT|
+|14|38.226.243.129|8080|Indonesia|Kubang|PT Putra Garsel Interkoneksi|
+|15|103.125.15.69|8080|Indonesia|Medan|PT. RACKH LINTAS ASIA|
+|16|203.201.190.67|8080|Indonesia|Tulang Bawang Regency|PT WIRA HASTA JITU|
+|17|154.18.255.118|1111|Indonesia|Karawang|PT Media Solusi Sukses|
+|18|202.152.37.86|8080|Indonesia|Depok|PT Aplikanusa Lintasarta|
+|19|157.66.0.68|3128|Indonesia|Malang|PT Zigma Teknologi Indonesia|
+|20|103.98.118.14|8080|Indonesia|Mamuju|TESOLCITYNET|
 
 
 
