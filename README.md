@@ -4,7 +4,7 @@
 It is a lightweight project that, every 10 minutes, scrapes lots of free-proxy sites, validates if it works, and serves a clean proxy list.
 
 
-> Scraper found **4475** proxies at the latest update. Usable proxies are below.
+> Scraper found **4670** proxies at the latest update. Usable proxies are below.
 
 ## Usage
 
@@ -29,7 +29,7 @@ Click the file format that you want and copy the URL.
 |[vpnoverview.com](https://vpnoverview.com/privacy/anonymous-browsing/free-proxy-servers)|0|🚫|
 |[proxyscan.io](https://www.proxyscan.io)|0|🚫|
 |[proxylist.geonode.com](https://proxylist.geonode.com/api/proxy-list?limit=300&page=1&sort_by=lastChecked&sort_type=desc&protocols=http,https)|300|✅|
-|[proxyscrape.com](https://api.proxyscrape.com/v2/?request=displayproxies&protocol=http&timeout=10000&country=all&ssl=all&anonymity=all)|473|✅|
+|[proxyscrape.com](https://api.proxyscrape.com/v2/?request=displayproxies&protocol=http&timeout=10000&country=all&ssl=all&anonymity=all)|668|✅|
 |[github.com/clarketm/proxy-list](https://raw.githubusercontent.com/clarketm/proxy-list/master/proxy-list-raw.txt)|400|✅|
 |[github.com/monosans/proxy-list](https://raw.githubusercontent.com/monosans/proxy-list/main/proxies/http.txt)|1164|✅|
 |[github.com/TheSpeedX/PROXY-List](https://raw.githubusercontent.com/TheSpeedX/PROXY-List/master/http.txt)|2112|✅|
@@ -39,26 +39,26 @@ Click the file format that you want and copy the URL.
 
 |#|Ip|Port|Country|City|Internet Service Provider|
 |-|--|----|-------|----|-------------------------|
-|1|159.203.61.169|3128|Canada|Toronto|DigitalOcean, LLC|
-|2|198.199.86.11|3128|United States|North Bergen|DigitalOcean, LLC|
-|3|34.43.46.91|443|United States|Mountain View|Google LLC|
-|4|34.43.46.91|443|United States|Mountain View|Google LLC|
-|5|154.201.127.230|8080|India|Noida|Real Time Data Services Private Limited|
-|6|38.41.0.116|999|Venezuela|Mérida|MDS TELECOM C.A.|
-|7|201.165.164.22|999|Mexico|Othón P. Blanco|Mega Cable, S.A. de C.V.|
-|8|173.205.202.33|8181|United States|Frankton|Swayzee Telephone Company, Inc.|
-|9|190.116.183.178|999|Peru|Chiclayo|America Movil Peru S.A.C.|
-|10|163.227.252.4|8080|Indonesia|Wiralaga Mulya|PT DASA INFRA INDONESIA|
-|11|119.93.178.99|8081|Philippines|San Luis|Philippine Long Distance Telephone Co.|
-|12|1.10.248.226|80|Thailand|Bangkok|TOT Public Company Limited|
-|13|34.105.252.3|3128|United Kingdom|London|Google LLC|
-|14|45.194.3.132|8080|India|Noida|CtrlS|
-|15|20.98.234.24|8080|United States|Boydton|Microsoft Corporation|
-|16|20.235.56.94|8080|India|Chennai|Microsoft Corporation|
-|17|103.244.243.155|3128|India|Kolkata|Meghbela Entertainment Ltd|
-|18|103.148.44.118|8080|Indonesia|Sarolangun|PT BUANA VISUALNET SENTRA|
-|19|77.42.95.221|8889|Finland|Helsinki|Hetzner Online GmbH|
-|20|177.234.217.85|999|Ecuador|Quito|Ufinet Panama S.A.|
+|1|20.98.234.24|8080|United States|Boydton|Microsoft Corporation|
+|2|77.42.95.221|8889|Finland|Helsinki|Hetzner Online GmbH|
+|3|161.49.87.222|8095|Philippines|Pasig|Converge ICT Solution Inc|
+|4|151.158.133.136|8080|Indonesia|Karawang|PT SANET MEDIA TEKNOLOGI|
+|5|103.213.131.79|8085|Indonesia|Jakarta|PT. MNC Kabel Mediacom|
+|6|158.140.181.116|8080|Indonesia|South Tangerang|MYREPUBLIC|
+|7|198.199.86.11|3128|United States|North Bergen|DigitalOcean, LLC|
+|8|195.158.8.123|3128|Uzbekistan|Tashkent|"Uzbektelekom" Joint Stock Company|
+|9|103.176.96.178|8090|Indonesia|Jakarta|PT Global Sarana Elektronika|
+|10|202.154.17.18|8080|Indonesia|Krian|PT Eno Cyber Sentinel|
+|11|159.203.61.169|3128|Canada|Toronto|DigitalOcean, LLC|
+|12|190.116.183.178|999|Peru|Chiclayo|America Movil Peru S.A.C.|
+|13|193.33.157.24|8080|Syria|Aleppo|High Speed For Internet Services L.L.C|
+|14|157.20.253.165|8080|Indonesia|Jakarta|PT.Global Media Data Prima|
+|15|206.135.47.108|999|Mexico|Los Ramírez|GTT Americas|
+|16|202.145.5.208|8080|Indonesia|Semarang|PT Jala Lintas Media|
+|17|190.121.4.157|999|Chile|Rauco|Telefonica del Sur S.A.|
+|18|20.235.56.94|8080|India|Chennai|Microsoft Corporation|
+|19|203.150.172.151|8080|Thailand|Vadhana|Internet Thailand Company Ltd.|
+|20|165.154.7.156|8888|Hong Kong|Hong Kong|UCLOUD INFORMATION TECHNOLOGY (HK) LIMITED|
 
 
 
