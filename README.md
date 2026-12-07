@@ -13,9 +13,9 @@ Click the file format that you want and copy the URL.
 
 |File|Content|Count|
 |----|-------|-----|
-|[data.txt](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.txt)|`ip_address:port` combined (seperated new line)|395|
-|[data.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.json)|`ip, port`|395|
-|[data-with-geolocation.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data-with-geolocation.json)|`ip, port, geolocation`|395|
+|[data.txt](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.txt)|`ip_address:port` combined (seperated new line)|374|
+|[data.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.json)|`ip, port`|374|
+|[data-with-geolocation.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data-with-geolocation.json)|`ip, port, geolocation`|374|
 
 ## Sources
 
@@ -39,26 +39,26 @@ Click the file format that you want and copy the URL.
 
 |#|Ip|Port|Country|City|Internet Service Provider|
 |-|--|----|-------|----|-------------------------|
-|1|47.254.46.40|3128|United States|Minkler|Alibaba Cloud LLC|
-|2|20.98.234.24|8080|United States|Boydton|Microsoft Corporation|
-|3|36.64.44.51|8080|Indonesia|Depok|PT. Telekomunikasi Indonesia|
-|4|20.235.56.94|8080|India|Chennai|Microsoft Corporation|
-|5|165.225.66.42|11589|Switzerland|Zurich|Zscaler Switzerland GmbH|
-|6|202.58.65.5|8080|Indonesia|Colomadu|PT Mamura Inter Media|
-|7|165.101.230.76|8080|Indonesia|Jatibarang|PT Anugerah Cimanuk Raya|
-|8|165.154.7.156|8888|Hong Kong|Hong Kong|UCLOUD INFORMATION TECHNOLOGY (HK) LIMITED|
-|9|182.53.202.217|80|Thailand|Songkhla|TOT Public Company Limited|
-|10|103.103.8.222|8080|India|Chennai|F2h Networks Pvt Ltd|
-|11|103.4.76.237|1111|Indonesia|Bogor|PT Khazanah Net Indonesia|
-|12|85.117.61.120|8080|Georgia|Tbilisi|Caucasus Online Ltd.|
-|13|180.190.84.78|8082|Philippines|Makati City|Globe Telecom|
-|14|103.213.131.79|8085|Indonesia|Jakarta|PT. MNC Kabel Mediacom|
-|15|161.22.34.57|999|Venezuela|Caracas|THUNDERNET, C.A.|
-|16|198.199.86.11|3128|United States|North Bergen|DigitalOcean, LLC|
-|17|159.203.61.169|3128|Canada|Toronto|DigitalOcean, LLC|
-|18|110.39.156.195|8080|Pakistan|Renala Khurd|Wateen Telecom Limited|
-|19|87.192.231.122|3128|Uzbekistan|Tashkent|"Uzbektelekom" Joint Stock Company|
-|20|125.209.77.50|8082|Pakistan|Gojra|Multinet 125-77/24|
+|1|151.243.153.157|8118|United States|Seattle|Black Apple|
+|2|47.254.46.40|3128|United States|Minkler|Alibaba Cloud LLC|
+|3|157.66.50.125|1111|Indonesia|Rengasdengklok|PT BARAYA TELEKOMUNIKASI INDONESIA|
+|4|20.98.234.24|8080|United States|Boydton|Microsoft Corporation|
+|5|203.201.190.67|8080|Indonesia|Tulang Bawang Regency|PT WIRA HASTA JITU|
+|6|20.235.56.94|8080|India|Chennai|Microsoft Corporation|
+|7|38.41.0.116|999|Venezuela|Mérida|MDS TELECOM C.A.|
+|8|190.116.183.178|999|Peru|Chiclayo|America Movil Peru S.A.C.|
+|9|163.227.146.38|8080|Indonesia|Cianjur|PT EXA TELEKOMUNIKASI NUSANTARA|
+|10|200.36.152.6|999|Venezuela|Maracaibo|NAVEGANTE NETWORK, C.A.|
+|11|217.76.46.230|8080|Russia|Moscow|OOO NIIR-RadioNet|
+|12|101.255.120.77|8085|Indonesia|Central Jakarta|PT Remala Abadi|
+|13|195.205.134.1|8080|Poland|Białka Tatrzańska|Orange Polska Spolka Akcyjna|
+|14|38.226.243.191|8080|Indonesia|Cikampek|PT Putra Garsel Interkoneksi|
+|15|125.209.77.50|8082|Pakistan|Gojra|Multinet 125-77/24|
+|16|103.233.207.34|8080|Myanmar|Yangon|Global technology|
+|17|177.234.217.85|999|Ecuador|Quito|Ufinet Panama S.A.|
+|18|157.15.139.13|8080|Indonesia|Purworejo|PT Ring Media Nusantara|
+|19|122.3.77.180|8082|Philippines|Makati City|Philippine Long Distance Telephone Co.|
+|20|201.165.164.22|999|Mexico|Othón P. Blanco|Mega Cable, S.A. de C.V.|
 
 
 
