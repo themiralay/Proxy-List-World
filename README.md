@@ -13,9 +13,9 @@ Click the file format that you want and copy the URL.
 
 |File|Content|Count|
 |----|-------|-----|
-|[data.txt](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.txt)|`ip_address:port` combined (seperated new line)|687|
-|[data.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.json)|`ip, port`|687|
-|[data-with-geolocation.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data-with-geolocation.json)|`ip, port, geolocation`|687|
+|[data.txt](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.txt)|`ip_address:port` combined (seperated new line)|650|
+|[data.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.json)|`ip, port`|650|
+|[data-with-geolocation.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data-with-geolocation.json)|`ip, port, geolocation`|650|
 
 ## Sources
 
@@ -39,26 +39,26 @@ Click the file format that you want and copy the URL.
 
 |#|Ip|Port|Country|City|Internet Service Provider|
 |-|--|----|-------|----|-------------------------|
-|1|198.199.86.11|3128|United States|North Bergen|DigitalOcean, LLC|
-|2|159.203.61.169|3128|Canada|Toronto|DigitalOcean, LLC|
-|3|203.9.195.102|9000|Philippines|Zamboanga City|Go Wiser Corporation|
-|4|167.99.8.113|8006|United States|North Bergen|DigitalOcean, LLC|
-|5|124.106.107.229|3128|Philippines|Mandaluyong|Philippine Long Distance Telephone Co.|
+|1|124.106.107.229|3128|Philippines|Mandaluyong|Philippine Long Distance Telephone Co.|
+|2|198.199.86.11|3128|United States|North Bergen|DigitalOcean, LLC|
+|3|126.209.112.164|8082|Philippines|Hinapalanan|Infinivan Incorporated|
+|4|159.203.61.169|3128|Canada|Toronto|DigitalOcean, LLC|
+|5|147.161.246.34|10941|Switzerland|Zurich|Zscaler Switzerland GmbH|
 |6|147.161.246.34|10941|Switzerland|Zurich|Zscaler Switzerland GmbH|
 |7|147.161.246.34|10941|Switzerland|Zurich|Zscaler Switzerland GmbH|
 |8|147.161.246.34|10941|Switzerland|Zurich|Zscaler Switzerland GmbH|
 |9|147.161.246.34|10941|Switzerland|Zurich|Zscaler Switzerland GmbH|
 |10|147.161.246.34|10941|Switzerland|Zurich|Zscaler Switzerland GmbH|
-|11|126.209.112.164|8082|Philippines|Hinapalanan|Infinivan Incorporated|
+|11|147.161.246.34|10941|Switzerland|Zurich|Zscaler Switzerland GmbH|
 |12|147.161.246.34|10941|Switzerland|Zurich|Zscaler Switzerland GmbH|
-|13|147.161.246.34|10941|Switzerland|Zurich|Zscaler Switzerland GmbH|
-|14|147.161.246.34|10941|Switzerland|Zurich|Zscaler Switzerland GmbH|
-|15|102.244.78.61|8090|Cameroon|Garoua|Orange CAM INTERNET|
-|16|36.64.101.106|3128|Indonesia|Depok|PT. Telekomunikasi Indonesia|
-|17|125.209.80.146|8080|Pakistan|Karachi|Multinet 125-80/24|
-|18|38.156.23.169|999|Dominican Republic|Santo Domingo Este|Visnetwork SRL|
-|19|157.15.62.173|8080|Indonesia|Malang|AMAN ISP Customer Malang|
-|20|177.234.217.83|999|Ecuador|Quito|Ufinet Panama S.A.|
+|13|102.244.78.61|8090|Cameroon|Garoua|Orange CAM INTERNET|
+|14|102.244.78.61|8090|Cameroon|Garoua|Orange CAM INTERNET|
+|15|191.97.19.82|999|Venezuela|Guatire|INVERSIONES FRITZ 78 C.A.(WIFI SOLUTION)|
+|16|180.180.156.70|80|Thailand|Khwaeng Thung Song Hong|TOT Public Company Limited|
+|17|122.54.119.79|8080|Philippines|Makati City|Philippine Long Distance Telephone Co.|
+|18|163.227.87.123|5050|Philippines|Mabini|Clian Internet and I.T. Services|
+|19|102.244.78.61|8090|Cameroon|Garoua|Orange CAM INTERNET|
+|20|201.62.125.142|8080|Brazil|Rio Claro|Claro NXT Telecomunicacoes Ltda|
 
 
 
