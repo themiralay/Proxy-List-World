@@ -13,9 +13,9 @@ Click the file format that you want and copy the URL.
 
 |File|Content|Count|
 |----|-------|-----|
-|[data.txt](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.txt)|`ip_address:port` combined (seperated new line)|450|
-|[data.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.json)|`ip, port`|450|
-|[data-with-geolocation.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data-with-geolocation.json)|`ip, port, geolocation`|450|
+|[data.txt](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.txt)|`ip_address:port` combined (seperated new line)|423|
+|[data.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.json)|`ip, port`|423|
+|[data-with-geolocation.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data-with-geolocation.json)|`ip, port, geolocation`|423|
 
 ## Sources
 
@@ -39,26 +39,26 @@ Click the file format that you want and copy the URL.
 
 |#|Ip|Port|Country|City|Internet Service Provider|
 |-|--|----|-------|----|-------------------------|
-|1|198.199.86.11|3128|United States|North Bergen|DigitalOcean, LLC|
-|2|4.144.146.21|80|Singapore|Singapore|Microsoft Corporation|
-|3|159.203.61.169|3128|Canada|Toronto|DigitalOcean, LLC|
-|4|47.254.122.220|5443|United States|Minkler|Alibaba Cloud LLC|
-|5|203.201.190.41|8080|Indonesia|Tulang Bawang Regency|PT WIRA HASTA JITU|
-|6|180.191.34.111|8081|Philippines|Cabanatuan City|Globe Telecom|
-|7|170.244.91.1|999|Venezuela|San Francisco de Yare|WELLCOMM TECNOLOGÍA, C.A.|
-|8|38.194.250.66|999|Mexico|Comonfort|Cogent Communications|
-|9|5.39.255.142|8118|Germany|Frankfurt am Main|Anton Levin|
+|1|159.203.61.169|3128|Canada|Toronto|DigitalOcean, LLC|
+|2|198.199.86.11|3128|United States|North Bergen|DigitalOcean, LLC|
+|3|47.254.122.220|5443|United States|Minkler|Alibaba Cloud LLC|
+|4|203.201.190.41|8080|Indonesia|Tulang Bawang Regency|PT WIRA HASTA JITU|
+|5|102.244.78.61|8084|Cameroon|Garoua|Orange CAM INTERNET|
+|6|102.244.78.61|8084|Cameroon|Garoua|Orange CAM INTERNET|
+|7|190.97.226.89|999|Venezuela|Rubio|Viginet C.A|
+|8|110.74.206.40|8181|Cambodia|Phnom Penh|EZECOM CO., LTD.|
+|9|147.161.246.34|11495|Switzerland|Zurich|Zscaler Switzerland GmbH|
 |10|49.151.193.233|8080|Philippines|Baguio City|Philippine Long Distance Telephone Co.|
-|11|102.244.78.61|8085|Cameroon|Garoua|Orange CAM INTERNET|
-|12|202.152.134.202|8071|Indonesia|Yogyakarta|PT Jembatan Citra Nusantara|
-|13|102.244.78.61|8085|Cameroon|Garoua|Orange CAM INTERNET|
-|14|202.145.5.208|8080|Indonesia|Semarang|PT Jala Lintas Media|
-|15|202.138.238.209|9090|Indonesia|Garut|PT Melvar Lintasnusa|
-|16|122.54.119.79|8080|Philippines|Makati City|Philippine Long Distance Telephone Co.|
-|17|190.97.226.89|999|Venezuela|Rubio|Viginet C.A|
-|18|187.190.58.152|8081|Mexico|Culiacán|TOTAL PLAY TELECOMUNICACIONES, S.A.P.I. DE C.V.|
-|19|147.161.246.34|10152|Switzerland|Zurich|Zscaler Switzerland GmbH|
-|20|200.121.48.195|999|Peru|Pocollay|Telefonica del Peru|
+|11|20.98.234.24|8080|United States|Boydton|Microsoft Corporation|
+|12|79.98.32.97|8080|Turkey|Adana|High Speed For Internet Services L.L.C|
+|13|45.127.205.10|7777|Indonesia|Bogor|FORPRO|
+|14|1.20.101.23|80|Thailand|Phibun Mangsahan|TOT Public Company Limited|
+|15|154.18.255.118|1111|Indonesia|Karawang|PT Media Solusi Sukses|
+|16|110.39.41.11|8080|Pakistan|Lahore|Wateen Telecom Limited|
+|17|103.97.46.10|8080|India|New Delhi|Esto Media Private Limited|
+|18|202.145.5.208|8080|Indonesia|Semarang|PT Jala Lintas Media|
+|19|38.253.240.183|9191|Indonesia|Klaten|Cogent Communications|
+|20|178.165.42.166|3128|Ukraine|Kharkiv|Maxnet Ltd|
 
 
 
