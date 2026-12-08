@@ -13,9 +13,9 @@ Click the file format that you want and copy the URL.
 
 |File|Content|Count|
 |----|-------|-----|
-|[data.txt](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.txt)|`ip_address:port` combined (seperated new line)|587|
-|[data.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.json)|`ip, port`|587|
-|[data-with-geolocation.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data-with-geolocation.json)|`ip, port, geolocation`|587|
+|[data.txt](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.txt)|`ip_address:port` combined (seperated new line)|137|
+|[data.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.json)|`ip, port`|137|
+|[data-with-geolocation.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data-with-geolocation.json)|`ip, port, geolocation`|137|
 
 ## Sources
 
@@ -39,26 +39,26 @@ Click the file format that you want and copy the URL.
 
 |#|Ip|Port|Country|City|Internet Service Provider|
 |-|--|----|-------|----|-------------------------|
-|1|198.199.86.11|3128|United States|North Bergen|DigitalOcean, LLC|
-|2|20.235.56.94|8080|India|Chennai|Microsoft Corporation|
-|3|159.203.61.169|3128|Canada|Toronto|DigitalOcean, LLC|
-|4|20.98.234.24|8080|United States|Boydton|Microsoft Corporation|
-|5|20.235.56.94|8080|India|Chennai|Microsoft Corporation|
-|6|47.254.213.60|1081|Malaysia|Kuala Lumpur|Alibaba Cloud LLC|
-|7|47.254.213.60|1081|Malaysia|Kuala Lumpur|Alibaba Cloud LLC|
-|8|109.252.226.30|8080|Russia|Moscow|Moscow Local Telephone Network (OAO MGTS)|
+|1|159.203.61.169|3128|Canada|Toronto|DigitalOcean, LLC|
+|2|198.199.86.11|3128|United States|North Bergen|DigitalOcean, LLC|
+|3|20.235.56.94|8080|India|Chennai|Microsoft Corporation|
+|4|20.235.56.94|8080|India|Chennai|Microsoft Corporation|
+|5|20.98.234.24|8080|United States|Boydton|Microsoft Corporation|
+|6|115.85.88.18|8080|Indonesia|Jakarta|Sudirman Central Business District|
+|7|185.181.8.174|808|Netherlands|Amsterdam|Kamatera Inc|
+|8|180.190.84.213|8082|Philippines|Makati City|Globe Telecom|
 |9|102.244.78.61|8089|Cameroon|Garoua|Orange CAM INTERNET|
 |10|102.244.78.61|8089|Cameroon|Garoua|Orange CAM INTERNET|
 |11|102.244.78.61|8089|Cameroon|Garoua|Orange CAM INTERNET|
-|12|202.146.230.102|8080|Indonesia|Surabaya|PT Centrin Utama|
-|13|182.52.136.76|80|Thailand|Bangkok|TOT Public Company Limited|
-|14|107.191.40.150|2011|United States|Piscataway|The Constant Company|
-|15|158.58.187.50|8080|Iran|Tehran|Faraso Samaneh Pasargad Ltd.|
-|16|102.244.78.61|8089|Cameroon|Garoua|Orange CAM INTERNET|
-|17|45.232.0.2|8080|Argentina|San Miguel de Tucumán|Sistemas Informaticos S.A.S.|
-|18|119.93.172.191|8081|Philippines|Makati City|Philippine Long Distance Telephone Co.|
-|19|103.171.182.80|8080|Indonesia|Cileungsir|PT Hayat Teknologi Informatika|
-|20|147.161.246.34|11403|Switzerland|Zurich|Zscaler Switzerland GmbH|
+|12|163.227.87.123|5050|Philippines|Mabini|Clian Internet and I.T. Services|
+|13|102.244.78.61|8089|Cameroon|Garoua|Orange CAM INTERNET|
+|14|181.119.185.194|999|Ecuador|Guayaquil|Ufinet Panama S.A.|
+|15|173.212.207.102|1214|France|Lauterbourg|Contabo GmbH|
+|16|137.220.146.140|20000|Japan|Tokyo|CTG Server Ltd.|
+|17|115.147.31.8|8080|Philippines|Pasig|Philippine Long Distance Telephone Co.|
+|18|38.226.243.161|8080|Indonesia|Cikampek|PT Putra Garsel Interkoneksi|
+|19|206.135.38.38|999|Mexico|San Cristóbal de las Casas|GTT Americas|
+|20|204.168.225.55|8888|Finland|Helsinki|Hetzner Online GmbH|
 
 
 
