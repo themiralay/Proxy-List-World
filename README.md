@@ -13,9 +13,9 @@ Click the file format that you want and copy the URL.
 
 |File|Content|Count|
 |----|-------|-----|
-|[data.txt](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.txt)|`ip_address:port` combined (seperated new line)|206|
-|[data.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.json)|`ip, port`|206|
-|[data-with-geolocation.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data-with-geolocation.json)|`ip, port, geolocation`|206|
+|[data.txt](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.txt)|`ip_address:port` combined (seperated new line)|197|
+|[data.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.json)|`ip, port`|197|
+|[data-with-geolocation.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data-with-geolocation.json)|`ip, port, geolocation`|197|
 
 ## Sources
 
@@ -39,26 +39,26 @@ Click the file format that you want and copy the URL.
 
 |#|Ip|Port|Country|City|Internet Service Provider|
 |-|--|----|-------|----|-------------------------|
-|1|43.167.221.153|8080|Japan|Tokyo|Shenzhen Tencent Computer Systems Company Limited|
-|2|159.203.61.169|3128|Canada|Toronto|DigitalOcean, LLC|
-|3|198.199.86.11|3128|United States|North Bergen|DigitalOcean, LLC|
-|4|20.235.56.94|8080|India|Chennai|Microsoft Corporation|
-|5|137.220.146.140|20000|Japan|Tokyo|CTG Server Ltd.|
-|6|158.101.152.7|7890|Japan|Tokyo|Oracle Corporation|
-|7|180.190.84.213|8082|Philippines|Makati City|Globe Telecom|
-|8|34.43.46.91|443|United States|Mountain View|Google LLC|
-|9|103.76.12.158|8080|Indonesia|Bekasi|PT Mora Telematika Indonesia|
-|10|41.139.160.219|8105|Kenya|Nairobi|Converged services Eastern|
-|11|173.212.207.102|1214|France|Lauterbourg|Contabo GmbH|
-|12|131.221.65.109|8090|Argentina|San Miguel de Tucumán|Level Seven SRL|
-|13|182.253.40.39|8080|Indonesia|Surabaya|BIZNET|
-|14|163.223.78.87|3127|Indonesia|Jombang|PT Big Network Indonesia|
-|15|38.226.243.161|8080|Indonesia|Cikampek|PT Putra Garsel Interkoneksi|
-|16|218.223.166.155|8080|Japan|Chiyoda City|Family NET Japan Incorporated|
-|17|179.1.213.233|999|Colombia|Pereira|Internexa S.a. E.S.P|
-|18|165.154.162.73|8888|United States|Los Angeles|UCLOUD INFORMATION TECHNOLOGY (HK) LIMITED|
-|19|119.235.220.194|3128|Indonesia|Bekasi|PT. Mora Telematika Indonesia|
-|20|20.98.234.24|8080|United States|Boydton|Microsoft Corporation|
+|1|159.203.61.169|3128|Canada|Toronto|DigitalOcean, LLC|
+|2|198.199.86.11|3128|United States|North Bergen|DigitalOcean, LLC|
+|3|20.235.56.94|8080|India|Chennai|Microsoft Corporation|
+|4|36.37.180.40|8080|Cambodia|Phnom Penh|VIETTEL (CAMBODIA) PTE|
+|5|103.188.173.149|7777|Indonesia|Jakarta|PT Satria Digital Media|
+|6|141.11.31.20|2080|Switzerland|Zurich|GTHost|
+|7|34.43.46.91|80|United States|Mountain View|Google LLC|
+|8|187.249.92.247|999|Mexico|Soledad de Graciano Sánchez|Transtelco Inc|
+|9|180.183.178.238|8080|Thailand|Bangkok|Triple T Broadband Public Company Limited|
+|10|38.253.240.183|9191|Indonesia|Klaten|Cogent Communications|
+|11|218.223.166.155|8080|Japan|Chiyoda City|Family NET Japan Incorporated|
+|12|103.31.103.71|8080|Pakistan|Karachi|Cyber Internet Services Pakistan|
+|13|103.4.76.237|1111|Indonesia|Bogor|PT Khazanah Net Indonesia|
+|14|34.96.238.40|8080|Hong Kong|Hong Kong|Google LLC|
+|15|20.98.234.24|8080|United States|Boydton|Microsoft Corporation|
+|16|43.167.221.153|8080|Japan|Tokyo|Shenzhen Tencent Computer Systems Company Limited|
+|17|45.170.131.218|999|Paraguay|Ciudad del Este|Yassin Jaber|
+|18|20.235.56.94|8080|India|Chennai|Microsoft Corporation|
+|19|38.58.174.8|999|Mexico|Guadalupe Coté|Cogent Communications|
+|20|119.235.220.194|3128|Indonesia|Bekasi|PT. Mora Telematika Indonesia|
 
 
 
