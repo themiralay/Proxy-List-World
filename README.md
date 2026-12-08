@@ -13,9 +13,9 @@ Click the file format that you want and copy the URL.
 
 |File|Content|Count|
 |----|-------|-----|
-|[data.txt](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.txt)|`ip_address:port` combined (seperated new line)|118|
-|[data.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.json)|`ip, port`|118|
-|[data-with-geolocation.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data-with-geolocation.json)|`ip, port, geolocation`|118|
+|[data.txt](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.txt)|`ip_address:port` combined (seperated new line)|111|
+|[data.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.json)|`ip, port`|111|
+|[data-with-geolocation.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data-with-geolocation.json)|`ip, port, geolocation`|111|
 
 ## Sources
 
@@ -42,23 +42,23 @@ Click the file format that you want and copy the URL.
 |1|159.203.61.169|3128|Canada|Toronto|DigitalOcean, LLC|
 |2|198.199.86.11|3128|United States|North Bergen|DigitalOcean, LLC|
 |3|20.98.234.24|8080|United States|Boydton|Microsoft Corporation|
-|4|102.244.78.61|8083|Cameroon|Garoua|Orange CAM INTERNET|
+|4|158.58.187.50|8080|Iran|Tehran|Faraso Samaneh Pasargad Ltd.|
 |5|102.244.78.61|8083|Cameroon|Garoua|Orange CAM INTERNET|
-|6|185.181.8.174|808|Netherlands|Amsterdam|Kamatera Inc|
+|6|102.244.78.61|8083|Cameroon|Garoua|Orange CAM INTERNET|
 |7|102.244.78.61|8083|Cameroon|Garoua|Orange CAM INTERNET|
-|8|113.192.48.159|8080|Indonesia|Kresek|PT.Global Media Data Prima|
-|9|20.235.56.94|8080|India|Chennai|Microsoft Corporation|
-|10|103.155.196.178|8080|Indonesia|Sukabumi|JEMBATANDATA|
-|11|154.18.255.115|1111|Indonesia|Karawang|PT Media Solusi Sukses|
-|12|157.66.192.114|8080|Indonesia|Temanggung|PT Indotech Digitama Superlink|
-|13|38.76.251.238|999|Dominican Republic|Santo Domingo Oeste|Cogent Communications|
-|14|202.152.37.86|8080|Indonesia|Depok|PT Aplikanusa Lintasarta|
-|15|45.170.131.218|999|Paraguay|Ciudad del Este|Yassin Jaber|
-|16|148.222.136.64|999|Dominican Republic|Santo Domingo|BITNET DOMINICANA, S.R.L.|
-|17|203.217.169.26|8080|Cambodia|Phnom Penh|S.I Group|
-|18|38.210.160.159|8080|Costa Rica|San José|Comunicaciones Metropolitanas METROCOM, S.A.|
-|19|43.99.60.244|8089|Hong Kong|Hong Kong|Alibaba (US) Technology Co., Ltd.|
-|20|58.84.16.214|1231|Malaysia|Putrajaya|Extreme Broadband|
+|8|102.244.78.61|8083|Cameroon|Garoua|Orange CAM INTERNET|
+|9|102.244.78.61|8083|Cameroon|Garoua|Orange CAM INTERNET|
+|10|165.154.162.73|8888|United States|Los Angeles|UCLOUD INFORMATION TECHNOLOGY (HK) LIMITED|
+|11|20.235.56.94|8080|India|Chennai|Microsoft Corporation|
+|12|154.18.255.115|1111|Indonesia|Karawang|PT Media Solusi Sukses|
+|13|177.53.153.170|999|Peru|Lima|Moreno Yanoc Nemias Bernardo|
+|14|38.49.138.202|999|Mexico|Pachuquilla|IENTC S de RL de CV|
+|15|206.135.47.110|999|Mexico|Los Ramírez|GTT Americas|
+|16|38.76.251.238|999|Dominican Republic|Santo Domingo Oeste|Cogent Communications|
+|17|38.51.220.111|999|Venezuela|San Diego|Tecnoven Services C.A|
+|18|173.212.207.102|1214|France|Lauterbourg|Contabo GmbH|
+|19|45.170.131.218|999|Paraguay|Ciudad del Este|Yassin Jaber|
+|20|103.145.149.230|80|Indonesia|East Jakarta|PT. Indonesia Comnets Plus|
 
 
 
