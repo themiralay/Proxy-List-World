@@ -13,9 +13,9 @@ Click the file format that you want and copy the URL.
 
 |File|Content|Count|
 |----|-------|-----|
-|[data.txt](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.txt)|`ip_address:port` combined (seperated new line)|127|
-|[data.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.json)|`ip, port`|127|
-|[data-with-geolocation.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data-with-geolocation.json)|`ip, port, geolocation`|127|
+|[data.txt](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.txt)|`ip_address:port` combined (seperated new line)|233|
+|[data.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.json)|`ip, port`|233|
+|[data-with-geolocation.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data-with-geolocation.json)|`ip, port, geolocation`|233|
 
 ## Sources
 
@@ -39,26 +39,26 @@ Click the file format that you want and copy the URL.
 
 |#|Ip|Port|Country|City|Internet Service Provider|
 |-|--|----|-------|----|-------------------------|
-|1|4.144.146.21|80|Singapore|Singapore|Microsoft Corporation|
-|2|159.203.61.169|3128|Canada|Toronto|DigitalOcean, LLC|
-|3|47.254.213.60|1081|Malaysia|Kuala Lumpur|Alibaba Cloud LLC|
-|4|198.199.86.11|3128|United States|North Bergen|DigitalOcean, LLC|
-|5|20.98.234.24|8080|United States|Boydton|Microsoft Corporation|
-|6|167.99.8.113|8020|United States|North Bergen|DigitalOcean, LLC|
-|7|165.154.162.73|8888|United States|Los Angeles|UCLOUD INFORMATION TECHNOLOGY (HK) LIMITED|
-|8|8.219.97.248|80|Singapore|Singapore|Alibaba Cloud (Singapore) Private Limited|
-|9|20.235.56.94|8080|India|Chennai|Microsoft Corporation|
-|10|181.233.88.218|999|Venezuela|Cabimas|Colnetwork C.A.|
-|11|102.244.78.61|8090|Cameroon|Garoua|Orange CAM INTERNET|
-|12|102.244.78.61|8090|Cameroon|Garoua|Orange CAM INTERNET|
-|13|27.74.247.173|8080|Vietnam|Ho Chi Minh City|Newass2011xDSLHN|
-|14|23.132.28.60|3137|Canada|Montreal|Technologies Elixior|
-|15|165.22.99.36|8018|Singapore|Singapore|DigitalOcean, LLC|
-|16|202.5.47.60|1080|Bangladesh|Chittagong|BBTS-NEW|
-|17|47.254.213.60|1081|Malaysia|Kuala Lumpur|Alibaba Cloud LLC|
-|18|125.122.85.62|50000|China|Hangzhou|Chinanet|
-|19|151.243.153.157|8118|United States|Seattle|Black Apple|
-|20|206.135.47.106|999|Mexico|Los Ramírez|GTT Americas|
+|1|180.191.230.115|3128|Philippines|Talisay City|Globe Telecom|
+|2|198.199.86.11|3128|United States|North Bergen|DigitalOcean, LLC|
+|3|159.203.61.169|3128|Canada|Toronto|DigitalOcean, LLC|
+|4|20.98.234.24|8080|United States|Boydton|Microsoft Corporation|
+|5|167.99.8.113|8020|United States|North Bergen|DigitalOcean, LLC|
+|6|165.154.162.73|8888|United States|Los Angeles|UCLOUD INFORMATION TECHNOLOGY (HK) LIMITED|
+|7|165.22.99.36|8018|Singapore|Singapore|DigitalOcean, LLC|
+|8|20.235.56.94|8080|India|Chennai|Microsoft Corporation|
+|9|117.240.151.205|8080|India|New Delhi|Bharat Sanchar Nigam Ltd|
+|10|81.90.158.110|3128|Iran|Varāmīn|Afranet Co|
+|11|38.194.246.34|999|Mexico|Los Ramírez|Cogent Communications|
+|12|126.209.105.227|5050|Philippines|Manila|Infinivan Incorporated|
+|13|160.202.146.48|8080|Bangladesh|Paltan|Antaranga Dot Com Ltd|
+|14|181.78.94.47|999|Paraguay|Asunción|Ufinet Paraguay S.A|
+|15|69.75.140.157|8080|United States|Bellflower|Spectrum|
+|16|42.116.10.198|514|Vietnam|Ho Chi Minh City|FPT Telecom Company|
+|17|43.161.205.36|80|Hong Kong|Hong Kong|Shenzhen Tencent Computer Systems Company Limited|
+|18|103.248.206.73|8090|Bangladesh|Paltan|Mango Teleservices Limited|
+|19|216.49.115.7|8080|United States|Huntingburg|Perry-Spencer Communications, Inc.|
+|20|157.20.252.15|8833|Indonesia|Tanjung Pinang|PT.Global Media Data Prima|
 
 
 
