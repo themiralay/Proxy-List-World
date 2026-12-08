@@ -13,9 +13,9 @@ Click the file format that you want and copy the URL.
 
 |File|Content|Count|
 |----|-------|-----|
-|[data.txt](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.txt)|`ip_address:port` combined (seperated new line)|202|
-|[data.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.json)|`ip, port`|202|
-|[data-with-geolocation.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data-with-geolocation.json)|`ip, port, geolocation`|202|
+|[data.txt](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.txt)|`ip_address:port` combined (seperated new line)|220|
+|[data.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.json)|`ip, port`|220|
+|[data-with-geolocation.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data-with-geolocation.json)|`ip, port, geolocation`|220|
 
 ## Sources
 
@@ -41,24 +41,24 @@ Click the file format that you want and copy the URL.
 |-|--|----|-------|----|-------------------------|
 |1|159.203.61.169|3128|Canada|Toronto|DigitalOcean, LLC|
 |2|198.199.86.11|3128|United States|North Bergen|DigitalOcean, LLC|
-|3|45.194.3.132|8080|India|Noida|CtrlS|
-|4|20.235.56.94|8080|India|Chennai|Microsoft Corporation|
-|5|34.43.46.91|443|United States|Mountain View|Google LLC|
-|6|165.154.162.73|8888|United States|Los Angeles|UCLOUD INFORMATION TECHNOLOGY (HK) LIMITED|
-|7|102.244.78.61|8089|Cameroon|Garoua|Orange CAM INTERNET|
-|8|210.8.69.101|808|Australia|Forest Lodge|AAPT Limited|
-|9|158.58.187.50|8080|Iran|Tehran|Faraso Samaneh Pasargad Ltd.|
-|10|177.234.194.173|999|Ecuador|Guayaquil|Ufinet Panama S.A.|
-|11|218.100.23.130|8080|New Zealand|Karori|Vital Data Ltd|
-|12|122.54.223.187|5050|Philippines|Mandaluyong|Philippine Long Distance Telephone Co.|
-|13|103.97.141.85|8080|Indonesia|Cianjur|PT Jembatan Data Pangrango|
-|14|112.211.84.86|8585|Philippines|General Trias|Philippine Long Distance Telephone Co.|
-|15|112.202.230.201|8082|Philippines|Quezon City|Philippine Long Distance Telephone Co.|
-|16|119.93.199.43|3128|Philippines|Mandaluyong|Philippine Long Distance Telephone Co.|
-|17|20.98.234.24|8080|United States|Boydton|Microsoft Corporation|
-|18|45.172.142.38|999|Argentina|Mendoza|Techtron Argentina S.A.|
-|19|180.191.51.69|8082|Philippines|Tarlac City|Globe Telecom|
-|20|51.75.156.167|10011|Germany|Limburg an der Lahn|OVH SAS|
+|3|218.207.164.174|7890|China|Guangzhou|China Mobile communications corporation|
+|4|102.244.78.61|8089|Cameroon|Garoua|Orange CAM INTERNET|
+|5|102.244.78.61|8089|Cameroon|Garoua|Orange CAM INTERNET|
+|6|210.8.69.101|808|Australia|Forest Lodge|AAPT Limited|
+|7|34.43.46.91|80|United States|Mountain View|Google LLC|
+|8|1.10.133.83|8081|Thailand|Chiang Mai|TOT Public Company Limited|
+|9|222.252.14.70|8443|Vietnam|Hanoi|VietNam Post and Telecom Corporation|
+|10|179.1.213.233|999|Colombia|Pereira|Internexa S.a. E.S.P|
+|11|45.232.211.130|999|Chile|El Bosque|Nanotik Telecomunicaciones SPA|
+|12|4.144.146.21|80|Singapore|Singapore|Microsoft Corporation|
+|13|185.181.8.174|808|Netherlands|Amsterdam|Kamatera Inc|
+|14|20.235.56.94|8080|India|Chennai|Microsoft Corporation|
+|15|175.100.103.170|1256|Cambodia|Phnom Penh|VIETTEL (CAMBODIA) PTE., LTD|
+|16|103.147.134.178|8080|Indonesia|Pamekasan|PT.MURNI MAKMUR ABADI|
+|17|182.52.136.43|80|Thailand|Bangkok|TOT Public Company Limited|
+|18|20.98.234.24|8080|United States|Boydton|Microsoft Corporation|
+|19|191.102.109.113|999|Colombia|Quibdó|TV AZTECA SUCURSAL COLOMBIA|
+|20|182.52.113.85|443|Thailand|Bangkok|TOT Public Company Limited|
 
 
 
