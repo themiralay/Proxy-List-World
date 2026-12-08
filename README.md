@@ -13,9 +13,9 @@ Click the file format that you want and copy the URL.
 
 |File|Content|Count|
 |----|-------|-----|
-|[data.txt](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.txt)|`ip_address:port` combined (seperated new line)|490|
-|[data.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.json)|`ip, port`|490|
-|[data-with-geolocation.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data-with-geolocation.json)|`ip, port, geolocation`|490|
+|[data.txt](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.txt)|`ip_address:port` combined (seperated new line)|465|
+|[data.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.json)|`ip, port`|465|
+|[data-with-geolocation.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data-with-geolocation.json)|`ip, port, geolocation`|465|
 
 ## Sources
 
@@ -39,23 +39,23 @@ Click the file format that you want and copy the URL.
 
 |#|Ip|Port|Country|City|Internet Service Provider|
 |-|--|----|-------|----|-------------------------|
-|1|43.167.221.153|8080|Japan|Tokyo|Shenzhen Tencent Computer Systems Company Limited|
-|2|203.86.122.227|3128|Hong Kong|Hong Kong|China Telecom Global Limited|
-|3|159.203.61.169|3128|Canada|Toronto|DigitalOcean, LLC|
-|4|198.199.86.11|3128|United States|North Bergen|DigitalOcean, LLC|
+|1|159.203.61.169|3128|Canada|Toronto|DigitalOcean, LLC|
+|2|198.199.86.11|3128|United States|North Bergen|DigitalOcean, LLC|
+|3|203.86.122.227|3128|Hong Kong|Hong Kong|China Telecom Global Limited|
+|4|43.161.205.36|80|Hong Kong|Hong Kong|Shenzhen Tencent Computer Systems Company Limited|
 |5|204.168.225.55|8888|Finland|Helsinki|Hetzner Online GmbH|
-|6|203.190.53.177|8080|Indonesia|Bandung|PT POWER TELECOM|
-|7|102.244.78.61|8082|Cameroon|Garoua|Orange CAM INTERNET|
-|8|102.244.78.61|8082|Cameroon|Garoua|Orange CAM INTERNET|
-|9|102.244.78.61|8082|Cameroon|Garoua|Orange CAM INTERNET|
-|10|102.244.78.61|8082|Cameroon|Garoua|Orange CAM INTERNET|
-|11|43.161.205.36|80|Hong Kong|Hong Kong|Shenzhen Tencent Computer Systems Company Limited|
-|12|111.119.162.248|10988|Pakistan|Tando Adam|Connect Communication|
-|13|34.43.46.91|443|United States|Mountain View|Google LLC|
-|14|158.101.152.7|7890|Japan|Tokyo|Oracle Corporation|
-|15|147.161.246.34|10941|Switzerland|Zurich|Zscaler Switzerland GmbH|
+|6|102.244.78.61|8090|Cameroon|Garoua|Orange CAM INTERNET|
+|7|102.244.78.61|8090|Cameroon|Garoua|Orange CAM INTERNET|
+|8|102.244.78.61|8090|Cameroon|Garoua|Orange CAM INTERNET|
+|9|163.227.248.51|8818|Indonesia|Sukabumi|PT Rajasa Sinergi Komunikasi|
+|10|185.181.8.174|808|Netherlands|Amsterdam|Kamatera Inc|
+|11|102.244.78.61|8090|Cameroon|Garoua|Orange CAM INTERNET|
+|12|165.154.162.73|8888|United States|Los Angeles|UCLOUD INFORMATION TECHNOLOGY (HK) LIMITED|
+|13|180.191.233.16|8085|Philippines|Davao City|Globe Telecom|
+|14|201.4.65.9|8080|Turkey|Adana|High Speed For Internet Services L.L.C|
+|15|182.52.113.57|80|Thailand|Bangkok|TOT Public Company Limited|
 |16|147.161.246.34|10941|Switzerland|Zurich|Zscaler Switzerland GmbH|
-|17|165.154.7.156|8888|Hong Kong|Hong Kong|UCLOUD INFORMATION TECHNOLOGY (HK) LIMITED|
+|17|147.161.246.34|10941|Switzerland|Zurich|Zscaler Switzerland GmbH|
 |18|147.161.246.34|10941|Switzerland|Zurich|Zscaler Switzerland GmbH|
 |19|147.161.246.34|10941|Switzerland|Zurich|Zscaler Switzerland GmbH|
 |20|147.161.246.34|10941|Switzerland|Zurich|Zscaler Switzerland GmbH|
