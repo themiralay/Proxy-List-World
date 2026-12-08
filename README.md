@@ -13,9 +13,9 @@ Click the file format that you want and copy the URL.
 
 |File|Content|Count|
 |----|-------|-----|
-|[data.txt](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.txt)|`ip_address:port` combined (seperated new line)|226|
-|[data.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.json)|`ip, port`|226|
-|[data-with-geolocation.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data-with-geolocation.json)|`ip, port, geolocation`|226|
+|[data.txt](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.txt)|`ip_address:port` combined (seperated new line)|209|
+|[data.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.json)|`ip, port`|209|
+|[data-with-geolocation.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data-with-geolocation.json)|`ip, port, geolocation`|209|
 
 ## Sources
 
@@ -41,24 +41,24 @@ Click the file format that you want and copy the URL.
 |-|--|----|-------|----|-------------------------|
 |1|159.203.61.169|3128|Canada|Toronto|DigitalOcean, LLC|
 |2|198.199.86.11|3128|United States|North Bergen|DigitalOcean, LLC|
-|3|43.161.205.36|80|Hong Kong|Hong Kong|Shenzhen Tencent Computer Systems Company Limited|
-|4|20.98.234.24|8080|United States|Boydton|Microsoft Corporation|
-|5|43.161.205.36|80|Hong Kong|Hong Kong|Shenzhen Tencent Computer Systems Company Limited|
-|6|20.235.56.94|8080|India|Chennai|Microsoft Corporation|
-|7|103.124.138.149|8080|Indonesia|Pasarkemis|Global Media Data Prima|
-|8|165.154.162.73|8888|United States|Los Angeles|UCLOUD INFORMATION TECHNOLOGY (HK) LIMITED|
-|9|202.21.124.132|1011|Mongolia|Ulan Bator|Mobinet LLC|
-|10|34.43.46.91|80|United States|Mountain View|Google LLC|
-|11|103.112.163.131|8080|Indonesia|Jakarta|24AS|
-|12|102.244.78.61|8089|Cameroon|Garoua|Orange CAM INTERNET|
-|13|102.244.78.61|8089|Cameroon|Garoua|Orange CAM INTERNET|
-|14|43.167.221.153|8080|Japan|Tokyo|Shenzhen Tencent Computer Systems Company Limited|
-|15|102.244.78.61|8089|Cameroon|Garoua|Orange CAM INTERNET|
-|16|170.244.91.1|999|Venezuela|San Francisco de Yare|WELLCOMM TECNOLOGÍA, C.A.|
-|17|185.181.8.174|808|Netherlands|Amsterdam|Kamatera Inc|
-|18|161.49.87.222|8095|Philippines|Pasig|Converge ICT Solution Inc|
-|19|141.11.31.20|2080|Switzerland|Zurich|GTHost|
-|20|107.191.40.150|2011|United States|Piscataway|The Constant Company|
+|3|38.211.24.26|8091|Indonesia|Bandung|PT Putra Garsel Interkoneksi|
+|4|1.20.178.208|80|Thailand|Pattaya|TOT Public Company Limited|
+|5|20.98.234.24|8080|United States|Boydton|Microsoft Corporation|
+|6|185.225.41.228|7890|Syria|Homs|sy-samaweb|
+|7|190.14.224.244|999|Colombia|Candelaria|Media Commerce Partners S.A|
+|8|190.97.250.230|999|Venezuela|Valle de La Pascua|Viginet C.A|
+|9|38.41.0.116|999|Venezuela|Mérida|MDS TELECOM C.A.|
+|10|1.20.178.201|80|Thailand|Pattaya|TOT Public Company Limited|
+|11|103.171.255.178|8080|Indonesia|Sleman|PT Zona Kolektif Indonesia|
+|12|20.235.56.94|8080|India|Chennai|Microsoft Corporation|
+|13|201.4.68.243|8080|Turkey|Adana|High Speed For Internet Services L.L.C|
+|14|34.43.46.91|80|United States|Mountain View|Google LLC|
+|15|34.43.46.91|80|United States|Mountain View|Google LLC|
+|16|41.90.103.85|8080|Kenya|Nairobi|Safaricom Limited|
+|17|62.220.129.81|8080|Switzerland|Lausanne|Saitis Network, N.Desir|
+|18|158.58.187.50|8080|Iran|Tehran|Faraso Samaneh Pasargad Ltd.|
+|19|102.216.117.18|8080|Kenya|Marsabit|Savenet Networks|
+|20|180.190.80.200|3128|Philippines|Cagayan de Oro|Globe Telecom|
 
 
 
