@@ -13,9 +13,9 @@ Click the file format that you want and copy the URL.
 
 |File|Content|Count|
 |----|-------|-----|
-|[data.txt](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.txt)|`ip_address:port` combined (seperated new line)|696|
-|[data.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.json)|`ip, port`|696|
-|[data-with-geolocation.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data-with-geolocation.json)|`ip, port, geolocation`|696|
+|[data.txt](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.txt)|`ip_address:port` combined (seperated new line)|678|
+|[data.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.json)|`ip, port`|678|
+|[data-with-geolocation.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data-with-geolocation.json)|`ip, port, geolocation`|678|
 
 ## Sources
 
@@ -39,16 +39,16 @@ Click the file format that you want and copy the URL.
 
 |#|Ip|Port|Country|City|Internet Service Provider|
 |-|--|----|-------|----|-------------------------|
-|1|203.86.122.227|3128|Hong Kong|Hong Kong|China Telecom Global Limited|
+|1|159.203.61.169|3128|Canada|Toronto|DigitalOcean, LLC|
 |2|198.199.86.11|3128|United States|North Bergen|DigitalOcean, LLC|
-|3|159.203.61.169|3128|Canada|Toronto|DigitalOcean, LLC|
-|4|20.235.56.94|8080|India|Chennai|Microsoft Corporation|
-|5|107.191.40.150|2011|United States|Piscataway|The Constant Company|
+|3|20.235.56.94|8080|India|Chennai|Microsoft Corporation|
+|4|20.98.234.24|8080|United States|Boydton|Microsoft Corporation|
+|5|20.235.56.94|8080|India|Chennai|Microsoft Corporation|
 |6|20.98.234.24|8080|United States|Boydton|Microsoft Corporation|
-|7|20.98.234.24|8080|United States|Boydton|Microsoft Corporation|
-|8|20.235.56.94|8080|India|Chennai|Microsoft Corporation|
-|9|145.220.227.24|8080|The Netherlands|Utrecht|SURFnet III d|
-|10|165.154.7.156|8888|Hong Kong|Hong Kong|UCLOUD INFORMATION TECHNOLOGY (HK) LIMITED|
+|7|145.220.227.24|8080|The Netherlands|Utrecht|SURFnet III d|
+|8|165.154.162.73|8888|United States|Los Angeles|UCLOUD INFORMATION TECHNOLOGY (HK) LIMITED|
+|9|42.117.87.239|8080|Vietnam|Ho Chi Minh City|FPT Telecom Company|
+|10|203.86.122.227|3128|Hong Kong|Hong Kong|China Telecom Global Limited|
 |11|147.161.246.34|11403|Switzerland|Zurich|Zscaler Switzerland GmbH|
 |12|147.161.246.34|11403|Switzerland|Zurich|Zscaler Switzerland GmbH|
 |13|147.161.246.34|11403|Switzerland|Zurich|Zscaler Switzerland GmbH|
