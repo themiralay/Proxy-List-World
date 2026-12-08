@@ -41,24 +41,24 @@ Click the file format that you want and copy the URL.
 |-|--|----|-------|----|-------------------------|
 |1|159.203.61.169|3128|Canada|Toronto|DigitalOcean, LLC|
 |2|198.199.86.11|3128|United States|North Bergen|DigitalOcean, LLC|
-|3|20.235.56.94|8080|India|Chennai|Microsoft Corporation|
-|4|20.98.234.24|8080|United States|Boydton|Microsoft Corporation|
-|5|102.244.78.61|8090|Cameroon|Garoua|Orange CAM INTERNET|
-|6|185.181.8.174|808|Netherlands|Amsterdam|Kamatera Inc|
-|7|182.253.121.79|8080|Indonesia|Bandung|BIZNET|
-|8|218.100.23.130|8080|New Zealand|Karori|Vital Data Ltd|
-|9|173.212.207.102|1214|France|Lauterbourg|Contabo GmbH|
-|10|126.209.13.13|8087|Philippines|Manila|Infinivan Incorporated|
-|11|34.43.46.91|80|United States|Mountain View|Google LLC|
-|12|158.247.125.5|9443|Colombia|Bogotá|Oracle Corporation|
-|13|43.167.221.153|8080|Japan|Tokyo|Shenzhen Tencent Computer Systems Company Limited|
-|14|103.174.123.5|8089|Indonesia|Sumedang|PT Jaya Sejahtra Nugraha|
-|15|45.167.125.4|999|Colombia|Popayán|Sepcom Comunicaciones SAS|
-|16|66.253.75.128|999|Mexico|Degollado|GTT Americas|
-|17|45.65.226.40|999|Argentina|Buenos Aires|Solution LAN S.A|
-|18|124.106.83.244|8083|Philippines|Quezon City|Philippine Long Distance Telephone Co.|
-|19|201.4.69.45|8080|Turkey|Kilis|High Speed For Internet Services L.L.C|
-|20|218.100.23.130|8080|New Zealand|Karori|Vital Data Ltd|
+|3|20.98.234.24|8080|United States|Boydton|Microsoft Corporation|
+|4|20.235.56.94|8080|India|Chennai|Microsoft Corporation|
+|5|167.99.90.16|10000|United Kingdom|Slough|DigitalOcean, LLC|
+|6|151.253.146.146|8080|United Arab Emirates|Abu Dhabi|EMIRATES TELECOMMUNICATIONS GROUP COMPANY (ETISALAT GROUP) PJSC|
+|7|102.244.78.61|8089|Cameroon|Garoua|Orange CAM INTERNET|
+|8|102.244.78.61|8089|Cameroon|Garoua|Orange CAM INTERNET|
+|9|102.244.78.61|8089|Cameroon|Garoua|Orange CAM INTERNET|
+|10|158.58.187.50|8080|Iran|Tehran|Faraso Samaneh Pasargad Ltd.|
+|11|102.244.78.61|8089|Cameroon|Garoua|Orange CAM INTERNET|
+|12|185.181.8.174|808|Netherlands|Amsterdam|Kamatera Inc|
+|13|103.98.117.126|8080|Indonesia|Pinrang|TESOLCITYNET|
+|14|161.22.33.72|999|Venezuela|Caracas|THUNDERNET, C.A|
+|15|103.27.177.187|808|Hong Kong|Mong Kok|HONG KONG KOWLOON TELECOMMUNICATIONS CO., LIMITED|
+|16|165.154.162.73|8888|United States|Los Angeles|UCLOUD INFORMATION TECHNOLOGY (HK) LIMITED|
+|17|43.167.221.153|8080|Japan|Tokyo|Shenzhen Tencent Computer Systems Company Limited|
+|18|158.101.152.7|7890|Japan|Tokyo|Oracle Corporation|
+|19|77.42.95.221|8888|Finland|Helsinki|Hetzner Online GmbH|
+|20|102.244.78.61|8089|Cameroon|Garoua|Orange CAM INTERNET|
 
 
 
