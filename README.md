@@ -13,9 +13,9 @@ Click the file format that you want and copy the URL.
 
 |File|Content|Count|
 |----|-------|-----|
-|[data.txt](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.txt)|`ip_address:port` combined (seperated new line)|406|
-|[data.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.json)|`ip, port`|406|
-|[data-with-geolocation.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data-with-geolocation.json)|`ip, port, geolocation`|406|
+|[data.txt](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.txt)|`ip_address:port` combined (seperated new line)|415|
+|[data.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.json)|`ip, port`|415|
+|[data-with-geolocation.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data-with-geolocation.json)|`ip, port, geolocation`|415|
 
 ## Sources
 
@@ -39,26 +39,26 @@ Click the file format that you want and copy the URL.
 
 |#|Ip|Port|Country|City|Internet Service Provider|
 |-|--|----|-------|----|-------------------------|
-|1|203.86.122.227|3128|Hong Kong|Hong Kong|China Telecom Global Limited|
-|2|43.167.221.153|8080|Japan|Tokyo|Shenzhen Tencent Computer Systems Company Limited|
-|3|159.203.61.169|3128|Canada|Toronto|DigitalOcean, LLC|
-|4|198.199.86.11|3128|United States|North Bergen|DigitalOcean, LLC|
-|5|165.154.7.156|8888|Hong Kong|Hong Kong|UCLOUD INFORMATION TECHNOLOGY (HK) LIMITED|
-|6|20.235.56.94|8080|India|Chennai|Microsoft Corporation|
-|7|102.244.78.61|8083|Cameroon|Garoua|Orange CAM INTERNET|
-|8|102.244.78.61|8083|Cameroon|Garoua|Orange CAM INTERNET|
-|9|102.244.78.61|8083|Cameroon|Garoua|Orange CAM INTERNET|
-|10|102.244.78.61|8083|Cameroon|Garoua|Orange CAM INTERNET|
-|11|102.244.78.61|8083|Cameroon|Garoua|Orange CAM INTERNET|
-|12|125.209.110.83|39617|Pakistan|Karachi|Multinet 125-110/24|
-|13|34.43.46.91|443|United States|Mountain View|Google LLC|
-|14|102.244.78.61|8083|Cameroon|Garoua|Orange CAM INTERNET|
-|15|47.254.122.220|5443|United States|Minkler|Alibaba Cloud LLC|
-|16|34.43.46.91|443|United States|Mountain View|Google LLC|
-|17|185.181.8.174|808|Netherlands|Amsterdam|Kamatera Inc|
-|18|154.62.127.129|999|Venezuela|Valencia|Cogent Communications|
-|19|103.165.212.26|8080|Indonesia|Surabaya|PT iForte Global Internet|
-|20|206.135.38.38|999|Mexico|San Cristóbal de las Casas|GTT Americas|
+|1|198.199.86.11|3128|United States|North Bergen|DigitalOcean, LLC|
+|2|159.203.61.169|3128|Canada|Toronto|DigitalOcean, LLC|
+|3|203.86.122.227|3128|Hong Kong|Hong Kong|China Telecom Global Limited|
+|4|34.43.46.91|443|United States|Mountain View|Google LLC|
+|5|182.52.113.57|80|Thailand|Bangkok|TOT Public Company Limited|
+|6|185.181.8.174|808|Netherlands|Amsterdam|Kamatera Inc|
+|7|200.59.191.146|999|Venezuela|Trujillo|TotalCom Venezuela C.A.|
+|8|34.43.46.91|443|United States|Mountain View|Google LLC|
+|9|38.76.138.46|999|Venezuela|Caracas|CORPORACIÓN GALA IT C.A|
+|10|47.254.122.220|5443|United States|Minkler|Alibaba Cloud LLC|
+|11|102.213.179.210|8080|Kenya|Nairobi|NEXT THING NETWORKS Limited|
+|12|20.98.234.24|8080|United States|Boydton|Microsoft Corporation|
+|13|165.154.162.73|8888|United States|Los Angeles|UCLOUD INFORMATION TECHNOLOGY (HK) LIMITED|
+|14|173.212.207.102|1214|France|Lauterbourg|Contabo GmbH|
+|15|46.10.209.230|8080|Bulgaria|Sofia|BTC-BROADBAND|
+|16|206.135.47.108|999|Mexico|Los Ramírez|GTT Americas|
+|17|2.26.234.4|8080|Indonesia|Jakarta|PT. Fiber Networks Indonesia|
+|18|147.161.246.34|10941|Switzerland|Zurich|Zscaler Switzerland GmbH|
+|19|147.161.246.34|10941|Switzerland|Zurich|Zscaler Switzerland GmbH|
+|20|147.161.246.34|10941|Switzerland|Zurich|Zscaler Switzerland GmbH|
 
 
 
