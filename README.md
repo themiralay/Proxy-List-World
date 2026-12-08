@@ -13,9 +13,9 @@ Click the file format that you want and copy the URL.
 
 |File|Content|Count|
 |----|-------|-----|
-|[data.txt](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.txt)|`ip_address:port` combined (seperated new line)|186|
-|[data.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.json)|`ip, port`|186|
-|[data-with-geolocation.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data-with-geolocation.json)|`ip, port, geolocation`|186|
+|[data.txt](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.txt)|`ip_address:port` combined (seperated new line)|179|
+|[data.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.json)|`ip, port`|179|
+|[data-with-geolocation.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data-with-geolocation.json)|`ip, port, geolocation`|179|
 
 ## Sources
 
@@ -39,26 +39,26 @@ Click the file format that you want and copy the URL.
 
 |#|Ip|Port|Country|City|Internet Service Provider|
 |-|--|----|-------|----|-------------------------|
-|1|159.203.61.169|3128|Canada|Toronto|DigitalOcean, LLC|
-|2|47.254.213.60|1081|Malaysia|Kuala Lumpur|Alibaba Cloud LLC|
+|1|34.96.238.40|8080|Hong Kong|Hong Kong|Google LLC|
+|2|159.203.61.169|3128|Canada|Toronto|DigitalOcean, LLC|
 |3|198.199.86.11|3128|United States|North Bergen|DigitalOcean, LLC|
 |4|47.254.213.60|1081|Malaysia|Kuala Lumpur|Alibaba Cloud LLC|
-|5|34.96.238.40|8080|Hong Kong|Hong Kong|Google LLC|
-|6|163.227.146.38|8080|Indonesia|Cianjur|PT EXA TELEKOMUNIKASI NUSANTARA|
-|7|103.213.131.79|8085|Indonesia|Jakarta|PT. MNC Kabel Mediacom|
-|8|185.181.8.174|808|Netherlands|Amsterdam|Kamatera Inc|
+|5|47.254.213.60|1081|Malaysia|Kuala Lumpur|Alibaba Cloud LLC|
+|6|34.65.99.32|3128|Switzerland|Zurich|Google LLC|
+|7|185.181.8.174|808|Netherlands|Amsterdam|Kamatera Inc|
+|8|102.244.78.61|8090|Cameroon|Garoua|Orange CAM INTERNET|
 |9|102.244.78.61|8090|Cameroon|Garoua|Orange CAM INTERNET|
 |10|212.200.223.89|8080|Serbia|Novi Sad|TELEKOM SRBIJA a.d.|
-|11|210.8.69.101|808|Australia|Forest Lodge|AAPT Limited|
-|12|158.247.125.5|9443|Colombia|Bogotá|Oracle Corporation|
-|13|41.78.170.178|8040|Tanzania|Moshi|Habari Node Public Limited|
-|14|151.243.153.157|8118|United States|Seattle|Black Apple|
-|15|160.25.222.205|8181|Indonesia|Kurungannyawa|PT Telemedia Prima Nusantara|
-|16|4.144.146.21|80|Singapore|Singapore|Microsoft Corporation|
-|17|165.22.99.36|8011|Singapore|Singapore|DigitalOcean, LLC|
-|18|89.251.21.165|8080|Turkey|Kilis|High Speed For Internet Services L.L.C|
-|19|20.235.56.94|8080|India|Chennai|Microsoft Corporation|
-|20|167.99.8.113|8018|United States|North Bergen|DigitalOcean, LLC|
+|11|38.226.243.145|8080|Indonesia|Santosa|PT Putra Garsel Interkoneksi|
+|12|1.4.141.42|80|Thailand|Khwaeng Thung Song Hong|TOT Public Company Limited|
+|13|173.205.202.225|8181|United States|Frankton|Swayzee Telephone Company, Inc.|
+|14|203.28.53.55|8090|Indonesia|Sungguminasa|PT DELTA SKY TECH|
+|15|119.93.151.254|8081|Philippines|Palian|Philippine Long Distance Telephone Co.|
+|16|158.247.125.5|9443|Colombia|Bogotá|Oracle Corporation|
+|17|4.144.146.21|80|Singapore|Singapore|Microsoft Corporation|
+|18|38.224.32.188|999|Venezuela|Valera|SPEEDNET, C.A|
+|19|167.99.8.113|8018|United States|North Bergen|DigitalOcean, LLC|
+|20|20.235.56.94|8080|India|Chennai|Microsoft Corporation|
 
 
 
