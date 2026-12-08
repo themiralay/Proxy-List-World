@@ -13,9 +13,9 @@ Click the file format that you want and copy the URL.
 
 |File|Content|Count|
 |----|-------|-----|
-|[data.txt](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.txt)|`ip_address:port` combined (seperated new line)|484|
-|[data.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.json)|`ip, port`|484|
-|[data-with-geolocation.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data-with-geolocation.json)|`ip, port, geolocation`|484|
+|[data.txt](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.txt)|`ip_address:port` combined (seperated new line)|533|
+|[data.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.json)|`ip, port`|533|
+|[data-with-geolocation.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data-with-geolocation.json)|`ip, port, geolocation`|533|
 
 ## Sources
 
@@ -41,22 +41,22 @@ Click the file format that you want and copy the URL.
 |-|--|----|-------|----|-------------------------|
 |1|203.86.122.227|3128|Hong Kong|Hong Kong|China Telecom Global Limited|
 |2|159.203.61.169|3128|Canada|Toronto|DigitalOcean, LLC|
-|3|198.199.86.11|3128|United States|North Bergen|DigitalOcean, LLC|
-|4|20.235.56.94|8080|India|Chennai|Microsoft Corporation|
+|3|20.235.56.94|8080|India|Chennai|Microsoft Corporation|
+|4|198.199.86.11|3128|United States|North Bergen|DigitalOcean, LLC|
 |5|20.98.234.24|8080|United States|Boydton|Microsoft Corporation|
-|6|20.235.56.94|8080|India|Chennai|Microsoft Corporation|
-|7|158.247.125.5|9443|Colombia|Bogotá|Oracle Corporation|
-|8|101.255.151.89|8181|Indonesia|North Jakarta|PT Remala Abadi|
-|9|124.217.33.148|8082|Philippines|Lucena City|Philippine Long Distance Telephone Co.|
-|10|157.15.40.253|7777|Indonesia|Madiun|PT Trisari Data Indonusa|
-|11|158.101.152.7|7890|Japan|Tokyo|Oracle Corporation|
-|12|192.232.48.21|8181|Indonesia|Pringsewu|PT Axindo Infinitas Network|
-|13|200.236.76.219|999|Mexico|Carichí|Alestra, S. de R.L. de C.V.|
-|14|101.36.112.205|1081|Hong Kong|Hong Kong|UCLOUD INFORMATION TECHNOLOGY (HK) LIMITED|
+|6|49.0.79.138|8080|Thailand|Bangkok|AIS-Fibre|
+|7|20.235.56.94|8080|India|Chennai|Microsoft Corporation|
+|8|158.101.152.7|7890|Japan|Tokyo|Oracle Corporation|
+|9|34.43.46.91|443|United States|Mountain View|Google LLC|
+|10|36.66.121.131|8080|Indonesia|East Jakarta|Telekomunikasi Indonesia|
+|11|158.247.125.5|9443|Colombia|Bogotá|Oracle Corporation|
+|12|103.98.118.14|8080|Indonesia|Mamuju|TESOLCITYNET|
+|13|102.244.78.61|8090|Cameroon|Garoua|Orange CAM INTERNET|
+|14|102.244.78.61|8090|Cameroon|Garoua|Orange CAM INTERNET|
 |15|147.161.246.34|10941|Switzerland|Zurich|Zscaler Switzerland GmbH|
-|16|38.188.63.169|8080|Indonesia|Margasari|PT Nesta Indo Media|
-|17|102.244.78.61|8082|Cameroon|Garoua|Orange CAM INTERNET|
-|18|102.244.78.61|8082|Cameroon|Garoua|Orange CAM INTERNET|
+|16|147.161.246.34|10941|Switzerland|Zurich|Zscaler Switzerland GmbH|
+|17|147.161.246.34|10941|Switzerland|Zurich|Zscaler Switzerland GmbH|
+|18|147.161.246.34|10941|Switzerland|Zurich|Zscaler Switzerland GmbH|
 |19|147.161.246.34|10941|Switzerland|Zurich|Zscaler Switzerland GmbH|
 |20|147.161.246.34|10941|Switzerland|Zurich|Zscaler Switzerland GmbH|
 
