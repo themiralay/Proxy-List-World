@@ -4,7 +4,7 @@
 It is a lightweight project that, every 10 minutes, scrapes lots of free-proxy sites, validates if it works, and serves a clean proxy list.
 
 
-> Scraper found **3745** proxies at the latest update. Usable proxies are below.
+> Scraper found **3646** proxies at the latest update. Usable proxies are below.
 
 ## Usage
 
@@ -13,9 +13,9 @@ Click the file format that you want and copy the URL.
 
 |File|Content|Count|
 |----|-------|-----|
-|[data.txt](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.txt)|`ip_address:port` combined (seperated new line)|111|
-|[data.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.json)|`ip, port`|111|
-|[data-with-geolocation.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data-with-geolocation.json)|`ip, port, geolocation`|111|
+|[data.txt](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.txt)|`ip_address:port` combined (seperated new line)|89|
+|[data.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.json)|`ip, port`|89|
+|[data-with-geolocation.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data-with-geolocation.json)|`ip, port, geolocation`|89|
 
 ## Sources
 
@@ -29,7 +29,7 @@ Click the file format that you want and copy the URL.
 |[vpnoverview.com](https://vpnoverview.com/privacy/anonymous-browsing/free-proxy-servers)|0|🚫|
 |[proxyscan.io](https://www.proxyscan.io)|0|🚫|
 |[proxylist.geonode.com](https://proxylist.geonode.com/api/proxy-list?limit=300&page=1&sort_by=lastChecked&sort_type=desc&protocols=http,https)|300|✅|
-|[proxyscrape.com](https://api.proxyscrape.com/v2/?request=displayproxies&protocol=http&timeout=10000&country=all&ssl=all&anonymity=all)|280|✅|
+|[proxyscrape.com](https://api.proxyscrape.com/v2/?request=displayproxies&protocol=http&timeout=10000&country=all&ssl=all&anonymity=all)|181|✅|
 |[github.com/clarketm/proxy-list](https://raw.githubusercontent.com/clarketm/proxy-list/master/proxy-list-raw.txt)|400|✅|
 |[github.com/monosans/proxy-list](https://raw.githubusercontent.com/monosans/proxy-list/main/proxies/http.txt)|548|✅|
 |[github.com/TheSpeedX/PROXY-List](https://raw.githubusercontent.com/TheSpeedX/PROXY-List/master/http.txt)|2191|✅|
@@ -42,23 +42,23 @@ Click the file format that you want and copy the URL.
 |1|159.203.61.169|3128|Canada|Toronto|DigitalOcean, LLC|
 |2|198.199.86.11|3128|United States|North Bergen|DigitalOcean, LLC|
 |3|20.98.234.24|8080|United States|Boydton|Microsoft Corporation|
-|4|158.58.187.50|8080|Iran|Tehran|Faraso Samaneh Pasargad Ltd.|
-|5|102.244.78.61|8083|Cameroon|Garoua|Orange CAM INTERNET|
-|6|102.244.78.61|8083|Cameroon|Garoua|Orange CAM INTERNET|
-|7|102.244.78.61|8083|Cameroon|Garoua|Orange CAM INTERNET|
-|8|102.244.78.61|8083|Cameroon|Garoua|Orange CAM INTERNET|
-|9|102.244.78.61|8083|Cameroon|Garoua|Orange CAM INTERNET|
-|10|165.154.162.73|8888|United States|Los Angeles|UCLOUD INFORMATION TECHNOLOGY (HK) LIMITED|
-|11|20.235.56.94|8080|India|Chennai|Microsoft Corporation|
-|12|154.18.255.115|1111|Indonesia|Karawang|PT Media Solusi Sukses|
-|13|177.53.153.170|999|Peru|Lima|Moreno Yanoc Nemias Bernardo|
-|14|38.49.138.202|999|Mexico|Pachuquilla|IENTC S de RL de CV|
-|15|206.135.47.110|999|Mexico|Los Ramírez|GTT Americas|
-|16|38.76.251.238|999|Dominican Republic|Santo Domingo Oeste|Cogent Communications|
-|17|38.51.220.111|999|Venezuela|San Diego|Tecnoven Services C.A|
-|18|173.212.207.102|1214|France|Lauterbourg|Contabo GmbH|
-|19|45.170.131.218|999|Paraguay|Ciudad del Este|Yassin Jaber|
-|20|103.145.149.230|80|Indonesia|East Jakarta|PT. Indonesia Comnets Plus|
+|4|143.42.121.126|3086|United States|Cedar Knolls|Akamai Technologies, Inc.|
+|5|185.181.8.174|808|Netherlands|Amsterdam|Kamatera Inc|
+|6|158.58.187.50|3128|Iran|Tehran|Faraso Samaneh Pasargad Ltd.|
+|7|129.153.97.250|9443|United States|Phoenix|Oracle Corporation|
+|8|49.151.177.4|8082|Philippines|Clark Freeport Zone|Philippine Long Distance Telephone Co.|
+|9|161.22.33.152|999|Venezuela|Caracas|THUNDERNET, C.A|
+|10|34.43.46.91|443|United States|Mountain View|Google LLC|
+|11|34.43.46.91|443|United States|Mountain View|Google LLC|
+|12|103.168.210.122|80|India|Delhi|ATC INFOCOM SOLUTIONS|
+|13|1.20.101.20|80|Thailand|Phibun Mangsahan|TOT Public Company Limited|
+|14|149.2.82.196|999|Dominican Republic|Santo Domingo|TELECABLE DOMINICANO, S.A.|
+|15|177.11.151.185|12323|Brazil|Goiânia|Apn - Processamento de Dados e Soluçoes em Interne|
+|16|43.99.60.244|8089|Hong Kong|Hong Kong|Alibaba (US) Technology Co., Ltd.|
+|17|173.212.207.102|1214|France|Lauterbourg|Contabo GmbH|
+|18|203.86.122.227|3128|Hong Kong|Hong Kong|China Telecom Global Limited|
+|19|1.20.101.19|443|Thailand|Phibun Mangsahan|TOT Public Company Limited|
+|20|20.98.234.24|8080|United States|Boydton|Microsoft Corporation|
 
 
 
