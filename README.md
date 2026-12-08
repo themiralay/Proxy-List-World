@@ -13,9 +13,9 @@ Click the file format that you want and copy the URL.
 
 |File|Content|Count|
 |----|-------|-----|
-|[data.txt](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.txt)|`ip_address:port` combined (seperated new line)|526|
-|[data.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.json)|`ip, port`|526|
-|[data-with-geolocation.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data-with-geolocation.json)|`ip, port, geolocation`|526|
+|[data.txt](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.txt)|`ip_address:port` combined (seperated new line)|540|
+|[data.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.json)|`ip, port`|540|
+|[data-with-geolocation.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data-with-geolocation.json)|`ip, port, geolocation`|540|
 
 ## Sources
 
@@ -41,24 +41,24 @@ Click the file format that you want and copy the URL.
 |-|--|----|-------|----|-------------------------|
 |1|159.203.61.169|3128|Canada|Toronto|DigitalOcean, LLC|
 |2|203.86.122.227|3128|Hong Kong|Hong Kong|China Telecom Global Limited|
-|3|165.22.99.36|8005|Singapore|Singapore|DigitalOcean, LLC|
-|4|198.199.86.11|3128|United States|North Bergen|DigitalOcean, LLC|
-|5|20.235.56.94|8080|India|Chennai|Microsoft Corporation|
+|3|198.199.86.11|3128|United States|North Bergen|DigitalOcean, LLC|
+|4|34.43.46.91|443|United States|Mountain View|Google LLC|
+|5|218.223.166.155|8080|Japan|Chiyoda City|Family NET Japan Incorporated|
 |6|107.191.40.150|2011|United States|Piscataway|The Constant Company|
 |7|20.98.234.24|8080|United States|Boydton|Microsoft Corporation|
 |8|20.98.234.24|8080|United States|Boydton|Microsoft Corporation|
 |9|145.220.227.24|8080|The Netherlands|Utrecht|SURFnet III d|
 |10|34.43.46.91|443|United States|Mountain View|Google LLC|
-|11|20.235.56.94|8080|India|Chennai|Microsoft Corporation|
-|12|38.196.216.19|999|Dominican Republic|Boca Chica|Cogent Communications|
-|13|147.161.246.34|10941|Switzerland|Zurich|Zscaler Switzerland GmbH|
-|14|147.161.246.34|10941|Switzerland|Zurich|Zscaler Switzerland GmbH|
-|15|147.161.246.34|10941|Switzerland|Zurich|Zscaler Switzerland GmbH|
-|16|147.161.246.34|10941|Switzerland|Zurich|Zscaler Switzerland GmbH|
-|17|103.176.96.243|8090|Indonesia|Jakarta|PT Global Sarana Elektronika|
-|18|147.161.246.34|10941|Switzerland|Zurich|Zscaler Switzerland GmbH|
-|19|147.161.246.34|10941|Switzerland|Zurich|Zscaler Switzerland GmbH|
-|20|147.161.246.34|10941|Switzerland|Zurich|Zscaler Switzerland GmbH|
+|11|45.175.39.95|999|Venezuela|Caracas|TCA SERVICES C.A.|
+|12|182.52.149.42|80|Thailand|Bangkok|TOT Public Company Limited|
+|13|103.103.8.222|8080|India|Chennai|F2h Networks Pvt Ltd|
+|14|38.9.184.177|999|Venezuela|Ocumare|INVERSIONES RED NET 2030, C.A|
+|15|194.124.36.132|8080|Türkiye|Antakya|High Speed Telekomunikasyon ve Hab. Hiz. Ltd. Sti.|
+|16|103.176.96.243|8090|Indonesia|Jakarta|PT Global Sarana Elektronika|
+|17|4.144.146.21|80|Singapore|Singapore|Microsoft Corporation|
+|18|8.219.97.248|80|Singapore|Singapore|Alibaba Cloud (Singapore) Private Limited|
+|19|165.154.162.73|8888|United States|Los Angeles|UCLOUD INFORMATION TECHNOLOGY (HK) LIMITED|
+|20|177.234.217.46|999|Ecuador|Quito|Ufinet Panama S.A.|
 
 
 
