@@ -4,7 +4,7 @@
 It is a lightweight project that, every 10 minutes, scrapes lots of free-proxy sites, validates if it works, and serves a clean proxy list.
 
 
-> Scraper found **3882** proxies at the latest update. Usable proxies are below.
+> Scraper found **3805** proxies at the latest update. Usable proxies are below.
 
 ## Usage
 
@@ -29,9 +29,9 @@ Click the file format that you want and copy the URL.
 |[vpnoverview.com](https://vpnoverview.com/privacy/anonymous-browsing/free-proxy-servers)|0|🚫|
 |[proxyscan.io](https://www.proxyscan.io)|0|🚫|
 |[proxylist.geonode.com](https://proxylist.geonode.com/api/proxy-list?limit=300&page=1&sort_by=lastChecked&sort_type=desc&protocols=http,https)|300|✅|
-|[proxyscrape.com](https://api.proxyscrape.com/v2/?request=displayproxies&protocol=http&timeout=10000&country=all&ssl=all&anonymity=all)|344|✅|
+|[proxyscrape.com](https://api.proxyscrape.com/v2/?request=displayproxies&protocol=http&timeout=10000&country=all&ssl=all&anonymity=all)|361|✅|
 |[github.com/clarketm/proxy-list](https://raw.githubusercontent.com/clarketm/proxy-list/master/proxy-list-raw.txt)|400|✅|
-|[github.com/monosans/proxy-list](https://raw.githubusercontent.com/monosans/proxy-list/main/proxies/http.txt)|885|✅|
+|[github.com/monosans/proxy-list](https://raw.githubusercontent.com/monosans/proxy-list/main/proxies/http.txt)|791|✅|
 |[github.com/TheSpeedX/PROXY-List](https://raw.githubusercontent.com/TheSpeedX/PROXY-List/master/http.txt)|1927|✅|
 
 
@@ -39,26 +39,26 @@ Click the file format that you want and copy the URL.
 
 |#|Ip|Port|Country|City|Internet Service Provider|
 |-|--|----|-------|----|-------------------------|
-|1|159.203.61.169|3128|Canada|Toronto|DigitalOcean, LLC|
+|1|47.254.213.60|1082|Malaysia|Kuala Lumpur|Alibaba Cloud LLC|
 |2|198.199.86.11|3128|United States|North Bergen|DigitalOcean, LLC|
-|3|47.254.213.60|1082|Malaysia|Kuala Lumpur|Alibaba Cloud LLC|
-|4|165.22.99.36|8017|Singapore|Singapore|DigitalOcean, LLC|
-|5|145.220.227.67|8080|The Netherlands|Utrecht|SURFnet III d|
-|6|103.193.144.101|8080|Indonesia|Batam|PT Lintas Jaringan Nusantara|
-|7|117.6.254.201|3128|Vietnam|Hanoi|VIETTEL|
-|8|157.100.52.70|999|Ecuador|Guayaquil|Ufinet Panama S.A.|
-|9|103.68.215.93|8080|Indonesia|Sepatan|PT Media Grasi Internet|
-|10|38.103.250.107|8080|Indonesia|Kudus|PT Erajaya Telco Indonesia / Eratel /Eratelindo|
-|11|45.232.0.2|8080|Argentina|San Miguel de Tucumán|Sistemas Informaticos S.A.S.|
-|12|34.43.46.91|80|United States|Mountain View|Google LLC|
-|13|158.58.187.50|3128|Iran|Tehran|Faraso Samaneh Pasargad Ltd.|
-|14|125.25.167.124|80|Thailand|Bangkok|TOT Public Company Limited|
-|15|195.158.8.123|3128|Uzbekistan|Tashkent|"Uzbektelekom" Joint Stock Company|
-|16|173.212.207.102|1214|France|Lauterbourg|Contabo GmbH|
-|17|45.236.44.94|8080|Peru|Lima|ON EMPRESAS S.A.C.|
-|18|180.190.185.211|9999|Philippines|Lahug|Globe Telecom|
-|19|203.76.220.121|4840|Bangladesh|Dhaka|BUSINESSNETWORK|
-|20|43.167.221.153|8080|Japan|Tokyo|Shenzhen Tencent Computer Systems Company Limited|
+|3|159.203.61.169|3128|Canada|Toronto|DigitalOcean, LLC|
+|4|20.235.56.94|8080|India|Chennai|Microsoft Corporation|
+|5|45.194.3.132|8080|India|Noida|CtrlS|
+|6|20.98.234.24|8080|United States|Boydton|Microsoft Corporation|
+|7|34.43.46.91|443|United States|Mountain View|Google LLC|
+|8|43.167.221.153|8080|Japan|Tokyo|Shenzhen Tencent Computer Systems Company Limited|
+|9|103.97.140.127|3125|Indonesia|Bandung|PT Jembatan Data Pangrango|
+|10|177.229.193.69|999|Mexico|José María Morelos|Mega Cable, S.A. de C.V.|
+|11|185.181.8.174|808|Netherlands|Amsterdam|Kamatera Inc|
+|12|103.98.117.126|8080|Indonesia|Pinrang|TESOLCITYNET|
+|13|161.97.94.168|6001|France|Lauterbourg|Contabo GmbH|
+|14|103.66.12.225|8080|India|Gopālasamudram|Alacriy Net System Service Private Limited|
+|15|45.43.60.220|8080|Japan|Tokyo|Zenlayer Inc|
+|16|1.20.101.34|80|Thailand|Phibun Mangsahan|TOT Public Company Limited|
+|17|120.28.82.207|8082|Philippines|Caloocan|Globe Telecom|
+|18|74.62.179.122|8080|United States|Anaheim|Charter Communications Inc|
+|19|187.190.58.152|8081|Mexico|Culiacán|TOTAL PLAY TELECOMUNICACIONES, S.A.P.I. DE C.V.|
+|20|4.144.146.21|80|Singapore|Singapore|Microsoft Corporation|
 
 
 
