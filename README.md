@@ -4,7 +4,7 @@
 It is a lightweight project that, every 10 minutes, scrapes lots of free-proxy sites, validates if it works, and serves a clean proxy list.
 
 
-> Scraper found **4756** proxies at the latest update. Usable proxies are below.
+> Scraper found **4399** proxies at the latest update. Usable proxies are below.
 
 ## Usage
 
@@ -13,9 +13,9 @@ Click the file format that you want and copy the URL.
 
 |File|Content|Count|
 |----|-------|-----|
-|[data.txt](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.txt)|`ip_address:port` combined (seperated new line)|693|
-|[data.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.json)|`ip, port`|693|
-|[data-with-geolocation.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data-with-geolocation.json)|`ip, port, geolocation`|693|
+|[data.txt](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.txt)|`ip_address:port` combined (seperated new line)|637|
+|[data.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.json)|`ip, port`|637|
+|[data-with-geolocation.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data-with-geolocation.json)|`ip, port, geolocation`|637|
 
 ## Sources
 
@@ -29,9 +29,9 @@ Click the file format that you want and copy the URL.
 |[vpnoverview.com](https://vpnoverview.com/privacy/anonymous-browsing/free-proxy-servers)|0|🚫|
 |[proxyscan.io](https://www.proxyscan.io)|0|🚫|
 |[proxylist.geonode.com](https://proxylist.geonode.com/api/proxy-list?limit=300&page=1&sort_by=lastChecked&sort_type=desc&protocols=http,https)|300|✅|
-|[proxyscrape.com](https://api.proxyscrape.com/v2/?request=displayproxies&protocol=http&timeout=10000&country=all&ssl=all&anonymity=all)|396|✅|
+|[proxyscrape.com](https://api.proxyscrape.com/v2/?request=displayproxies&protocol=http&timeout=10000&country=all&ssl=all&anonymity=all)|387|✅|
 |[github.com/clarketm/proxy-list](https://raw.githubusercontent.com/clarketm/proxy-list/master/proxy-list-raw.txt)|400|✅|
-|[github.com/monosans/proxy-list](https://raw.githubusercontent.com/monosans/proxy-list/main/proxies/http.txt)|1443|✅|
+|[github.com/monosans/proxy-list](https://raw.githubusercontent.com/monosans/proxy-list/main/proxies/http.txt)|1095|✅|
 |[github.com/TheSpeedX/PROXY-List](https://raw.githubusercontent.com/TheSpeedX/PROXY-List/master/http.txt)|2191|✅|
 
 
@@ -42,23 +42,23 @@ Click the file format that you want and copy the URL.
 |1|159.203.61.169|3128|Canada|Toronto|DigitalOcean, LLC|
 |2|198.199.86.11|3128|United States|North Bergen|DigitalOcean, LLC|
 |3|20.235.56.94|8080|India|Chennai|Microsoft Corporation|
-|4|182.253.69.95|8080|Indonesia|Ciputat|BIZNET|
-|5|103.172.70.17|9191|Indonesia|Sragen|AZNET|
-|6|143.255.87.206|999|Venezuela|Mérida|Viginet C.A|
-|7|107.191.40.150|2011|United States|Piscataway|The Constant Company|
+|4|158.58.187.50|8080|Iran|Tehran|Faraso Samaneh Pasargad Ltd.|
+|5|168.197.104.45|8080|Brazil|Guaratuba|Gtba Telecom Ltda ME|
+|6|102.244.78.61|8089|Cameroon|Garoua|Orange CAM INTERNET|
+|7|102.244.78.61|8089|Cameroon|Garoua|Orange CAM INTERNET|
 |8|102.244.78.61|8089|Cameroon|Garoua|Orange CAM INTERNET|
-|9|158.58.187.50|3128|Iran|Tehran|Faraso Samaneh Pasargad Ltd.|
-|10|128.0.7.11|8080|Syria|Jarābulus|High Speed For Internet Services L.L.C|
-|11|101.36.112.205|1081|Hong Kong|Hong Kong|UCLOUD INFORMATION TECHNOLOGY (HK) LIMITED|
-|12|102.244.78.61|8089|Cameroon|Garoua|Orange CAM INTERNET|
-|13|102.244.78.61|8089|Cameroon|Garoua|Orange CAM INTERNET|
-|14|102.244.78.61|8089|Cameroon|Garoua|Orange CAM INTERNET|
-|15|203.81.81.226|8055|Myanmar|Yangon|Myanma Post & Telecommunication|
-|16|181.13.221.155|999|Argentina|Sachayoj|Telecom Argentina S.A.|
-|17|78.157.46.76|8090|Iran|Tehran|Dade Samane Fanava Company|
-|18|102.244.78.61|8089|Cameroon|Garoua|Orange CAM INTERNET|
-|19|102.244.78.61|8089|Cameroon|Garoua|Orange CAM INTERNET|
-|20|201.7.31.230|8080|Turkey|Adana|High Speed For Internet Services L.L.C|
+|9|102.244.78.61|8089|Cameroon|Garoua|Orange CAM INTERNET|
+|10|188.132.249.145|8080|Turkey|Kilis|High Speed For Internet Services L.L.C|
+|11|217.154.195.87|8888|Germany|Berlin|IONOS SE|
+|12|177.11.151.185|12323|Brazil|Goiânia|Apn - Processamento de Dados e Soluçoes em Interne|
+|13|147.161.246.34|11403|Switzerland|Zurich|Zscaler Switzerland GmbH|
+|14|147.161.246.34|11403|Switzerland|Zurich|Zscaler Switzerland GmbH|
+|15|147.161.246.34|11403|Switzerland|Zurich|Zscaler Switzerland GmbH|
+|16|147.161.246.34|11403|Switzerland|Zurich|Zscaler Switzerland GmbH|
+|17|147.161.246.34|11403|Switzerland|Zurich|Zscaler Switzerland GmbH|
+|18|147.161.246.34|11403|Switzerland|Zurich|Zscaler Switzerland GmbH|
+|19|147.161.246.34|11403|Switzerland|Zurich|Zscaler Switzerland GmbH|
+|20|147.161.246.34|11403|Switzerland|Zurich|Zscaler Switzerland GmbH|
 
 
 
