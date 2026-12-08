@@ -13,9 +13,9 @@ Click the file format that you want and copy the URL.
 
 |File|Content|Count|
 |----|-------|-----|
-|[data.txt](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.txt)|`ip_address:port` combined (seperated new line)|455|
-|[data.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.json)|`ip, port`|455|
-|[data-with-geolocation.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data-with-geolocation.json)|`ip, port, geolocation`|455|
+|[data.txt](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.txt)|`ip_address:port` combined (seperated new line)|479|
+|[data.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.json)|`ip, port`|479|
+|[data-with-geolocation.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data-with-geolocation.json)|`ip, port, geolocation`|479|
 
 ## Sources
 
@@ -41,24 +41,24 @@ Click the file format that you want and copy the URL.
 |-|--|----|-------|----|-------------------------|
 |1|159.203.61.169|3128|Canada|Toronto|DigitalOcean, LLC|
 |2|198.199.86.11|3128|United States|North Bergen|DigitalOcean, LLC|
-|3|103.125.15.69|8080|Indonesia|Medan|PT. RACKH LINTAS ASIA|
-|4|20.98.234.24|8080|United States|Boydton|Microsoft Corporation|
-|5|160.202.146.48|8080|Bangladesh|Paltan|Antaranga Dot Com Ltd|
-|6|125.25.167.164|80|Thailand|Bangkok|TOT Public Company Limited|
-|7|185.196.182.22|8080|Albania|Krume|shqiponjaisp.al LLC|
-|8|165.16.30.101|9999|Libya|Umm ar Rizam|Aljeel Aljadeed For Technology|
-|9|187.190.58.152|8081|Mexico|Culiacán|TOTAL PLAY TELECOMUNICACIONES, S.A.P.I. DE C.V.|
-|10|195.62.50.254|8080|Turkey|Istanbul|High Speed For Internet Services L.L.C|
-|11|185.181.8.174|808|Netherlands|Amsterdam|Kamatera Inc|
-|12|206.42.117.129|8080|Pakistan|Lahore|Cogent Communications|
-|13|177.234.222.109|999|Ecuador|Riobamba|Ufinet Panama S.A.|
-|14|180.191.235.172|8080|Philippines|Davao City|Globe Telecom|
-|15|201.7.31.179|8080|Turkey|Adana|High Speed For Internet Services L.L.C|
-|16|124.158.186.254|8080|Indonesia|Jakarta|PT Jala Lintas Media|
-|17|180.191.32.67|5050|Philippines|Cabanatuan City|Globe Telecom|
-|18|165.154.7.156|8888|Hong Kong|Hong Kong|UCLOUD INFORMATION TECHNOLOGY (HK) LIMITED|
-|19|20.235.56.94|8080|India|Chennai|Microsoft Corporation|
-|20|160.19.18.243|8080|Indonesia|Kresek|PT Indo Telemedia Solusi|
+|3|20.98.234.24|8080|United States|Boydton|Microsoft Corporation|
+|4|202.166.220.40|8080|Nepal|Kathmandu|WorldLink Communications|
+|5|103.191.251.197|8080|Indonesia|Sekupang|PT Mulia Batam Net|
+|6|101.255.209.158|8181|Indonesia|West Jakarta|PT Remala Abadi|
+|7|201.7.31.115|8080|Turkey|Adana|High Speed For Internet Services L.L.C|
+|8|8.242.96.170|999|Peru|La Molina|Level 3 Communications, Inc.|
+|9|217.154.195.87|8888|Germany|Berlin|IONOS SE|
+|10|147.161.246.34|10941|Switzerland|Zurich|Zscaler Switzerland GmbH|
+|11|147.161.246.34|10941|Switzerland|Zurich|Zscaler Switzerland GmbH|
+|12|147.161.246.34|10941|Switzerland|Zurich|Zscaler Switzerland GmbH|
+|13|147.161.246.34|10941|Switzerland|Zurich|Zscaler Switzerland GmbH|
+|14|147.161.246.34|10941|Switzerland|Zurich|Zscaler Switzerland GmbH|
+|15|147.161.246.34|10941|Switzerland|Zurich|Zscaler Switzerland GmbH|
+|16|147.161.246.34|10941|Switzerland|Zurich|Zscaler Switzerland GmbH|
+|17|147.161.246.34|10941|Switzerland|Zurich|Zscaler Switzerland GmbH|
+|18|147.161.246.34|10941|Switzerland|Zurich|Zscaler Switzerland GmbH|
+|19|147.161.246.34|10941|Switzerland|Zurich|Zscaler Switzerland GmbH|
+|20|147.161.246.34|10941|Switzerland|Zurich|Zscaler Switzerland GmbH|
 
 
 
