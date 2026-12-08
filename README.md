@@ -4,7 +4,7 @@
 It is a lightweight project that, every 10 minutes, scrapes lots of free-proxy sites, validates if it works, and serves a clean proxy list.
 
 
-> Scraper found **4088** proxies at the latest update. Usable proxies are below.
+> Scraper found **4076** proxies at the latest update. Usable proxies are below.
 
 ## Usage
 
@@ -29,7 +29,7 @@ Click the file format that you want and copy the URL.
 |[vpnoverview.com](https://vpnoverview.com/privacy/anonymous-browsing/free-proxy-servers)|0|🚫|
 |[proxyscan.io](https://www.proxyscan.io)|0|🚫|
 |[proxylist.geonode.com](https://proxylist.geonode.com/api/proxy-list?limit=300&page=1&sort_by=lastChecked&sort_type=desc&protocols=http,https)|300|✅|
-|[proxyscrape.com](https://api.proxyscrape.com/v2/?request=displayproxies&protocol=http&timeout=10000&country=all&ssl=all&anonymity=all)|407|✅|
+|[proxyscrape.com](https://api.proxyscrape.com/v2/?request=displayproxies&protocol=http&timeout=10000&country=all&ssl=all&anonymity=all)|395|✅|
 |[github.com/clarketm/proxy-list](https://raw.githubusercontent.com/clarketm/proxy-list/master/proxy-list-raw.txt)|400|✅|
 |[github.com/monosans/proxy-list](https://raw.githubusercontent.com/monosans/proxy-list/main/proxies/http.txt)|764|✅|
 |[github.com/TheSpeedX/PROXY-List](https://raw.githubusercontent.com/TheSpeedX/PROXY-List/master/http.txt)|2191|✅|
@@ -39,26 +39,26 @@ Click the file format that you want and copy the URL.
 
 |#|Ip|Port|Country|City|Internet Service Provider|
 |-|--|----|-------|----|-------------------------|
-|1|159.203.61.169|3128|Canada|Toronto|DigitalOcean, LLC|
-|2|198.199.86.11|3128|United States|North Bergen|DigitalOcean, LLC|
-|3|20.98.234.24|8080|United States|Boydton|Microsoft Corporation|
-|4|102.244.78.61|8089|Cameroon|Garoua|Orange CAM INTERNET|
-|5|102.244.78.61|8089|Cameroon|Garoua|Orange CAM INTERNET|
-|6|102.244.78.61|8089|Cameroon|Garoua|Orange CAM INTERNET|
-|7|102.244.78.61|8089|Cameroon|Garoua|Orange CAM INTERNET|
-|8|185.181.8.174|808|Netherlands|Amsterdam|Kamatera Inc|
-|9|202.125.155.121|8080|Pakistan|Kharian|Micronet|
-|10|210.8.69.101|808|Australia|Forest Lodge|AAPT Limited|
-|11|45.43.60.220|8080|Japan|Tokyo|Zenlayer Inc|
-|12|180.191.231.112|8082|Philippines|Talisay City|Globe Telecom|
-|13|20.235.56.94|8080|India|Chennai|Microsoft Corporation|
-|14|177.234.217.83|999|Ecuador|Quito|Ufinet Panama S.A.|
-|15|34.43.46.91|80|United States|Mountain View|Google LLC|
-|16|158.58.187.50|8080|Iran|Tehran|Faraso Samaneh Pasargad Ltd.|
-|17|102.244.78.61|8089|Cameroon|Garoua|Orange CAM INTERNET|
-|18|212.200.223.89|8080|Serbia|Novi Sad|TELEKOM SRBIJA a.d.|
-|19|211.22.151.163|60808|Taiwan|Taichung|Chunghwa Telecom Co., Ltd.|
-|20|173.212.207.102|1214|France|Lauterbourg|Contabo GmbH|
+|1|43.167.221.153|8080|Japan|Tokyo|Shenzhen Tencent Computer Systems Company Limited|
+|2|34.96.238.40|8080|Hong Kong|Hong Kong|Google LLC|
+|3|159.203.61.169|3128|Canada|Toronto|DigitalOcean, LLC|
+|4|198.199.86.11|3128|United States|North Bergen|DigitalOcean, LLC|
+|5|20.235.56.94|8080|India|Chennai|Microsoft Corporation|
+|6|20.98.234.24|8080|United States|Boydton|Microsoft Corporation|
+|7|45.43.60.220|8080|Japan|Tokyo|Zenlayer Inc|
+|8|165.154.162.73|8888|United States|Los Angeles|UCLOUD INFORMATION TECHNOLOGY (HK) LIMITED|
+|9|210.213.119.28|3128|Philippines|Makati City|Philippine Long Distance Telephone Co.|
+|10|103.126.86.130|8080|Indonesia|Karanganyar|PT. Rasi Bintang Perkasa|
+|11|38.75.80.32|999|Dominican Republic|Santo Domingo Este|Cogent Communications|
+|12|102.244.78.61|8089|Cameroon|Garoua|Orange CAM INTERNET|
+|13|185.181.8.174|808|Netherlands|Amsterdam|Kamatera Inc|
+|14|1.20.101.22|80|Thailand|Phibun Mangsahan|TOT Public Company Limited|
+|15|43.161.205.36|80|Hong Kong|Hong Kong|Shenzhen Tencent Computer Systems Company Limited|
+|16|125.122.85.62|50000|China|Hangzhou|Chinanet|
+|17|114.141.50.146|8080|Indonesia|Bekasi|PT Cyberplus Media Pratama|
+|18|177.234.217.235|999|Ecuador|Quito|Ufinet Panama S.A.|
+|19|185.196.182.22|8080|Albania|Krume|shqiponjaisp.al LLC|
+|20|101.255.137.49|80|Indonesia|West Jakarta|PT Remala Abadi|
 
 
 
