@@ -13,9 +13,9 @@ Click the file format that you want and copy the URL.
 
 |File|Content|Count|
 |----|-------|-----|
-|[data.txt](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.txt)|`ip_address:port` combined (seperated new line)|169|
-|[data.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.json)|`ip, port`|169|
-|[data-with-geolocation.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data-with-geolocation.json)|`ip, port, geolocation`|169|
+|[data.txt](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.txt)|`ip_address:port` combined (seperated new line)|156|
+|[data.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.json)|`ip, port`|156|
+|[data-with-geolocation.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data-with-geolocation.json)|`ip, port, geolocation`|156|
 
 ## Sources
 
@@ -39,26 +39,26 @@ Click the file format that you want and copy the URL.
 
 |#|Ip|Port|Country|City|Internet Service Provider|
 |-|--|----|-------|----|-------------------------|
-|1|203.86.122.227|3128|Hong Kong|Hong Kong|China Telecom Global Limited|
+|1|198.199.86.11|3128|United States|North Bergen|DigitalOcean, LLC|
 |2|159.203.61.169|3128|Canada|Toronto|DigitalOcean, LLC|
-|3|151.242.116.35|8080|Singapore|Singapore|PT Perwira Media Solusi|
-|4|198.199.86.11|3128|United States|North Bergen|DigitalOcean, LLC|
+|3|4.144.146.21|80|Singapore|Singapore|Microsoft Corporation|
+|4|203.86.122.227|3128|Hong Kong|Hong Kong|China Telecom Global Limited|
 |5|20.235.56.94|8080|India|Chennai|Microsoft Corporation|
-|6|20.98.234.24|8080|United States|Boydton|Microsoft Corporation|
-|7|20.235.56.94|8080|India|Chennai|Microsoft Corporation|
-|8|20.98.234.24|8080|United States|Boydton|Microsoft Corporation|
-|9|103.124.226.80|3128|Bangladesh|Netrakona|Level3|
-|10|45.194.2.104|8080|India|Noida|Infinivan Inc|
-|11|173.205.202.225|8181|United States|Frankton|Swayzee Telephone Company, Inc.|
-|12|161.22.37.17|999|Venezuela|Los Dos Caminos|THUNDERNET, C.A.|
-|13|158.247.125.5|9443|Colombia|Bogotá|Oracle Corporation|
-|14|206.135.80.194|999|Mexico|Santa Catarina Villanueva|GTT Americas|
-|15|144.79.228.174|8080|Indonesia|Semarang Regency|PT Teja Bala Abadi|
-|16|38.57.65.195|999|Dominican Republic|Santo Domingo Este|FALCO TELECOM, S.R.L.|
-|17|102.244.78.61|8090|Cameroon|Garoua|Orange CAM INTERNET|
-|18|102.244.78.61|8090|Cameroon|Garoua|Orange CAM INTERNET|
-|19|193.33.157.149|8085|Syria|Aleppo|High Speed For Internet Services L.L.C|
-|20|185.196.182.22|8080|Albania|Krume|shqiponjaisp.al LLC|
+|6|34.43.46.91|443|United States|Mountain View|Google LLC|
+|7|20.98.234.24|8080|United States|Boydton|Microsoft Corporation|
+|8|20.235.56.94|8080|India|Chennai|Microsoft Corporation|
+|9|167.99.3.26|9870|United States|North Bergen|DigitalOcean, LLC|
+|10|185.181.8.174|808|Netherlands|Amsterdam|Kamatera Inc|
+|11|102.244.78.61|8084|Cameroon|Garoua|Orange CAM INTERNET|
+|12|102.244.78.61|8084|Cameroon|Garoua|Orange CAM INTERNET|
+|13|165.225.66.38|11588|Switzerland|Zurich|Zscaler Switzerland GmbH|
+|14|182.253.40.39|8080|Indonesia|Surabaya|BIZNET|
+|15|195.226.213.254|8888|Ukraine|Fontanka|Private Enterprise KTV AIDA|
+|16|129.153.97.250|9443|United States|Phoenix|Oracle Corporation|
+|17|213.169.33.8|8001|Bulgaria|Sofia|A1 Bulgaria EAD|
+|18|102.244.78.61|8084|Cameroon|Garoua|Orange CAM INTERNET|
+|19|128.1.133.78|6001|Hong Kong|Hong Kong|Zenlayer Inc|
+|20|102.244.78.61|8084|Cameroon|Garoua|Orange CAM INTERNET|
 
 
 
