@@ -13,9 +13,9 @@ Click the file format that you want and copy the URL.
 
 |File|Content|Count|
 |----|-------|-----|
-|[data.txt](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.txt)|`ip_address:port` combined (seperated new line)|182|
-|[data.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.json)|`ip, port`|182|
-|[data-with-geolocation.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data-with-geolocation.json)|`ip, port, geolocation`|182|
+|[data.txt](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.txt)|`ip_address:port` combined (seperated new line)|205|
+|[data.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.json)|`ip, port`|205|
+|[data-with-geolocation.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data-with-geolocation.json)|`ip, port, geolocation`|205|
 
 ## Sources
 
@@ -39,26 +39,26 @@ Click the file format that you want and copy the URL.
 
 |#|Ip|Port|Country|City|Internet Service Provider|
 |-|--|----|-------|----|-------------------------|
-|1|139.99.121.31|18080|Singapore|Singapore|OVH SAS|
+|1|159.203.61.169|3128|Canada|Toronto|DigitalOcean, LLC|
 |2|198.199.86.11|3128|United States|North Bergen|DigitalOcean, LLC|
-|3|159.203.61.169|3128|Canada|Toronto|DigitalOcean, LLC|
-|4|151.243.153.157|8118|United States|Seattle|Black Apple|
-|5|45.194.3.225|8080|India|Noida|CtrlS|
-|6|20.235.56.94|8080|India|Chennai|Microsoft Corporation|
-|7|34.43.46.91|80|United States|Mountain View|Google LLC|
-|8|165.154.162.73|8888|United States|Los Angeles|UCLOUD INFORMATION TECHNOLOGY (HK) LIMITED|
+|3|151.243.153.157|8118|United States|Seattle|Black Apple|
+|4|45.194.3.225|8080|India|Noida|CtrlS|
+|5|20.235.56.94|8080|India|Chennai|Microsoft Corporation|
+|6|34.43.46.91|443|United States|Mountain View|Google LLC|
+|7|102.244.78.61|8090|Cameroon|Garoua|Orange CAM INTERNET|
+|8|102.244.78.61|8090|Cameroon|Garoua|Orange CAM INTERNET|
 |9|102.244.78.61|8090|Cameroon|Garoua|Orange CAM INTERNET|
 |10|102.244.78.61|8090|Cameroon|Garoua|Orange CAM INTERNET|
-|11|185.181.8.174|808|Netherlands|Amsterdam|Kamatera Inc|
+|11|20.98.234.24|8080|United States|Boydton|Microsoft Corporation|
 |12|102.244.78.61|8090|Cameroon|Garoua|Orange CAM INTERNET|
-|13|102.244.78.61|8090|Cameroon|Garoua|Orange CAM INTERNET|
-|14|43.167.221.153|8080|Japan|Tokyo|Shenzhen Tencent Computer Systems Company Limited|
-|15|102.244.78.61|8090|Cameroon|Garoua|Orange CAM INTERNET|
-|16|111.119.162.248|10906|Pakistan|Tando Adam|Connect Communication|
-|17|102.244.78.61|8090|Cameroon|Garoua|Orange CAM INTERNET|
-|18|20.98.234.24|8080|United States|Boydton|Microsoft Corporation|
-|19|139.99.121.31|18080|Singapore|Singapore|OVH SAS|
-|20|102.244.78.61|8090|Cameroon|Garoua|Orange CAM INTERNET|
+|13|34.43.46.91|443|United States|Mountain View|Google LLC|
+|14|110.232.92.49|8080|Indonesia|Bandung|PT. Media Antar Nusa|
+|15|180.148.25.78|8080|Indonesia|Ngamprah|PT GIGA NETWORK INDONESIA|
+|16|36.95.208.13|8080|Indonesia|East Jakarta|PT. Telekomunikasi Indonesia|
+|17|177.234.217.235|999|Ecuador|Quito|Ufinet Panama S.A.|
+|18|43.99.60.244|8089|Hong Kong|Hong Kong|Alibaba (US) Technology Co., Ltd.|
+|19|203.86.122.227|3128|Hong Kong|Hong Kong|China Telecom Global Limited|
+|20|160.22.134.39|1111|Indonesia|Pasarkemis|PT GALAXY SINERGI NETWORK|
 
 
 
