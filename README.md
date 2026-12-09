@@ -13,9 +13,9 @@ Click the file format that you want and copy the URL.
 
 |File|Content|Count|
 |----|-------|-----|
-|[data.txt](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.txt)|`ip_address:port` combined (seperated new line)|104|
-|[data.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.json)|`ip, port`|104|
-|[data-with-geolocation.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data-with-geolocation.json)|`ip, port, geolocation`|104|
+|[data.txt](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.txt)|`ip_address:port` combined (seperated new line)|96|
+|[data.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.json)|`ip, port`|96|
+|[data-with-geolocation.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data-with-geolocation.json)|`ip, port, geolocation`|96|
 
 ## Sources
 
@@ -44,21 +44,21 @@ Click the file format that you want and copy the URL.
 |3|47.254.213.60|1082|Malaysia|Kuala Lumpur|Alibaba Cloud LLC|
 |4|20.98.234.24|8080|United States|Boydton|Microsoft Corporation|
 |5|165.154.162.73|8888|United States|Los Angeles|UCLOUD INFORMATION TECHNOLOGY (HK) LIMITED|
-|6|103.125.174.83|8080|Indonesia|Sunggal|PT Trinity Teknologi Nusantara|
-|7|47.254.213.60|1082|Malaysia|Kuala Lumpur|Alibaba Cloud LLC|
-|8|148.72.173.18|10563|United States|St Louis|velia.net|
-|9|20.235.56.94|8080|India|Chennai|Microsoft Corporation|
-|10|103.18.78.229|8080|Indonesia|Bogor|PT Usaha Adi Sanggoro|
-|11|91.107.186.23|8081|Germany|Frankfurt Am Main|Hetzner Online AG|
-|12|202.21.101.37|8088|Mongolia|Ulan Bator|Mobinet LLC|
-|13|1.4.141.66|80|Thailand|Khwaeng Thung Song Hong|TOT Public Company Limited|
-|14|163.223.78.87|3127|Indonesia|Jombang|PT Big Network Indonesia|
-|15|38.211.76.25|999|Colombia|Florencia|Cogent Communications|
-|16|201.4.68.81|8080|Turkey|Adana|High Speed For Internet Services L.L.C|
-|17|126.209.13.13|8087|Philippines|Manila|Infinivan Incorporated|
-|18|103.19.59.186|8080|Indonesia|Banyuwangi|BITSNET|
-|19|116.204.166.204|8080|Turkey|Antakya|High Speed For Internet Services L.L.C|
-|20|43.99.60.244|8089|Hong Kong|Hong Kong|Alibaba (US) Technology Co., Ltd.|
+|6|102.244.78.61|8089|Cameroon|Garoua|Orange CAM INTERNET|
+|7|102.244.78.61|8089|Cameroon|Garoua|Orange CAM INTERNET|
+|8|102.244.78.61|8089|Cameroon|Garoua|Orange CAM INTERNET|
+|9|129.153.97.250|9443|United States|Phoenix|Oracle Corporation|
+|10|151.243.153.157|8118|United States|Seattle|Black Apple|
+|11|163.227.146.38|8080|Indonesia|Cianjur|PT EXA TELEKOMUNIKASI NUSANTARA|
+|12|47.254.213.60|1082|Malaysia|Kuala Lumpur|Alibaba Cloud LLC|
+|13|187.251.224.167|80|Mexico|San José de Durán|TOTAL PLAY TELECOMUNICACIONES, S.A.P.I. DE C.V.|
+|14|43.167.221.153|8080|Japan|Tokyo|Shenzhen Tencent Computer Systems Company Limited|
+|15|20.235.56.94|8080|India|Chennai|Microsoft Corporation|
+|16|139.198.113.42|10023|Hong Kong|Hong Kong|Yunify Technologies Inc|
+|17|175.100.103.170|1256|Cambodia|Phnom Penh|VIETTEL (CAMBODIA) PTE., LTD|
+|18|103.125.15.69|8080|Indonesia|Medan|PT. RACKH LINTAS ASIA|
+|19|107.191.40.150|2011|United States|Piscataway|The Constant Company|
+|20|120.28.82.207|8082|Philippines|Caloocan|Globe Telecom|
 
 
 
