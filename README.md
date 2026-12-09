@@ -13,9 +13,9 @@ Click the file format that you want and copy the URL.
 
 |File|Content|Count|
 |----|-------|-----|
-|[data.txt](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.txt)|`ip_address:port` combined (seperated new line)|133|
-|[data.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.json)|`ip, port`|133|
-|[data-with-geolocation.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data-with-geolocation.json)|`ip, port, geolocation`|133|
+|[data.txt](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.txt)|`ip_address:port` combined (seperated new line)|132|
+|[data.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.json)|`ip, port`|132|
+|[data-with-geolocation.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data-with-geolocation.json)|`ip, port, geolocation`|132|
 
 ## Sources
 
@@ -39,26 +39,26 @@ Click the file format that you want and copy the URL.
 
 |#|Ip|Port|Country|City|Internet Service Provider|
 |-|--|----|-------|----|-------------------------|
-|1|203.86.122.227|3128|Hong Kong|Hong Kong|China Telecom Global Limited|
-|2|4.144.146.21|80|Singapore|Singapore|Microsoft Corporation|
+|1|4.144.146.21|80|Singapore|Singapore|Microsoft Corporation|
+|2|198.199.86.11|3128|United States|North Bergen|DigitalOcean, LLC|
 |3|159.203.61.169|3128|Canada|Toronto|DigitalOcean, LLC|
-|4|198.199.86.11|3128|United States|North Bergen|DigitalOcean, LLC|
+|4|20.235.56.94|8080|India|Chennai|Microsoft Corporation|
 |5|34.43.46.91|80|United States|Mountain View|Google LLC|
-|6|20.235.56.94|8080|India|Chennai|Microsoft Corporation|
-|7|20.98.234.24|8080|United States|Boydton|Microsoft Corporation|
-|8|43.161.205.36|80|Hong Kong|Hong Kong|Shenzhen Tencent Computer Systems Company Limited|
-|9|20.235.56.94|8080|India|Chennai|Microsoft Corporation|
-|10|34.43.46.91|80|United States|Mountain View|Google LLC|
+|6|20.98.234.24|8080|United States|Boydton|Microsoft Corporation|
+|7|151.243.153.157|8118|United States|Seattle|Black Apple|
+|8|20.235.56.94|8080|India|Chennai|Microsoft Corporation|
+|9|34.43.46.91|80|United States|Mountain View|Google LLC|
+|10|202.154.19.153|8080|Indonesia|Jombang|DIGITNET|
 |11|20.98.234.24|8080|United States|Boydton|Microsoft Corporation|
-|12|158.58.187.50|3128|Iran|Tehran|Faraso Samaneh Pasargad Ltd.|
-|13|151.243.153.157|8118|United States|Seattle|Black Apple|
-|14|34.43.46.91|80|United States|Mountain View|Google LLC|
-|15|206.135.47.106|999|Mexico|Los Ramírez|GTT Americas|
-|16|8.219.97.248|80|Singapore|Singapore|Alibaba Cloud (Singapore) Private Limited|
-|17|185.181.8.174|808|Netherlands|Amsterdam|Kamatera Inc|
-|18|165.154.162.73|8888|United States|Los Angeles|UCLOUD INFORMATION TECHNOLOGY (HK) LIMITED|
-|19|61.19.30.194|8188|Thailand|Khlong San|Data Comm. Dept. National Telecom Public Company Limited|
-|20|180.191.229.193|5050|Philippines|Talisay City|Globe Telecom|
+|12|103.122.67.91|8080|Indonesia|Ponorogo|PT. Jinom Network Indonesia|
+|13|107.191.40.150|2011|United States|Piscataway|The Constant Company|
+|14|123.253.137.172|8082|Philippines|Sorsogon City|ComClark Network & Technology Corp|
+|15|34.43.46.91|80|United States|Mountain View|Google LLC|
+|16|185.181.8.174|808|Netherlands|Amsterdam|Kamatera Inc|
+|17|102.244.78.61|8090|Cameroon|Garoua|Orange CAM INTERNET|
+|18|203.86.122.227|3128|Hong Kong|Hong Kong|China Telecom Global Limited|
+|19|58.84.16.214|1231|Malaysia|Putrajaya|Extreme Broadband|
+|20|102.244.78.61|8090|Cameroon|Garoua|Orange CAM INTERNET|
 
 
 
