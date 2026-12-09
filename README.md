@@ -13,9 +13,9 @@ Click the file format that you want and copy the URL.
 
 |File|Content|Count|
 |----|-------|-----|
-|[data.txt](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.txt)|`ip_address:port` combined (seperated new line)|334|
-|[data.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.json)|`ip, port`|334|
-|[data-with-geolocation.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data-with-geolocation.json)|`ip, port, geolocation`|334|
+|[data.txt](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.txt)|`ip_address:port` combined (seperated new line)|330|
+|[data.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.json)|`ip, port`|330|
+|[data-with-geolocation.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data-with-geolocation.json)|`ip, port, geolocation`|330|
 
 ## Sources
 
@@ -39,26 +39,26 @@ Click the file format that you want and copy the URL.
 
 |#|Ip|Port|Country|City|Internet Service Provider|
 |-|--|----|-------|----|-------------------------|
-|1|198.199.86.11|3128|United States|North Bergen|DigitalOcean, LLC|
+|1|165.154.7.156|8888|Hong Kong|Hong Kong|UCLOUD INFORMATION TECHNOLOGY (HK) LIMITED|
 |2|165.154.7.156|8888|Hong Kong|Hong Kong|UCLOUD INFORMATION TECHNOLOGY (HK) LIMITED|
-|3|159.203.61.169|3128|Canada|Toronto|DigitalOcean, LLC|
-|4|20.235.56.94|8080|India|Chennai|Microsoft Corporation|
+|3|198.199.86.11|3128|United States|North Bergen|DigitalOcean, LLC|
+|4|159.203.61.169|3128|Canada|Toronto|DigitalOcean, LLC|
 |5|20.98.234.24|8080|United States|Boydton|Microsoft Corporation|
-|6|103.76.91.108|8080|Indonesia|Bekasi|PT Kampung Dua Net|
-|7|1.4.141.68|80|Thailand|Khwaeng Thung Song Hong|TOT Public Company Limited|
-|8|102.244.78.61|8090|Cameroon|Garoua|Orange CAM INTERNET|
-|9|102.244.78.61|8090|Cameroon|Garoua|Orange CAM INTERNET|
-|10|102.244.78.61|8090|Cameroon|Garoua|Orange CAM INTERNET|
-|11|36.92.199.158|8080|Indonesia|Bekasi|PT. Telekomunikasi Indonesia|
-|12|124.105.79.237|8080|Philippines|Makati City|Philippine Long Distance Telephone Co.|
-|13|113.160.115.254|8080|Vietnam|Hanoi|VietNam Post and Telecom Corporation|
-|14|165.16.30.101|9999|Libya|Umm ar Rizam|Aljeel Aljadeed For Technology|
-|15|154.88.132.50|8080|Dominican Republic|Santiago de los Caballeros|DOMINICAN CABLE GROUP DCG, S.R.L.|
-|16|163.227.252.5|8080|Indonesia|Wiralaga Mulya|PT DASA INFRA INDONESIA|
-|17|181.119.190.196|999|Honduras|Las Trojes|Ufinet Panama S.A.|
-|18|182.52.113.57|80|Thailand|Bangkok|TOT Public Company Limited|
-|19|38.158.83.241|999|Peru|Arequipa|Fiberred SAC|
-|20|177.234.217.83|999|Ecuador|Quito|Ufinet Panama S.A.|
+|6|102.244.78.61|8090|Cameroon|Garoua|Orange CAM INTERNET|
+|7|103.195.142.250|8180|Indonesia|Makassar|Universitas Hasanuddin|
+|8|177.234.217.83|999|Ecuador|Quito|Ufinet Panama S.A.|
+|9|167.250.141.73|8080|Brazil|Caicó|Meganet Servicos De Comunicacao E Multimidia Ltda|
+|10|43.167.221.153|8080|Japan|Tokyo|Shenzhen Tencent Computer Systems Company Limited|
+|11|118.173.233.203|80|Thailand|Bangkok|TOT Public Company Limited|
+|12|46.209.15.187|8080|Iran|Tehran|Respina Networks & Beyond PJSC|
+|13|77.42.95.221|8888|Finland|Helsinki|Hetzner Online GmbH|
+|14|111.119.162.248|10993|Pakistan|Tando Adam|Connect Communication|
+|15|102.244.78.61|8090|Cameroon|Garoua|Orange CAM INTERNET|
+|16|111.119.162.248|10993|Pakistan|Tando Adam|Connect Communication|
+|17|38.76.251.238|999|Dominican Republic|Santo Domingo Oeste|Cogent Communications|
+|18|186.97.236.99|8080|Colombia|Medellín|EPM Telecomunicaciones S.A. E.S.P.|
+|19|88.204.22.105|8080|Russia|Tomsk|JSC "ER-Telecom Holding"|
+|20|163.223.118.99|8087|Indonesia|Dumai|PT Dra Net Solution|
 
 
 
