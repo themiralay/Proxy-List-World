@@ -4,7 +4,7 @@
 It is a lightweight project that, every 10 minutes, scrapes lots of free-proxy sites, validates if it works, and serves a clean proxy list.
 
 
-> Scraper found **3226** proxies at the latest update. Usable proxies are below.
+> Scraper found **3209** proxies at the latest update. Usable proxies are below.
 
 ## Usage
 
@@ -13,9 +13,9 @@ Click the file format that you want and copy the URL.
 
 |File|Content|Count|
 |----|-------|-----|
-|[data.txt](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.txt)|`ip_address:port` combined (seperated new line)|68|
-|[data.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.json)|`ip, port`|68|
-|[data-with-geolocation.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data-with-geolocation.json)|`ip, port, geolocation`|68|
+|[data.txt](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.txt)|`ip_address:port` combined (seperated new line)|89|
+|[data.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.json)|`ip, port`|89|
+|[data-with-geolocation.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data-with-geolocation.json)|`ip, port, geolocation`|89|
 
 ## Sources
 
@@ -29,7 +29,7 @@ Click the file format that you want and copy the URL.
 |[vpnoverview.com](https://vpnoverview.com/privacy/anonymous-browsing/free-proxy-servers)|0|🚫|
 |[proxyscan.io](https://www.proxyscan.io)|0|🚫|
 |[proxylist.geonode.com](https://proxylist.geonode.com/api/proxy-list?limit=300&page=1&sort_by=lastChecked&sort_type=desc&protocols=http,https)|300|✅|
-|[proxyscrape.com](https://api.proxyscrape.com/v2/?request=displayproxies&protocol=http&timeout=10000&country=all&ssl=all&anonymity=all)|233|✅|
+|[proxyscrape.com](https://api.proxyscrape.com/v2/?request=displayproxies&protocol=http&timeout=10000&country=all&ssl=all&anonymity=all)|216|✅|
 |[github.com/clarketm/proxy-list](https://raw.githubusercontent.com/clarketm/proxy-list/master/proxy-list-raw.txt)|400|✅|
 |[github.com/monosans/proxy-list](https://raw.githubusercontent.com/monosans/proxy-list/main/proxies/http.txt)|341|✅|
 |[github.com/TheSpeedX/PROXY-List](https://raw.githubusercontent.com/TheSpeedX/PROXY-List/master/http.txt)|1926|✅|
@@ -41,24 +41,24 @@ Click the file format that you want and copy the URL.
 |-|--|----|-------|----|-------------------------|
 |1|159.203.61.169|3128|Canada|Toronto|DigitalOcean, LLC|
 |2|198.199.86.11|3128|United States|North Bergen|DigitalOcean, LLC|
-|3|45.195.91.59|8080|India|Noida|Real Time Data Services Private Limited|
-|4|20.98.234.24|8080|United States|Boydton|Microsoft Corporation|
-|5|20.235.56.94|8080|India|Chennai|Microsoft Corporation|
-|6|45.7.176.246|3128|Brazil|Passo de Camaragibe|Litoral Telecom|
-|7|185.181.8.174|808|Netherlands|Amsterdam|Kamatera Inc|
-|8|34.43.46.91|80|United States|Mountain View|Google LLC|
-|9|180.253.136.127|8080|Indonesia|Majene|PT. TELKOM INDONESIA|
-|10|113.192.12.227|8080|Indonesia|Sukabumi|PT Parsaoran Global Datatrans|
+|3|20.98.234.24|8080|United States|Boydton|Microsoft Corporation|
+|4|20.235.56.94|8080|India|Chennai|Microsoft Corporation|
+|5|45.194.3.132|8080|India|Noida|CtrlS|
+|6|102.244.78.61|8090|Cameroon|Garoua|Orange CAM INTERNET|
+|7|102.244.78.61|8090|Cameroon|Garoua|Orange CAM INTERNET|
+|8|102.244.78.61|8090|Cameroon|Garoua|Orange CAM INTERNET|
+|9|202.58.77.239|8080|Indonesia|Blitar|PT Data Buana Nusantara|
+|10|185.181.8.174|808|Netherlands|Amsterdam|Kamatera Inc|
 |11|34.43.46.91|80|United States|Mountain View|Google LLC|
-|12|177.234.217.45|999|Ecuador|Quito|Ufinet Panama S.A.|
-|13|160.19.18.173|3125|Indonesia|Kresek|PT Indo Telemedia Solusi|
-|14|1.10.248.226|80|Thailand|Bangkok|TOT Public Company Limited|
-|15|43.99.60.244|8089|Hong Kong|Hong Kong|Alibaba (US) Technology Co., Ltd.|
-|16|20.235.56.94|8080|India|Chennai|Microsoft Corporation|
-|17|20.98.234.24|8080|United States|Boydton|Microsoft Corporation|
-|18|203.86.122.227|3128|Hong Kong|Hong Kong|China Telecom Global Limited|
-|19|103.101.98.145|8080|Bangladesh|Gulshan|BD Max Online|
-|20|185.181.8.174|808|Netherlands|Amsterdam|Kamatera Inc|
+|12|102.244.78.61|8090|Cameroon|Garoua|Orange CAM INTERNET|
+|13|111.119.162.248|10988|Pakistan|Tando Adam|Connect Communication|
+|14|129.153.97.250|9443|United States|Phoenix|Oracle Corporation|
+|15|1.10.248.236|80|Thailand|Bangkok|TOT Public Company Limited|
+|16|111.119.162.248|10988|Pakistan|Tando Adam|Connect Communication|
+|17|200.236.76.219|999|Mexico|Carichí|Alestra, S. de R.L. de C.V.|
+|18|125.16.250.62|8080|India|Delhi|BHARTI|
+|19|38.255.25.36|999|Venezuela|San Diego|Cogent Communications|
+|20|206.135.47.106|999|Mexico|Los Ramírez|GTT Americas|
 
 
 
