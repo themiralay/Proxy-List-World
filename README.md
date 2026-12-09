@@ -13,9 +13,9 @@ Click the file format that you want and copy the URL.
 
 |File|Content|Count|
 |----|-------|-----|
-|[data.txt](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.txt)|`ip_address:port` combined (seperated new line)|171|
-|[data.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.json)|`ip, port`|171|
-|[data-with-geolocation.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data-with-geolocation.json)|`ip, port, geolocation`|171|
+|[data.txt](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.txt)|`ip_address:port` combined (seperated new line)|116|
+|[data.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.json)|`ip, port`|116|
+|[data-with-geolocation.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data-with-geolocation.json)|`ip, port, geolocation`|116|
 
 ## Sources
 
@@ -39,26 +39,26 @@ Click the file format that you want and copy the URL.
 
 |#|Ip|Port|Country|City|Internet Service Provider|
 |-|--|----|-------|----|-------------------------|
-|1|198.199.86.11|3128|United States|North Bergen|DigitalOcean, LLC|
-|2|159.203.61.169|3128|Canada|Toronto|DigitalOcean, LLC|
-|3|104.168.132.240|3128|United States|Seattle|HostPapa|
-|4|124.217.109.153|8082|Philippines|Manila|Philippine Long Distance Telephone Co.|
-|5|20.235.56.94|8080|India|Chennai|Microsoft Corporation|
-|6|102.244.78.61|8090|Cameroon|Garoua|Orange CAM INTERNET|
+|1|159.203.61.169|3128|Canada|Toronto|DigitalOcean, LLC|
+|2|198.199.86.11|3128|United States|North Bergen|DigitalOcean, LLC|
+|3|45.194.3.132|8080|India|Noida|CtrlS|
+|4|20.98.234.24|8080|United States|Boydton|Microsoft Corporation|
+|5|45.194.3.119|8080|India|Noida|CtrlS|
+|6|158.247.125.5|9443|Colombia|Bogotá|Oracle Corporation|
 |7|102.244.78.61|8090|Cameroon|Garoua|Orange CAM INTERNET|
 |8|102.244.78.61|8090|Cameroon|Garoua|Orange CAM INTERNET|
 |9|102.244.78.61|8090|Cameroon|Garoua|Orange CAM INTERNET|
 |10|102.244.78.61|8090|Cameroon|Garoua|Orange CAM INTERNET|
-|11|171.242.190.90|3128|Vietnam|Hanoi|Viettel Corporation|
-|12|43.242.241.47|8080|Mongolia|Ulan Bator|MCS Com Co Ltd|
-|13|8.219.97.248|80|Singapore|Singapore|Alibaba Cloud (Singapore) Private Limited|
-|14|182.160.100.142|12331|Bangladesh|Dhaka|Aamra Networks Limited|
-|15|129.153.97.250|9443|United States|Phoenix|Oracle Corporation|
-|16|20.98.234.24|8080|United States|Boydton|Microsoft Corporation|
-|17|103.153.202.201|8181|Myanmar|Tachilek|Shwe Mahar MAE Khong Industrial Company Limited|
-|18|177.234.217.46|999|Ecuador|Quito|Ufinet Panama S.A.|
-|19|194.28.212.61|8118|Russia|Nevinnomyssk|MTREND|
-|20|34.43.46.91|80|United States|Mountain View|Google LLC|
+|11|102.244.78.61|8090|Cameroon|Garoua|Orange CAM INTERNET|
+|12|34.43.46.91|80|United States|Mountain View|Google LLC|
+|13|74.50.211.190|8080|Myanmar|Kalemyo|Nine Communications Company Limited|
+|14|129.153.97.250|9443|United States|Phoenix|Oracle Corporation|
+|15|38.63.122.4|999|Venezuela|Cabimas|Colnetwork C.A|
+|16|20.235.56.94|8080|India|Chennai|Microsoft Corporation|
+|17|182.52.113.61|80|Thailand|Bangkok|TOT Public Company Limited|
+|18|102.244.78.61|8090|Cameroon|Garoua|Orange CAM INTERNET|
+|19|103.101.98.145|8080|Bangladesh|Gulshan|BD Max Online|
+|20|1.20.178.251|80|Thailand|Pattaya|TOT Public Company Limited|
 
 
 
