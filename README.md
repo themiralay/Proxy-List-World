@@ -13,9 +13,9 @@ Click the file format that you want and copy the URL.
 
 |File|Content|Count|
 |----|-------|-----|
-|[data.txt](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.txt)|`ip_address:port` combined (seperated new line)|155|
-|[data.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.json)|`ip, port`|155|
-|[data-with-geolocation.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data-with-geolocation.json)|`ip, port, geolocation`|155|
+|[data.txt](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.txt)|`ip_address:port` combined (seperated new line)|162|
+|[data.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.json)|`ip, port`|162|
+|[data-with-geolocation.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data-with-geolocation.json)|`ip, port, geolocation`|162|
 
 ## Sources
 
@@ -41,24 +41,24 @@ Click the file format that you want and copy the URL.
 |-|--|----|-------|----|-------------------------|
 |1|159.203.61.169|3128|Canada|Toronto|DigitalOcean, LLC|
 |2|198.199.86.11|3128|United States|North Bergen|DigitalOcean, LLC|
-|3|103.51.204.190|8080|Indonesia|Gatak|Lintas Data Prima, PT|
-|4|20.235.56.94|8080|India|Chennai|Microsoft Corporation|
+|3|20.235.56.94|8080|India|Chennai|Microsoft Corporation|
+|4|103.46.11.129|8090|Indonesia|Sukoanyar|Lintas Data Prima, PT|
 |5|20.98.234.24|8080|United States|Boydton|Microsoft Corporation|
-|6|163.47.25.50|8080|Indonesia|Purwakarta|PT STAR HOME INDONESIA|
-|7|75.109.189.86|8080|United States|Nacogdoches|Suddenlink Communications|
-|8|61.19.30.194|8188|Thailand|Khlong San|Data Comm. Dept. National Telecom Public Company Limited|
-|9|38.50.165.182|999|Dominican Republic|Dajabon|NEXTELECOM, S.R.L|
-|10|103.69.107.70|8181|Indonesia|Ciruas|PT. Berkat Dunia Digital Cikande|
-|11|202.154.17.18|8080|Indonesia|Krian|PT Eno Cyber Sentinel|
-|12|181.119.185.194|999|Ecuador|Guayaquil|Ufinet Panama S.A.|
-|13|201.230.121.228|999|Peru|Puno|Telefonica Del Peru|
-|14|167.250.141.73|8080|Brazil|Caicó|Meganet Servicos De Comunicacao E Multimidia Ltda|
-|15|38.194.224.26|999|Mexico|Molino los Arcos|Cogent Communications|
-|16|129.153.97.250|9443|United States|Phoenix|Oracle Corporation|
-|17|188.132.249.144|8080|Turkey|Kilis|High Speed For Internet Services L.L.C|
-|18|203.86.122.227|3128|Hong Kong|Hong Kong|China Telecom Global Limited|
-|19|95.154.64.101|8080|Russia|Vladivostok|OCTOPUSNET-SUBSCRIBERS|
-|20|158.172.217.112|999|Paraguay|Guajayvi|Ufinet Panama S.A.|
+|6|171.242.190.90|3128|Vietnam|Hanoi|Viettel Corporation|
+|7|102.244.78.61|8089|Cameroon|Garoua|Orange CAM INTERNET|
+|8|38.57.65.195|999|Dominican Republic|Santo Domingo Este|FALCO TELECOM, S.R.L.|
+|9|122.52.107.138|8082|Philippines|Mandaluyong|Philippine Long Distance Telephone Co.|
+|10|202.145.5.208|8080|Indonesia|Semarang|PT Jala Lintas Media|
+|11|88.119.139.237|53281|Lithuania|Klaipėda|Telia Lietuva|
+|12|165.22.99.36|8011|Singapore|Singapore|DigitalOcean, LLC|
+|13|45.70.52.248|8080|Brazil|Rio de Janeiro|NC BRASIL TELECOM E SERVICOS LTDA- ME|
+|14|103.4.94.124|8080|Pakistan|Lahore|HEC|
+|15|109.224.242.251|8080|Türkiye|Reyhanlı|High Speed For Internet Services L.L.C|
+|16|101.255.107.86|8085|Indonesia|West Jakarta|PT Remala Abadi|
+|17|103.193.144.251|8080|Indonesia|Batam|PT Lintas Jaringan Nusantara|
+|18|62.220.129.81|8080|Switzerland|Lausanne|Saitis Network, N.Desir|
+|19|103.242.105.31|8080|Indonesia|Cikampek|PT Lintas Jaringan Nusantara|
+|20|103.193.144.41|8080|Indonesia|Batam|PT Lintas Jaringan Nusantara|
 
 
 
