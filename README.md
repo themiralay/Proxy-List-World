@@ -13,9 +13,9 @@ Click the file format that you want and copy the URL.
 
 |File|Content|Count|
 |----|-------|-----|
-|[data.txt](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.txt)|`ip_address:port` combined (seperated new line)|112|
-|[data.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.json)|`ip, port`|112|
-|[data-with-geolocation.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data-with-geolocation.json)|`ip, port, geolocation`|112|
+|[data.txt](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.txt)|`ip_address:port` combined (seperated new line)|92|
+|[data.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.json)|`ip, port`|92|
+|[data-with-geolocation.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data-with-geolocation.json)|`ip, port, geolocation`|92|
 
 ## Sources
 
@@ -39,26 +39,26 @@ Click the file format that you want and copy the URL.
 
 |#|Ip|Port|Country|City|Internet Service Provider|
 |-|--|----|-------|----|-------------------------|
-|1|43.167.221.153|8080|Japan|Tokyo|Shenzhen Tencent Computer Systems Company Limited|
-|2|159.203.61.169|3128|Canada|Toronto|DigitalOcean, LLC|
-|3|198.199.86.11|3128|United States|North Bergen|DigitalOcean, LLC|
-|4|20.235.56.94|8080|India|Chennai|Microsoft Corporation|
-|5|154.201.126.44|8080|India|Noida|CtrlS|
-|6|45.194.3.225|8080|India|Noida|CtrlS|
-|7|102.244.78.61|8084|Cameroon|Garoua|Orange CAM INTERNET|
-|8|161.49.87.222|8095|Philippines|Pasig|Converge ICT Solution Inc|
-|9|20.98.234.24|8080|United States|Boydton|Microsoft Corporation|
-|10|102.244.78.61|8084|Cameroon|Garoua|Orange CAM INTERNET|
-|11|124.158.164.150|8080|Indonesia|Bekasi|ICON+|
-|12|158.247.125.5|9443|Colombia|Bogotá|Oracle Corporation|
-|13|1.10.185.111|443|Thailand|Bangkok|TOT Public Company Limited|
-|14|81.214.138.176|3310|Türkiye|Istanbul|Turk Telekomunikasyon A.S|
-|15|185.190.58.203|8080|Singapore|Singapore|Onidel Pty Ltd|
-|16|14.225.240.23|8562|Vietnam|Ho Chi Minh City|Vietnam Posts and Telecommunications Group|
-|17|112.215.62.81|8080|Indonesia|Jakarta|XL-AXIATA Tbk GSM|
-|18|195.5.168.41|8080|Syria|Damascus|High Speed For Internet Services L.L.C|
-|19|173.212.207.102|1214|France|Lauterbourg|Contabo GmbH|
-|20|125.22.79.106|80|India|Bengaluru|Bharti Airtel Ltd.|
+|1|159.203.61.169|3128|Canada|Toronto|DigitalOcean, LLC|
+|2|198.199.86.11|3128|United States|North Bergen|DigitalOcean, LLC|
+|3|20.98.234.24|8080|United States|Boydton|Microsoft Corporation|
+|4|45.194.3.225|8080|India|Noida|CtrlS|
+|5|20.235.56.94|8080|India|Chennai|Microsoft Corporation|
+|6|20.98.234.24|8080|United States|Boydton|Microsoft Corporation|
+|7|158.247.125.5|9443|Colombia|Bogotá|Oracle Corporation|
+|8|102.244.78.61|8090|Cameroon|Garoua|Orange CAM INTERNET|
+|9|158.58.187.50|3128|Iran|Tehran|Faraso Samaneh Pasargad Ltd.|
+|10|34.43.46.91|80|United States|Mountain View|Google LLC|
+|11|34.43.46.91|80|United States|Mountain View|Google LLC|
+|12|77.42.95.221|8889|Finland|Helsinki|Hetzner Online GmbH|
+|13|173.212.207.102|1214|France|Lauterbourg|Contabo GmbH|
+|14|200.118.71.12|8080|Colombia|Barrio San Luis|Telmex Colombia S.A.|
+|15|103.68.215.93|8080|Indonesia|Sepatan|PT Media Grasi Internet|
+|16|43.99.60.244|8089|Hong Kong|Hong Kong|Alibaba (US) Technology Co., Ltd.|
+|17|203.86.122.227|3128|Hong Kong|Hong Kong|China Telecom Global Limited|
+|18|20.235.56.94|8080|India|Chennai|Microsoft Corporation|
+|19|20.98.234.24|8080|United States|Boydton|Microsoft Corporation|
+|20|70.38.101.182|40000|Canada|Montreal|Leaseweb Canada Inc.|
 
 
 
