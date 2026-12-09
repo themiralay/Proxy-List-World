@@ -4,7 +4,7 @@
 It is a lightweight project that, every 10 minutes, scrapes lots of free-proxy sites, validates if it works, and serves a clean proxy list.
 
 
-> Scraper found **3421** proxies at the latest update. Usable proxies are below.
+> Scraper found **3423** proxies at the latest update. Usable proxies are below.
 
 ## Usage
 
@@ -13,9 +13,9 @@ Click the file format that you want and copy the URL.
 
 |File|Content|Count|
 |----|-------|-----|
-|[data.txt](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.txt)|`ip_address:port` combined (seperated new line)|90|
-|[data.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.json)|`ip, port`|90|
-|[data-with-geolocation.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data-with-geolocation.json)|`ip, port, geolocation`|90|
+|[data.txt](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.txt)|`ip_address:port` combined (seperated new line)|104|
+|[data.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.json)|`ip, port`|104|
+|[data-with-geolocation.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data-with-geolocation.json)|`ip, port, geolocation`|104|
 
 ## Sources
 
@@ -29,7 +29,7 @@ Click the file format that you want and copy the URL.
 |[vpnoverview.com](https://vpnoverview.com/privacy/anonymous-browsing/free-proxy-servers)|0|🚫|
 |[proxyscan.io](https://www.proxyscan.io)|0|🚫|
 |[proxylist.geonode.com](https://proxylist.geonode.com/api/proxy-list?limit=300&page=1&sort_by=lastChecked&sort_type=desc&protocols=http,https)|300|✅|
-|[proxyscrape.com](https://api.proxyscrape.com/v2/?request=displayproxies&protocol=http&timeout=10000&country=all&ssl=all&anonymity=all)|249|✅|
+|[proxyscrape.com](https://api.proxyscrape.com/v2/?request=displayproxies&protocol=http&timeout=10000&country=all&ssl=all&anonymity=all)|251|✅|
 |[github.com/clarketm/proxy-list](https://raw.githubusercontent.com/clarketm/proxy-list/master/proxy-list-raw.txt)|400|✅|
 |[github.com/monosans/proxy-list](https://raw.githubusercontent.com/monosans/proxy-list/main/proxies/http.txt)|519|✅|
 |[github.com/TheSpeedX/PROXY-List](https://raw.githubusercontent.com/TheSpeedX/PROXY-List/master/http.txt)|1927|✅|
@@ -39,26 +39,26 @@ Click the file format that you want and copy the URL.
 
 |#|Ip|Port|Country|City|Internet Service Provider|
 |-|--|----|-------|----|-------------------------|
-|1|198.199.86.11|3128|United States|North Bergen|DigitalOcean, LLC|
-|2|159.203.61.169|3128|Canada|Toronto|DigitalOcean, LLC|
+|1|159.203.61.169|3128|Canada|Toronto|DigitalOcean, LLC|
+|2|198.199.86.11|3128|United States|North Bergen|DigitalOcean, LLC|
 |3|20.235.56.94|8080|India|Chennai|Microsoft Corporation|
-|4|34.43.46.91|80|United States|Mountain View|Google LLC|
-|5|111.119.162.248|10994|Pakistan|Tando Adam|Connect Communication|
-|6|34.43.46.91|80|United States|Mountain View|Google LLC|
-|7|20.98.234.24|8080|United States|Boydton|Microsoft Corporation|
-|8|111.119.162.248|10994|Pakistan|Tando Adam|Connect Communication|
-|9|158.58.187.50|3128|Iran|Tehran|Faraso Samaneh Pasargad Ltd.|
-|10|185.181.8.174|808|Netherlands|Amsterdam|Kamatera Inc|
-|11|129.153.97.250|9443|United States|Phoenix|Oracle Corporation|
-|12|43.161.205.36|80|Hong Kong|Hong Kong|Shenzhen Tencent Computer Systems Company Limited|
-|13|23.132.28.60|3137|Canada|Montreal|Technologies Elixior|
-|14|165.225.66.38|11588|Switzerland|Zurich|Zscaler Switzerland GmbH|
-|15|165.154.162.73|8888|United States|Los Angeles|UCLOUD INFORMATION TECHNOLOGY (HK) LIMITED|
-|16|144.24.72.155|20202|South Korea|Chuncheon|Oracle Corporation|
-|17|125.25.167.176|80|Thailand|Bangkok|TOT Public Company Limited|
-|18|98.154.21.253|4228|United States|Whittier|Charter Communications Inc|
-|19|158.101.152.7|7890|Japan|Tokyo|Oracle Corporation|
-|20|45.194.3.225|8080|India|Noida|CtrlS|
+|4|20.98.234.24|8080|United States|Boydton|Microsoft Corporation|
+|5|34.43.46.91|80|United States|Mountain View|Google LLC|
+|6|158.101.152.7|7890|Japan|Tokyo|Oracle Corporation|
+|7|34.43.46.91|80|United States|Mountain View|Google LLC|
+|8|102.244.78.61|8089|Cameroon|Garoua|Orange CAM INTERNET|
+|9|102.244.78.61|8089|Cameroon|Garoua|Orange CAM INTERNET|
+|10|102.244.78.61|8089|Cameroon|Garoua|Orange CAM INTERNET|
+|11|102.244.78.61|8089|Cameroon|Garoua|Orange CAM INTERNET|
+|12|103.97.141.85|8080|Indonesia|Cianjur|PT Jembatan Data Pangrango|
+|13|102.244.78.61|8089|Cameroon|Garoua|Orange CAM INTERNET|
+|14|217.154.195.87|8888|Germany|Berlin|IONOS SE|
+|15|185.181.8.174|808|Netherlands|Amsterdam|Kamatera Inc|
+|16|111.119.162.248|10994|Pakistan|Tando Adam|Connect Communication|
+|17|111.119.162.248|10994|Pakistan|Tando Adam|Connect Communication|
+|18|158.247.125.5|9443|Colombia|Bogotá|Oracle Corporation|
+|19|167.99.8.113|8007|United States|North Bergen|DigitalOcean, LLC|
+|20|203.172.225.227|8080|Thailand|Pom Prap Sattru Phai|Ministry of Education - EMISC|
 
 
 
