@@ -13,9 +13,9 @@ Click the file format that you want and copy the URL.
 
 |File|Content|Count|
 |----|-------|-----|
-|[data.txt](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.txt)|`ip_address:port` combined (seperated new line)|137|
-|[data.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.json)|`ip, port`|137|
-|[data-with-geolocation.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data-with-geolocation.json)|`ip, port, geolocation`|137|
+|[data.txt](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.txt)|`ip_address:port` combined (seperated new line)|165|
+|[data.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.json)|`ip, port`|165|
+|[data-with-geolocation.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data-with-geolocation.json)|`ip, port, geolocation`|165|
 
 ## Sources
 
@@ -41,24 +41,24 @@ Click the file format that you want and copy the URL.
 |-|--|----|-------|----|-------------------------|
 |1|20.98.234.24|8080|United States|Boydton|Microsoft Corporation|
 |2|198.199.86.11|3128|United States|North Bergen|DigitalOcean, LLC|
-|3|159.203.61.169|3128|Canada|Toronto|DigitalOcean, LLC|
-|4|20.235.56.94|8080|India|Chennai|Microsoft Corporation|
-|5|129.153.97.250|9443|United States|Phoenix|Oracle Corporation|
-|6|201.159.98.37|8081|Mexico|San Nicolás de los Garza|Administradora de Servicios de Internet Sandur S.A. de C.V.|
-|7|63.175.157.2|30005|United States|Miami|Sprint|
-|8|201.4.68.250|8080|Turkey|Adana|High Speed For Internet Services L.L.C|
-|9|20.98.234.24|8080|United States|Boydton|Microsoft Corporation|
-|10|34.43.46.91|80|United States|Mountain View|Google LLC|
-|11|187.245.214.244|999|Mexico|Las Margaritas|Mega Cable, S.A. de C.V.|
-|12|177.234.247.211|999|Ecuador|Santo Domingo de los Colorados|Ufinet Panama S.A.|
-|13|192.141.165.131|999|Honduras|Catacamas|Denis Javier Rodríguez Guzmán|
-|14|38.19.43.187|999|Colombia|Bogotá|Super Redes S.A.S|
-|15|173.212.207.102|1214|France|Lauterbourg|Contabo GmbH|
-|16|8.219.97.248|80|Singapore|Singapore|Alibaba Cloud (Singapore) Private Limited|
-|17|119.93.238.244|5050|Philippines|Caloocan|Philippine Long Distance Telephone Co.|
-|18|185.222.30.155|31623|India|Mumbai|Anton Levin|
-|19|200.94.24.47|999|Mexico|Nacajuca|Alestra, S. de R.L. de C.V.|
-|20|79.98.32.137|8080|Turkey|Adana|High Speed For Internet Services L.L.C|
+|3|20.235.56.94|8080|India|Chennai|Microsoft Corporation|
+|4|159.203.61.169|3128|Canada|Toronto|DigitalOcean, LLC|
+|5|1.10.248.235|80|Thailand|Bangkok|TOT Public Company Limited|
+|6|182.52.113.74|80|Thailand|Bangkok|TOT Public Company Limited|
+|7|102.244.78.61|8090|Cameroon|Garoua|Orange CAM INTERNET|
+|8|102.244.78.61|8090|Cameroon|Garoua|Orange CAM INTERNET|
+|9|1.4.141.66|80|Thailand|Khwaeng Thung Song Hong|TOT Public Company Limited|
+|10|102.244.78.61|8090|Cameroon|Garoua|Orange CAM INTERNET|
+|11|102.244.78.61|8090|Cameroon|Garoua|Orange CAM INTERNET|
+|12|102.244.78.61|8090|Cameroon|Garoua|Orange CAM INTERNET|
+|13|102.244.78.61|8090|Cameroon|Garoua|Orange CAM INTERNET|
+|14|185.174.208.195|8080|Kosovo|Vushtrri|Podujeve-Broadband|
+|15|1.20.101.34|80|Thailand|Phibun Mangsahan|TOT Public Company Limited|
+|16|103.76.12.158|8080|Indonesia|Bekasi|PT Mora Telematika Indonesia|
+|17|103.137.158.112|83|Bangladesh|Joypur Hāt|Chittagong Data Communication|
+|18|148.224.14.219|999|Mexico|Uruapan|Jorge Luis Torres Fernandez|
+|19|117.134.205.62|8080|Pakistan|Islamabad|CMPak Limited|
+|20|192.141.165.131|999|Honduras|Catacamas|Denis Javier Rodríguez Guzmán|
 
 
 
