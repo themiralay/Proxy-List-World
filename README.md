@@ -13,9 +13,9 @@ Click the file format that you want and copy the URL.
 
 |File|Content|Count|
 |----|-------|-----|
-|[data.txt](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.txt)|`ip_address:port` combined (seperated new line)|173|
-|[data.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.json)|`ip, port`|173|
-|[data-with-geolocation.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data-with-geolocation.json)|`ip, port, geolocation`|173|
+|[data.txt](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.txt)|`ip_address:port` combined (seperated new line)|179|
+|[data.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.json)|`ip, port`|179|
+|[data-with-geolocation.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data-with-geolocation.json)|`ip, port, geolocation`|179|
 
 ## Sources
 
@@ -39,26 +39,26 @@ Click the file format that you want and copy the URL.
 
 |#|Ip|Port|Country|City|Internet Service Provider|
 |-|--|----|-------|----|-------------------------|
-|1|198.199.86.11|3128|United States|North Bergen|DigitalOcean, LLC|
-|2|159.203.61.169|3128|Canada|Toronto|DigitalOcean, LLC|
-|3|187.172.50.220|999|Mexico|Mazatlán|Uninet S.A. de C.V.|
-|4|1.10.248.195|80|Thailand|Bangkok|TOT Public Company Limited|
-|5|182.52.113.109|80|Thailand|Bangkok|TOT Public Company Limited|
-|6|182.52.113.109|80|Thailand|Bangkok|TOT Public Company Limited|
-|7|177.234.217.235|999|Ecuador|Quito|Ufinet Panama S.A.|
-|8|103.102.14.48|1111|Indonesia|Rembang|FISNET|
-|9|103.19.58.151|8080|Indonesia|Sragen|BITSNET|
-|10|170.244.91.33|999|Venezuela|San Francisco de Yare|WELLCOMM TECNOLOGÍA, C.A.|
-|11|200.52.148.212|999|Honduras|San Pedro Sula|Redes y Telecomunicaciones|
-|12|15.204.129.229|8080|United States|Reston|OVH SAS|
-|13|197.248.59.159|8082|Kenya|Nairobi|Safaricom Limited|
+|1|203.86.122.227|3128|Hong Kong|Hong Kong|China Telecom Global Limited|
+|2|198.199.86.11|3128|United States|North Bergen|DigitalOcean, LLC|
+|3|20.98.234.24|8080|United States|Boydton|Microsoft Corporation|
+|4|159.203.61.169|3128|Canada|Toronto|DigitalOcean, LLC|
+|5|20.235.56.94|8080|India|Chennai|Microsoft Corporation|
+|6|34.43.46.91|80|United States|Mountain View|Google LLC|
+|7|167.99.3.26|5875|United States|North Bergen|DigitalOcean, LLC|
+|8|46.101.68.31|2122|Germany|Frankfurt am Main|DigitalOcean, LLC|
+|9|102.244.78.61|8090|Cameroon|Garoua|Orange CAM INTERNET|
+|10|102.244.78.61|8090|Cameroon|Garoua|Orange CAM INTERNET|
+|11|102.244.78.61|8090|Cameroon|Garoua|Orange CAM INTERNET|
+|12|102.244.78.61|8090|Cameroon|Garoua|Orange CAM INTERNET|
+|13|102.244.78.61|8090|Cameroon|Garoua|Orange CAM INTERNET|
 |14|165.154.162.73|8888|United States|Los Angeles|UCLOUD INFORMATION TECHNOLOGY (HK) LIMITED|
-|15|201.165.162.194|999|Mexico|Tapachula|Mega Cable, S.A. de C.V.|
-|16|148.224.14.198|999|Mexico|Uruapan|Jorge Luis Torres Fernandez|
-|17|1.10.133.83|8081|Thailand|Chiang Mai|TOT Public Company Limited|
-|18|89.175.174.210|8080|Russia|Moscow|Mobile TeleSystems PJSC|
-|19|20.98.234.24|8080|United States|Boydton|Microsoft Corporation|
-|20|154.201.127.230|8080|India|Noida|Real Time Data Services Private Limited|
+|15|1.20.101.32|443|Thailand|Phibun Mangsahan|TOT Public Company Limited|
+|16|45.225.207.171|999|Chile|Las Cabras|Netdelsur Telecomunicaciones SPA|
+|17|202.152.134.202|8071|Indonesia|Yogyakarta|PT Jembatan Citra Nusantara|
+|18|195.158.8.123|3128|Uzbekistan|Tashkent|"Uzbektelekom" Joint Stock Company|
+|19|45.198.11.165|8080|Indonesia|Colomadu|PT Jaringan Lintas Artha|
+|20|112.203.219.11|8082|Philippines|Quezon City|Philippine Long Distance Telephone Co.|
 
 
 
