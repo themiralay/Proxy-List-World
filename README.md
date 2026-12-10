@@ -13,9 +13,9 @@ Click the file format that you want and copy the URL.
 
 |File|Content|Count|
 |----|-------|-----|
-|[data.txt](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.txt)|`ip_address:port` combined (seperated new line)|316|
-|[data.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.json)|`ip, port`|316|
-|[data-with-geolocation.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data-with-geolocation.json)|`ip, port, geolocation`|316|
+|[data.txt](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.txt)|`ip_address:port` combined (seperated new line)|360|
+|[data.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.json)|`ip, port`|360|
+|[data-with-geolocation.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data-with-geolocation.json)|`ip, port, geolocation`|360|
 
 ## Sources
 
@@ -43,22 +43,22 @@ Click the file format that you want and copy the URL.
 |2|159.203.61.169|3128|Canada|Toronto|DigitalOcean, LLC|
 |3|20.98.234.24|8080|United States|Boydton|Microsoft Corporation|
 |4|45.194.2.104|8080|India|Noida|Infinivan Inc|
-|5|204.168.225.55|8888|Finland|Helsinki|Hetzner Online GmbH|
-|6|202.166.220.40|8080|Nepal|Kathmandu|WorldLink Communications|
-|7|165.154.162.73|8888|United States|Los Angeles|UCLOUD INFORMATION TECHNOLOGY (HK) LIMITED|
-|8|102.244.78.61|8081|Cameroon|Garoua|Orange CAM INTERNET|
-|9|187.245.214.245|999|Mexico|Las Margaritas|Mega Cable, S.A. de C.V.|
-|10|165.154.7.156|8888|Hong Kong|Hong Kong|UCLOUD INFORMATION TECHNOLOGY (HK) LIMITED|
-|11|103.156.57.251|8090|Indonesia|Batam|PT Filltech Antar Nusa|
-|12|1.20.101.19|443|Thailand|Phibun Mangsahan|TOT Public Company Limited|
-|13|201.4.69.46|8080|Turkey|Kilis|High Speed For Internet Services L.L.C|
-|14|205.234.123.108|8080|Türkiye|Istanbul|High Speed For Internet Services L.L.C|
-|15|177.234.217.85|999|Ecuador|Quito|Ufinet Panama S.A.|
-|16|125.25.167.208|80|Thailand|Bangkok|TOT Public Company Limited|
-|17|118.179.84.131|81|Bangladesh|Tangail|AmberIT Limited|
-|18|129.153.97.250|9443|United States|Phoenix|Oracle Corporation|
-|19|101.255.211.46|8181|Indonesia|West Jakarta|PT Remala Abadi|
-|20|103.188.168.225|8080|Indonesia|Karawang|PT Lintas Jaringan Nusantara|
+|5|151.242.173.91|8080|Indonesia|Jakarta|PT Mahawira Nusantara Grup|
+|6|45.174.174.52|999|Mexico|Paraiso|Javier Tamayo Garcia|
+|7|1.20.101.19|443|Thailand|Phibun Mangsahan|TOT Public Company Limited|
+|8|102.244.78.61|8082|Cameroon|Garoua|Orange CAM INTERNET|
+|9|38.103.250.204|8080|Indonesia|Kudus|PT Erajaya Telco Indonesia / Eratel /Eratelindo|
+|10|118.179.84.131|81|Bangladesh|Tangail|AmberIT Limited|
+|11|102.244.78.61|8082|Cameroon|Garoua|Orange CAM INTERNET|
+|12|102.244.78.61|8082|Cameroon|Garoua|Orange CAM INTERNET|
+|13|165.154.7.156|8888|Hong Kong|Hong Kong|UCLOUD INFORMATION TECHNOLOGY (HK) LIMITED|
+|14|188.132.150.51|8080|Turkey|Istanbul|High Speed For Internet Services L.L.C|
+|15|38.103.250.107|8080|Indonesia|Kudus|PT Erajaya Telco Indonesia / Eratel /Eratelindo|
+|16|187.245.220.100|999|Mexico|Monterrey|Mega Cable, S.A. de C.V.|
+|17|103.134.222.182|8888|Indonesia|Boyolali|PT GLOBAL MEDIA PRATAMA SOLUSINDO|
+|18|182.16.171.230|8080|Indonesia|Jakarta|PT iForte Global Internet|
+|19|191.5.126.28|8080|Brazil|Olímpia|Via Fibra Internet Banda Larga EIRELI|
+|20|161.248.171.26|8585|Indonesia|Pringsewu|PT JALUR DATA INDONESIA|
 
 
 
