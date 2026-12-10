@@ -13,9 +13,9 @@ Click the file format that you want and copy the URL.
 
 |File|Content|Count|
 |----|-------|-----|
-|[data.txt](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.txt)|`ip_address:port` combined (seperated new line)|180|
-|[data.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.json)|`ip, port`|180|
-|[data-with-geolocation.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data-with-geolocation.json)|`ip, port, geolocation`|180|
+|[data.txt](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.txt)|`ip_address:port` combined (seperated new line)|197|
+|[data.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.json)|`ip, port`|197|
+|[data-with-geolocation.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data-with-geolocation.json)|`ip, port, geolocation`|197|
 
 ## Sources
 
@@ -39,26 +39,26 @@ Click the file format that you want and copy the URL.
 
 |#|Ip|Port|Country|City|Internet Service Provider|
 |-|--|----|-------|----|-------------------------|
-|1|20.98.234.24|8080|United States|Boydton|Microsoft Corporation|
-|2|198.199.86.11|3128|United States|North Bergen|DigitalOcean, LLC|
+|1|198.199.86.11|3128|United States|North Bergen|DigitalOcean, LLC|
+|2|20.98.234.24|8080|United States|Boydton|Microsoft Corporation|
 |3|159.203.61.169|3128|Canada|Toronto|DigitalOcean, LLC|
-|4|151.243.153.157|8118|United States|Seattle|Black Apple|
-|5|20.235.56.94|8080|India|Chennai|Microsoft Corporation|
-|6|45.194.3.110|8080|India|Noida|CtrlS|
-|7|134.209.92.170|2244|The Netherlands|Amsterdam|DigitalOcean, LLC|
-|8|8.219.97.248|80|Singapore|Singapore|Alibaba Cloud (Singapore) Private Limited|
-|9|102.244.78.61|8081|Cameroon|Garoua|Orange CAM INTERNET|
-|10|102.244.78.61|8081|Cameroon|Garoua|Orange CAM INTERNET|
-|11|58.136.219.79|8080|Thailand|Bangkok|AIS-Fibre|
-|12|165.101.43.241|8080|Indonesia|Panaragan|PT Lintas Jaringan Nusantara|
-|13|45.127.205.10|7777|Indonesia|Bogor|FORPRO|
-|14|20.98.234.24|8080|United States|Boydton|Microsoft Corporation|
-|15|46.101.68.31|2122|Germany|Frankfurt am Main|DigitalOcean, LLC|
-|16|103.147.134.137|8080|Indonesia|Waru|PT.MURNI MAKMUR ABADI|
-|17|102.244.78.61|8081|Cameroon|Garoua|Orange CAM INTERNET|
-|18|102.244.78.61|8081|Cameroon|Garoua|Orange CAM INTERNET|
-|19|187.245.214.245|999|Mexico|Las Margaritas|Mega Cable, S.A. de C.V.|
-|20|87.225.97.15|81|Russia|Khabarovsk|PJSC Rostelecom|
+|4|165.101.43.241|8080|Indonesia|Panaragan|PT Lintas Jaringan Nusantara|
+|5|187.172.50.220|999|Mexico|Mazatlán|Uninet S.A. de C.V.|
+|6|20.235.56.94|8080|India|Chennai|Microsoft Corporation|
+|7|182.52.136.41|80|Thailand|Bangkok|TOT Public Company Limited|
+|8|1.10.133.83|8081|Thailand|Chiang Mai|TOT Public Company Limited|
+|9|134.209.92.170|2244|The Netherlands|Amsterdam|DigitalOcean, LLC|
+|10|187.172.50.220|999|Mexico|Mazatlán|Uninet S.A. de C.V.|
+|11|102.244.78.61|8084|Cameroon|Garoua|Orange CAM INTERNET|
+|12|181.78.73.117|8080|Colombia|Moniquirá|Ufinet Panama S.A.|
+|13|115.247.115.38|8080|India|Indore|Reliance Jio Infocomm Limited|
+|14|203.28.53.61|8090|Indonesia|Sungguminasa|PT DELTA SKY TECH|
+|15|186.125.218.150|999|Argentina|Seclantás|CARDOZO JAVIER ALEJANDRO (KILLA INTERNET)|
+|16|20.98.234.24|8080|United States|Boydton|Microsoft Corporation|
+|17|187.245.214.245|999|Mexico|Las Margaritas|Mega Cable, S.A. de C.V.|
+|18|103.188.173.99|8080|Indonesia|Jakarta|PT Satria Digital Media|
+|19|203.201.190.41|8080|Indonesia|Tulang Bawang Regency|PT WIRA HASTA JITU|
+|20|103.101.98.145|8080|Bangladesh|Gulshan|BD Max Online|
 
 
 
