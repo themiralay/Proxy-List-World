@@ -13,9 +13,9 @@ Click the file format that you want and copy the URL.
 
 |File|Content|Count|
 |----|-------|-----|
-|[data.txt](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.txt)|`ip_address:port` combined (seperated new line)|207|
-|[data.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.json)|`ip, port`|207|
-|[data-with-geolocation.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data-with-geolocation.json)|`ip, port, geolocation`|207|
+|[data.txt](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.txt)|`ip_address:port` combined (seperated new line)|213|
+|[data.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.json)|`ip, port`|213|
+|[data-with-geolocation.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data-with-geolocation.json)|`ip, port, geolocation`|213|
 
 ## Sources
 
@@ -41,24 +41,24 @@ Click the file format that you want and copy the URL.
 |-|--|----|-------|----|-------------------------|
 |1|159.203.61.169|3128|Canada|Toronto|DigitalOcean, LLC|
 |2|198.199.86.11|3128|United States|North Bergen|DigitalOcean, LLC|
-|3|203.86.122.227|3128|Hong Kong|Hong Kong|China Telecom Global Limited|
+|3|45.194.2.104|8080|India|Noida|Infinivan Inc|
 |4|20.235.56.94|8080|India|Chennai|Microsoft Corporation|
-|5|45.198.32.137|8080|Indonesia|Weleri|PT Global Media Data Prima|
-|6|103.153.62.155|8080|Indonesia|Bekasi|PT Ikhlas Cipta Teknologi|
+|5|111.119.162.248|10915|Pakistan|Tando Adam|Connect Communication|
+|6|217.76.46.230|8080|Russia|Moscow|OOO NIIR-RadioNet|
 |7|102.244.78.61|8081|Cameroon|Garoua|Orange CAM INTERNET|
 |8|102.244.78.61|8081|Cameroon|Garoua|Orange CAM INTERNET|
-|9|102.244.78.61|8081|Cameroon|Garoua|Orange CAM INTERNET|
+|9|180.211.161.26|8080|Bangladesh|Dhaka|Bangladesh Telegraph & Telephone Board|
 |10|102.244.78.61|8081|Cameroon|Garoua|Orange CAM INTERNET|
 |11|38.210.201.192|999|Mexico|Aguascalientes|Cogent Communications|
-|12|103.180.123.49|8788|Indonesia|South Jakarta|PT Indo Telemedia Solusi|
-|13|182.52.113.106|80|Thailand|Bangkok|TOT Public Company Limited|
-|14|1.20.101.25|80|Thailand|Phibun Mangsahan|TOT Public Company Limited|
+|12|201.4.68.236|8080|Turkey|Adana|High Speed For Internet Services L.L.C|
+|13|102.244.78.61|8081|Cameroon|Garoua|Orange CAM INTERNET|
+|14|158.247.125.5|9443|Colombia|Bogotá|Oracle Corporation|
 |15|34.43.46.91|80|United States|Mountain View|Google LLC|
-|16|111.119.162.248|10911|Pakistan|Tando Adam|Connect Communication|
-|17|111.119.162.248|10911|Pakistan|Tando Adam|Connect Communication|
-|18|43.167.221.153|8080|Japan|Tokyo|Shenzhen Tencent Computer Systems Company Limited|
-|19|125.25.167.208|80|Thailand|Bangkok|TOT Public Company Limited|
-|20|113.53.29.142|80|Thailand|Khwaeng Thung Song Hong|TOT Public Company Limited|
+|16|113.53.29.143|80|Thailand|Khwaeng Thung Song Hong|TOT Public Company Limited|
+|17|111.119.162.248|10915|Pakistan|Tando Adam|Connect Communication|
+|18|20.98.234.24|8080|United States|Boydton|Microsoft Corporation|
+|19|34.43.46.91|80|United States|Mountain View|Google LLC|
+|20|110.232.92.49|8080|Indonesia|Bandung|PT. Media Antar Nusa|
 
 
 
