@@ -13,9 +13,9 @@ Click the file format that you want and copy the URL.
 
 |File|Content|Count|
 |----|-------|-----|
-|[data.txt](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.txt)|`ip_address:port` combined (seperated new line)|317|
-|[data.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.json)|`ip, port`|317|
-|[data-with-geolocation.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data-with-geolocation.json)|`ip, port, geolocation`|317|
+|[data.txt](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.txt)|`ip_address:port` combined (seperated new line)|318|
+|[data.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.json)|`ip, port`|318|
+|[data-with-geolocation.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data-with-geolocation.json)|`ip, port, geolocation`|318|
 
 ## Sources
 
@@ -41,24 +41,24 @@ Click the file format that you want and copy the URL.
 |-|--|----|-------|----|-------------------------|
 |1|159.203.61.169|3128|Canada|Toronto|DigitalOcean, LLC|
 |2|198.199.86.11|3128|United States|North Bergen|DigitalOcean, LLC|
-|3|45.194.3.119|8080|India|Noida|CtrlS|
-|4|45.194.3.132|8080|India|Noida|CtrlS|
-|5|45.194.90.225|8080|India|Noida|Shanxi Liyun Breeding Co|
-|6|102.244.78.61|8083|Cameroon|Garoua|Orange CAM INTERNET|
+|3|58.69.248.180|8080|Philippines|Makati City|Philippine Long Distance Telephone Co.|
+|4|45.194.3.119|8080|India|Noida|CtrlS|
+|5|38.226.243.185|8080|Indonesia|Cikampek|PT Putra Garsel Interkoneksi|
+|6|201.4.68.81|8080|Turkey|Adana|High Speed For Internet Services L.L.C|
 |7|102.244.78.61|8083|Cameroon|Garoua|Orange CAM INTERNET|
-|8|134.209.92.170|2244|The Netherlands|Amsterdam|DigitalOcean, LLC|
-|9|119.2.45.55|8080|Indonesia|Bogor|PT. Laxo Global Akses|
+|8|36.64.241.218|8080|Indonesia|Jakarta|PT. Telekomunikasi Indonesia|
+|9|167.99.3.26|7144|United States|North Bergen|DigitalOcean, LLC|
 |10|102.244.78.61|8083|Cameroon|Garoua|Orange CAM INTERNET|
-|11|202.47.188.205|1111|Indonesia|Madiun|Lintas Data Prima, PT|
-|12|43.161.205.36|80|Hong Kong|Hong Kong|Shenzhen Tencent Computer Systems Company Limited|
-|13|210.176.45.235|8080|Taiwan|Taipei|Telstra TOP Victory|
-|14|205.234.123.37|8080|Türkiye|Istanbul|High Speed For Internet Services L.L.C|
-|15|103.131.19.30|8011|Indonesia|Lamongan|PT Global Media Data Prima|
-|16|177.234.211.79|999|Ecuador|Naranjal|VUELATECHNOLOGY|
-|17|37.187.109.70|10111|France|Roubaix|OVH SAS|
-|18|113.53.29.222|80|Thailand|Khwaeng Thung Song Hong|TOT Public Company Limited|
-|19|89.213.106.98|999|Mexico|San Luis de la Paz|Wifimax Connection S.a.s De C.V|
-|20|20.235.56.94|8080|India|Chennai|Microsoft Corporation|
+|11|102.244.78.61|8083|Cameroon|Garoua|Orange CAM INTERNET|
+|12|106.51.185.233|8080|India|Bengaluru|ACT Fibernet|
+|13|116.204.166.178|8080|Turkey|Antakya|High Speed For Internet Services L.L.C|
+|14|119.92.26.191|8080|Philippines|Manila|Philippine Long Distance Telephone Co.|
+|15|81.90.144.170|9000|Iran|Tehran|Afranet Co|
+|16|109.252.226.30|8080|Russia|Moscow|Moscow Local Telephone Network (OAO MGTS)|
+|17|205.234.123.37|8080|Türkiye|Istanbul|High Speed For Internet Services L.L.C|
+|18|210.176.45.235|8080|Taiwan|Taipei|Telstra TOP Victory|
+|19|157.15.62.173|8080|Indonesia|Malang|AMAN ISP Customer Malang|
+|20|185.174.208.195|8080|Kosovo|Vushtrri|Podujeve-Broadband|
 
 
 
