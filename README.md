@@ -13,9 +13,9 @@ Click the file format that you want and copy the URL.
 
 |File|Content|Count|
 |----|-------|-----|
-|[data.txt](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.txt)|`ip_address:port` combined (seperated new line)|184|
-|[data.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.json)|`ip, port`|184|
-|[data-with-geolocation.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data-with-geolocation.json)|`ip, port, geolocation`|184|
+|[data.txt](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.txt)|`ip_address:port` combined (seperated new line)|165|
+|[data.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.json)|`ip, port`|165|
+|[data-with-geolocation.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data-with-geolocation.json)|`ip, port, geolocation`|165|
 
 ## Sources
 
@@ -41,24 +41,24 @@ Click the file format that you want and copy the URL.
 |-|--|----|-------|----|-------------------------|
 |1|159.203.61.169|3128|Canada|Toronto|DigitalOcean, LLC|
 |2|198.199.86.11|3128|United States|North Bergen|DigitalOcean, LLC|
-|3|157.15.62.74|8080|Indonesia|Malang|AMAN ISP Customer Malang|
-|4|102.244.78.61|8082|Cameroon|Garoua|Orange CAM INTERNET|
-|5|102.244.78.61|8082|Cameroon|Garoua|Orange CAM INTERNET|
-|6|102.244.78.61|8082|Cameroon|Garoua|Orange CAM INTERNET|
+|3|8.219.97.248|80|Singapore|Singapore|Alibaba Cloud (Singapore) Private Limited|
+|4|103.69.59.38|8080|Bangladesh|Sātkania|MD ABDUR RAHMAN SAHIN|
+|5|34.43.46.91|80|United States|Mountain View|Google LLC|
+|6|34.43.46.91|80|United States|Mountain View|Google LLC|
 |7|37.187.109.70|10111|France|Roubaix|OVH SAS|
-|8|43.161.205.36|80|Hong Kong|Hong Kong|Shenzhen Tencent Computer Systems Company Limited|
-|9|34.43.46.91|80|United States|Mountain View|Google LLC|
-|10|103.195.142.250|8180|Indonesia|Makassar|Universitas Hasanuddin|
-|11|111.119.162.248|10909|Pakistan|Tando Adam|Connect Communication|
-|12|111.119.162.248|10909|Pakistan|Tando Adam|Connect Communication|
-|13|111.119.162.248|10909|Pakistan|Tando Adam|Connect Communication|
-|14|187.172.50.220|999|Mexico|Mazatlán|Uninet S.A. de C.V.|
-|15|103.193.144.81|8080|Indonesia|Batam|PT Lintas Jaringan Nusantara|
-|16|38.194.253.115|999|Mexico|Apaseo el Alto|Cogent Communications|
-|17|102.244.78.61|8082|Cameroon|Garoua|Orange CAM INTERNET|
-|18|129.153.97.250|9443|United States|Phoenix|Oracle Corporation|
-|19|20.98.234.24|8080|United States|Boydton|Microsoft Corporation|
-|20|158.247.125.5|9443|Colombia|Bogotá|Oracle Corporation|
+|8|5.200.72.61|3128|Iran|Tehran|Bahar Samaneh Shargh|
+|9|102.244.78.61|8081|Cameroon|Garoua|Orange CAM INTERNET|
+|10|111.119.162.248|10997|Pakistan|Tando Adam|Connect Communication|
+|11|101.255.120.77|8085|Indonesia|Central Jakarta|PT Remala Abadi|
+|12|111.119.162.248|10997|Pakistan|Tando Adam|Connect Communication|
+|13|165.154.162.73|8888|United States|Los Angeles|UCLOUD INFORMATION TECHNOLOGY (HK) LIMITED|
+|14|102.244.78.61|8081|Cameroon|Garoua|Orange CAM INTERNET|
+|15|94.183.6.226|9090|Iran|Tehran|Aria Shatel PJSC|
+|16|45.167.126.42|999|Colombia|Popayán|Sepcom Comunicaciones SAS|
+|17|20.235.56.94|8080|India|Chennai|Microsoft Corporation|
+|18|20.98.234.24|8080|United States|Boydton|Microsoft Corporation|
+|19|119.92.26.191|8080|Philippines|Manila|Philippine Long Distance Telephone Co.|
+|20|38.194.246.34|999|Mexico|Los Ramírez|Cogent Communications|
 
 
 
