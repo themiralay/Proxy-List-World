@@ -13,9 +13,9 @@ Click the file format that you want and copy the URL.
 
 |File|Content|Count|
 |----|-------|-----|
-|[data.txt](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.txt)|`ip_address:port` combined (seperated new line)|177|
-|[data.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.json)|`ip, port`|177|
-|[data-with-geolocation.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data-with-geolocation.json)|`ip, port, geolocation`|177|
+|[data.txt](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.txt)|`ip_address:port` combined (seperated new line)|186|
+|[data.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.json)|`ip, port`|186|
+|[data-with-geolocation.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data-with-geolocation.json)|`ip, port, geolocation`|186|
 
 ## Sources
 
@@ -42,23 +42,23 @@ Click the file format that you want and copy the URL.
 |1|159.203.61.169|3128|Canada|Toronto|DigitalOcean, LLC|
 |2|198.199.86.11|3128|United States|North Bergen|DigitalOcean, LLC|
 |3|20.235.56.94|8080|India|Chennai|Microsoft Corporation|
-|4|54.37.231.212|42313|France|Roubaix|OVH SAS|
-|5|102.244.78.61|8083|Cameroon|Garoua|Orange CAM INTERNET|
-|6|102.244.78.61|8083|Cameroon|Garoua|Orange CAM INTERNET|
+|4|20.98.234.24|8080|United States|Boydton|Microsoft Corporation|
+|5|187.172.50.220|999|Mexico|Mazatlán|Uninet S.A. de C.V.|
+|6|41.33.173.82|8080|Egypt|Cairo|TE Data|
 |7|102.244.78.61|8083|Cameroon|Garoua|Orange CAM INTERNET|
-|8|102.244.78.61|8083|Cameroon|Garoua|Orange CAM INTERNET|
-|9|102.244.78.61|8083|Cameroon|Garoua|Orange CAM INTERNET|
-|10|124.106.107.229|3128|Philippines|Mandaluyong|Philippine Long Distance Telephone Co.|
-|11|34.43.46.91|443|United States|Mountain View|Google LLC|
-|12|34.43.46.91|443|United States|Mountain View|Google LLC|
-|13|43.161.205.36|80|Hong Kong|Hong Kong|Shenzhen Tencent Computer Systems Company Limited|
-|14|101.255.120.77|8085|Indonesia|Central Jakarta|PT Remala Abadi|
-|15|103.251.232.32|8090|Bangladesh|Dhaka|Virtual American Companies (BD) Limited|
-|16|14.177.151.158|3128|Vietnam|Hanoi|VNPT|
-|17|103.68.213.51|7789|Indonesia|Malang|PT Mars Data Telekomunikasi|
-|18|181.209.125.236|999|Argentina|Santa Rosa|ARSAT - Empresa Argentina de Soluciones Satelitales S.A|
-|19|102.244.78.61|8083|Cameroon|Garoua|Orange CAM INTERNET|
-|20|38.226.243.161|8080|Indonesia|Cikampek|PT Putra Garsel Interkoneksi|
+|8|36.92.199.158|8080|Indonesia|Bekasi|PT. Telekomunikasi Indonesia|
+|9|103.97.140.127|3125|Indonesia|Bandung|PT Jembatan Data Pangrango|
+|10|106.51.185.233|8080|India|Bengaluru|ACT Fibernet|
+|11|102.244.78.61|8083|Cameroon|Garoua|Orange CAM INTERNET|
+|12|201.230.121.228|999|Peru|Puno|Telefonica Del Peru|
+|13|173.212.207.102|1214|France|Lauterbourg|Contabo GmbH|
+|14|102.244.78.61|8083|Cameroon|Garoua|Orange CAM INTERNET|
+|15|62.201.217.243|40010|Iraq|Kelar|BAG|
+|16|103.82.20.76|8080|Vietnam|Dich Vong|INETACADEMY|
+|17|187.249.92.247|999|Mexico|Soledad de Graciano Sánchez|Transtelco Inc|
+|18|43.224.171.232|8080|Indonesia|Denpasar|Internet Madju Abad Millenindo, PT|
+|19|94.183.6.226|9090|Iran|Tehran|Aria Shatel PJSC|
+|20|190.97.226.232|999|Venezuela|Santa Bárbara|Viginet C.A|
 
 
 
