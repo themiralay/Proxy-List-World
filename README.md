@@ -4,7 +4,7 @@
 It is a lightweight project that, every 10 minutes, scrapes lots of free-proxy sites, validates if it works, and serves a clean proxy list.
 
 
-> Scraper found **3537** proxies at the latest update. Usable proxies are below.
+> Scraper found **3535** proxies at the latest update. Usable proxies are below.
 
 ## Usage
 
@@ -13,9 +13,9 @@ Click the file format that you want and copy the URL.
 
 |File|Content|Count|
 |----|-------|-----|
-|[data.txt](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.txt)|`ip_address:port` combined (seperated new line)|232|
-|[data.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.json)|`ip, port`|232|
-|[data-with-geolocation.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data-with-geolocation.json)|`ip, port, geolocation`|232|
+|[data.txt](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.txt)|`ip_address:port` combined (seperated new line)|221|
+|[data.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.json)|`ip, port`|221|
+|[data-with-geolocation.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data-with-geolocation.json)|`ip, port, geolocation`|221|
 
 ## Sources
 
@@ -29,7 +29,7 @@ Click the file format that you want and copy the URL.
 |[vpnoverview.com](https://vpnoverview.com/privacy/anonymous-browsing/free-proxy-servers)|0|🚫|
 |[proxyscan.io](https://www.proxyscan.io)|0|🚫|
 |[proxylist.geonode.com](https://proxylist.geonode.com/api/proxy-list?limit=300&page=1&sort_by=lastChecked&sort_type=desc&protocols=http,https)|300|✅|
-|[proxyscrape.com](https://api.proxyscrape.com/v2/?request=displayproxies&protocol=http&timeout=10000&country=all&ssl=all&anonymity=all)|297|✅|
+|[proxyscrape.com](https://api.proxyscrape.com/v2/?request=displayproxies&protocol=http&timeout=10000&country=all&ssl=all&anonymity=all)|295|✅|
 |[github.com/clarketm/proxy-list](https://raw.githubusercontent.com/clarketm/proxy-list/master/proxy-list-raw.txt)|400|✅|
 |[github.com/monosans/proxy-list](https://raw.githubusercontent.com/monosans/proxy-list/main/proxies/http.txt)|652|✅|
 |[github.com/TheSpeedX/PROXY-List](https://raw.githubusercontent.com/TheSpeedX/PROXY-List/master/http.txt)|1862|✅|
@@ -39,26 +39,26 @@ Click the file format that you want and copy the URL.
 
 |#|Ip|Port|Country|City|Internet Service Provider|
 |-|--|----|-------|----|-------------------------|
-|1|74.176.19.74|40000|Japan|Tokyo|Microsoft Corporation|
-|2|203.86.122.227|3128|Hong Kong|Hong Kong|China Telecom Global Limited|
-|3|198.199.86.11|3128|United States|North Bergen|DigitalOcean, LLC|
-|4|159.203.61.169|3128|Canada|Toronto|DigitalOcean, LLC|
-|5|20.235.56.94|8080|India|Chennai|Microsoft Corporation|
-|6|20.98.234.24|8080|United States|Boydton|Microsoft Corporation|
-|7|145.220.227.67|8080|The Netherlands|Utrecht|SURFnet III d|
-|8|34.43.46.91|80|United States|Mountain View|Google LLC|
-|9|202.146.230.102|8080|Indonesia|Surabaya|PT Centrin Utama|
-|10|45.198.20.224|8080|Indonesia|Bekasi|PT IKHLAS CIPTA TEKNOLOGI|
-|11|167.250.141.73|8080|Brazil|Caicó|Meganet Servicos De Comunicacao E Multimidia Ltda|
-|12|180.191.121.151|8080|Philippines|Quezon City|Globe Telecom|
-|13|101.255.45.44|8080|Indonesia|Jakarta|PT Remala Abadi|
-|14|181.209.108.218|999|Argentina|Campo Gallo|ARSAT - Empresa Argentina de Soluciones Satelitales S.A|
-|15|45.179.200.37|999|Colombia|Bogotá|NET&COM LTDA.|
-|16|102.216.117.18|8080|Kenya|Marsabit|Savenet Networks|
-|17|206.135.47.109|999|Mexico|Los Ramírez|GTT Americas|
-|18|161.22.34.57|999|Venezuela|Caracas|THUNDERNET, C.A.|
-|19|180.232.127.250|3128|Philippines|Manila|Eastern Telecommunications Philippines, Inc.|
-|20|43.167.221.153|8080|Japan|Tokyo|Shenzhen Tencent Computer Systems Company Limited|
+|1|198.199.86.11|3128|United States|North Bergen|DigitalOcean, LLC|
+|2|159.203.61.169|3128|Canada|Toronto|DigitalOcean, LLC|
+|3|20.98.234.24|8080|United States|Boydton|Microsoft Corporation|
+|4|145.220.227.67|8080|The Netherlands|Utrecht|SURFnet III d|
+|5|203.86.122.227|3128|Hong Kong|Hong Kong|China Telecom Global Limited|
+|6|34.43.46.91|80|United States|Mountain View|Google LLC|
+|7|20.235.56.94|8080|India|Chennai|Microsoft Corporation|
+|8|102.244.78.61|8081|Cameroon|Garoua|Orange CAM INTERNET|
+|9|102.244.78.61|8081|Cameroon|Garoua|Orange CAM INTERNET|
+|10|102.244.78.61|8081|Cameroon|Garoua|Orange CAM INTERNET|
+|11|202.137.117.211|8080|Philippines|Cagayan de Oro|DC Tech Micro Services Inc.|
+|12|173.212.207.102|1214|France|Lauterbourg|Contabo GmbH|
+|13|186.96.111.214|999|Colombia|Kennedy|TV AZTECA SUCURSAL COLOMBIA|
+|14|187.245.214.244|999|Mexico|Las Margaritas|Mega Cable, S.A. de C.V.|
+|15|43.167.221.153|8080|Japan|Tokyo|Shenzhen Tencent Computer Systems Company Limited|
+|16|38.75.80.32|999|Dominican Republic|Santo Domingo Este|Cogent Communications|
+|17|38.191.149.127|999|Mexico|Santa Cruz de Rosales|GRIDNED|
+|18|187.172.50.220|999|Mexico|Mazatlán|Uninet S.A. de C.V.|
+|19|177.177.58.79|8080|Brazil|Salvador|V tal|
+|20|45.198.20.224|8080|Indonesia|Bekasi|PT IKHLAS CIPTA TEKNOLOGI|
 
 
 
