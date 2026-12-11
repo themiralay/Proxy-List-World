@@ -4,7 +4,7 @@
 It is a lightweight project that, every 10 minutes, scrapes lots of free-proxy sites, validates if it works, and serves a clean proxy list.
 
 
-> Scraper found **4083** proxies at the latest update. Usable proxies are below.
+> Scraper found **4117** proxies at the latest update. Usable proxies are below.
 
 ## Usage
 
@@ -29,7 +29,7 @@ Click the file format that you want and copy the URL.
 |[vpnoverview.com](https://vpnoverview.com/privacy/anonymous-browsing/free-proxy-servers)|0|🚫|
 |[proxyscan.io](https://www.proxyscan.io)|0|🚫|
 |[proxylist.geonode.com](https://proxylist.geonode.com/api/proxy-list?limit=300&page=1&sort_by=lastChecked&sort_type=desc&protocols=http,https)|300|✅|
-|[proxyscrape.com](https://api.proxyscrape.com/v2/?request=displayproxies&protocol=http&timeout=10000&country=all&ssl=all&anonymity=all)|325|✅|
+|[proxyscrape.com](https://api.proxyscrape.com/v2/?request=displayproxies&protocol=http&timeout=10000&country=all&ssl=all&anonymity=all)|359|✅|
 |[github.com/clarketm/proxy-list](https://raw.githubusercontent.com/clarketm/proxy-list/master/proxy-list-raw.txt)|400|✅|
 |[github.com/monosans/proxy-list](https://raw.githubusercontent.com/monosans/proxy-list/main/proxies/http.txt)|736|✅|
 |[github.com/TheSpeedX/PROXY-List](https://raw.githubusercontent.com/TheSpeedX/PROXY-List/master/http.txt)|2296|✅|
@@ -39,26 +39,26 @@ Click the file format that you want and copy the URL.
 
 |#|Ip|Port|Country|City|Internet Service Provider|
 |-|--|----|-------|----|-------------------------|
-|1|43.161.205.36|80|Hong Kong|Hong Kong|Shenzhen Tencent Computer Systems Company Limited|
-|2|198.199.86.11|3128|United States|North Bergen|DigitalOcean, LLC|
-|3|20.235.56.94|8080|India|Chennai|Microsoft Corporation|
-|4|159.203.61.169|3128|Canada|Toronto|DigitalOcean, LLC|
-|5|165.154.7.156|8888|Hong Kong|Hong Kong|UCLOUD INFORMATION TECHNOLOGY (HK) LIMITED|
-|6|165.22.99.36|8017|Singapore|Singapore|DigitalOcean, LLC|
-|7|20.98.234.24|8080|United States|Boydton|Microsoft Corporation|
-|8|165.154.7.156|8888|Hong Kong|Hong Kong|UCLOUD INFORMATION TECHNOLOGY (HK) LIMITED|
-|9|20.235.56.94|8080|India|Chennai|Microsoft Corporation|
-|10|102.244.78.61|8090|Cameroon|Garoua|Orange CAM INTERNET|
-|11|102.244.78.61|8090|Cameroon|Garoua|Orange CAM INTERNET|
-|12|102.244.78.61|8090|Cameroon|Garoua|Orange CAM INTERNET|
-|13|45.149.24.140|8080|Turkey|Kilis|High Speed For Internet Services L.L.C|
-|14|102.244.78.61|8090|Cameroon|Garoua|Orange CAM INTERNET|
-|15|163.227.146.38|8080|Indonesia|Cianjur|PT EXA TELEKOMUNIKASI NUSANTARA|
-|16|210.176.45.235|8080|Taiwan|Taipei|Telstra TOP Victory|
-|17|102.244.78.61|8090|Cameroon|Garoua|Orange CAM INTERNET|
-|18|204.168.225.55|8888|Finland|Helsinki|Hetzner Online GmbH|
-|19|88.87.6.135|3030|Bulgaria|Dryanovo|Telnet Limited|
-|20|180.191.101.69|5050|Philippines|Makati City|Globe Telecom|
+|1|159.203.61.169|3128|Canada|Toronto|DigitalOcean, LLC|
+|2|20.235.56.94|8080|India|Chennai|Microsoft Corporation|
+|3|198.199.86.11|3128|United States|North Bergen|DigitalOcean, LLC|
+|4|148.224.14.219|999|Mexico|Uruapan|Jorge Luis Torres Fernandez|
+|5|167.99.8.113|8006|United States|North Bergen|DigitalOcean, LLC|
+|6|102.244.78.61|8083|Cameroon|Garoua|Orange CAM INTERNET|
+|7|103.172.70.195|1111|Indonesia|Sragen|AZNET|
+|8|102.244.78.61|8083|Cameroon|Garoua|Orange CAM INTERNET|
+|9|102.244.78.61|8083|Cameroon|Garoua|Orange CAM INTERNET|
+|10|206.42.117.129|8080|Pakistan|Lahore|Cogent Communications|
+|11|139.135.77.166|8085|Philippines|Calbayog City|Dito Telecommunity Corp.|
+|12|102.244.78.61|8083|Cameroon|Garoua|Orange CAM INTERNET|
+|13|102.244.78.61|8083|Cameroon|Garoua|Orange CAM INTERNET|
+|14|20.235.56.94|8080|India|Chennai|Microsoft Corporation|
+|15|102.244.78.61|8083|Cameroon|Garoua|Orange CAM INTERNET|
+|16|20.98.234.24|8080|United States|Boydton|Microsoft Corporation|
+|17|38.58.117.72|8080|Indonesia|Batam|PT Lintas Jaringan Nusantara|
+|18|171.247.238.119|8080|Vietnam|Ho Chi Minh City|Viettel Corporation|
+|19|37.187.109.70|10111|France|Roubaix|OVH SAS|
+|20|129.153.97.250|9443|United States|Phoenix|Oracle Corporation|
 
 
 
