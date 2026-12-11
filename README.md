@@ -4,7 +4,7 @@
 It is a lightweight project that, every 10 minutes, scrapes lots of free-proxy sites, validates if it works, and serves a clean proxy list.
 
 
-> Scraper found **4725** proxies at the latest update. Usable proxies are below.
+> Scraper found **4790** proxies at the latest update. Usable proxies are below.
 
 ## Usage
 
@@ -13,9 +13,9 @@ Click the file format that you want and copy the URL.
 
 |File|Content|Count|
 |----|-------|-----|
-|[data.txt](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.txt)|`ip_address:port` combined (seperated new line)|290|
-|[data.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.json)|`ip, port`|290|
-|[data-with-geolocation.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data-with-geolocation.json)|`ip, port, geolocation`|290|
+|[data.txt](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.txt)|`ip_address:port` combined (seperated new line)|423|
+|[data.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.json)|`ip, port`|423|
+|[data-with-geolocation.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data-with-geolocation.json)|`ip, port, geolocation`|423|
 
 ## Sources
 
@@ -29,7 +29,7 @@ Click the file format that you want and copy the URL.
 |[vpnoverview.com](https://vpnoverview.com/privacy/anonymous-browsing/free-proxy-servers)|0|🚫|
 |[proxyscan.io](https://www.proxyscan.io)|0|🚫|
 |[proxylist.geonode.com](https://proxylist.geonode.com/api/proxy-list?limit=300&page=1&sort_by=lastChecked&sort_type=desc&protocols=http,https)|300|✅|
-|[proxyscrape.com](https://api.proxyscrape.com/v2/?request=displayproxies&protocol=http&timeout=10000&country=all&ssl=all&anonymity=all)|502|✅|
+|[proxyscrape.com](https://api.proxyscrape.com/v2/?request=displayproxies&protocol=http&timeout=10000&country=all&ssl=all&anonymity=all)|567|✅|
 |[github.com/clarketm/proxy-list](https://raw.githubusercontent.com/clarketm/proxy-list/master/proxy-list-raw.txt)|400|✅|
 |[github.com/monosans/proxy-list](https://raw.githubusercontent.com/monosans/proxy-list/main/proxies/http.txt)|1201|✅|
 |[github.com/TheSpeedX/PROXY-List](https://raw.githubusercontent.com/TheSpeedX/PROXY-List/master/http.txt)|2296|✅|
@@ -41,24 +41,24 @@ Click the file format that you want and copy the URL.
 |-|--|----|-------|----|-------------------------|
 |1|159.203.61.169|3128|Canada|Toronto|DigitalOcean, LLC|
 |2|198.199.86.11|3128|United States|North Bergen|DigitalOcean, LLC|
-|3|34.43.46.91|80|United States|Mountain View|Google LLC|
-|4|115.186.138.170|3128|Pakistan|Islamabad|Nayatel (Pvt) Ltd|
-|5|210.176.45.235|8080|Taiwan|Taipei|Telstra TOP Victory|
-|6|34.43.46.91|80|United States|Mountain View|Google LLC|
-|7|202.146.230.102|8080|Indonesia|Surabaya|PT Centrin Utama|
-|8|45.136.34.161|12350|Spain|San Pedro del Pinatar|AVATEL TELECOM, SA|
-|9|20.235.56.94|8080|India|Chennai|Microsoft Corporation|
-|10|20.98.234.24|8080|United States|Boydton|Microsoft Corporation|
-|11|43.161.205.36|80|Hong Kong|Hong Kong|Shenzhen Tencent Computer Systems Company Limited|
-|12|45.232.0.2|8080|Argentina|San Miguel de Tucumán|Sistemas Informaticos S.A.S.|
-|13|77.42.95.221|8889|Finland|Helsinki|Hetzner Online GmbH|
-|14|177.229.193.2|999|Mexico|José María Morelos|Mega Cable, S.A. de C.V.|
-|15|187.172.50.220|999|Mexico|Mazatlán|Uninet S.A. de C.V.|
-|16|103.124.136.70|8080|Indonesia|Subang|Global Media Data Prima|
-|17|1.10.248.240|80|Thailand|Bangkok|TOT Public Company Limited|
-|18|38.43.126.73|999|Colombia|Guateque|Blue Telecomunicaciones SAS|
-|19|45.179.200.37|999|Colombia|Bogotá|NET&COM LTDA.|
-|20|38.58.116.17|3125|Indonesia|South Jakarta|PT Lintas Jaringan Nusantara|
+|3|20.98.234.24|8080|United States|Boydton|Microsoft Corporation|
+|4|45.194.2.104|8080|India|Noida|Infinivan Inc|
+|5|145.220.227.24|8080|The Netherlands|Utrecht|SURFnet III d|
+|6|182.53.202.228|80|Thailand|Songkhla|TOT Public Company Limited|
+|7|34.101.229.7|80|Indonesia|Jakarta|Google LLC|
+|8|103.18.77.101|8080|Indonesia|Bogor|PT Usaha Adi Sanggoro|
+|9|210.176.45.235|8080|Taiwan|Taipei|Telstra TOP Victory|
+|10|201.4.65.9|8080|Turkey|Adana|High Speed For Internet Services L.L.C|
+|11|178.250.88.50|8080|Türkiye|Istanbul|Ramtek Telekom|
+|12|34.43.46.91|80|United States|Mountain View|Google LLC|
+|13|209.97.204.27|8080|Canada|Kelowna|Hut 8 Mining Corp.|
+|14|20.235.56.94|8080|India|Chennai|Microsoft Corporation|
+|15|34.43.46.91|80|United States|Mountain View|Google LLC|
+|16|45.194.90.194|8080|India|Noida|Shanxi Liyun Breeding Co|
+|17|195.226.213.254|8888|Ukraine|Fontanka|Private Enterprise KTV AIDA|
+|18|102.0.35.122|8080|Kenya|Nairobi|Airtel KE Mobile & Fixed Internet|
+|19|38.191.149.127|999|Mexico|Santa Cruz de Rosales|GRIDNED|
+|20|212.227.182.100|110|Germany|Essen|IONOS SE|
 
 
 
