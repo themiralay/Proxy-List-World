@@ -13,9 +13,9 @@ Click the file format that you want and copy the URL.
 
 |File|Content|Count|
 |----|-------|-----|
-|[data.txt](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.txt)|`ip_address:port` combined (seperated new line)|272|
-|[data.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.json)|`ip, port`|272|
-|[data-with-geolocation.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data-with-geolocation.json)|`ip, port, geolocation`|272|
+|[data.txt](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.txt)|`ip_address:port` combined (seperated new line)|277|
+|[data.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.json)|`ip, port`|277|
+|[data-with-geolocation.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data-with-geolocation.json)|`ip, port, geolocation`|277|
 
 ## Sources
 
@@ -39,26 +39,26 @@ Click the file format that you want and copy the URL.
 
 |#|Ip|Port|Country|City|Internet Service Provider|
 |-|--|----|-------|----|-------------------------|
-|1|43.167.221.153|8080|Japan|Tokyo|Shenzhen Tencent Computer Systems Company Limited|
-|2|159.203.61.169|3128|Canada|Toronto|DigitalOcean, LLC|
-|3|198.199.86.11|3128|United States|North Bergen|DigitalOcean, LLC|
-|4|20.98.234.24|8080|United States|Boydton|Microsoft Corporation|
-|5|34.43.46.91|80|United States|Mountain View|Google LLC|
-|6|34.105.252.3|3128|United Kingdom|London|Google LLC|
-|7|38.103.250.107|8080|Indonesia|Kudus|PT Erajaya Telco Indonesia / Eratel /Eratelindo|
-|8|185.196.182.29|8080|Albania|Krume|shqiponjaisp.al LLC|
-|9|212.41.0.183|58080|Russia|Moscow|JSC Selectel|
-|10|195.158.8.123|3128|Uzbekistan|Tashkent|"Uzbektelekom" Joint Stock Company|
-|11|27.147.28.73|8080|Taiwan|Xindian District|Extra-Lan Technologies Co., LTD|
-|12|20.235.56.94|8080|India|Chennai|Microsoft Corporation|
-|13|180.190.76.153|8082|Philippines|Cagayan de Oro|Globe Telecom|
-|14|45.194.2.104|8080|India|Noida|Infinivan Inc|
-|15|40.160.36.112|999|United States|Reston|OVH SAS|
-|16|81.34.115.5|3128|Spain|Tarancón|Telefonica de Espana SAU|
-|17|34.43.46.91|80|United States|Mountain View|Google LLC|
-|18|158.247.125.5|9443|Colombia|Bogotá|Oracle Corporation|
-|19|85.208.200.185|8081|Italy|Milan|HAL Service SpA|
-|20|210.176.45.235|8080|Taiwan|Taipei|Telstra TOP Victory|
+|1|159.203.61.169|3128|Canada|Toronto|DigitalOcean, LLC|
+|2|198.199.86.11|3128|United States|North Bergen|DigitalOcean, LLC|
+|3|20.98.234.24|8080|United States|Boydton|Microsoft Corporation|
+|4|34.105.252.3|3128|United Kingdom|London|Google LLC|
+|5|151.243.153.157|8118|United States|Seattle|Black Apple|
+|6|102.244.78.61|8090|Cameroon|Garoua|Orange CAM INTERNET|
+|7|27.74.247.173|8080|Vietnam|Ho Chi Minh City|Newass2011xDSLHN|
+|8|210.8.69.104|808|Australia|Forest Lodge|AAPT Limited|
+|9|182.52.113.61|80|Thailand|Bangkok|TOT Public Company Limited|
+|10|45.179.200.37|999|Colombia|Bogotá|NET&COM LTDA.|
+|11|210.176.45.235|8080|Taiwan|Taipei|Telstra TOP Victory|
+|12|195.158.8.123|3128|Uzbekistan|Tashkent|"Uzbektelekom" Joint Stock Company|
+|13|103.125.15.69|8080|Indonesia|Medan|PT. RACKH LINTAS ASIA|
+|14|103.4.76.237|1111|Indonesia|Bogor|PT Khazanah Net Indonesia|
+|15|1.4.141.34|80|Thailand|Khwaeng Thung Song Hong|TOT Public Company Limited|
+|16|43.167.221.153|8080|Japan|Tokyo|Shenzhen Tencent Computer Systems Company Limited|
+|17|101.53.9.226|3128|Vietnam|Ho Chi Minh City|NetNam Corporation|
+|18|37.187.109.70|10111|France|Roubaix|OVH SAS|
+|19|180.190.76.153|8082|Philippines|Cagayan de Oro|Globe Telecom|
+|20|34.43.46.91|80|United States|Mountain View|Google LLC|
 
 
 
