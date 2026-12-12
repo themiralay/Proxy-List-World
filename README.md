@@ -13,9 +13,9 @@ Click the file format that you want and copy the URL.
 
 |File|Content|Count|
 |----|-------|-----|
-|[data.txt](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.txt)|`ip_address:port` combined (seperated new line)|174|
-|[data.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.json)|`ip, port`|174|
-|[data-with-geolocation.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data-with-geolocation.json)|`ip, port, geolocation`|174|
+|[data.txt](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.txt)|`ip_address:port` combined (seperated new line)|177|
+|[data.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.json)|`ip, port`|177|
+|[data-with-geolocation.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data-with-geolocation.json)|`ip, port, geolocation`|177|
 
 ## Sources
 
@@ -40,25 +40,25 @@ Click the file format that you want and copy the URL.
 |#|Ip|Port|Country|City|Internet Service Provider|
 |-|--|----|-------|----|-------------------------|
 |1|198.199.86.11|3128|United States|North Bergen|DigitalOcean, LLC|
-|2|20.98.234.24|8080|United States|Boydton|Microsoft Corporation|
+|2|20.235.56.94|8080|India|Chennai|Microsoft Corporation|
 |3|159.203.61.169|3128|Canada|Toronto|DigitalOcean, LLC|
-|4|20.235.56.94|8080|India|Chennai|Microsoft Corporation|
-|5|20.98.234.24|8080|United States|Boydton|Microsoft Corporation|
-|6|182.52.113.101|80|Thailand|Bangkok|TOT Public Company Limited|
-|7|102.244.78.61|8082|Cameroon|Garoua|Orange CAM INTERNET|
-|8|210.176.45.235|8080|Taiwan|Taipei|Telstra TOP Victory|
-|9|37.187.109.70|10111|France|Roubaix|OVH SAS|
-|10|187.172.50.220|999|Mexico|Mazatlán|Uninet S.A. de C.V.|
-|11|213.135.6.13|8080|Germany|Saarbrücken|intersaar GmbH|
-|12|14.39.223.10|5555|South Korea|Seoul|Korea Telecom|
-|13|177.93.33.76|999|Colombia|Consacá|TV AZTECA SUCURSAL COLOMBIA|
-|14|38.19.43.187|999|Colombia|Bogotá|Super Redes S.A.S|
-|15|38.211.68.74|999|Colombia|Popayán|Cogent Communications|
-|16|61.247.186.234|1048|Bangladesh|Dhaka|OptiMax Communication Ltd|
-|17|202.137.117.211|8080|Philippines|Cagayan de Oro|DC Tech Micro Services Inc.|
-|18|103.173.100.213|8080|Bangladesh|Gazipur|Tomato Web (Pvt) Limited|
-|19|132.145.164.194|2192|United States|Ashburn|Oracle Corporation|
-|20|103.48.71.54|82|India|Hyderabad|Country Online Services PVT LTD|
+|4|20.98.234.24|8080|United States|Boydton|Microsoft Corporation|
+|5|20.235.56.94|8080|India|Chennai|Microsoft Corporation|
+|6|20.98.234.24|8080|United States|Boydton|Microsoft Corporation|
+|7|160.191.173.53|8080|Indonesia|Salatiga|PT Citra Angkasa Lintas Media|
+|8|14.39.223.10|5555|South Korea|Seoul|Korea Telecom|
+|9|210.176.45.235|8080|Taiwan|Taipei|Telstra TOP Victory|
+|10|102.244.78.61|8082|Cameroon|Garoua|Orange CAM INTERNET|
+|11|102.38.30.24|8080|Libya|Tripoli|Giga for Telecommunication and Technology Limited|
+|12|101.255.45.46|8080|Indonesia|Jakarta|PT Remala Abadi|
+|13|115.247.115.38|8080|India|Indore|Reliance Jio Infocomm Limited|
+|14|165.154.162.73|8888|United States|Los Angeles|UCLOUD INFORMATION TECHNOLOGY (HK) LIMITED|
+|15|203.190.46.159|1111|Indonesia|Sewon|PT Jaring Lintas Utara|
+|16|38.44.17.142|999|Dominican Republic|Yamasá|REYNOSO, S.R.L.|
+|17|85.92.127.42|999|Mexico|Huixtla|Roger Edwin Monzon Mejia|
+|18|45.249.77.145|83|India|Hyderabad|Tejasri Communications|
+|19|38.158.83.65|999|Peru|Arequipa|Fiberred SAC|
+|20|49.48.84.198|8080|Thailand|Nakhon Ratchasima|Advanced Wireless Network Company Limited|
 
 
 
