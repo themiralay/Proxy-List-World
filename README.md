@@ -13,9 +13,9 @@ Click the file format that you want and copy the URL.
 
 |File|Content|Count|
 |----|-------|-----|
-|[data.txt](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.txt)|`ip_address:port` combined (seperated new line)|168|
-|[data.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.json)|`ip, port`|168|
-|[data-with-geolocation.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data-with-geolocation.json)|`ip, port, geolocation`|168|
+|[data.txt](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.txt)|`ip_address:port` combined (seperated new line)|229|
+|[data.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.json)|`ip, port`|229|
+|[data-with-geolocation.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data-with-geolocation.json)|`ip, port, geolocation`|229|
 
 ## Sources
 
@@ -39,26 +39,26 @@ Click the file format that you want and copy the URL.
 
 |#|Ip|Port|Country|City|Internet Service Provider|
 |-|--|----|-------|----|-------------------------|
-|1|159.203.61.169|3128|Canada|Toronto|DigitalOcean, LLC|
-|2|198.199.86.11|3128|United States|North Bergen|DigitalOcean, LLC|
-|3|47.254.213.60|1082|Malaysia|Kuala Lumpur|Alibaba Cloud LLC|
-|4|20.235.56.94|8080|India|Chennai|Microsoft Corporation|
-|5|110.232.92.49|8080|Indonesia|Bandung|PT. Media Antar Nusa|
-|6|34.43.46.91|80|United States|Mountain View|Google LLC|
-|7|111.119.162.248|10993|Pakistan|Tando Adam|Connect Communication|
-|8|118.137.63.115|8080|Indonesia|Surabaya|Linknet-Fastnet ASN|
-|9|103.148.44.118|8080|Indonesia|Sarolangun|PT BUANA VISUALNET SENTRA|
-|10|38.76.138.46|999|Venezuela|Caracas|CORPORACIÓN GALA IT C.A|
-|11|187.245.214.245|999|Mexico|Las Margaritas|Mega Cable, S.A. de C.V.|
-|12|160.202.146.48|8080|Bangladesh|Paltan|Antaranga Dot Com Ltd|
-|13|112.211.184.62|8282|Philippines|Porac|Philippine Long Distance Telephone Co.|
-|14|49.48.84.198|8080|Thailand|Nakhon Ratchasima|Advanced Wireless Network Company Limited|
-|15|20.98.234.24|8080|United States|Boydton|Microsoft Corporation|
-|16|14.39.223.10|5555|South Korea|Seoul|Korea Telecom|
-|17|210.176.45.235|8080|Taiwan|Taipei|Telstra TOP Victory|
-|18|2.27.202.80|1088|Germany|Frankfurt am Main|Play2go - Fzco|
-|19|102.244.78.61|8082|Cameroon|Garoua|Orange CAM INTERNET|
-|20|203.175.103.193|8080|Indonesia|Luragung Tonggoh|PT. Mitra Kita Brilian|
+|1|47.254.213.60|1081|Malaysia|Kuala Lumpur|Alibaba Cloud LLC|
+|2|159.203.61.169|3128|Canada|Toronto|DigitalOcean, LLC|
+|3|198.199.86.11|3128|United States|North Bergen|DigitalOcean, LLC|
+|4|47.254.213.60|1081|Malaysia|Kuala Lumpur|Alibaba Cloud LLC|
+|5|14.39.223.10|5555|South Korea|Seoul|Korea Telecom|
+|6|20.235.56.94|8080|India|Chennai|Microsoft Corporation|
+|7|20.98.234.24|8080|United States|Boydton|Microsoft Corporation|
+|8|165.154.162.73|8888|United States|Los Angeles|UCLOUD INFORMATION TECHNOLOGY (HK) LIMITED|
+|9|180.190.76.153|8082|Philippines|Cagayan de Oro|Globe Telecom|
+|10|210.176.45.235|8080|Taiwan|Taipei|Telstra TOP Victory|
+|11|102.244.78.61|8090|Cameroon|Garoua|Orange CAM INTERNET|
+|12|111.119.162.248|10993|Pakistan|Tando Adam|Connect Communication|
+|13|130.250.199.73|999|Mexico|Hermosillo|NGX Networks|
+|14|210.87.93.164|8080|Indonesia|Menggala|PT Indo Telemedia Solusi|
+|15|38.76.138.46|999|Venezuela|Caracas|CORPORACIÓN GALA IT C.A|
+|16|2.27.202.80|1088|Germany|Frankfurt am Main|Play2go - Fzco|
+|17|121.101.129.117|8080|Indonesia|Kebon Gunung|PT SELARAS CITRA TERABIT|
+|18|192.232.48.21|8181|Indonesia|Pringsewu|PT Axindo Infinitas Network|
+|19|38.58.66.167|999|Mexico|La Estanzuela|Velocom SA De CV|
+|20|187.245.214.245|999|Mexico|Las Margaritas|Mega Cable, S.A. de C.V.|
 
 
 
