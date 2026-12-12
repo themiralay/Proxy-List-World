@@ -13,9 +13,9 @@ Click the file format that you want and copy the URL.
 
 |File|Content|Count|
 |----|-------|-----|
-|[data.txt](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.txt)|`ip_address:port` combined (seperated new line)|210|
-|[data.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.json)|`ip, port`|210|
-|[data-with-geolocation.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data-with-geolocation.json)|`ip, port, geolocation`|210|
+|[data.txt](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.txt)|`ip_address:port` combined (seperated new line)|217|
+|[data.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.json)|`ip, port`|217|
+|[data-with-geolocation.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data-with-geolocation.json)|`ip, port, geolocation`|217|
 
 ## Sources
 
@@ -39,26 +39,26 @@ Click the file format that you want and copy the URL.
 
 |#|Ip|Port|Country|City|Internet Service Provider|
 |-|--|----|-------|----|-------------------------|
-|1|198.199.86.11|3128|United States|North Bergen|DigitalOcean, LLC|
-|2|159.203.61.169|3128|Canada|Toronto|DigitalOcean, LLC|
-|3|8.218.254.152|80|Hong Kong|Hong Kong|Alibaba (US) Technology Co., Ltd.|
-|4|134.209.92.170|2244|The Netherlands|Amsterdam|DigitalOcean, LLC|
-|5|118.179.84.131|81|Bangladesh|Tangail|AmberIT Limited|
-|6|45.194.90.225|8080|India|Noida|Shanxi Liyun Breeding Co|
-|7|180.180.156.69|80|Thailand|Khwaeng Thung Song Hong|TOT Public Company Limited|
-|8|106.104.177.158|60808|Taiwan|Houli|Digital United Inc.|
-|9|206.189.110.37|8080|The Netherlands|Amsterdam|DigitalOcean, LLC|
-|10|210.176.45.235|8080|Taiwan|Taipei|Telstra TOP Victory|
-|11|187.172.50.220|999|Mexico|Mazatlán|Uninet S.A. de C.V.|
-|12|131.196.13.233|999|Ecuador|Quevedo|Ufinet Panama S.A.|
-|13|111.119.162.248|10997|Pakistan|Tando Adam|Connect Communication|
-|14|102.244.78.61|8082|Cameroon|Garoua|Orange CAM INTERNET|
-|15|20.98.234.24|8080|United States|Boydton|Microsoft Corporation|
-|16|210.176.45.236|8080|Taiwan|Taipei|Telstra TOP Victory|
-|17|201.4.68.106|8080|Turkey|Adana|High Speed For Internet Services L.L.C|
-|18|103.164.229.149|8080|Indonesia|Pecangaan|PT Muria Data Utama|
-|19|45.43.60.220|8080|Japan|Tokyo|Zenlayer Inc|
-|20|102.244.78.61|8082|Cameroon|Garoua|Orange CAM INTERNET|
+|1|159.203.61.169|3128|Canada|Toronto|DigitalOcean, LLC|
+|2|198.199.86.11|3128|United States|North Bergen|DigitalOcean, LLC|
+|3|20.235.56.94|8080|India|Chennai|Microsoft Corporation|
+|4|34.43.46.91|443|United States|Mountain View|Google LLC|
+|5|161.22.37.18|999|Venezuela|Los Dos Caminos|THUNDERNET, C.A.|
+|6|8.218.254.152|80|Hong Kong|Hong Kong|Alibaba (US) Technology Co., Ltd.|
+|7|45.190.85.5|999|Venezuela|Caricuao|TELECOM.CORPORATIVAS TELECORP, C.A|
+|8|210.176.45.235|8080|Taiwan|Taipei|Telstra TOP Victory|
+|9|223.207.97.249|8080|Thailand|Udon Thani|Triple T Broadband Public Company Limited|
+|10|159.195.246.123|3128|Austria|Vienna|netcup GmbH|
+|11|38.194.246.34|999|Mexico|Los Ramírez|Cogent Communications|
+|12|112.202.230.201|8082|Philippines|Quezon City|Philippine Long Distance Telephone Co.|
+|13|34.43.46.91|443|United States|Mountain View|Google LLC|
+|14|210.176.45.236|8080|Taiwan|Taipei|Telstra TOP Victory|
+|15|186.5.94.207|999|Ecuador|Manta|Telconet S.A|
+|16|45.198.35.24|8080|Indonesia|Tangerang|PT Global Media Data Prima|
+|17|103.66.62.125|8080|Indonesia|Bangko|PT Buana Visualnet Sentra|
+|18|187.172.50.220|999|Mexico|Mazatlán|Uninet S.A. de C.V.|
+|19|161.22.33.80|999|Venezuela|Caracas|THUNDERNET, C.A|
+|20|20.98.234.24|8080|United States|Boydton|Microsoft Corporation|
 
 
 
