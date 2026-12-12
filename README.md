@@ -4,7 +4,7 @@
 It is a lightweight project that, every 10 minutes, scrapes lots of free-proxy sites, validates if it works, and serves a clean proxy list.
 
 
-> Scraper found **4048** proxies at the latest update. Usable proxies are below.
+> Scraper found **4049** proxies at the latest update. Usable proxies are below.
 
 ## Usage
 
@@ -13,9 +13,9 @@ Click the file format that you want and copy the URL.
 
 |File|Content|Count|
 |----|-------|-----|
-|[data.txt](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.txt)|`ip_address:port` combined (seperated new line)|203|
-|[data.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.json)|`ip, port`|203|
-|[data-with-geolocation.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data-with-geolocation.json)|`ip, port, geolocation`|203|
+|[data.txt](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.txt)|`ip_address:port` combined (seperated new line)|173|
+|[data.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.json)|`ip, port`|173|
+|[data-with-geolocation.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data-with-geolocation.json)|`ip, port, geolocation`|173|
 
 ## Sources
 
@@ -29,7 +29,7 @@ Click the file format that you want and copy the URL.
 |[vpnoverview.com](https://vpnoverview.com/privacy/anonymous-browsing/free-proxy-servers)|0|🚫|
 |[proxyscan.io](https://www.proxyscan.io)|0|🚫|
 |[proxylist.geonode.com](https://proxylist.geonode.com/api/proxy-list?limit=300&page=1&sort_by=lastChecked&sort_type=desc&protocols=http,https)|300|✅|
-|[proxyscrape.com](https://api.proxyscrape.com/v2/?request=displayproxies&protocol=http&timeout=10000&country=all&ssl=all&anonymity=all)|356|✅|
+|[proxyscrape.com](https://api.proxyscrape.com/v2/?request=displayproxies&protocol=http&timeout=10000&country=all&ssl=all&anonymity=all)|357|✅|
 |[github.com/clarketm/proxy-list](https://raw.githubusercontent.com/clarketm/proxy-list/master/proxy-list-raw.txt)|400|✅|
 |[github.com/monosans/proxy-list](https://raw.githubusercontent.com/monosans/proxy-list/main/proxies/http.txt)|678|✅|
 |[github.com/TheSpeedX/PROXY-List](https://raw.githubusercontent.com/TheSpeedX/PROXY-List/master/http.txt)|2288|✅|
@@ -42,23 +42,23 @@ Click the file format that you want and copy the URL.
 |1|159.203.61.169|3128|Canada|Toronto|DigitalOcean, LLC|
 |2|198.199.86.11|3128|United States|North Bergen|DigitalOcean, LLC|
 |3|20.98.234.24|8080|United States|Boydton|Microsoft Corporation|
-|4|154.201.127.46|8080|India|Noida|Real Time Data Services Private Limited|
-|5|45.194.2.104|8080|India|Noida|Infinivan Inc|
-|6|154.201.126.44|8080|India|Noida|CtrlS|
-|7|182.52.113.71|80|Thailand|Bangkok|TOT Public Company Limited|
-|8|47.254.213.60|1082|Malaysia|Kuala Lumpur|Alibaba Cloud LLC|
-|9|47.254.213.60|1082|Malaysia|Kuala Lumpur|Alibaba Cloud LLC|
-|10|20.235.56.94|8080|India|Chennai|Microsoft Corporation|
-|11|187.172.50.220|999|Mexico|Mazatlán|Uninet S.A. de C.V.|
-|12|202.154.19.153|8080|Indonesia|Jombang|DIGITNET|
-|13|152.67.221.233|8008|South Korea|Chuncheon|Oracle Corporation|
-|14|130.250.199.73|999|Mexico|Hermosillo|NGX Networks|
-|15|91.132.224.113|6789|The Netherlands|Amsterdam|Clodo Cloud Service CO. L.L.C|
-|16|34.43.46.91|443|United States|Mountain View|Google LLC|
-|17|177.234.217.46|999|Ecuador|Quito|Ufinet Panama S.A.|
-|18|103.179.84.185|8089|Indonesia|Boyolali|PT CYB Media Group|
-|19|111.119.162.248|10907|Pakistan|Tando Adam|Connect Communication|
-|20|193.33.157.81|8080|Syria|Aleppo|High Speed For Internet Services L.L.C|
+|4|45.194.90.225|8080|India|Noida|Shanxi Liyun Breeding Co|
+|5|20.235.56.94|8080|India|Chennai|Microsoft Corporation|
+|6|165.22.99.36|8017|Singapore|Singapore|DigitalOcean, LLC|
+|7|151.243.153.157|8118|United States|Seattle|Black Apple|
+|8|101.255.45.44|8080|Indonesia|Jakarta|PT Remala Abadi|
+|9|187.172.50.220|999|Mexico|Mazatlán|Uninet S.A. de C.V.|
+|10|197.248.59.159|8082|Kenya|Nairobi|Safaricom Limited|
+|11|103.239.253.66|8080|Bangladesh|Dhaka|Carnival Internet|
+|12|2.27.202.80|1088|Germany|Frankfurt am Main|Play2go - Fzco|
+|13|163.223.117.211|7777|Indonesia|Kuningan|PT Signall Network Nusantara|
+|14|161.22.33.125|999|Venezuela|Caracas|THUNDERNET, C.A|
+|15|200.236.76.219|999|Mexico|Carichí|Alestra, S. de R.L. de C.V.|
+|16|187.245.214.244|999|Mexico|Las Margaritas|Mega Cable, S.A. de C.V.|
+|17|210.176.45.235|8080|Taiwan|Taipei|Telstra TOP Victory|
+|18|210.8.69.104|808|Australia|Forest Lodge|AAPT Limited|
+|19|105.22.37.218|8080|South Africa|Sandton|SEACOM Limited Networks|
+|20|14.39.223.10|5555|South Korea|Seoul|Korea Telecom|
 
 
 
