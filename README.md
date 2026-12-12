@@ -13,9 +13,9 @@ Click the file format that you want and copy the URL.
 
 |File|Content|Count|
 |----|-------|-----|
-|[data.txt](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.txt)|`ip_address:port` combined (seperated new line)|281|
-|[data.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.json)|`ip, port`|281|
-|[data-with-geolocation.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data-with-geolocation.json)|`ip, port, geolocation`|281|
+|[data.txt](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.txt)|`ip_address:port` combined (seperated new line)|206|
+|[data.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.json)|`ip, port`|206|
+|[data-with-geolocation.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data-with-geolocation.json)|`ip, port, geolocation`|206|
 
 ## Sources
 
@@ -39,26 +39,26 @@ Click the file format that you want and copy the URL.
 
 |#|Ip|Port|Country|City|Internet Service Provider|
 |-|--|----|-------|----|-------------------------|
-|1|159.203.61.169|3128|Canada|Toronto|DigitalOcean, LLC|
-|2|198.199.86.11|3128|United States|North Bergen|DigitalOcean, LLC|
+|1|198.199.86.11|3128|United States|North Bergen|DigitalOcean, LLC|
+|2|159.203.61.169|3128|Canada|Toronto|DigitalOcean, LLC|
 |3|20.98.234.24|8080|United States|Boydton|Microsoft Corporation|
-|4|34.43.46.91|80|United States|Mountain View|Google LLC|
-|5|20.235.56.94|8080|India|Chennai|Microsoft Corporation|
-|6|34.105.252.3|3128|United Kingdom|London|Google LLC|
-|7|134.209.92.170|2244|The Netherlands|Amsterdam|DigitalOcean, LLC|
-|8|8.219.97.248|80|Singapore|Singapore|Alibaba Cloud (Singapore) Private Limited|
-|9|102.244.78.61|8082|Cameroon|Garoua|Orange CAM INTERNET|
-|10|102.244.78.61|8082|Cameroon|Garoua|Orange CAM INTERNET|
-|11|203.190.53.177|8080|Indonesia|Bandung|PT POWER TELECOM|
-|12|15.204.245.180|8088|United States|Reston|OVH SAS|
-|13|180.190.24.163|9999|Philippines|Marikina City|Globe Telecom|
-|14|191.44.91.59|8080|France|Paris|High Speed For Internet Services L.L.C|
-|15|187.172.50.220|999|Mexico|Mazatlán|Uninet S.A. de C.V.|
-|16|1.10.185.111|443|Thailand|Bangkok|TOT Public Company Limited|
-|17|103.69.59.38|8080|Bangladesh|Sātkania|MD ABDUR RAHMAN SAHIN|
-|18|101.255.120.77|8085|Indonesia|Central Jakarta|PT Remala Abadi|
-|19|119.159.251.90|8080|Pakistan|Kotla Arab Ali Khan|Pakistan Telecommuication company limited|
-|20|54.37.231.212|42313|France|Roubaix|OVH SAS|
+|4|20.235.56.94|8080|India|Chennai|Microsoft Corporation|
+|5|34.43.46.91|80|United States|Mountain View|Google LLC|
+|6|102.244.78.61|8082|Cameroon|Garoua|Orange CAM INTERNET|
+|7|102.244.78.61|8082|Cameroon|Garoua|Orange CAM INTERNET|
+|8|191.5.126.28|8080|Brazil|Olímpia|Via Fibra Internet Banda Larga EIRELI|
+|9|101.255.32.41|8080|Indonesia|Jakarta|PT Remala Abadi|
+|10|43.167.221.153|8080|Japan|Tokyo|Shenzhen Tencent Computer Systems Company Limited|
+|11|54.37.231.212|42313|France|Roubaix|OVH SAS|
+|12|103.125.15.69|8080|Indonesia|Medan|PT. RACKH LINTAS ASIA|
+|13|187.172.50.220|999|Mexico|Mazatlán|Uninet S.A. de C.V.|
+|14|45.43.60.220|8080|Japan|Tokyo|Zenlayer Inc|
+|15|129.153.97.250|9443|United States|Phoenix|Oracle Corporation|
+|16|210.8.69.104|808|Australia|Forest Lodge|AAPT Limited|
+|17|102.244.78.61|8082|Cameroon|Garoua|Orange CAM INTERNET|
+|18|102.244.78.61|8082|Cameroon|Garoua|Orange CAM INTERNET|
+|19|102.244.78.61|8082|Cameroon|Garoua|Orange CAM INTERNET|
+|20|102.244.78.61|8082|Cameroon|Garoua|Orange CAM INTERNET|
 
 
 
