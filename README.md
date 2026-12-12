@@ -13,9 +13,9 @@ Click the file format that you want and copy the URL.
 
 |File|Content|Count|
 |----|-------|-----|
-|[data.txt](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.txt)|`ip_address:port` combined (seperated new line)|185|
-|[data.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.json)|`ip, port`|185|
-|[data-with-geolocation.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data-with-geolocation.json)|`ip, port, geolocation`|185|
+|[data.txt](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.txt)|`ip_address:port` combined (seperated new line)|198|
+|[data.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.json)|`ip, port`|198|
+|[data-with-geolocation.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data-with-geolocation.json)|`ip, port, geolocation`|198|
 
 ## Sources
 
@@ -39,26 +39,26 @@ Click the file format that you want and copy the URL.
 
 |#|Ip|Port|Country|City|Internet Service Provider|
 |-|--|----|-------|----|-------------------------|
-|1|159.203.61.169|3128|Canada|Toronto|DigitalOcean, LLC|
-|2|198.199.86.11|3128|United States|North Bergen|DigitalOcean, LLC|
-|3|20.235.56.94|8080|India|Chennai|Microsoft Corporation|
-|4|165.22.99.36|8013|Singapore|Singapore|DigitalOcean, LLC|
-|5|8.218.254.152|80|Hong Kong|Hong Kong|Alibaba (US) Technology Co., Ltd.|
-|6|102.244.78.61|8089|Cameroon|Garoua|Orange CAM INTERNET|
-|7|102.244.78.61|8089|Cameroon|Garoua|Orange CAM INTERNET|
-|8|102.244.78.61|8089|Cameroon|Garoua|Orange CAM INTERNET|
-|9|102.244.78.61|8089|Cameroon|Garoua|Orange CAM INTERNET|
-|10|20.98.234.24|8080|United States|Boydton|Microsoft Corporation|
-|11|182.160.101.54|3128|Bangladesh|Dhaka|Aamra Networks Limited|
-|12|210.176.45.235|8080|Taiwan|Taipei|Telstra TOP Victory|
-|13|103.82.20.76|8080|Vietnam|Dich Vong|INETACADEMY|
-|14|187.245.214.245|999|Mexico|Las Margaritas|Mega Cable, S.A. de C.V.|
-|15|212.252.73.18|8080|Türkiye|Istanbul|Superonline Iletisim Hizmetleri A.S.|
-|16|34.43.46.91|443|United States|Mountain View|Google LLC|
-|17|102.244.78.61|8089|Cameroon|Garoua|Orange CAM INTERNET|
-|18|102.244.78.61|8089|Cameroon|Garoua|Orange CAM INTERNET|
-|19|102.244.78.61|8089|Cameroon|Garoua|Orange CAM INTERNET|
-|20|79.106.33.26|8079|Albania|Tirana|ONE ALBANIA SH.A.|
+|1|34.96.238.40|8080|Hong Kong|Hong Kong|Google LLC|
+|2|159.203.61.169|3128|Canada|Toronto|DigitalOcean, LLC|
+|3|198.199.86.11|3128|United States|North Bergen|DigitalOcean, LLC|
+|4|8.218.254.152|80|Hong Kong|Hong Kong|Alibaba (US) Technology Co., Ltd.|
+|5|20.235.56.94|8080|India|Chennai|Microsoft Corporation|
+|6|145.220.227.67|8080|The Netherlands|Utrecht|SURFnet III d|
+|7|34.43.46.91|80|United States|Mountain View|Google LLC|
+|8|154.18.255.147|1111|Indonesia|Karawang|PT Media Solusi Sukses|
+|9|20.98.234.24|8080|United States|Boydton|Microsoft Corporation|
+|10|102.244.78.61|8082|Cameroon|Garoua|Orange CAM INTERNET|
+|11|102.244.78.61|8082|Cameroon|Garoua|Orange CAM INTERNET|
+|12|102.244.78.61|8082|Cameroon|Garoua|Orange CAM INTERNET|
+|13|102.244.78.61|8082|Cameroon|Garoua|Orange CAM INTERNET|
+|14|45.179.200.37|999|Colombia|Bogotá|NET&COM LTDA.|
+|15|187.245.214.245|999|Mexico|Las Margaritas|Mega Cable, S.A. de C.V.|
+|16|43.161.205.36|80|Hong Kong|Hong Kong|Shenzhen Tencent Computer Systems Company Limited|
+|17|210.176.45.235|8080|Taiwan|Taipei|Telstra TOP Victory|
+|18|103.89.85.42|3128|Vietnam|Mai Dich|TPCOMSHN|
+|19|103.181.255.202|8080|Indonesia|Dengok|PT Giga Digital Nusantara|
+|20|103.82.20.76|8080|Vietnam|Dich Vong|INETACADEMY|
 
 
 
