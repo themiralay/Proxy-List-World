@@ -4,7 +4,7 @@
 It is a lightweight project that, every 10 minutes, scrapes lots of free-proxy sites, validates if it works, and serves a clean proxy list.
 
 
-> Scraper found **4683** proxies at the latest update. Usable proxies are below.
+> Scraper found **4758** proxies at the latest update. Usable proxies are below.
 
 ## Usage
 
@@ -13,9 +13,9 @@ Click the file format that you want and copy the URL.
 
 |File|Content|Count|
 |----|-------|-----|
-|[data.txt](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.txt)|`ip_address:port` combined (seperated new line)|380|
-|[data.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.json)|`ip, port`|380|
-|[data-with-geolocation.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data-with-geolocation.json)|`ip, port, geolocation`|380|
+|[data.txt](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.txt)|`ip_address:port` combined (seperated new line)|331|
+|[data.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.json)|`ip, port`|331|
+|[data-with-geolocation.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data-with-geolocation.json)|`ip, port, geolocation`|331|
 
 ## Sources
 
@@ -29,7 +29,7 @@ Click the file format that you want and copy the URL.
 |[vpnoverview.com](https://vpnoverview.com/privacy/anonymous-browsing/free-proxy-servers)|0|🚫|
 |[proxyscan.io](https://www.proxyscan.io)|0|🚫|
 |[proxylist.geonode.com](https://proxylist.geonode.com/api/proxy-list?limit=300&page=1&sort_by=lastChecked&sort_type=desc&protocols=http,https)|300|✅|
-|[proxyscrape.com](https://api.proxyscrape.com/v2/?request=displayproxies&protocol=http&timeout=10000&country=all&ssl=all&anonymity=all)|512|✅|
+|[proxyscrape.com](https://api.proxyscrape.com/v2/?request=displayproxies&protocol=http&timeout=10000&country=all&ssl=all&anonymity=all)|587|✅|
 |[github.com/clarketm/proxy-list](https://raw.githubusercontent.com/clarketm/proxy-list/master/proxy-list-raw.txt)|400|✅|
 |[github.com/monosans/proxy-list](https://raw.githubusercontent.com/monosans/proxy-list/main/proxies/http.txt)|1106|✅|
 |[github.com/TheSpeedX/PROXY-List](https://raw.githubusercontent.com/TheSpeedX/PROXY-List/master/http.txt)|2339|✅|
@@ -39,26 +39,26 @@ Click the file format that you want and copy the URL.
 
 |#|Ip|Port|Country|City|Internet Service Provider|
 |-|--|----|-------|----|-------------------------|
-|1|43.167.221.153|8080|Japan|Tokyo|Shenzhen Tencent Computer Systems Company Limited|
-|2|159.203.61.169|3128|Canada|Toronto|DigitalOcean, LLC|
-|3|198.199.86.11|3128|United States|North Bergen|DigitalOcean, LLC|
-|4|102.244.78.61|8082|Cameroon|Garoua|Orange CAM INTERNET|
-|5|102.244.78.61|8082|Cameroon|Garoua|Orange CAM INTERNET|
-|6|102.244.78.61|8082|Cameroon|Garoua|Orange CAM INTERNET|
-|7|190.94.213.234|999|Venezuela|Caracas|IFX Networks Venezuela C.A.|
-|8|103.97.141.40|8080|Indonesia|Soreang|PT Jembatan Data Pangrango|
-|9|210.176.45.236|8080|Taiwan|Taipei|Telstra TOP Victory|
-|10|101.255.209.158|8181|Indonesia|West Jakarta|PT Remala Abadi|
-|11|103.142.61.187|8090|Indonesia|Klaten|UTARAMEDIANET|
-|12|110.76.147.22|3128|Indonesia|Kutoarjo|PT Pika Media Komunika|
-|13|38.253.85.3|999|Dominican Republic|Maimón|Cogent Communications|
-|14|187.190.58.152|8081|Mexico|Culiacán|TOTAL PLAY TELECOMUNICACIONES, S.A.P.I. DE C.V.|
-|15|207.177.122.144|8080|United States|Burlington|Aureon Network Services|
-|16|36.73.248.147|8080|Indonesia|Surabaya|PT. TELKOM INDONESIA|
-|17|206.42.117.129|8080|Pakistan|Lahore|Cogent Communications|
-|18|180.191.125.28|8081|Philippines|San Jose del Monte|Globe Telecom|
-|19|61.19.30.194|8188|Thailand|Khlong San|Data Comm. Dept. National Telecom Public Company Limited|
-|20|37.187.109.70|10111|France|Roubaix|OVH SAS|
+|1|159.203.61.169|3128|Canada|Toronto|DigitalOcean, LLC|
+|2|198.199.86.11|3128|United States|North Bergen|DigitalOcean, LLC|
+|3|20.235.56.94|8080|India|Chennai|Microsoft Corporation|
+|4|160.19.16.101|8181|Indonesia|Tanjungbalai|PT Media Balai Nusa|
+|5|210.8.69.104|808|Australia|Forest Lodge|AAPT Limited|
+|6|202.165.92.206|8080|Myanmar|Yangon|Telecom International Myanmar Company Limited|
+|7|102.244.78.61|8082|Cameroon|Garoua|Orange CAM INTERNET|
+|8|187.190.58.152|8081|Mexico|Culiacán|TOTAL PLAY TELECOMUNICACIONES, S.A.P.I. DE C.V.|
+|9|210.176.45.235|8080|Taiwan|Taipei|Telstra TOP Victory|
+|10|113.53.29.74|80|Thailand|Khwaeng Thung Song Hong|TOT Public Company Limited|
+|11|93.185.68.82|8080|Kazakhstan|Atyrau|JSC "KazTransCom"|
+|12|182.52.229.165|8080|Thailand|Khwaeng Thung Song Hong|TOT Public Company Limited|
+|13|170.81.131.70|3128|Brazil|São José do Rio Preto|IFTNET Telecomunicacoes Ltda|
+|14|81.34.115.5|3128|Spain|Tarancón|Telefonica de Espana SAU|
+|15|103.193.144.223|8080|Indonesia|Batam|PT Lintas Jaringan Nusantara|
+|16|185.27.144.74|999|Dominican Republic|Santo Domingo Este|Airtime Technology SRL|
+|17|157.15.64.181|8080|Indonesia|Kendal|PT Cynet Indonesia Networks|
+|18|103.188.169.94|7777|Indonesia|Utan|PT Lintas Jaringan Nusantara|
+|19|103.4.76.237|1111|Indonesia|Bogor|PT Khazanah Net Indonesia|
+|20|210.176.45.236|8080|Taiwan|Taipei|Telstra TOP Victory|
 
 
 
