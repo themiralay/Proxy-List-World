@@ -13,9 +13,9 @@ Click the file format that you want and copy the URL.
 
 |File|Content|Count|
 |----|-------|-----|
-|[data.txt](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.txt)|`ip_address:port` combined (seperated new line)|166|
-|[data.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.json)|`ip, port`|166|
-|[data-with-geolocation.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data-with-geolocation.json)|`ip, port, geolocation`|166|
+|[data.txt](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.txt)|`ip_address:port` combined (seperated new line)|199|
+|[data.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.json)|`ip, port`|199|
+|[data-with-geolocation.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data-with-geolocation.json)|`ip, port, geolocation`|199|
 
 ## Sources
 
@@ -39,26 +39,26 @@ Click the file format that you want and copy the URL.
 
 |#|Ip|Port|Country|City|Internet Service Provider|
 |-|--|----|-------|----|-------------------------|
-|1|198.199.86.11|3128|United States|North Bergen|DigitalOcean, LLC|
-|2|159.203.61.169|3128|Canada|Toronto|DigitalOcean, LLC|
-|3|45.195.91.59|8080|India|Noida|Real Time Data Services Private Limited|
+|1|159.203.61.169|3128|Canada|Toronto|DigitalOcean, LLC|
+|2|198.199.86.11|3128|United States|North Bergen|DigitalOcean, LLC|
+|3|47.254.213.60|1081|Malaysia|Kuala Lumpur|Alibaba Cloud LLC|
 |4|20.235.56.94|8080|India|Chennai|Microsoft Corporation|
-|5|171.240.119.156|10001|Vietnam|Haiphong|Viettel Corporation|
-|6|20.98.234.24|8080|United States|Boydton|Microsoft Corporation|
-|7|102.244.78.61|8086|Cameroon|Garoua|Orange CAM INTERNET|
-|8|206.135.47.106|999|Mexico|Los Ramírez|GTT Americas|
-|9|34.43.46.91|80|United States|Mountain View|Google LLC|
-|10|38.44.17.142|999|Dominican Republic|Yamasá|REYNOSO, S.R.L.|
-|11|34.43.46.91|80|United States|Mountain View|Google LLC|
-|12|187.251.224.167|80|Mexico|San José de Durán|TOTAL PLAY TELECOMUNICACIONES, S.A.P.I. DE C.V.|
-|13|187.172.50.220|999|Mexico|Mazatlán|Uninet S.A. de C.V.|
-|14|210.176.45.235|8080|Taiwan|Taipei|Telstra TOP Victory|
-|15|102.244.78.61|8086|Cameroon|Garoua|Orange CAM INTERNET|
-|16|170.81.131.70|3128|Brazil|São José do Rio Preto|IFTNET Telecomunicacoes Ltda|
-|17|103.179.84.185|8089|Indonesia|Boyolali|PT CYB Media Group|
-|18|190.61.37.142|999|Honduras|La Entrada|Ufinet Panama S.A.|
-|19|180.191.32.67|5050|Philippines|Cabanatuan City|Globe Telecom|
-|20|47.254.213.60|1081|Malaysia|Kuala Lumpur|Alibaba Cloud LLC|
+|5|47.254.213.60|1081|Malaysia|Kuala Lumpur|Alibaba Cloud LLC|
+|6|34.43.46.91|80|United States|Mountain View|Google LLC|
+|7|20.98.234.24|8080|United States|Boydton|Microsoft Corporation|
+|8|8.219.97.248|80|Singapore|Singapore|Alibaba Cloud (Singapore) Private Limited|
+|9|102.244.78.61|8082|Cameroon|Garoua|Orange CAM INTERNET|
+|10|102.244.78.61|8082|Cameroon|Garoua|Orange CAM INTERNET|
+|11|143.255.85.193|999|Venezuela|Mucuchíes|Viginet C.A|
+|12|185.27.144.74|999|Dominican Republic|Santo Domingo Este|Airtime Technology SRL|
+|13|102.244.78.61|8082|Cameroon|Garoua|Orange CAM INTERNET|
+|14|34.43.46.91|80|United States|Mountain View|Google LLC|
+|15|177.234.217.235|999|Ecuador|Quito|Ufinet Panama S.A.|
+|16|201.165.162.194|999|Mexico|Tapachula|Mega Cable, S.A. de C.V.|
+|17|210.8.69.104|808|Australia|Forest Lodge|AAPT Limited|
+|18|102.244.78.61|8082|Cameroon|Garoua|Orange CAM INTERNET|
+|19|102.244.78.61|8082|Cameroon|Garoua|Orange CAM INTERNET|
+|20|180.190.76.153|8082|Philippines|Cagayan de Oro|Globe Telecom|
 
 
 
