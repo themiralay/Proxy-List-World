@@ -13,9 +13,9 @@ Click the file format that you want and copy the URL.
 
 |File|Content|Count|
 |----|-------|-----|
-|[data.txt](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.txt)|`ip_address:port` combined (seperated new line)|209|
-|[data.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.json)|`ip, port`|209|
-|[data-with-geolocation.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data-with-geolocation.json)|`ip, port, geolocation`|209|
+|[data.txt](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.txt)|`ip_address:port` combined (seperated new line)|149|
+|[data.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.json)|`ip, port`|149|
+|[data-with-geolocation.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data-with-geolocation.json)|`ip, port, geolocation`|149|
 
 ## Sources
 
@@ -41,24 +41,24 @@ Click the file format that you want and copy the URL.
 |-|--|----|-------|----|-------------------------|
 |1|159.203.61.169|3128|Canada|Toronto|DigitalOcean, LLC|
 |2|198.199.86.11|3128|United States|North Bergen|DigitalOcean, LLC|
-|3|102.244.78.61|8081|Cameroon|Garoua|Orange CAM INTERNET|
-|4|102.244.78.61|8081|Cameroon|Garoua|Orange CAM INTERNET|
-|5|102.244.78.61|8081|Cameroon|Garoua|Orange CAM INTERNET|
-|6|34.43.46.91|443|United States|Mountain View|Google LLC|
-|7|210.176.45.236|8080|Taiwan|Taipei|Telstra TOP Victory|
-|8|20.98.234.24|8080|United States|Boydton|Microsoft Corporation|
-|9|103.152.148.29|8080|Indonesia|South Jakarta|PT Satu Nusa Bangsa|
-|10|206.135.11.170|8080|Mexico|Tizayuca|GTT Americas|
-|11|82.41.42.243|8080|Singapore|Singapore|PT Perwira Media Solusi|
-|12|43.167.221.153|8080|Japan|Tokyo|Shenzhen Tencent Computer Systems Company Limited|
-|13|182.160.127.29|12331|Bangladesh|Dhaka|Aamra Networks Limited|
-|14|20.235.56.94|8080|India|Chennai|Microsoft Corporation|
-|15|131.221.65.109|8090|Argentina|San Miguel de Tucumán|Level Seven SRL|
-|16|180.191.142.241|8081|Philippines|Santa Rita|Globe Telecom|
-|17|102.244.78.61|8081|Cameroon|Garoua|Orange CAM INTERNET|
-|18|102.244.78.61|8081|Cameroon|Garoua|Orange CAM INTERNET|
-|19|102.244.78.61|8081|Cameroon|Garoua|Orange CAM INTERNET|
-|20|102.244.78.61|8081|Cameroon|Garoua|Orange CAM INTERNET|
+|3|34.43.46.91|443|United States|Mountain View|Google LLC|
+|4|34.43.46.91|443|United States|Mountain View|Google LLC|
+|5|182.52.149.42|80|Thailand|Bangkok|TOT Public Company Limited|
+|6|120.28.117.92|8081|Philippines|San Juan|Globe Telecom|
+|7|102.244.78.61|8090|Cameroon|Garoua|Orange CAM INTERNET|
+|8|115.147.32.198|8082|Philippines|Makati City|Philippine Long Distance Telephone Co.|
+|9|102.244.78.61|8090|Cameroon|Garoua|Orange CAM INTERNET|
+|10|38.103.250.107|8080|Indonesia|Kudus|PT Erajaya Telco Indonesia / Eratel /Eratelindo|
+|11|27.147.28.73|8080|Taiwan|Xindian District|Extra-Lan Technologies Co., LTD|
+|12|20.98.234.24|8080|United States|Boydton|Microsoft Corporation|
+|13|102.244.78.61|8090|Cameroon|Garoua|Orange CAM INTERNET|
+|14|38.191.149.221|999|Mexico|Santa Cruz de Rosales|GRIDNED|
+|15|210.8.69.104|808|Australia|Forest Lodge|AAPT Limited|
+|16|181.78.95.73|999|Paraguay|Asunción|Ufinet Panama S.A.|
+|17|201.230.121.244|999|Peru|Sauce|Telefonica Del Peru|
+|18|43.167.221.153|8080|Japan|Tokyo|Shenzhen Tencent Computer Systems Company Limited|
+|19|20.235.56.94|8080|India|Chennai|Microsoft Corporation|
+|20|85.133.169.45|8118|Iran|Tehran|Dade Pardaz Kimia Pouyesh PJS.|
 
 
 
