@@ -13,9 +13,9 @@ Click the file format that you want and copy the URL.
 
 |File|Content|Count|
 |----|-------|-----|
-|[data.txt](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.txt)|`ip_address:port` combined (seperated new line)|311|
-|[data.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.json)|`ip, port`|311|
-|[data-with-geolocation.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data-with-geolocation.json)|`ip, port, geolocation`|311|
+|[data.txt](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.txt)|`ip_address:port` combined (seperated new line)|264|
+|[data.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.json)|`ip, port`|264|
+|[data-with-geolocation.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data-with-geolocation.json)|`ip, port, geolocation`|264|
 
 ## Sources
 
@@ -40,25 +40,25 @@ Click the file format that you want and copy the URL.
 |#|Ip|Port|Country|City|Internet Service Provider|
 |-|--|----|-------|----|-------------------------|
 |1|203.86.122.227|3128|Hong Kong|Hong Kong|China Telecom Global Limited|
-|2|198.199.86.11|3128|United States|North Bergen|DigitalOcean, LLC|
-|3|159.203.61.169|3128|Canada|Toronto|DigitalOcean, LLC|
-|4|43.167.221.153|8080|Japan|Tokyo|Shenzhen Tencent Computer Systems Company Limited|
+|2|159.203.61.169|3128|Canada|Toronto|DigitalOcean, LLC|
+|3|198.199.86.11|3128|United States|North Bergen|DigitalOcean, LLC|
+|4|20.98.234.24|8080|United States|Boydton|Microsoft Corporation|
 |5|20.235.56.94|8080|India|Chennai|Microsoft Corporation|
 |6|20.98.234.24|8080|United States|Boydton|Microsoft Corporation|
-|7|20.98.234.24|8080|United States|Boydton|Microsoft Corporation|
-|8|165.154.162.73|8888|United States|Los Angeles|UCLOUD INFORMATION TECHNOLOGY (HK) LIMITED|
-|9|102.244.78.61|8082|Cameroon|Garoua|Orange CAM INTERNET|
-|10|102.244.78.61|8082|Cameroon|Garoua|Orange CAM INTERNET|
-|11|34.43.46.91|443|United States|Mountain View|Google LLC|
-|12|102.244.78.61|8082|Cameroon|Garoua|Orange CAM INTERNET|
-|13|91.107.186.23|8081|Germany|Frankfurt Am Main|Hetzner Online AG|
-|14|38.41.0.87|999|Venezuela|Caracas|MDS TELECOM C.A.|
-|15|102.244.78.61|8082|Cameroon|Garoua|Orange CAM INTERNET|
-|16|187.245.214.245|999|Mexico|Las Margaritas|Mega Cable, S.A. de C.V.|
-|17|180.191.101.69|5050|Philippines|Makati City|Globe Telecom|
-|18|210.8.69.104|808|Australia|Forest Lodge|AAPT Limited|
-|19|102.244.78.61|8082|Cameroon|Garoua|Orange CAM INTERNET|
-|20|210.176.45.235|8080|Taiwan|Taipei|Telstra TOP Victory|
+|7|34.43.46.91|443|United States|Mountain View|Google LLC|
+|8|102.244.78.61|8084|Cameroon|Garoua|Orange CAM INTERNET|
+|9|195.226.213.254|8888|Ukraine|Fontanka|Private Enterprise KTV AIDA|
+|10|5.200.72.61|3128|Iran|Tehran|Bahar Samaneh Shargh|
+|11|102.244.78.61|8084|Cameroon|Garoua|Orange CAM INTERNET|
+|12|102.244.78.61|8084|Cameroon|Garoua|Orange CAM INTERNET|
+|13|157.15.62.173|8080|Indonesia|Malang|AMAN ISP Customer Malang|
+|14|36.64.193.226|8080|Indonesia|West Bandung Regency|PT. Telekomunikasi Indonesia|
+|15|210.8.69.104|808|Australia|Forest Lodge|AAPT Limited|
+|16|43.252.238.102|8080|Indonesia|Bogor|PT Usaha Adi Sanggoro|
+|17|210.176.45.235|8080|Taiwan|Taipei|Telstra TOP Victory|
+|18|38.156.141.96|999|Mexico|Espinal|Digy Networks S.a. De C.V|
+|19|177.234.217.85|999|Ecuador|Quito|Ufinet Panama S.A.|
+|20|42.116.10.198|514|Vietnam|Ho Chi Minh City|FPT Telecom Company|
 
 
 
