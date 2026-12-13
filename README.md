@@ -4,7 +4,7 @@
 It is a lightweight project that, every 10 minutes, scrapes lots of free-proxy sites, validates if it works, and serves a clean proxy list.
 
 
-> Scraper found **4487** proxies at the latest update. Usable proxies are below.
+> Scraper found **4481** proxies at the latest update. Usable proxies are below.
 
 ## Usage
 
@@ -29,7 +29,7 @@ Click the file format that you want and copy the URL.
 |[vpnoverview.com](https://vpnoverview.com/privacy/anonymous-browsing/free-proxy-servers)|0|🚫|
 |[proxyscan.io](https://www.proxyscan.io)|0|🚫|
 |[proxylist.geonode.com](https://proxylist.geonode.com/api/proxy-list?limit=300&page=1&sort_by=lastChecked&sort_type=desc&protocols=http,https)|300|✅|
-|[proxyscrape.com](https://api.proxyscrape.com/v2/?request=displayproxies&protocol=http&timeout=10000&country=all&ssl=all&anonymity=all)|969|✅|
+|[proxyscrape.com](https://api.proxyscrape.com/v2/?request=displayproxies&protocol=http&timeout=10000&country=all&ssl=all&anonymity=all)|963|✅|
 |[github.com/clarketm/proxy-list](https://raw.githubusercontent.com/clarketm/proxy-list/master/proxy-list-raw.txt)|400|✅|
 |[github.com/monosans/proxy-list](https://raw.githubusercontent.com/monosans/proxy-list/main/proxies/http.txt)|795|✅|
 |[github.com/TheSpeedX/PROXY-List](https://raw.githubusercontent.com/TheSpeedX/PROXY-List/master/http.txt)|1997|✅|
@@ -39,26 +39,26 @@ Click the file format that you want and copy the URL.
 
 |#|Ip|Port|Country|City|Internet Service Provider|
 |-|--|----|-------|----|-------------------------|
-|1|159.203.61.169|3128|Canada|Toronto|DigitalOcean, LLC|
-|2|198.199.86.11|3128|United States|North Bergen|DigitalOcean, LLC|
-|3|103.191.58.106|3125|Indonesia|Kediri|Panjalu Sarana Data Indonesia|
-|4|45.198.10.27|8282|Indonesia|Boyolali|PT Jaringan Lintas Artha|
-|5|103.122.137.137|8080|Bangladesh|Dhaka|SpaceNet Ltd|
-|6|167.99.3.26|6877|United States|North Bergen|DigitalOcean, LLC|
-|7|160.187.174.154|8080|Indonesia|Deli Serdang|PT Netindo Persada Nusantara|
-|8|180.180.217.53|80|Thailand|Bang Khun Thian|TOT Public Company Limited|
-|9|49.0.0.25|8080|Indonesia|Rangkasbitung|PT Usaha Adi Sanggoro|
-|10|103.97.140.127|3125|Indonesia|Bandung|PT Jembatan Data Pangrango|
-|11|36.93.163.219|8080|Indonesia|West Jakarta|Telekomunikasi Indonesia|
-|12|103.234.35.159|8080|Indonesia|Jember|PT. EXABIT GROUP NETWORK|
-|13|103.102.13.93|1111|Indonesia|Legok|FISNET|
-|14|13.51.171.185|8080|Sweden|Stockholm|Amazon Technologies Inc.|
-|15|54.37.231.212|42313|France|Roubaix|OVH SAS|
-|16|181.209.108.218|999|Argentina|Campo Gallo|ARSAT - Empresa Argentina de Soluciones Satelitales S.A|
-|17|37.187.109.70|10111|France|Roubaix|OVH SAS|
-|18|187.172.50.220|999|Mexico|Mazatlán|Uninet S.A. de C.V.|
-|19|49.145.48.165|8080|Philippines|Mandaue City|Philippine Long Distance Telephone Co.|
-|20|49.151.180.194|8082|Philippines|Clark Freeport Zone|Philippine Long Distance Telephone Co.|
+|1|43.167.10.150|8080|Japan|Tokyo|Shenzhen Tencent Computer Systems Company Limited|
+|2|101.36.112.205|1081|Hong Kong|Hong Kong|UCLOUD INFORMATION TECHNOLOGY (HK) LIMITED|
+|3|159.203.61.169|3128|Canada|Toronto|DigitalOcean, LLC|
+|4|198.199.86.11|3128|United States|North Bergen|DigitalOcean, LLC|
+|5|165.154.7.156|8888|Hong Kong|Hong Kong|UCLOUD INFORMATION TECHNOLOGY (HK) LIMITED|
+|6|45.194.46.80|8080|India|Noida|CtrlS|
+|7|161.22.33.125|999|Venezuela|Caracas|THUNDERNET, C.A|
+|8|134.209.92.170|2244|The Netherlands|Amsterdam|DigitalOcean, LLC|
+|9|192.147.114.171|8080|Indonesia|Surabaya|PT Global Asta Systelematika|
+|10|45.225.207.171|999|Chile|Las Cabras|Netdelsur Telecomunicaciones SPA|
+|11|185.27.144.74|999|Dominican Republic|Santo Domingo Este|Airtime Technology SRL|
+|12|38.156.235.34|999|Dominican Republic|Santo Domingo Este|BITNET DOMINICANA, S.R.L|
+|13|216.243.112.164|999|Indonesia|South Tangerang|PT Integrasi Jaringan Ekosistem|
+|14|45.194.2.104|8080|India|Noida|Infinivan Inc|
+|15|49.149.184.194|8082|Philippines|Cagayan de Oro|Philippine Long Distance Telephone Co.|
+|16|27.72.244.228|8080|Vietnam|Hanoi|Newass2011xDSLHN|
+|17|103.122.66.221|8080|Indonesia|Jujur|PT. Jinom Network Indonesia|
+|18|101.255.211.46|8181|Indonesia|West Jakarta|PT Remala Abadi|
+|19|180.183.187.141|8080|Thailand|Bangkok|Advanced Wireless Network Company Limited|
+|20|45.195.91.59|8080|India|Noida|Real Time Data Services Private Limited|
 
 
 
