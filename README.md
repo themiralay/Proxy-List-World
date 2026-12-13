@@ -13,9 +13,9 @@ Click the file format that you want and copy the URL.
 
 |File|Content|Count|
 |----|-------|-----|
-|[data.txt](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.txt)|`ip_address:port` combined (seperated new line)|318|
-|[data.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.json)|`ip, port`|318|
-|[data-with-geolocation.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data-with-geolocation.json)|`ip, port, geolocation`|318|
+|[data.txt](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.txt)|`ip_address:port` combined (seperated new line)|290|
+|[data.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.json)|`ip, port`|290|
+|[data-with-geolocation.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data-with-geolocation.json)|`ip, port, geolocation`|290|
 
 ## Sources
 
@@ -39,26 +39,26 @@ Click the file format that you want and copy the URL.
 
 |#|Ip|Port|Country|City|Internet Service Provider|
 |-|--|----|-------|----|-------------------------|
-|1|165.154.7.156|8888|Hong Kong|Hong Kong|UCLOUD INFORMATION TECHNOLOGY (HK) LIMITED|
+|1|198.199.86.11|3128|United States|North Bergen|DigitalOcean, LLC|
 |2|159.203.61.169|3128|Canada|Toronto|DigitalOcean, LLC|
-|3|198.199.86.11|3128|United States|North Bergen|DigitalOcean, LLC|
+|3|165.154.7.156|8888|Hong Kong|Hong Kong|UCLOUD INFORMATION TECHNOLOGY (HK) LIMITED|
 |4|20.98.234.24|8080|United States|Boydton|Microsoft Corporation|
-|5|50.114.206.63|20013|United States|Columbus|LINVEO, LLC|
-|6|102.244.78.61|8085|Cameroon|Garoua|Orange CAM INTERNET|
-|7|103.102.12.105|8080|Indonesia|Rembang|FISNET|
-|8|192.141.165.131|999|Honduras|Catacamas|Denis Javier Rodríguez Guzmán|
-|9|206.135.11.170|8080|Mexico|Tizayuca|GTT Americas|
-|10|101.109.109.10|8080|Thailand|Pattaya|TOT Public Company Limited|
-|11|109.122.240.157|8118|Iran|Tehran|Avini cultural and Art Institute|
-|12|111.119.162.248|10963|Pakistan|Tando Adam|Connect Communication|
-|13|38.80.12.142|999|Dominican Republic|San Cristobal|Cogent Communications|
-|14|43.167.10.150|8080|Japan|Tokyo|Shenzhen Tencent Computer Systems Company Limited|
-|15|115.79.70.69|8470|Vietnam|Ho Chi Minh City|VIETELftth|
-|16|37.187.109.70|10111|France|Roubaix|OVH SAS|
-|17|190.116.183.178|999|Peru|Chiclayo|America Movil Peru S.A.C.|
-|18|101.53.9.226|3128|Vietnam|Ho Chi Minh City|NetNam Corporation|
-|19|201.4.69.40|8080|Turkey|Kilis|High Speed For Internet Services L.L.C|
-|20|112.203.101.195|8082|Philippines|Quezon City|Philippine Long Distance Telephone Co.|
+|5|103.213.131.79|8085|Indonesia|Jakarta|PT. MNC Kabel Mediacom|
+|6|138.2.217.100|8888|United States|Ashburn|Oracle Corporation|
+|7|103.102.14.48|1111|Indonesia|Rembang|FISNET|
+|8|188.127.227.240|3129|Russia|Moscow|LLC Smart Ape|
+|9|38.49.138.197|999|Mexico|Zacualpan|IENTC S de RL de CV|
+|10|102.244.78.61|8081|Cameroon|Garoua|Orange CAM INTERNET|
+|11|74.62.179.122|8080|United States|Anaheim|Charter Communications Inc|
+|12|43.167.10.150|8080|Japan|Tokyo|Shenzhen Tencent Computer Systems Company Limited|
+|13|38.156.238.32|999|Dominican Republic|Santo Domingo Este|BITNET DOMINICANA, S.R.L|
+|14|93.185.68.82|8080|Kazakhstan|Atyrau|JSC "KazTransCom"|
+|15|112.203.47.54|8081|Philippines|Quezon City|Philippine Long Distance Telephone Co.|
+|16|112.203.101.195|8082|Philippines|Quezon City|Philippine Long Distance Telephone Co.|
+|17|20.235.56.94|8080|India|Chennai|Microsoft Corporation|
+|18|210.87.93.57|8080|Indonesia|Lawang|PT Indo Telemedia Solusi|
+|19|109.172.80.158|443|The Netherlands|Rotterdam|RACKTECH CO., LTD.|
+|20|124.107.121.65|8082|Philippines|Makati City|Philippine Long Distance Telephone Co.|
 
 
 
