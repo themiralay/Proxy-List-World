@@ -4,7 +4,7 @@
 It is a lightweight project that, every 10 minutes, scrapes lots of free-proxy sites, validates if it works, and serves a clean proxy list.
 
 
-> Scraper found **4102** proxies at the latest update. Usable proxies are below.
+> Scraper found **4063** proxies at the latest update. Usable proxies are below.
 
 ## Usage
 
@@ -29,7 +29,7 @@ Click the file format that you want and copy the URL.
 |[vpnoverview.com](https://vpnoverview.com/privacy/anonymous-browsing/free-proxy-servers)|0|🚫|
 |[proxyscan.io](https://www.proxyscan.io)|0|🚫|
 |[proxylist.geonode.com](https://proxylist.geonode.com/api/proxy-list?limit=300&page=1&sort_by=lastChecked&sort_type=desc&protocols=http,https)|300|✅|
-|[proxyscrape.com](https://api.proxyscrape.com/v2/?request=displayproxies&protocol=http&timeout=10000&country=all&ssl=all&anonymity=all)|600|✅|
+|[proxyscrape.com](https://api.proxyscrape.com/v2/?request=displayproxies&protocol=http&timeout=10000&country=all&ssl=all&anonymity=all)|561|✅|
 |[github.com/clarketm/proxy-list](https://raw.githubusercontent.com/clarketm/proxy-list/master/proxy-list-raw.txt)|400|✅|
 |[github.com/monosans/proxy-list](https://raw.githubusercontent.com/monosans/proxy-list/main/proxies/http.txt)|779|✅|
 |[github.com/TheSpeedX/PROXY-List](https://raw.githubusercontent.com/TheSpeedX/PROXY-List/master/http.txt)|1997|✅|
@@ -41,24 +41,24 @@ Click the file format that you want and copy the URL.
 |-|--|----|-------|----|-------------------------|
 |1|159.203.61.169|3128|Canada|Toronto|DigitalOcean, LLC|
 |2|198.199.86.11|3128|United States|North Bergen|DigitalOcean, LLC|
-|3|158.180.35.21|8888|Germany|Frankfurt am Main|Oracle Corporation|
-|4|8.219.97.248|80|Singapore|Singapore|Alibaba Cloud (Singapore) Private Limited|
-|5|43.167.10.150|8080|Japan|Tokyo|Shenzhen Tencent Computer Systems Company Limited|
-|6|180.183.148.114|8080|Thailand|Bangkok|Triple T Broadband Public Company Limited|
-|7|103.122.137.137|8080|Bangladesh|Dhaka|SpaceNet Ltd|
-|8|181.119.238.58|999|Paraguay|Yuty|Ufinet Paraguay S.A|
-|9|147.45.187.104|8080|The Netherlands|Amsterdam|Timeweb, LLP|
-|10|103.171.250.109|8090|Bangladesh|Gaibandha|Gaibandha Broadband Network|
-|11|103.19.58.170|8080|Indonesia|Sragen|BITSNET|
-|12|103.195.142.250|8180|Indonesia|Makassar|Universitas Hasanuddin|
-|13|180.191.142.241|8081|Philippines|Santa Rita|Globe Telecom|
-|14|113.160.115.254|8080|Vietnam|Hanoi|VietNam Post and Telecom Corporation|
-|15|114.240.109.114|7890|China|Jinrongjie|China Unicom Beijing Province Network|
-|16|171.239.183.175|8080|Vietnam|Ho Chi Minh City|Viettel Corporation|
-|17|20.235.56.94|8080|India|Chennai|Microsoft Corporation|
-|18|45.194.2.104|8080|India|Noida|Infinivan Inc|
-|19|103.76.46.131|8080|Bangladesh|Dhaka|MD MONIR UZ ZAMAN UL MULK|
-|20|151.242.116.35|8080|Singapore|Singapore|PT Perwira Media Solusi|
+|3|20.235.56.94|8080|India|Chennai|Microsoft Corporation|
+|4|103.122.137.137|8080|Bangladesh|Dhaka|SpaceNet Ltd|
+|5|134.209.92.170|2244|The Netherlands|Amsterdam|DigitalOcean, LLC|
+|6|45.194.2.70|8080|India|Noida|Infinivan Inc|
+|7|43.167.10.150|8080|Japan|Tokyo|Shenzhen Tencent Computer Systems Company Limited|
+|8|128.199.247.154|8080|Singapore|Singapore|DigitalOcean, LLC|
+|9|171.213.152.208|7890|China|Chengdu|Chinanet|
+|10|49.48.83.45|8080|Thailand|Nakhon Ratchasima|Advanced Wireless Network Company Limited|
+|11|158.180.35.21|8888|Germany|Frankfurt am Main|Oracle Corporation|
+|12|23.94.105.47|8888|The Netherlands|Amsterdam|HostPapa|
+|13|38.211.25.67|8080|Indonesia|Denpasar|PT Putra Garsel Interkoneksi|
+|14|206.135.47.107|999|Mexico|Los Ramírez|GTT Americas|
+|15|1.10.226.85|8080|Thailand|Nakhon Pathom|TOT Public Company Limited|
+|16|171.242.190.90|3128|Vietnam|Hanoi|Viettel Corporation|
+|17|20.98.234.24|8080|United States|Boydton|Microsoft Corporation|
+|18|102.244.78.61|8081|Cameroon|Garoua|Orange CAM INTERNET|
+|19|180.246.167.153|8080|Indonesia|Banjarmasin|PT. TELKOM INDONESIA|
+|20|138.2.217.100|8888|United States|Ashburn|Oracle Corporation|
 
 
 
