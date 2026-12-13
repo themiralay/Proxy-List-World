@@ -13,9 +13,9 @@ Click the file format that you want and copy the URL.
 
 |File|Content|Count|
 |----|-------|-----|
-|[data.txt](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.txt)|`ip_address:port` combined (seperated new line)|473|
-|[data.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.json)|`ip, port`|473|
-|[data-with-geolocation.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data-with-geolocation.json)|`ip, port, geolocation`|473|
+|[data.txt](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.txt)|`ip_address:port` combined (seperated new line)|350|
+|[data.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.json)|`ip, port`|350|
+|[data-with-geolocation.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data-with-geolocation.json)|`ip, port, geolocation`|350|
 
 ## Sources
 
@@ -39,26 +39,26 @@ Click the file format that you want and copy the URL.
 
 |#|Ip|Port|Country|City|Internet Service Provider|
 |-|--|----|-------|----|-------------------------|
-|1|198.199.86.11|3128|United States|North Bergen|DigitalOcean, LLC|
+|1|165.154.7.156|8888|Hong Kong|Hong Kong|UCLOUD INFORMATION TECHNOLOGY (HK) LIMITED|
 |2|159.203.61.169|3128|Canada|Toronto|DigitalOcean, LLC|
-|3|210.213.119.28|3128|Philippines|Makati City|Philippine Long Distance Telephone Co.|
-|4|138.2.217.100|8888|United States|Ashburn|Oracle Corporation|
-|5|20.235.56.94|8080|India|Chennai|Microsoft Corporation|
-|6|145.220.227.67|8080|The Netherlands|Utrecht|SURFnet III d|
-|7|36.88.163.36|8080|Indonesia|Jakarta|PT. Telekomunikasi Indonesia|
-|8|165.154.7.156|8888|Hong Kong|Hong Kong|UCLOUD INFORMATION TECHNOLOGY (HK) LIMITED|
-|9|134.209.92.170|2244|The Netherlands|Amsterdam|DigitalOcean, LLC|
-|10|158.180.35.21|8888|Germany|Frankfurt am Main|Oracle Corporation|
-|11|181.78.1.229|999|Colombia|Bogotá|Ufinet Panama S.A.|
-|12|185.215.247.132|8443|Turkey|Istanbul|BitCommand LLC|
-|13|188.132.150.249|8080|Turkey|Istanbul|High Speed For Internet Services L.L.C|
-|14|103.9.105.177|8080|Bangladesh|Dhaka|Enigma Multimedia Limited|
-|15|125.209.80.146|8080|Pakistan|Karachi|Multinet 125-80/24|
-|16|2.144.6.41|8118|Iran|Tehran|Iran Cell Service and Communication Company|
-|17|54.37.231.212|42313|France|Roubaix|OVH SAS|
-|18|122.52.202.231|8080|Philippines|Mandaluyong|Philippine Long Distance Telephone Co.|
-|19|103.131.18.198|8080|Indonesia|Weleri|PT Global Media Data Prima|
-|20|190.119.81.43|999|Peru|Chao|America Movil Peru S.A.C.|
+|3|198.199.86.11|3128|United States|North Bergen|DigitalOcean, LLC|
+|4|20.235.56.94|8080|India|Chennai|Microsoft Corporation|
+|5|145.220.227.67|8080|The Netherlands|Utrecht|SURFnet III d|
+|6|134.209.92.170|2244|The Netherlands|Amsterdam|DigitalOcean, LLC|
+|7|158.180.35.21|8888|Germany|Frankfurt am Main|Oracle Corporation|
+|8|185.215.247.132|8443|Turkey|Istanbul|BitCommand LLC|
+|9|102.244.78.61|8081|Cameroon|Garoua|Orange CAM INTERNET|
+|10|102.244.78.61|8081|Cameroon|Garoua|Orange CAM INTERNET|
+|11|2.144.6.41|8118|Iran|Tehran|Iran Cell Service and Communication Company|
+|12|102.244.78.61|8081|Cameroon|Garoua|Orange CAM INTERNET|
+|13|82.22.54.135|5050|Philippines|Ormoc City|Code Asset LTD|
+|14|103.224.65.82|8080|Indonesia|Jember|BLAMBANGAN|
+|15|54.37.231.212|42313|France|Roubaix|OVH SAS|
+|16|122.52.202.231|8080|Philippines|Mandaluyong|Philippine Long Distance Telephone Co.|
+|17|138.2.217.100|8888|United States|Ashburn|Oracle Corporation|
+|18|196.216.134.71|8865|South Africa|Lichtenburg|HERO TELECOMS (PTY) LTD|
+|19|103.122.137.137|80|Bangladesh|Dhaka|SpaceNet Ltd|
+|20|107.191.40.150|2011|United States|Piscataway|The Constant Company|
 
 
 
