@@ -13,9 +13,9 @@ Click the file format that you want and copy the URL.
 
 |File|Content|Count|
 |----|-------|-----|
-|[data.txt](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.txt)|`ip_address:port` combined (seperated new line)|385|
-|[data.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.json)|`ip, port`|385|
-|[data-with-geolocation.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data-with-geolocation.json)|`ip, port, geolocation`|385|
+|[data.txt](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.txt)|`ip_address:port` combined (seperated new line)|337|
+|[data.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.json)|`ip, port`|337|
+|[data-with-geolocation.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data-with-geolocation.json)|`ip, port, geolocation`|337|
 
 ## Sources
 
@@ -39,26 +39,26 @@ Click the file format that you want and copy the URL.
 
 |#|Ip|Port|Country|City|Internet Service Provider|
 |-|--|----|-------|----|-------------------------|
-|1|43.161.236.252|8888|Hong Kong|Hong Kong|Aceville Pte.ltd|
+|1|34.96.238.40|8080|Hong Kong|Hong Kong|Google LLC|
 |2|159.203.61.169|3128|Canada|Toronto|DigitalOcean, LLC|
 |3|198.199.86.11|3128|United States|North Bergen|DigitalOcean, LLC|
-|4|45.195.91.59|8080|India|Noida|Real Time Data Services Private Limited|
+|4|165.154.7.156|8888|Hong Kong|Hong Kong|UCLOUD INFORMATION TECHNOLOGY (HK) LIMITED|
 |5|165.227.21.81|10000|United States|Santa Clara|DigitalOcean, LLC|
-|6|45.194.46.80|8080|India|Noida|CtrlS|
-|7|159.195.246.123|3128|Austria|Vienna|netcup GmbH|
-|8|158.180.35.21|8888|Germany|Frankfurt am Main|Oracle Corporation|
-|9|37.187.109.70|10111|France|Roubaix|OVH SAS|
-|10|102.244.78.61|8089|Cameroon|Garoua|Orange CAM INTERNET|
-|11|102.244.78.61|8089|Cameroon|Garoua|Orange CAM INTERNET|
-|12|2.144.6.41|8118|Iran|Tehran|Iran Cell Service and Communication Company|
-|13|180.191.142.188|8080|Philippines|Santa Rita|Globe Telecom|
-|14|54.37.231.212|42313|France|Roubaix|OVH SAS|
-|15|85.239.235.128|3128|United States|Seattle|Contabo Inc.|
-|16|154.88.129.12|999|Dominican Republic|Santiago de los Caballeros|DOMINICAN CABLE GROUP DCG, S.R.L.|
-|17|188.127.227.240|3129|Russia|Moscow|LLC Smart Ape|
-|18|160.25.35.206|8181|Indonesia|Pandeglang|PT AURORA SENTRAL INFORMATIKA|
-|19|9.154.240.122|8085|Indonesia|Surabaya|PT Mora Telematika Indonesia TBK|
-|20|180.191.140.185|8082|Philippines|Pasig|Globe Telecom|
+|6|148.72.173.18|10613|United States|St Louis|velia.net|
+|7|45.194.46.80|8080|India|Noida|CtrlS|
+|8|43.161.236.252|8888|Hong Kong|Hong Kong|Aceville Pte.ltd|
+|9|158.180.35.21|8888|Germany|Frankfurt am Main|Oracle Corporation|
+|10|49.231.230.126|3128|Thailand|Bangkok|Advanced Wireless Network Company Limited|
+|11|101.53.9.226|3128|Vietnam|Ho Chi Minh City|NetNam Corporation|
+|12|159.195.246.123|3128|Austria|Vienna|netcup GmbH|
+|13|173.212.207.102|1214|France|Lauterbourg|Contabo GmbH|
+|14|102.244.78.61|8089|Cameroon|Garoua|Orange CAM INTERNET|
+|15|2.144.6.41|8118|Iran|Tehran|Iran Cell Service and Communication Company|
+|16|102.244.78.61|8089|Cameroon|Garoua|Orange CAM INTERNET|
+|17|110.232.92.49|8080|Indonesia|Bandung|PT. Media Antar Nusa|
+|18|37.187.109.70|10111|France|Roubaix|OVH SAS|
+|19|180.104.39.169|8081|China|Nanjing|Chinanet|
+|20|9.154.240.122|8085|Indonesia|Surabaya|PT Mora Telematika Indonesia TBK|
 
 
 
