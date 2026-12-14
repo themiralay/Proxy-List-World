@@ -13,9 +13,9 @@ Click the file format that you want and copy the URL.
 
 |File|Content|Count|
 |----|-------|-----|
-|[data.txt](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.txt)|`ip_address:port` combined (seperated new line)|339|
-|[data.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.json)|`ip, port`|339|
-|[data-with-geolocation.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data-with-geolocation.json)|`ip, port, geolocation`|339|
+|[data.txt](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.txt)|`ip_address:port` combined (seperated new line)|329|
+|[data.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.json)|`ip, port`|329|
+|[data-with-geolocation.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data-with-geolocation.json)|`ip, port, geolocation`|329|
 
 ## Sources
 
@@ -41,24 +41,24 @@ Click the file format that you want and copy the URL.
 |-|--|----|-------|----|-------------------------|
 |1|159.203.61.169|3128|Canada|Toronto|DigitalOcean, LLC|
 |2|198.199.86.11|3128|United States|North Bergen|DigitalOcean, LLC|
-|3|20.98.234.24|8080|United States|Boydton|Microsoft Corporation|
-|4|101.109.109.10|8080|Thailand|Pattaya|TOT Public Company Limited|
-|5|1.20.101.26|80|Thailand|Phibun Mangsahan|TOT Public Company Limited|
-|6|103.76.46.131|8080|Bangladesh|Dhaka|MD MONIR UZ ZAMAN UL MULK|
-|7|102.244.78.61|8089|Cameroon|Garoua|Orange CAM INTERNET|
-|8|103.137.126.233|8080|Indonesia|Dobo|PT JARGARIA TELEMATIKA INDONESIA|
-|9|20.235.56.94|8080|India|Chennai|Microsoft Corporation|
-|10|111.119.162.248|10963|Pakistan|Tando Adam|Connect Communication|
-|11|162.4.154.22|8080|Indonesia|Belajen|PT BUMI MASPUL INTERNET|
-|12|182.53.202.229|80|Thailand|Songkhla|TOT Public Company Limited|
-|13|188.127.227.240|3129|Russia|Moscow|LLC Smart Ape|
-|14|38.194.246.34|999|Mexico|Los Ramírez|Cogent Communications|
-|15|194.36.188.167|1983|The Netherlands|Hoofddorp|Host Sailor Ltd|
-|16|149.86.132.179|8085|Türkiye|Selçuklu|Gibirnet Iletisim Hizmetleri Sanayi VE Ticaret Limited Sirketi|
-|17|102.244.78.61|8089|Cameroon|Garoua|Orange CAM INTERNET|
-|18|102.244.78.61|8089|Cameroon|Garoua|Orange CAM INTERNET|
-|19|165.154.162.73|8888|United States|Los Angeles|UCLOUD INFORMATION TECHNOLOGY (HK) LIMITED|
-|20|163.223.150.78|8090|Indonesia|Sragen|PT Microcyber Data Indonesia|
+|3|203.86.122.227|3128|Hong Kong|Hong Kong|China Telecom Global Limited|
+|4|20.98.234.24|8080|United States|Boydton|Microsoft Corporation|
+|5|1.4.141.80|80|Thailand|Khwaeng Thung Song Hong|TOT Public Company Limited|
+|6|143.42.6.185|3128|United States|Cedar Knolls|Akamai Technologies, Inc.|
+|7|20.235.56.94|8080|India|Chennai|Microsoft Corporation|
+|8|126.209.53.149|8181|Philippines|Manila|Infinivan Incoporated|
+|9|102.244.78.61|8089|Cameroon|Garoua|Orange CAM INTERNET|
+|10|102.244.78.61|8089|Cameroon|Garoua|Orange CAM INTERNET|
+|11|102.244.78.61|8089|Cameroon|Garoua|Orange CAM INTERNET|
+|12|200.236.76.219|999|Mexico|Carichí|Alestra, S. de R.L. de C.V.|
+|13|138.2.217.100|8888|United States|Ashburn|Oracle Corporation|
+|14|51.38.129.42|3169|Poland|Wroclaw|OVH SAS|
+|15|181.13.221.155|999|Argentina|Sachayoj|Telecom Argentina S.A.|
+|16|111.119.162.248|10963|Pakistan|Tando Adam|Connect Communication|
+|17|146.158.30.103|8080|Ukraine|Dnipro|Karelova Olena Viktorivna|
+|18|41.33.173.85|8080|Egypt|Cairo|TE Data|
+|19|186.97.236.99|8080|Colombia|Medellín|EPM Telecomunicaciones S.A. E.S.P.|
+|20|125.209.79.38|8080|Pakistan|Karachi|Multinet 125-79/24|
 
 
 
