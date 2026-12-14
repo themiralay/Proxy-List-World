@@ -13,9 +13,9 @@ Click the file format that you want and copy the URL.
 
 |File|Content|Count|
 |----|-------|-----|
-|[data.txt](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.txt)|`ip_address:port` combined (seperated new line)|307|
-|[data.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.json)|`ip, port`|307|
-|[data-with-geolocation.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data-with-geolocation.json)|`ip, port, geolocation`|307|
+|[data.txt](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.txt)|`ip_address:port` combined (seperated new line)|271|
+|[data.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.json)|`ip, port`|271|
+|[data-with-geolocation.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data-with-geolocation.json)|`ip, port, geolocation`|271|
 
 ## Sources
 
@@ -39,26 +39,26 @@ Click the file format that you want and copy the URL.
 
 |#|Ip|Port|Country|City|Internet Service Provider|
 |-|--|----|-------|----|-------------------------|
-|1|198.199.86.11|3128|United States|North Bergen|DigitalOcean, LLC|
-|2|159.203.61.169|3128|Canada|Toronto|DigitalOcean, LLC|
-|3|138.2.217.100|8888|United States|Ashburn|Oracle Corporation|
-|4|40.192.73.216|8000|India|Hyderabad|Amazon.com, Inc.|
-|5|135.106.176.251|1081|Russia|Moscow|JSC Selectel|
-|6|112.207.166.195|8082|Philippines|Paranaque City|Philippine Long Distance Telephone Co.|
+|1|159.203.61.169|3128|Canada|Toronto|DigitalOcean, LLC|
+|2|198.199.86.11|3128|United States|North Bergen|DigitalOcean, LLC|
+|3|43.161.236.252|8888|Hong Kong|Hong Kong|Aceville Pte.ltd|
+|4|115.79.70.69|8470|Vietnam|Ho Chi Minh City|VIETELftth|
+|5|198.15.30.235|8080|Indonesia|Pamekasan|PT Trimafa Computindo Networking|
+|6|40.192.73.216|8000|India|Hyderabad|Amazon.com, Inc.|
 |7|158.180.35.21|8888|Germany|Frankfurt am Main|Oracle Corporation|
-|8|159.195.246.123|3128|Austria|Vienna|netcup GmbH|
-|9|102.244.78.61|8089|Cameroon|Garoua|Orange CAM INTERNET|
-|10|102.244.78.61|8089|Cameroon|Garoua|Orange CAM INTERNET|
-|11|54.37.231.212|42313|France|Roubaix|OVH SAS|
-|12|185.215.247.132|8443|Turkey|Istanbul|BitCommand LLC|
-|13|102.244.78.61|8089|Cameroon|Garoua|Orange CAM INTERNET|
-|14|45.198.20.224|8080|Indonesia|Bekasi|PT IKHLAS CIPTA TEKNOLOGI|
-|15|195.62.50.162|8080|Turkey|Istanbul|High Speed For Internet Services L.L.C|
-|16|187.172.50.220|999|Mexico|Mazatlán|Uninet S.A. de C.V.|
-|17|89.43.132.239|8080|Syria|Ad Dānā|High Speed For Internet Services L.L.C|
-|18|173.212.207.102|1214|France|Lauterbourg|Contabo GmbH|
-|19|213.217.34.2|8080|Syria|Ālbū Kamāl|ISP-TARASSUL|
-|20|107.191.40.150|2011|United States|Piscataway|The Constant Company|
+|8|54.37.231.212|42313|France|Roubaix|OVH SAS|
+|9|135.106.176.251|1081|Russia|Moscow|JSC Selectel|
+|10|176.105.220.74|3129|Ukraine|Shtompelivka|RPC HomeNet Ltd.|
+|11|185.215.247.132|8443|Turkey|Istanbul|BitCommand LLC|
+|12|34.43.46.91|80|United States|Mountain View|Google LLC|
+|13|159.195.246.123|3128|Austria|Vienna|netcup GmbH|
+|14|206.135.47.109|999|Mexico|Los Ramírez|GTT Americas|
+|15|49.231.230.126|3128|Thailand|Bangkok|Advanced Wireless Network Company Limited|
+|16|43.167.10.150|8080|Japan|Tokyo|Shenzhen Tencent Computer Systems Company Limited|
+|17|192.141.165.131|999|Honduras|Catacamas|Denis Javier Rodríguez Guzmán|
+|18|103.135.70.9|8080|India|Jūnāgadh|Acushnet Communication Private Limited|
+|19|165.154.7.156|8888|Hong Kong|Hong Kong|UCLOUD INFORMATION TECHNOLOGY (HK) LIMITED|
+|20|34.43.46.91|80|United States|Mountain View|Google LLC|
 
 
 
