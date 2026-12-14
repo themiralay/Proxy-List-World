@@ -13,9 +13,9 @@ Click the file format that you want and copy the URL.
 
 |File|Content|Count|
 |----|-------|-----|
-|[data.txt](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.txt)|`ip_address:port` combined (seperated new line)|266|
-|[data.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.json)|`ip, port`|266|
-|[data-with-geolocation.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data-with-geolocation.json)|`ip, port, geolocation`|266|
+|[data.txt](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.txt)|`ip_address:port` combined (seperated new line)|268|
+|[data.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.json)|`ip, port`|268|
+|[data-with-geolocation.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data-with-geolocation.json)|`ip, port, geolocation`|268|
 
 ## Sources
 
@@ -41,24 +41,24 @@ Click the file format that you want and copy the URL.
 |-|--|----|-------|----|-------------------------|
 |1|159.203.61.169|3128|Canada|Toronto|DigitalOcean, LLC|
 |2|198.199.86.11|3128|United States|North Bergen|DigitalOcean, LLC|
-|3|34.43.46.91|80|United States|Mountain View|Google LLC|
-|4|163.227.146.38|8080|Indonesia|Cianjur|PT EXA TELEKOMUNIKASI NUSANTARA|
-|5|157.15.139.13|8080|Indonesia|Purworejo|PT Ring Media Nusantara|
-|6|20.98.234.24|8080|United States|Boydton|Microsoft Corporation|
-|7|49.48.83.45|8080|Thailand|Nakhon Ratchasima|Advanced Wireless Network Company Limited|
-|8|102.244.78.61|8081|Cameroon|Garoua|Orange CAM INTERNET|
-|9|102.244.78.61|8081|Cameroon|Garoua|Orange CAM INTERNET|
+|3|163.227.146.38|8080|Indonesia|Cianjur|PT EXA TELEKOMUNIKASI NUSANTARA|
+|4|20.98.234.24|8080|United States|Boydton|Microsoft Corporation|
+|5|160.25.69.14|8080|Indonesia|Pandaan|PT Bening Artha Lintas Data|
+|6|102.244.78.61|8081|Cameroon|Garoua|Orange CAM INTERNET|
+|7|102.244.78.61|8081|Cameroon|Garoua|Orange CAM INTERNET|
+|8|54.37.231.212|42313|France|Roubaix|OVH SAS|
+|9|116.254.113.83|8080|Indonesia|Semarang|PT Media Sarana Data|
 |10|155.254.35.53|8443|Germany|Frankfurt am Main|YottaSrc|
-|11|102.244.78.61|8081|Cameroon|Garoua|Orange CAM INTERNET|
-|12|165.154.162.73|8888|United States|Los Angeles|UCLOUD INFORMATION TECHNOLOGY (HK) LIMITED|
-|13|177.229.193.2|999|Mexico|José María Morelos|Mega Cable, S.A. de C.V.|
-|14|102.244.78.61|8081|Cameroon|Garoua|Orange CAM INTERNET|
-|15|54.37.231.212|42313|France|Roubaix|OVH SAS|
-|16|43.167.10.150|8080|Japan|Tokyo|Shenzhen Tencent Computer Systems Company Limited|
-|17|38.156.238.96|999|Dominican Republic|Santo Domingo Este|BITNET DOMINICANA, S.R.L|
-|18|102.244.78.61|8081|Cameroon|Garoua|Orange CAM INTERNET|
-|19|20.235.56.94|8080|India|Chennai|Microsoft Corporation|
-|20|103.31.235.102|8080|Indonesia|Bogor|PT Usaha Adi Sanggoro|
+|11|103.162.16.74|8080|Indonesia|Pati|PT Mega Data Perkasa|
+|12|190.43.92.37|3128|Peru|Tacna|Telefonica Del Peru|
+|13|102.244.78.61|8081|Cameroon|Garoua|Orange CAM INTERNET|
+|14|103.178.21.104|3125|Indonesia|Malang|PT Trisna Mega Abadi|
+|15|20.235.56.94|8080|India|Chennai|Microsoft Corporation|
+|16|216.49.115.7|8080|United States|Huntingburg|Perry-Spencer Communications, Inc.|
+|17|193.33.157.24|8080|Syria|Aleppo|High Speed For Internet Services L.L.C|
+|18|45.198.11.183|9191|Indonesia|Colomadu|PT Jaringan Lintas Artha|
+|19|188.127.227.240|3129|Russia|Moscow|LLC Smart Ape|
+|20|103.97.141.85|8080|Indonesia|Cianjur|PT Jembatan Data Pangrango|
 
 
 
