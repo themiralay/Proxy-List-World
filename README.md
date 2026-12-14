@@ -13,9 +13,9 @@ Click the file format that you want and copy the URL.
 
 |File|Content|Count|
 |----|-------|-----|
-|[data.txt](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.txt)|`ip_address:port` combined (seperated new line)|221|
-|[data.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.json)|`ip, port`|221|
-|[data-with-geolocation.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data-with-geolocation.json)|`ip, port, geolocation`|221|
+|[data.txt](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.txt)|`ip_address:port` combined (seperated new line)|215|
+|[data.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.json)|`ip, port`|215|
+|[data-with-geolocation.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data-with-geolocation.json)|`ip, port, geolocation`|215|
 
 ## Sources
 
@@ -42,23 +42,23 @@ Click the file format that you want and copy the URL.
 |1|159.203.61.169|3128|Canada|Toronto|DigitalOcean, LLC|
 |2|198.199.86.11|3128|United States|North Bergen|DigitalOcean, LLC|
 |3|20.235.56.94|8080|India|Chennai|Microsoft Corporation|
-|4|20.235.56.94|8080|India|Chennai|Microsoft Corporation|
-|5|34.105.252.3|3128|United Kingdom|London|Google LLC|
-|6|1.10.226.85|8080|Thailand|Nakhon Pathom|TOT Public Company Limited|
+|4|49.231.230.126|3128|Thailand|Bangkok|Advanced Wireless Network Company Limited|
+|5|20.235.56.94|8080|India|Chennai|Microsoft Corporation|
+|6|102.244.78.61|8089|Cameroon|Garoua|Orange CAM INTERNET|
 |7|102.244.78.61|8089|Cameroon|Garoua|Orange CAM INTERNET|
 |8|102.244.78.61|8089|Cameroon|Garoua|Orange CAM INTERNET|
-|9|102.244.78.61|8089|Cameroon|Garoua|Orange CAM INTERNET|
+|9|180.191.124.206|8081|Philippines|Cagayan de Oro|Globe Telecom|
 |10|102.244.78.61|8089|Cameroon|Garoua|Orange CAM INTERNET|
-|11|129.203.131.251|39593|Japan|Tokyo|Oracle Corporation|
-|12|1.20.101.30|80|Thailand|Phibun Mangsahan|TOT Public Company Limited|
-|13|192.147.114.13|1111|Indonesia|Surabaya|PT Global Asta Systelematika|
-|14|103.152.148.29|8080|Indonesia|South Jakarta|PT Satu Nusa Bangsa|
-|15|165.154.162.73|8888|United States|Los Angeles|UCLOUD INFORMATION TECHNOLOGY (HK) LIMITED|
-|16|160.19.19.100|8080|Indonesia|Pasanggrahan|PT Indo Telemedia Solusi|
-|17|179.84.72.21|8080|Brazil|São Paulo|Vivo|
-|18|27.147.28.73|8080|Taiwan|Xindian District|Extra-Lan Technologies Co., LTD|
-|19|23.185.192.66|8181|United States|Frankfort|Swayzee Telephone Company, Inc.|
-|20|20.98.234.24|8080|United States|Boydton|Microsoft Corporation|
+|11|34.105.252.3|3128|United Kingdom|London|Google LLC|
+|12|103.101.98.145|8080|Bangladesh|Gulshan|BD Max Online|
+|13|118.69.176.114|8080|Vietnam|Ho Chi Minh City|Vietnam Internet Network Information Center|
+|14|113.22.45.36|8080|Vietnam|Hanoi|FPT Telecom Company|
+|15|192.147.114.13|1111|Indonesia|Surabaya|PT Global Asta Systelematika|
+|16|116.212.149.218|8080|Cambodia|Phnom Penh|MekongNet|
+|17|103.156.16.241|8081|Indonesia|Jatiwangi|RSTNET|
+|18|42.62.177.65|8080|Indonesia|Mataram|PT Andira IT Solutions|
+|19|45.127.205.10|7777|Indonesia|Bogor|FORPRO|
+|20|185.109.244.69|8080|Iran|Tehran|Asiatech Data Transmission company|
 
 
 
