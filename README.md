@@ -13,9 +13,9 @@ Click the file format that you want and copy the URL.
 
 |File|Content|Count|
 |----|-------|-----|
-|[data.txt](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.txt)|`ip_address:port` combined (seperated new line)|238|
-|[data.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.json)|`ip, port`|238|
-|[data-with-geolocation.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data-with-geolocation.json)|`ip, port, geolocation`|238|
+|[data.txt](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.txt)|`ip_address:port` combined (seperated new line)|198|
+|[data.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.json)|`ip, port`|198|
+|[data-with-geolocation.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data-with-geolocation.json)|`ip, port, geolocation`|198|
 
 ## Sources
 
@@ -40,25 +40,25 @@ Click the file format that you want and copy the URL.
 |#|Ip|Port|Country|City|Internet Service Provider|
 |-|--|----|-------|----|-------------------------|
 |1|43.167.10.150|8080|Japan|Tokyo|Shenzhen Tencent Computer Systems Company Limited|
-|2|159.203.61.169|3128|Canada|Toronto|DigitalOcean, LLC|
-|3|198.199.86.11|3128|United States|North Bergen|DigitalOcean, LLC|
-|4|158.180.35.21|8888|Germany|Frankfurt am Main|Oracle Corporation|
+|2|198.199.86.11|3128|United States|North Bergen|DigitalOcean, LLC|
+|3|159.203.61.169|3128|Canada|Toronto|DigitalOcean, LLC|
+|4|38.226.243.95|8080|Indonesia|Soreang|PT Putra Garsel Interkoneksi|
 |5|31.131.248.48|3129|Russia|St Petersburg|JSC Selectel|
-|6|102.244.78.61|8089|Cameroon|Garoua|Orange CAM INTERNET|
-|7|102.244.78.61|8089|Cameroon|Garoua|Orange CAM INTERNET|
-|8|102.244.78.61|8089|Cameroon|Garoua|Orange CAM INTERNET|
-|9|102.244.78.61|8089|Cameroon|Garoua|Orange CAM INTERNET|
-|10|54.37.231.212|42313|France|Roubaix|OVH SAS|
-|11|118.172.43.253|80|Thailand|Khwaeng Thung Song Hong|TOT Public Company Limited|
-|12|157.15.64.181|8080|Indonesia|Kendal|PT Cynet Indonesia Networks|
-|13|130.250.199.73|999|Mexico|Hermosillo|NGX Networks|
-|14|210.87.93.57|8080|Indonesia|Lawang|PT Indo Telemedia Solusi|
-|15|192.232.48.21|8181|Indonesia|Pringsewu|PT Axindo Infinitas Network|
-|16|135.106.176.251|1081|Russia|Moscow|JSC Selectel|
+|6|158.180.35.21|8888|Germany|Frankfurt am Main|Oracle Corporation|
+|7|102.244.78.61|8090|Cameroon|Garoua|Orange CAM INTERNET|
+|8|102.244.78.61|8090|Cameroon|Garoua|Orange CAM INTERNET|
+|9|103.147.134.178|8080|Indonesia|Pamekasan|PT.MURNI MAKMUR ABADI|
+|10|102.244.78.61|8090|Cameroon|Garoua|Orange CAM INTERNET|
+|11|210.87.93.57|8080|Indonesia|Lawang|PT Indo Telemedia Solusi|
+|12|102.244.78.61|8090|Cameroon|Garoua|Orange CAM INTERNET|
+|13|203.190.44.148|1111|Indonesia|Ponorogo|PT Jaring Lintas Utara|
+|14|212.175.50.85|8085|Turkey|Sanliurfa|Turk Telekomunikasyon Anonim Sirketi|
+|15|54.37.231.212|42313|France|Roubaix|OVH SAS|
+|16|195.158.8.123|3128|Uzbekistan|Tashkent|"Uzbektelekom" Joint Stock Company|
 |17|188.127.227.240|3129|Russia|Moscow|LLC Smart Ape|
-|18|36.91.148.36|8080|Indonesia|Jakarta|PT. Telekomunikasi Indonesia|
-|19|20.235.56.94|8080|India|Chennai|Microsoft Corporation|
-|20|20.98.234.24|8080|United States|Boydton|Microsoft Corporation|
+|18|115.79.70.69|8470|Vietnam|Ho Chi Minh City|VIETELftth|
+|19|185.225.41.228|7890|Syria|Homs|sy-samaweb|
+|20|151.243.153.157|8118|United States|Seattle|Black Apple|
 
 
 
