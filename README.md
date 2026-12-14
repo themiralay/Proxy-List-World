@@ -4,7 +4,7 @@
 It is a lightweight project that, every 10 minutes, scrapes lots of free-proxy sites, validates if it works, and serves a clean proxy list.
 
 
-> Scraper found **4357** proxies at the latest update. Usable proxies are below.
+> Scraper found **4488** proxies at the latest update. Usable proxies are below.
 
 ## Usage
 
@@ -13,9 +13,9 @@ Click the file format that you want and copy the URL.
 
 |File|Content|Count|
 |----|-------|-----|
-|[data.txt](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.txt)|`ip_address:port` combined (seperated new line)|344|
-|[data.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.json)|`ip, port`|344|
-|[data-with-geolocation.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data-with-geolocation.json)|`ip, port, geolocation`|344|
+|[data.txt](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.txt)|`ip_address:port` combined (seperated new line)|290|
+|[data.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.json)|`ip, port`|290|
+|[data-with-geolocation.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data-with-geolocation.json)|`ip, port, geolocation`|290|
 
 ## Sources
 
@@ -29,7 +29,7 @@ Click the file format that you want and copy the URL.
 |[vpnoverview.com](https://vpnoverview.com/privacy/anonymous-browsing/free-proxy-servers)|0|🚫|
 |[proxyscan.io](https://www.proxyscan.io)|0|🚫|
 |[proxylist.geonode.com](https://proxylist.geonode.com/api/proxy-list?limit=300&page=1&sort_by=lastChecked&sort_type=desc&protocols=http,https)|300|✅|
-|[proxyscrape.com](https://api.proxyscrape.com/v2/?request=displayproxies&protocol=http&timeout=10000&country=all&ssl=all&anonymity=all)|543|✅|
+|[proxyscrape.com](https://api.proxyscrape.com/v2/?request=displayproxies&protocol=http&timeout=10000&country=all&ssl=all&anonymity=all)|674|✅|
 |[github.com/clarketm/proxy-list](https://raw.githubusercontent.com/clarketm/proxy-list/master/proxy-list-raw.txt)|400|✅|
 |[github.com/monosans/proxy-list](https://raw.githubusercontent.com/monosans/proxy-list/main/proxies/http.txt)|1030|✅|
 |[github.com/TheSpeedX/PROXY-List](https://raw.githubusercontent.com/TheSpeedX/PROXY-List/master/http.txt)|2058|✅|
@@ -41,24 +41,24 @@ Click the file format that you want and copy the URL.
 |-|--|----|-------|----|-------------------------|
 |1|159.203.61.169|3128|Canada|Toronto|DigitalOcean, LLC|
 |2|198.199.86.11|3128|United States|North Bergen|DigitalOcean, LLC|
-|3|49.48.83.45|8080|Thailand|Nakhon Ratchasima|Advanced Wireless Network Company Limited|
-|4|185.196.182.29|8080|Albania|Krume|shqiponjaisp.al LLC|
+|3|119.17.211.204|8080|Vietnam|Hanoi|Netnam Corporation|
+|4|104.168.132.246|3128|United States|Seattle|HostPapa|
 |5|102.244.78.61|8081|Cameroon|Garoua|Orange CAM INTERNET|
 |6|102.244.78.61|8081|Cameroon|Garoua|Orange CAM INTERNET|
 |7|102.244.78.61|8081|Cameroon|Garoua|Orange CAM INTERNET|
-|8|54.37.231.212|42313|France|Roubaix|OVH SAS|
-|9|202.166.220.40|8080|Nepal|Kathmandu|WorldLink Communications|
-|10|102.244.78.61|8081|Cameroon|Garoua|Orange CAM INTERNET|
-|11|34.43.46.91|80|United States|Mountain View|Google LLC|
-|12|160.202.42.156|80|Indonesia|Jakarta|Jakarta 5 8 Iconpln|
-|13|202.69.38.82|8080|Pakistan|Karachi|Gerrys Information Technology (PVT) Ltd|
-|14|202.169.229.139|53281|Indonesia|Sleman|IP JMN Soho|
-|15|173.212.207.102|1214|France|Lauterbourg|Contabo GmbH|
-|16|20.98.234.24|8080|United States|Boydton|Microsoft Corporation|
-|17|161.22.33.80|999|Venezuela|Caracas|THUNDERNET, C.A|
-|18|158.140.181.116|8080|Indonesia|South Tangerang|MYREPUBLIC|
-|19|182.52.136.39|80|Thailand|Bangkok|TOT Public Company Limited|
-|20|188.191.18.66|15212|Russia|Sochi|CrimeaCom South LLC|
+|8|9.154.231.197|8080|Indonesia|Tangerang|PT Mora Telematika Indonesia TBK|
+|9|102.244.78.61|8081|Cameroon|Garoua|Orange CAM INTERNET|
+|10|163.47.25.70|3128|Indonesia|Cikampek|PT STAR HOME INDONESIA|
+|11|187.172.50.220|999|Mexico|Mazatlán|Uninet S.A. de C.V.|
+|12|103.134.222.170|8888|Indonesia|Boyolali|PT GLOBAL MEDIA PRATAMA SOLUSINDO|
+|13|112.198.128.171|8083|Philippines|Nasugbu|Globe Telecom|
+|14|119.63.130.153|8080|Pakistan|Lahore|TW Obj|
+|15|20.98.234.24|8080|United States|Boydton|Microsoft Corporation|
+|16|126.209.112.164|8082|Philippines|Hinapalanan|Infinivan Incorporated|
+|17|182.176.164.41|8080|Pakistan|Lahore|Pakistan Telecommuication company limited|
+|18|38.75.80.32|999|Dominican Republic|Santo Domingo Este|Cogent Communications|
+|19|201.139.183.210|999|Mexico|Puebla City|Computadoras y Servicios Especiales SA de CV|
+|20|190.43.92.37|3128|Peru|Tacna|Telefonica Del Peru|
 
 
 
