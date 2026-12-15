@@ -13,9 +13,9 @@ Click the file format that you want and copy the URL.
 
 |File|Content|Count|
 |----|-------|-----|
-|[data.txt](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.txt)|`ip_address:port` combined (seperated new line)|124|
-|[data.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.json)|`ip, port`|124|
-|[data-with-geolocation.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data-with-geolocation.json)|`ip, port, geolocation`|124|
+|[data.txt](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.txt)|`ip_address:port` combined (seperated new line)|113|
+|[data.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.json)|`ip, port`|113|
+|[data-with-geolocation.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data-with-geolocation.json)|`ip, port, geolocation`|113|
 
 ## Sources
 
@@ -39,26 +39,26 @@ Click the file format that you want and copy the URL.
 
 |#|Ip|Port|Country|City|Internet Service Provider|
 |-|--|----|-------|----|-------------------------|
-|1|203.86.122.227|3128|Hong Kong|Hong Kong|China Telecom Global Limited|
-|2|159.203.61.169|3128|Canada|Toronto|DigitalOcean, LLC|
-|3|198.199.86.11|3128|United States|North Bergen|DigitalOcean, LLC|
-|4|180.191.233.16|8085|Philippines|Davao City|Globe Telecom|
-|5|20.235.56.94|8080|India|Chennai|Microsoft Corporation|
-|6|187.245.214.244|999|Mexico|Las Margaritas|Mega Cable, S.A. de C.V.|
-|7|188.127.227.240|3129|Russia|Moscow|LLC Smart Ape|
-|8|49.147.64.68|8082|Philippines|Santa Rosa|Philippine Long Distance Telephone Co.|
+|1|159.203.61.169|3128|Canada|Toronto|DigitalOcean, LLC|
+|2|198.199.86.11|3128|United States|North Bergen|DigitalOcean, LLC|
+|3|188.127.227.240|3129|Russia|Moscow|LLC Smart Ape|
+|4|20.235.56.94|8080|India|Chennai|Microsoft Corporation|
+|5|129.153.97.250|9443|United States|Phoenix|Oracle Corporation|
+|6|203.86.122.227|3128|Hong Kong|Hong Kong|China Telecom Global Limited|
+|7|45.225.207.171|999|Chile|Las Cabras|Netdelsur Telecomunicaciones SPA|
+|8|177.234.217.43|999|Ecuador|Quito|Ufinet Panama S.A.|
 |9|102.244.78.61|8082|Cameroon|Garoua|Orange CAM INTERNET|
-|10|102.244.78.61|8082|Cameroon|Garoua|Orange CAM INTERNET|
-|11|102.244.78.61|8082|Cameroon|Garoua|Orange CAM INTERNET|
-|12|102.244.78.61|8082|Cameroon|Garoua|Orange CAM INTERNET|
-|13|102.244.78.61|8082|Cameroon|Garoua|Orange CAM INTERNET|
-|14|8.219.97.248|80|Singapore|Singapore|Alibaba Cloud (Singapore) Private Limited|
-|15|27.67.54.178|8080|Vietnam|Hanoi|Viettel Group|
-|16|102.244.78.61|8082|Cameroon|Garoua|Orange CAM INTERNET|
-|17|102.244.78.61|8082|Cameroon|Garoua|Orange CAM INTERNET|
-|18|129.153.97.250|9443|United States|Phoenix|Oracle Corporation|
-|19|1.20.178.208|80|Thailand|Pattaya|TOT Public Company Limited|
-|20|113.53.29.245|8080|Thailand|Khwaeng Thung Song Hong|TOT Public Company Limited|
+|10|200.121.48.195|999|Peru|Pocollay|Telefonica del Peru|
+|11|103.176.96.179|8090|Indonesia|Jakarta|PT Global Sarana Elektronika|
+|12|173.212.207.102|1214|France|Lauterbourg|Contabo GmbH|
+|13|200.94.24.47|999|Mexico|Nacajuca|Alestra, S. de R.L. de C.V.|
+|14|103.80.77.252|8080|Indonesia|Jakarta|Dewan Ketahanan Nasional|
+|15|180.180.156.70|8080|Thailand|Khwaeng Thung Song Hong|TOT Public Company Limited|
+|16|1.20.101.32|8080|Thailand|Phibun Mangsahan|TOT Public Company Limited|
+|17|101.109.109.10|8080|Thailand|Pattaya|TOT Public Company Limited|
+|18|102.244.78.61|8082|Cameroon|Garoua|Orange CAM INTERNET|
+|19|190.216.163.198|999|Peru|Lima|Level 3 Peru S.A|
+|20|177.53.154.216|999|Peru|Lima|Moreno Yanoc Nemias Bernardo|
 
 
 
