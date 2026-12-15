@@ -13,9 +13,9 @@ Click the file format that you want and copy the URL.
 
 |File|Content|Count|
 |----|-------|-----|
-|[data.txt](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.txt)|`ip_address:port` combined (seperated new line)|343|
-|[data.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.json)|`ip, port`|343|
-|[data-with-geolocation.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data-with-geolocation.json)|`ip, port, geolocation`|343|
+|[data.txt](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.txt)|`ip_address:port` combined (seperated new line)|330|
+|[data.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.json)|`ip, port`|330|
+|[data-with-geolocation.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data-with-geolocation.json)|`ip, port, geolocation`|330|
 
 ## Sources
 
@@ -39,26 +39,26 @@ Click the file format that you want and copy the URL.
 
 |#|Ip|Port|Country|City|Internet Service Provider|
 |-|--|----|-------|----|-------------------------|
-|1|159.203.61.169|3128|Canada|Toronto|DigitalOcean, LLC|
-|2|198.199.86.11|3128|United States|North Bergen|DigitalOcean, LLC|
-|3|163.227.146.38|8080|Indonesia|Cianjur|PT EXA TELEKOMUNIKASI NUSANTARA|
-|4|114.130.147.42|8080|Bangladesh|Dhaka|Bangladesh Telegraph & Telephone Board|
-|5|180.180.230.196|8080|Thailand|Ko Pha Ngan|TOT Public Company Limited|
-|6|125.27.144.248|8080|Thailand|Hua Hin|TOT Public Company Limited|
-|7|20.235.56.94|8080|India|Chennai|Microsoft Corporation|
-|8|34.43.46.91|80|United States|Mountain View|Google LLC|
-|9|113.212.109.194|8080|Bangladesh|Dhaka|City Online Ltd|
-|10|103.122.67.91|8080|Indonesia|Ponorogo|PT. Jinom Network Indonesia|
+|1|198.199.86.11|3128|United States|North Bergen|DigitalOcean, LLC|
+|2|124.107.121.65|8082|Philippines|Makati City|Philippine Long Distance Telephone Co.|
+|3|159.203.61.169|3128|Canada|Toronto|DigitalOcean, LLC|
+|4|20.235.56.94|8080|India|Chennai|Microsoft Corporation|
+|5|101.51.121.149|80|Thailand|Ko Samui|TOT Public Company Limited|
+|6|20.235.56.94|8080|India|Chennai|Microsoft Corporation|
+|7|129.153.97.250|9443|United States|Phoenix|Oracle Corporation|
+|8|45.194.2.104|8080|India|Noida|Infinivan Inc|
+|9|27.65.255.66|3128|Vietnam|Hanoi|Viettel Group|
+|10|34.43.46.91|443|United States|Mountain View|Google LLC|
 |11|157.15.139.55|8090|Indonesia|Purworejo|PT Ring Media Nusantara|
-|12|154.88.189.130|999|Dominican Republic|Santiago de los Caballeros|Telemarch S.R.L|
-|13|14.248.84.131|8080|Vietnam|Hanoi|VNPT|
-|14|210.213.119.28|3128|Philippines|Makati City|Philippine Long Distance Telephone Co.|
-|15|163.128.183.221|8818|Indonesia|Pamanukan|PT Sinergi Multidata Utama|
-|16|124.83.118.108|8082|Philippines|Meycauayan|Philippine Long Distance Telephone Co.|
-|17|157.100.52.7|999|Ecuador|Guayaquil|Ufinet Panama S.A.|
-|18|103.36.51.112|8080|India|Kota|Kappa E-Ventures Private Limited|
-|19|202.146.230.102|8080|Indonesia|Surabaya|PT Centrin Utama|
-|20|91.203.242.66|222|Russia|Moscow|JSC Advanced Business Network|
+|12|210.213.119.28|3128|Philippines|Makati City|Philippine Long Distance Telephone Co.|
+|13|1.20.101.35|8080|Thailand|Phibun Mangsahan|TOT Public Company Limited|
+|14|209.97.204.2|8080|Canada|Kelowna|Hut 8 Mining Corp.|
+|15|38.194.231.66|999|Mexico|Puebla City|Cogent Communications|
+|16|1.4.141.80|80|Thailand|Khwaeng Thung Song Hong|TOT Public Company Limited|
+|17|110.76.145.118|1111|Indonesia|Krajan|PT Pika Media Komunika|
+|18|188.127.227.240|3129|Russia|Moscow|LLC Smart Ape|
+|19|103.99.137.22|8080|Indonesia|Sirnagalih|PT Jelajah Kreasi Informatika|
+|20|200.121.48.195|999|Peru|Pocollay|Telefonica del Peru|
 
 
 
