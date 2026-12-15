@@ -13,9 +13,9 @@ Click the file format that you want and copy the URL.
 
 |File|Content|Count|
 |----|-------|-----|
-|[data.txt](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.txt)|`ip_address:port` combined (seperated new line)|228|
-|[data.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.json)|`ip, port`|228|
-|[data-with-geolocation.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data-with-geolocation.json)|`ip, port, geolocation`|228|
+|[data.txt](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.txt)|`ip_address:port` combined (seperated new line)|280|
+|[data.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.json)|`ip, port`|280|
+|[data-with-geolocation.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data-with-geolocation.json)|`ip, port, geolocation`|280|
 
 ## Sources
 
@@ -40,25 +40,25 @@ Click the file format that you want and copy the URL.
 |#|Ip|Port|Country|City|Internet Service Provider|
 |-|--|----|-------|----|-------------------------|
 |1|159.203.61.169|3128|Canada|Toronto|DigitalOcean, LLC|
-|2|20.235.56.94|8080|India|Chennai|Microsoft Corporation|
-|3|198.199.86.11|80|United States|North Bergen|DigitalOcean, LLC|
-|4|20.235.56.94|8080|India|Chennai|Microsoft Corporation|
-|5|20.98.234.24|8080|United States|Boydton|Microsoft Corporation|
-|6|20.98.234.24|8080|United States|Boydton|Microsoft Corporation|
-|7|165.22.99.36|8013|Singapore|Singapore|DigitalOcean, LLC|
-|8|188.127.227.240|3129|Russia|Moscow|LLC Smart Ape|
-|9|34.43.46.91|80|United States|Mountain View|Google LLC|
-|10|102.244.78.61|8089|Cameroon|Garoua|Orange CAM INTERNET|
-|11|102.244.78.61|8089|Cameroon|Garoua|Orange CAM INTERNET|
+|2|203.86.122.227|3128|Hong Kong|Hong Kong|China Telecom Global Limited|
+|3|20.235.56.94|8080|India|Chennai|Microsoft Corporation|
+|4|20.98.234.24|8080|United States|Boydton|Microsoft Corporation|
+|5|198.199.86.11|80|United States|North Bergen|DigitalOcean, LLC|
+|6|8.219.97.248|80|Singapore|Singapore|Alibaba Cloud (Singapore) Private Limited|
+|7|20.98.234.24|8080|United States|Boydton|Microsoft Corporation|
+|8|20.235.56.94|8080|India|Chennai|Microsoft Corporation|
+|9|47.254.213.60|1082|Malaysia|Kuala Lumpur|Alibaba Cloud LLC|
+|10|54.39.158.138|3128|Canada|Beauharnois|OVH SAS|
+|11|188.127.227.240|3129|Russia|Moscow|LLC Smart Ape|
 |12|102.244.78.61|8089|Cameroon|Garoua|Orange CAM INTERNET|
-|13|54.37.231.212|42313|France|Roubaix|OVH SAS|
-|14|173.212.207.102|1214|France|Lauterbourg|Contabo GmbH|
-|15|103.172.42.115|1111|Indonesia|Gandrungmanis Lor|PT Media Solusi Sukses|
-|16|85.208.200.185|8081|Italy|Milan|HAL Service SpA|
-|17|102.244.78.61|8089|Cameroon|Garoua|Orange CAM INTERNET|
-|18|62.76.233.195|3128|Russia|St Petersburg|JSC "TIMEWEB"|
-|19|103.48.71.58|83|India|Hyderabad|Country Online Services PVT LTD|
-|20|129.153.97.250|9443|United States|Phoenix|Oracle Corporation|
+|13|47.254.213.60|1082|Malaysia|Kuala Lumpur|Alibaba Cloud LLC|
+|14|102.244.78.61|8089|Cameroon|Garoua|Orange CAM INTERNET|
+|15|102.244.78.61|8089|Cameroon|Garoua|Orange CAM INTERNET|
+|16|54.37.231.212|42313|France|Roubaix|OVH SAS|
+|17|103.48.71.58|83|India|Hyderabad|Country Online Services PVT LTD|
+|18|122.54.135.210|2020|Philippines|Manila|Philippine Long Distance Telephone Co.|
+|19|102.244.78.61|8089|Cameroon|Garoua|Orange CAM INTERNET|
+|20|206.135.47.108|999|Mexico|Los Ramírez|GTT Americas|
 
 
 
