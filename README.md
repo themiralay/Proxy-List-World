@@ -13,9 +13,9 @@ Click the file format that you want and copy the URL.
 
 |File|Content|Count|
 |----|-------|-----|
-|[data.txt](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.txt)|`ip_address:port` combined (seperated new line)|175|
-|[data.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.json)|`ip, port`|175|
-|[data-with-geolocation.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data-with-geolocation.json)|`ip, port, geolocation`|175|
+|[data.txt](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.txt)|`ip_address:port` combined (seperated new line)|206|
+|[data.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.json)|`ip, port`|206|
+|[data-with-geolocation.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data-with-geolocation.json)|`ip, port, geolocation`|206|
 
 ## Sources
 
@@ -41,24 +41,24 @@ Click the file format that you want and copy the URL.
 |-|--|----|-------|----|-------------------------|
 |1|159.203.61.169|3128|Canada|Toronto|DigitalOcean, LLC|
 |2|198.199.86.11|3128|United States|North Bergen|DigitalOcean, LLC|
-|3|103.204.178.120|8080|Myanmar|Mandalay|The Next Success Company Limited|
-|4|8.219.97.248|80|Singapore|Singapore|Alibaba Cloud (Singapore) Private Limited|
-|5|103.174.122.121|8080|Indonesia|Sumedang|PT Jaya Sejahtra Nugraha|
-|6|103.140.167.232|8080|Bangladesh|Sonargaon|Access Communication|
-|7|187.172.50.220|999|Mexico|Mazatlán|Uninet S.A. de C.V.|
-|8|102.244.78.61|8082|Cameroon|Garoua|Orange CAM INTERNET|
-|9|102.244.78.61|8082|Cameroon|Garoua|Orange CAM INTERNET|
+|3|180.191.229.218|8080|Philippines|Talisay City|Globe Telecom|
+|4|158.180.35.21|8888|Germany|Frankfurt am Main|Oracle Corporation|
+|5|124.217.109.153|8082|Philippines|Manila|Philippine Long Distance Telephone Co.|
+|6|103.24.215.165|8080|Indonesia|Weleri|PT. ADAU PUTRA NETWORK|
+|7|188.127.227.240|3129|Russia|Moscow|LLC Smart Ape|
+|8|180.190.24.163|9999|Philippines|Marikina City|Globe Telecom|
+|9|222.127.76.123|8082|Philippines|Lahug|INNOVE|
 |10|102.244.78.61|8082|Cameroon|Garoua|Orange CAM INTERNET|
 |11|102.244.78.61|8082|Cameroon|Garoua|Orange CAM INTERNET|
-|12|158.180.35.21|8888|Germany|Frankfurt am Main|Oracle Corporation|
+|12|102.244.78.61|8082|Cameroon|Garoua|Orange CAM INTERNET|
 |13|102.244.78.61|8082|Cameroon|Garoua|Orange CAM INTERNET|
-|14|31.132.151.158|3128|Russia|Bryansk|JSC "ER-Telecom Holding"|
-|15|38.51.206.73|999|Venezuela|Maracaibo|Tecnoven Services C.A|
-|16|110.44.115.83|8080|Nepal|Kathmandu|Vianet Communications Pvt. Ltd|
-|17|186.33.45.196|8080|Ecuador|Latacunga|Ufinet Panama S.A.|
-|18|188.127.227.240|3129|Russia|Moscow|LLC Smart Ape|
-|19|49.146.251.146|9999|Philippines|Cebu City|Philippine Long Distance Telephone Co.|
-|20|20.98.234.24|8080|United States|Boydton|Microsoft Corporation|
+|14|102.244.78.61|8082|Cameroon|Garoua|Orange CAM INTERNET|
+|15|205.234.123.108|8080|Türkiye|Istanbul|High Speed For Internet Services L.L.C|
+|16|103.174.122.121|8080|Indonesia|Sumedang|PT Jaya Sejahtra Nugraha|
+|17|38.51.206.73|999|Venezuela|Maracaibo|Tecnoven Services C.A|
+|18|103.204.178.120|8080|Myanmar|Mandalay|The Next Success Company Limited|
+|19|202.148.13.182|8080|Indonesia|Mojosari|DNET-SBY|
+|20|202.137.117.211|8080|Philippines|Cagayan de Oro|DC Tech Micro Services Inc.|
 
 
 
