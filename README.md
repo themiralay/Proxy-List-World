@@ -13,9 +13,9 @@ Click the file format that you want and copy the URL.
 
 |File|Content|Count|
 |----|-------|-----|
-|[data.txt](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.txt)|`ip_address:port` combined (seperated new line)|225|
-|[data.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.json)|`ip, port`|225|
-|[data-with-geolocation.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data-with-geolocation.json)|`ip, port, geolocation`|225|
+|[data.txt](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.txt)|`ip_address:port` combined (seperated new line)|240|
+|[data.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.json)|`ip, port`|240|
+|[data-with-geolocation.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data-with-geolocation.json)|`ip, port, geolocation`|240|
 
 ## Sources
 
@@ -39,26 +39,26 @@ Click the file format that you want and copy the URL.
 
 |#|Ip|Port|Country|City|Internet Service Provider|
 |-|--|----|-------|----|-------------------------|
-|1|34.96.238.40|8080|Hong Kong|Hong Kong|Google LLC|
+|1|159.203.61.169|3128|Canada|Toronto|DigitalOcean, LLC|
 |2|198.199.86.11|3128|United States|North Bergen|DigitalOcean, LLC|
-|3|159.203.61.169|3128|Canada|Toronto|DigitalOcean, LLC|
-|4|47.254.213.60|1081|Malaysia|Kuala Lumpur|Alibaba Cloud LLC|
-|5|165.154.162.73|8888|United States|Los Angeles|UCLOUD INFORMATION TECHNOLOGY (HK) LIMITED|
-|6|103.82.20.76|8080|Vietnam|Dich Vong|INETACADEMY|
-|7|154.201.127.230|8080|India|Noida|Real Time Data Services Private Limited|
-|8|34.43.46.91|80|United States|Mountain View|Google LLC|
-|9|179.253.72.49|1080|The Netherlands|Amsterdam|U1 DIGITAL SERVICES LTD|
-|10|34.43.46.91|80|United States|Mountain View|Google LLC|
-|11|2.144.6.41|8118|Iran|Tehran|Iran Cell Service and Communication Company|
-|12|171.240.119.156|10001|Vietnam|Haiphong|Viettel Corporation|
-|13|47.254.213.60|1081|Malaysia|Kuala Lumpur|Alibaba Cloud LLC|
-|14|124.217.0.75|8082|Philippines|Cebu City|Philippine Long Distance Telephone Co.|
-|15|122.3.87.41|8080|Philippines|Tarlac City|Philippine Long Distance Telephone Co.|
-|16|49.48.83.45|8080|Thailand|Nakhon Ratchasima|Advanced Wireless Network Company Limited|
-|17|154.27.196.249|999|Mexico|Ciudad de Villa de Álvarez|Cogent Communications|
-|18|170.80.200.246|999|Dominican Republic|Santiago de los Caballeros|RUDDY GONZALEZ DIGITAL MEDIA DOMINICANA, RGDIMAX, S.R.L|
-|19|170.81.131.70|3128|Brazil|São José do Rio Preto|IFTNET Telecomunicacoes Ltda|
-|20|54.37.231.212|42313|France|Roubaix|OVH SAS|
+|3|154.201.127.230|8080|India|Noida|Real Time Data Services Private Limited|
+|4|103.82.20.76|8080|Vietnam|Dich Vong|INETACADEMY|
+|5|8.222.175.80|6128|Singapore|Singapore|Alibaba (US) Technology Co., Ltd.|
+|6|34.43.46.91|80|United States|Mountain View|Google LLC|
+|7|103.217.109.202|8080|Bangladesh|Dhaka|DotCom|
+|8|103.242.105.31|8080|Indonesia|Cikampek|PT Lintas Jaringan Nusantara|
+|9|34.43.46.91|80|United States|Mountain View|Google LLC|
+|10|49.48.83.45|8080|Thailand|Nakhon Ratchasima|Advanced Wireless Network Company Limited|
+|11|212.175.50.76|8085|Turkey|Sanliurfa|Turk Telekomunikasyon Anonim Sirketi|
+|12|102.244.78.61|8081|Cameroon|Garoua|Orange CAM INTERNET|
+|13|102.244.78.61|8081|Cameroon|Garoua|Orange CAM INTERNET|
+|14|175.107.30.126|8080|Pakistan|Lahore|National Telecommunication Corporation|
+|15|37.187.109.70|10111|France|Roubaix|OVH SAS|
+|16|165.154.162.73|8888|United States|Los Angeles|UCLOUD INFORMATION TECHNOLOGY (HK) LIMITED|
+|17|38.211.68.70|999|Colombia|Popayán|Cogent Communications|
+|18|179.253.72.49|1080|The Netherlands|Amsterdam|U1 DIGITAL SERVICES LTD|
+|19|187.172.50.220|999|Mexico|Mazatlán|Uninet S.A. de C.V.|
+|20|185.174.208.195|8080|Kosovo|Vushtrri|Podujeve-Broadband|
 
 
 
