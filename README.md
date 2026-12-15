@@ -13,9 +13,9 @@ Click the file format that you want and copy the URL.
 
 |File|Content|Count|
 |----|-------|-----|
-|[data.txt](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.txt)|`ip_address:port` combined (seperated new line)|76|
-|[data.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.json)|`ip, port`|76|
-|[data-with-geolocation.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data-with-geolocation.json)|`ip, port, geolocation`|76|
+|[data.txt](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.txt)|`ip_address:port` combined (seperated new line)|83|
+|[data.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.json)|`ip, port`|83|
+|[data-with-geolocation.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data-with-geolocation.json)|`ip, port, geolocation`|83|
 
 ## Sources
 
@@ -42,23 +42,23 @@ Click the file format that you want and copy the URL.
 |1|159.203.61.169|3128|Canada|Toronto|DigitalOcean, LLC|
 |2|198.199.86.11|3128|United States|North Bergen|DigitalOcean, LLC|
 |3|20.235.56.94|8080|India|Chennai|Microsoft Corporation|
-|4|165.154.162.73|8888|United States|Los Angeles|UCLOUD INFORMATION TECHNOLOGY (HK) LIMITED|
-|5|49.145.48.147|8080|Philippines|Mandaue City|Philippine Long Distance Telephone Co.|
+|4|102.244.78.61|8081|Cameroon|Garoua|Orange CAM INTERNET|
+|5|102.244.78.61|8081|Cameroon|Garoua|Orange CAM INTERNET|
 |6|102.244.78.61|8081|Cameroon|Garoua|Orange CAM INTERNET|
 |7|102.244.78.61|8081|Cameroon|Garoua|Orange CAM INTERNET|
-|8|102.244.78.61|8081|Cameroon|Garoua|Orange CAM INTERNET|
-|9|102.244.78.61|8081|Cameroon|Garoua|Orange CAM INTERNET|
-|10|2.144.6.41|8118|Iran|Tehran|Iran Cell Service and Communication Company|
-|11|102.244.78.61|8081|Cameroon|Garoua|Orange CAM INTERNET|
-|12|173.212.207.102|1214|France|Lauterbourg|Contabo GmbH|
-|13|188.127.227.240|3129|Russia|Moscow|LLC Smart Ape|
-|14|20.98.234.24|8080|United States|Boydton|Microsoft Corporation|
-|15|176.120.178.139|8228|Russia|Tver|Home Computer Networks ltd.|
-|16|102.244.78.61|8081|Cameroon|Garoua|Orange CAM INTERNET|
+|8|188.127.227.240|3129|Russia|Moscow|LLC Smart Ape|
+|9|187.245.214.244|999|Mexico|Las Margaritas|Mega Cable, S.A. de C.V.|
+|10|177.234.217.85|999|Ecuador|Quito|Ufinet Panama S.A.|
+|11|2.144.6.41|8118|Iran|Tehran|Iran Cell Service and Communication Company|
+|12|49.147.60.191|8080|Philippines|Calamba|Philippine Long Distance Telephone Co.|
+|13|102.244.78.61|8081|Cameroon|Garoua|Orange CAM INTERNET|
+|14|149.2.83.156|999|Dominican Republic|Santo Domingo|TELECABLE DOMINICANO, S.A.|
+|15|89.43.133.165|8080|Syria|Ḩīsh|High Speed For Internet Services L.L.C|
+|16|203.201.190.67|8080|Indonesia|Tulang Bawang Regency|PT WIRA HASTA JITU|
 |17|102.244.78.61|8081|Cameroon|Garoua|Orange CAM INTERNET|
-|18|20.98.234.24|8080|United States|Boydton|Microsoft Corporation|
-|19|20.235.56.94|8080|India|Chennai|Microsoft Corporation|
-|20|116.80.96.95|3172|Japan|Shinjuku|InfoSphere|
+|18|102.244.78.61|8081|Cameroon|Garoua|Orange CAM INTERNET|
+|19|38.211.76.154|999|Colombia|Florencia|Cogent Communications|
+|20|113.23.230.90|8080|Malaysia|Putrajaya|Extreme Broadband|
 
 
 
