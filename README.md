@@ -13,9 +13,9 @@ Click the file format that you want and copy the URL.
 
 |File|Content|Count|
 |----|-------|-----|
-|[data.txt](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.txt)|`ip_address:port` combined (seperated new line)|277|
-|[data.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.json)|`ip, port`|277|
-|[data-with-geolocation.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data-with-geolocation.json)|`ip, port, geolocation`|277|
+|[data.txt](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.txt)|`ip_address:port` combined (seperated new line)|266|
+|[data.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.json)|`ip, port`|266|
+|[data-with-geolocation.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data-with-geolocation.json)|`ip, port, geolocation`|266|
 
 ## Sources
 
@@ -39,26 +39,26 @@ Click the file format that you want and copy the URL.
 
 |#|Ip|Port|Country|City|Internet Service Provider|
 |-|--|----|-------|----|-------------------------|
-|1|129.153.97.250|9443|United States|Phoenix|Oracle Corporation|
-|2|198.199.86.11|3128|United States|North Bergen|DigitalOcean, LLC|
+|1|165.154.7.156|8888|Hong Kong|Hong Kong|UCLOUD INFORMATION TECHNOLOGY (HK) LIMITED|
+|2|43.161.236.252|8888|Hong Kong|Hong Kong|Aceville Pte.ltd|
 |3|159.203.61.169|3128|Canada|Toronto|DigitalOcean, LLC|
-|4|20.98.234.24|8080|United States|Boydton|Microsoft Corporation|
+|4|198.199.86.11|3128|United States|North Bergen|DigitalOcean, LLC|
 |5|20.235.56.94|8080|India|Chennai|Microsoft Corporation|
 |6|20.98.234.24|8080|United States|Boydton|Microsoft Corporation|
-|7|58.8.255.138|8080|Thailand|Bangkok|True Internet Corporation CO. Ltd.|
-|8|38.51.206.73|999|Venezuela|Maracaibo|Tecnoven Services C.A|
-|9|190.109.126.44|1010|Argentina|Córdoba|Internet Cordoba S.A.S|
-|10|5.63.158.21|3128|United Kingdom|London|Reg.Ru|
-|11|185.194.190.28|8080|Germany|Frankfurt am Main|NetConnect Innovations LLC|
-|12|146.190.60.147|8104|United States|Santa Clara|DigitalOcean, LLC|
-|13|187.251.224.167|80|Mexico|San José de Durán|TOTAL PLAY TELECOMUNICACIONES, S.A.P.I. DE C.V.|
-|14|102.244.78.61|8082|Cameroon|Garoua|Orange CAM INTERNET|
-|15|102.244.78.61|8082|Cameroon|Garoua|Orange CAM INTERNET|
-|16|161.49.91.13|1337|Philippines|Pasig|Converge ICT Solution Inc|
-|17|181.205.205.170|999|Colombia|Medellín|EPM Telecomunicaciones S.A. E.S.P.|
-|18|58.136.6.231|8080|Thailand|Bangkok|AIS-Fibre|
-|19|102.244.78.61|8082|Cameroon|Garoua|Orange CAM INTERNET|
-|20|8.219.97.248|80|Singapore|Singapore|Alibaba Cloud (Singapore) Private Limited|
+|7|146.190.60.147|8104|United States|Santa Clara|DigitalOcean, LLC|
+|8|58.254.153.146|17981|China|Guangzhou|CNC Group CHINA169 Guangdong Province Network|
+|9|102.244.78.61|8082|Cameroon|Garoua|Orange CAM INTERNET|
+|10|102.244.78.61|8082|Cameroon|Garoua|Orange CAM INTERNET|
+|11|129.153.97.250|9443|United States|Phoenix|Oracle Corporation|
+|12|102.244.78.61|8082|Cameroon|Garoua|Orange CAM INTERNET|
+|13|102.244.78.61|8082|Cameroon|Garoua|Orange CAM INTERNET|
+|14|185.194.190.28|8080|Germany|Frankfurt am Main|NetConnect Innovations LLC|
+|15|103.135.224.98|8080|Indonesia|Pekalongan|SUPERCORRIDOR|
+|16|160.25.35.204|8181|Indonesia|Pandeglang|PT AURORA SENTRAL INFORMATIKA|
+|17|180.74.105.95|8080|Malaysia|Malacca|TM TECHNOLOGY SERVICES SDN BHD|
+|18|218.207.164.174|7890|China|Guangzhou|China Mobile communications corporation|
+|19|173.212.207.102|1214|France|Lauterbourg|Contabo GmbH|
+|20|91.107.186.23|8081|Germany|Frankfurt Am Main|Hetzner Online AG|
 
 
 
