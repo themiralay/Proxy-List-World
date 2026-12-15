@@ -13,9 +13,9 @@ Click the file format that you want and copy the URL.
 
 |File|Content|Count|
 |----|-------|-----|
-|[data.txt](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.txt)|`ip_address:port` combined (seperated new line)|247|
-|[data.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.json)|`ip, port`|247|
-|[data-with-geolocation.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data-with-geolocation.json)|`ip, port, geolocation`|247|
+|[data.txt](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.txt)|`ip_address:port` combined (seperated new line)|219|
+|[data.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.json)|`ip, port`|219|
+|[data-with-geolocation.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data-with-geolocation.json)|`ip, port, geolocation`|219|
 
 ## Sources
 
@@ -41,24 +41,24 @@ Click the file format that you want and copy the URL.
 |-|--|----|-------|----|-------------------------|
 |1|159.203.61.169|3128|Canada|Toronto|DigitalOcean, LLC|
 |2|198.199.86.11|3128|United States|North Bergen|DigitalOcean, LLC|
-|3|45.194.46.80|8080|India|Noida|CtrlS|
-|4|54.39.158.138|3128|Canada|Beauharnois|OVH SAS|
-|5|178.208.72.165|3128|The Netherlands|Amsterdam|Iron Hosting Centre LTD|
-|6|138.2.217.100|8888|United States|Ashburn|Oracle Corporation|
-|7|188.127.227.240|3129|Russia|Moscow|LLC Smart Ape|
-|8|101.255.32.43|8080|Indonesia|Jakarta|PT Remala Abadi|
-|9|158.180.35.21|8888|Germany|Frankfurt am Main|Oracle Corporation|
-|10|103.177.176.62|8080|Indonesia|Bogor|PT Milenial Inti Telekomunikasi|
-|11|217.154.195.87|8888|Germany|Berlin|IONOS SE|
-|12|206.135.47.106|999|Mexico|Los Ramírez|GTT Americas|
-|13|102.244.78.61|8081|Cameroon|Garoua|Orange CAM INTERNET|
-|14|193.43.140.240|8080|Syria|Damascus|Syrian Telecom|
-|15|217.154.195.87|8888|Germany|Berlin|IONOS SE|
-|16|103.71.160.38|8080|Indonesia|Surabaya|PT. Menaksopal Link Nusantara|
-|17|38.226.243.161|8080|Indonesia|Cikampek|PT Putra Garsel Interkoneksi|
-|18|103.82.20.76|8080|Vietnam|Dich Vong|INETACADEMY|
-|19|20.98.234.24|8080|United States|Boydton|Microsoft Corporation|
-|20|75.109.189.86|8080|United States|Nacogdoches|Suddenlink Communications|
+|3|34.43.46.91|80|United States|Mountain View|Google LLC|
+|4|138.2.217.100|8888|United States|Ashburn|Oracle Corporation|
+|5|188.127.227.240|3129|Russia|Moscow|LLC Smart Ape|
+|6|188.132.249.144|8080|Turkey|Kilis|High Speed For Internet Services L.L.C|
+|7|38.225.45.19|999|Mexico|Yurécuaro|Optical Line Terminal SAS De CV|
+|8|179.1.182.28|999|Colombia|Ataco|Internexa S.a. E.S.P|
+|9|122.54.139.32|5050|Philippines|Manila|Philippine Long Distance Telephone Co.|
+|10|45.190.85.1|999|Venezuela|Caricuao|TELECOM.CORPORATIVAS TELECORP, C.A|
+|11|49.48.107.46|8081|Thailand|Nakhon Ratchasima|Advanced Wireless Network Company Limited|
+|12|173.212.207.102|1214|France|Lauterbourg|Contabo GmbH|
+|13|49.48.43.220|8081|Thailand|Bang Lamung|Advanced Wireless Network Company Limited|
+|14|187.245.214.245|999|Mexico|Las Margaritas|Mega Cable, S.A. de C.V.|
+|15|34.43.46.91|80|United States|Mountain View|Google LLC|
+|16|158.180.35.21|8888|Germany|Frankfurt am Main|Oracle Corporation|
+|17|20.98.234.24|8080|United States|Boydton|Microsoft Corporation|
+|18|107.191.40.150|2011|United States|Piscataway|The Constant Company|
+|19|20.235.56.94|8080|India|Chennai|Microsoft Corporation|
+|20|45.175.139.26|999|Colombia|Don Matías|Servycom Colombia S.A.S|
 
 
 
