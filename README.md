@@ -13,9 +13,9 @@ Click the file format that you want and copy the URL.
 
 |File|Content|Count|
 |----|-------|-----|
-|[data.txt](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.txt)|`ip_address:port` combined (seperated new line)|401|
-|[data.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.json)|`ip, port`|401|
-|[data-with-geolocation.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data-with-geolocation.json)|`ip, port, geolocation`|401|
+|[data.txt](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.txt)|`ip_address:port` combined (seperated new line)|379|
+|[data.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.json)|`ip, port`|379|
+|[data-with-geolocation.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data-with-geolocation.json)|`ip, port, geolocation`|379|
 
 ## Sources
 
@@ -41,24 +41,24 @@ Click the file format that you want and copy the URL.
 |-|--|----|-------|----|-------------------------|
 |1|159.203.61.169|3128|Canada|Toronto|DigitalOcean, LLC|
 |2|198.199.86.11|3128|United States|North Bergen|DigitalOcean, LLC|
-|3|103.84.231.93|8080|Indonesia|Bandung|STARNET|
+|3|34.43.46.91|80|United States|Mountain View|Google LLC|
 |4|34.43.46.91|80|United States|Mountain View|Google LLC|
-|5|161.22.33.35|999|Venezuela|Caracas|THUNDERNET, C.A|
-|6|38.188.63.169|8080|Indonesia|Margasari|PT Nesta Indo Media|
-|7|188.127.227.240|3129|Russia|Moscow|LLC Smart Ape|
-|8|37.187.109.70|10111|France|Roubaix|OVH SAS|
-|9|157.15.62.74|8080|Indonesia|Malang|AMAN ISP Customer Malang|
+|5|34.105.252.3|3128|United Kingdom|London|Google LLC|
+|6|107.191.40.150|2011|United States|Piscataway|The Constant Company|
+|7|203.9.195.4|9000|Philippines|Zamboanga City|Go Wiser Corporation|
+|8|5.198.179.172|10800|Iran|Isfahan|Iran Telecommunication Company PJS|
+|9|102.244.78.61|8081|Cameroon|Garoua|Orange CAM INTERNET|
 |10|54.37.231.212|42313|France|Roubaix|OVH SAS|
-|11|54.37.231.212|42313|France|Roubaix|OVH SAS|
-|12|103.124.138.149|8080|Indonesia|Pasarkemis|Global Media Data Prima|
-|13|126.209.105.226|5050|Philippines|Manila|Infinivan Incorporated|
-|14|102.244.78.61|8081|Cameroon|Garoua|Orange CAM INTERNET|
-|15|37.187.109.70|10111|France|Roubaix|OVH SAS|
-|16|165.154.162.73|8888|United States|Los Angeles|UCLOUD INFORMATION TECHNOLOGY (HK) LIMITED|
-|17|161.22.33.160|999|Venezuela|Caracas|THUNDERNET, C.A|
-|18|49.231.230.126|3128|Thailand|Bangkok|Advanced Wireless Network Company Limited|
-|19|125.25.167.132|80|Thailand|Bangkok|TOT Public Company Limited|
-|20|102.244.78.61|8081|Cameroon|Garoua|Orange CAM INTERNET|
+|11|101.109.109.10|8080|Thailand|Pattaya|TOT Public Company Limited|
+|12|119.93.151.254|8081|Philippines|Palian|Philippine Long Distance Telephone Co.|
+|13|148.224.14.196|999|Mexico|Uruapan|Jorge Luis Torres Fernandez|
+|14|1.10.248.240|443|Thailand|Bangkok|TOT Public Company Limited|
+|15|173.212.207.102|1214|France|Lauterbourg|Contabo GmbH|
+|16|102.244.78.61|8081|Cameroon|Garoua|Orange CAM INTERNET|
+|17|38.226.242.61|8080|Indonesia|Jakarta|PT Putra Garsel Interkoneksi|
+|18|20.98.234.24|8080|United States|Boydton|Microsoft Corporation|
+|19|202.169.229.139|53281|Indonesia|Sleman|IP JMN Soho|
+|20|188.127.227.240|3129|Russia|Moscow|LLC Smart Ape|
 
 
 
