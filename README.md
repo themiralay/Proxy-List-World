@@ -13,9 +13,9 @@ Click the file format that you want and copy the URL.
 
 |File|Content|Count|
 |----|-------|-----|
-|[data.txt](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.txt)|`ip_address:port` combined (seperated new line)|338|
-|[data.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.json)|`ip, port`|338|
-|[data-with-geolocation.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data-with-geolocation.json)|`ip, port, geolocation`|338|
+|[data.txt](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.txt)|`ip_address:port` combined (seperated new line)|360|
+|[data.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.json)|`ip, port`|360|
+|[data-with-geolocation.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data-with-geolocation.json)|`ip, port, geolocation`|360|
 
 ## Sources
 
@@ -39,26 +39,26 @@ Click the file format that you want and copy the URL.
 
 |#|Ip|Port|Country|City|Internet Service Provider|
 |-|--|----|-------|----|-------------------------|
-|1|34.96.238.40|8080|Hong Kong|Hong Kong|Google LLC|
-|2|159.203.61.169|3128|Canada|Toronto|DigitalOcean, LLC|
-|3|198.199.86.11|3128|United States|North Bergen|DigitalOcean, LLC|
-|4|20.235.56.94|8080|India|Chennai|Microsoft Corporation|
-|5|45.194.2.104|8080|India|Noida|Infinivan Inc|
-|6|54.37.231.212|42313|France|Roubaix|OVH SAS|
-|7|54.37.231.212|42313|France|Roubaix|OVH SAS|
-|8|91.107.186.23|8081|Germany|Frankfurt Am Main|Hetzner Online AG|
-|9|69.171.214.160|999|Mexico|Cortazar|Ipxo LLC|
-|10|151.242.116.35|8080|Singapore|Singapore|PT Perwira Media Solusi|
-|11|116.204.166.34|8080|Turkey|Antakya|High Speed For Internet Services L.L.C|
+|1|159.203.61.169|3128|Canada|Toronto|DigitalOcean, LLC|
+|2|198.199.86.11|3128|United States|North Bergen|DigitalOcean, LLC|
+|3|20.98.234.24|8080|United States|Boydton|Microsoft Corporation|
+|4|34.43.46.91|80|United States|Mountain View|Google LLC|
+|5|36.93.163.219|8080|Indonesia|West Jakarta|Telekomunikasi Indonesia|
+|6|187.172.50.220|999|Mexico|Mazatlán|Uninet S.A. de C.V.|
+|7|180.180.156.70|443|Thailand|Khwaeng Thung Song Hong|TOT Public Company Limited|
+|8|182.252.89.130|8080|Bangladesh|Dhaka|Agni Systems Limited|
+|9|54.37.231.212|42313|France|Roubaix|OVH SAS|
+|10|177.234.194.173|999|Ecuador|Guayaquil|Ufinet Panama S.A.|
+|11|49.48.43.220|8081|Thailand|Bang Lamung|Advanced Wireless Network Company Limited|
 |12|102.244.78.61|8090|Cameroon|Garoua|Orange CAM INTERNET|
-|13|102.244.78.61|8090|Cameroon|Garoua|Orange CAM INTERNET|
-|14|103.189.138.254|8080|Indonesia|Bandung|PT. Nexa Media Pratama|
-|15|121.101.130.135|8181|Indonesia|Temanggung|PT SELARAS CITRA TERABIT|
-|16|102.244.78.61|8090|Cameroon|Garoua|Orange CAM INTERNET|
-|17|181.119.111.239|999|Guatemala|San José Poaquil|Ufinet Panama S.A.|
-|18|187.172.50.220|999|Mexico|Mazatlán|Uninet S.A. de C.V.|
-|19|36.64.44.51|8080|Indonesia|Depok|PT. Telekomunikasi Indonesia|
-|20|38.103.250.107|8080|Indonesia|Kudus|PT Erajaya Telco Indonesia / Eratel /Eratelindo|
+|13|86.104.84.62|8080|Iran|Tehran|DCI|
+|14|162.4.149.34|8080|Indonesia|Kelua|PT RAJABI NETWORK SARABAKAWA|
+|15|91.107.186.23|8081|Germany|Frankfurt Am Main|Hetzner Online AG|
+|16|165.154.7.156|8888|Hong Kong|Hong Kong|UCLOUD INFORMATION TECHNOLOGY (HK) LIMITED|
+|17|138.252.98.245|8080|Indonesia|Labuhanmaringgai|PT Java Internet Solution|
+|18|20.235.56.94|8080|India|Chennai|Microsoft Corporation|
+|19|89.111.153.21|3128|Russia|Moscow|"Domain names registrar REG.RU", Ltd|
+|20|20.98.234.24|8080|United States|Boydton|Microsoft Corporation|
 
 
 
