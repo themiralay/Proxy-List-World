@@ -4,7 +4,7 @@
 It is a lightweight project that, every 10 minutes, scrapes lots of free-proxy sites, validates if it works, and serves a clean proxy list.
 
 
-> Scraper found **3947** proxies at the latest update. Usable proxies are below.
+> Scraper found **3970** proxies at the latest update. Usable proxies are below.
 
 ## Usage
 
@@ -29,7 +29,7 @@ Click the file format that you want and copy the URL.
 |[vpnoverview.com](https://vpnoverview.com/privacy/anonymous-browsing/free-proxy-servers)|0|🚫|
 |[proxyscan.io](https://www.proxyscan.io)|0|🚫|
 |[proxylist.geonode.com](https://proxylist.geonode.com/api/proxy-list?limit=300&page=1&sort_by=lastChecked&sort_type=desc&protocols=http,https)|300|✅|
-|[proxyscrape.com](https://api.proxyscrape.com/v2/?request=displayproxies&protocol=http&timeout=10000&country=all&ssl=all&anonymity=all)|523|✅|
+|[proxyscrape.com](https://api.proxyscrape.com/v2/?request=displayproxies&protocol=http&timeout=10000&country=all&ssl=all&anonymity=all)|546|✅|
 |[github.com/clarketm/proxy-list](https://raw.githubusercontent.com/clarketm/proxy-list/master/proxy-list-raw.txt)|400|✅|
 |[github.com/monosans/proxy-list](https://raw.githubusercontent.com/monosans/proxy-list/main/proxies/http.txt)|796|✅|
 |[github.com/TheSpeedX/PROXY-List](https://raw.githubusercontent.com/TheSpeedX/PROXY-List/master/http.txt)|1902|✅|
@@ -39,26 +39,26 @@ Click the file format that you want and copy the URL.
 
 |#|Ip|Port|Country|City|Internet Service Provider|
 |-|--|----|-------|----|-------------------------|
-|1|159.203.61.169|3128|Canada|Toronto|DigitalOcean, LLC|
+|1|112.203.60.86|3128|Philippines|Quezon City|Philippine Long Distance Telephone Co.|
 |2|198.199.86.11|3128|United States|North Bergen|DigitalOcean, LLC|
-|3|122.52.107.138|8082|Philippines|Mandaluyong|Philippine Long Distance Telephone Co.|
-|4|27.74.247.173|8080|Vietnam|Ho Chi Minh City|Newass2011xDSLHN|
-|5|8.219.97.248|80|Singapore|Singapore|Alibaba Cloud (Singapore) Private Limited|
-|6|1.10.248.235|80|Thailand|Bangkok|TOT Public Company Limited|
-|7|38.7.17.83|999|Mexico|Zacapu|Internet Telefonia Y TV De Michoacan SA De CV|
-|8|20.98.234.24|8080|United States|Boydton|Microsoft Corporation|
-|9|103.120.40.122|8080|Indonesia|Karangbaru|PT Aceh Digital Fenam|
-|10|163.227.146.38|8080|Indonesia|Cianjur|PT EXA TELEKOMUNIKASI NUSANTARA|
-|11|27.65.255.66|3128|Vietnam|Hanoi|Viettel Group|
-|12|38.9.184.137|999|Venezuela|Ocumare|INVERSIONES RED NET 2030, C.A|
-|13|38.211.24.26|8091|Indonesia|Bandung|PT Putra Garsel Interkoneksi|
-|14|154.201.127.230|8080|India|Noida|Real Time Data Services Private Limited|
-|15|131.100.51.143|999|Colombia|Florencia|Fibernet TV SAS|
-|16|189.90.248.95|8080|Brazil|João Monlevade|Companhia Itabirana Telecomunicações Ltda|
-|17|87.76.138.196|8080|Turkey|Kilis|High Speed For Internet Services L.L.C|
-|18|134.209.92.170|2244|The Netherlands|Amsterdam|DigitalOcean, LLC|
-|19|177.177.58.79|8080|Brazil|Salvador|V tal|
-|20|146.158.30.103|8080|Ukraine|Dnipro|Karelova Olena Viktorivna|
+|3|159.203.61.169|3128|Canada|Toronto|DigitalOcean, LLC|
+|4|182.52.149.42|80|Thailand|Bangkok|TOT Public Company Limited|
+|5|49.48.84.198|8080|Thailand|Nakhon Ratchasima|Advanced Wireless Network Company Limited|
+|6|165.101.43.241|8080|Indonesia|Panaragan|PT Lintas Jaringan Nusantara|
+|7|1.4.141.44|80|Thailand|Khwaeng Thung Song Hong|TOT Public Company Limited|
+|8|170.244.91.33|999|Venezuela|San Francisco de Yare|WELLCOMM TECNOLOGÍA, C.A.|
+|9|38.7.17.83|999|Mexico|Zacapu|Internet Telefonia Y TV De Michoacan SA De CV|
+|10|173.205.202.225|8181|United States|Frankton|Swayzee Telephone Company, Inc.|
+|11|58.8.255.138|8080|Thailand|Bangkok|True Internet Corporation CO. Ltd.|
+|12|181.79.171.234|999|Guatemala|Guatemala City|Ufinet Panama S.A.|
+|13|188.127.227.240|3129|Russia|Moscow|LLC Smart Ape|
+|14|212.175.50.71|8085|Turkey|Sanliurfa|Turk Telekomunikasyon Anonim Sirketi|
+|15|186.96.111.214|999|Colombia|Kennedy|TV AZTECA SUCURSAL COLOMBIA|
+|16|162.4.39.19|8080|Indonesia|Pati Regency|PT Lintas Cita Nusantara|
+|17|54.37.231.212|42313|France|Roubaix|OVH SAS|
+|18|177.177.58.79|8080|Brazil|Salvador|V tal|
+|19|160.202.146.48|8080|Bangladesh|Paltan|Antaranga Dot Com Ltd|
+|20|110.39.191.126|8080|Pakistan|Lahore|Wateen Telecom Limited|
 
 
 
