@@ -13,9 +13,9 @@ Click the file format that you want and copy the URL.
 
 |File|Content|Count|
 |----|-------|-----|
-|[data.txt](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.txt)|`ip_address:port` combined (seperated new line)|152|
-|[data.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.json)|`ip, port`|152|
-|[data-with-geolocation.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data-with-geolocation.json)|`ip, port, geolocation`|152|
+|[data.txt](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.txt)|`ip_address:port` combined (seperated new line)|156|
+|[data.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.json)|`ip, port`|156|
+|[data-with-geolocation.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data-with-geolocation.json)|`ip, port, geolocation`|156|
 
 ## Sources
 
@@ -39,26 +39,26 @@ Click the file format that you want and copy the URL.
 
 |#|Ip|Port|Country|City|Internet Service Provider|
 |-|--|----|-------|----|-------------------------|
-|1|198.199.86.11|3128|United States|North Bergen|DigitalOcean, LLC|
-|2|159.203.61.169|3128|Canada|Toronto|DigitalOcean, LLC|
-|3|20.235.56.94|8080|India|Chennai|Microsoft Corporation|
-|4|160.202.42.156|80|Indonesia|Jakarta|Jakarta 5 8 Iconpln|
-|5|202.152.134.202|8071|Indonesia|Yogyakarta|PT Jembatan Citra Nusantara|
-|6|1.10.248.195|80|Thailand|Bangkok|TOT Public Company Limited|
-|7|102.244.78.61|8084|Cameroon|Garoua|Orange CAM INTERNET|
-|8|182.52.149.67|8080|Thailand|Bangkok|TOT Public Company Limited|
-|9|20.98.234.24|8080|United States|Boydton|Microsoft Corporation|
-|10|67.20.129.199|8080|United States|Beaufort|Hargray Communications Group, Inc.|
-|11|202.93.245.54|8080|Indonesia|Tambakrejo|DWPNAP|
-|12|45.251.250.211|8080|Pakistan|Faisalabad|SuperFast Broadband (Private) Limited|
-|13|191.5.126.28|8080|Brazil|Olímpia|Via Fibra Internet Banda Larga EIRELI|
-|14|187.172.50.220|999|Mexico|Mazatlán|Uninet S.A. de C.V.|
-|15|103.82.246.17|6080|Indonesia|Wedoro|PT Master Star Network|
-|16|45.194.2.70|8080|India|Noida|Infinivan Inc|
-|17|173.212.207.102|1214|France|Lauterbourg|Contabo GmbH|
-|18|151.243.153.157|8118|United States|Seattle|Black Apple|
-|19|103.101.219.118|8080|Indonesia|Nganjuk|PT Sarana Media Cemerlang|
-|20|45.198.11.177|9191|Indonesia|Margabakti|PT Jaringan Lintas Artha|
+|1|159.203.61.169|3128|Canada|Toronto|DigitalOcean, LLC|
+|2|198.199.86.11|3128|United States|North Bergen|DigitalOcean, LLC|
+|3|34.43.46.91|443|United States|Mountain View|Google LLC|
+|4|165.154.162.73|8888|United States|Los Angeles|UCLOUD INFORMATION TECHNOLOGY (HK) LIMITED|
+|5|103.147.134.137|8080|Indonesia|Waru|PT.MURNI MAKMUR ABADI|
+|6|20.98.234.24|8080|United States|Boydton|Microsoft Corporation|
+|7|1.20.178.212|80|Thailand|Pattaya|TOT Public Company Limited|
+|8|129.153.97.250|9443|United States|Phoenix|Oracle Corporation|
+|9|103.46.11.129|8090|Indonesia|Sukoanyar|Lintas Data Prima, PT|
+|10|102.244.78.61|8083|Cameroon|Garoua|Orange CAM INTERNET|
+|11|102.244.78.61|8083|Cameroon|Garoua|Orange CAM INTERNET|
+|12|187.245.220.100|999|Mexico|Monterrey|Mega Cable, S.A. de C.V.|
+|13|158.180.35.21|8888|Germany|Frankfurt am Main|Oracle Corporation|
+|14|117.240.151.205|8080|India|New Delhi|Bharat Sanchar Nigam Ltd|
+|15|109.224.242.251|8080|Türkiye|Reyhanlı|High Speed For Internet Services L.L.C|
+|16|102.244.78.61|8083|Cameroon|Garoua|Orange CAM INTERNET|
+|17|129.153.97.250|9443|United States|Phoenix|Oracle Corporation|
+|18|181.209.125.237|999|Argentina|Santa Rosa|ARSAT - Empresa Argentina de Soluciones Satelitales S.A|
+|19|103.172.71.140|8989|Indonesia|Tangerang|AZNET|
+|20|102.244.78.61|8083|Cameroon|Garoua|Orange CAM INTERNET|
 
 
 
