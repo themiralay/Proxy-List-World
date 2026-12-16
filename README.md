@@ -13,9 +13,9 @@ Click the file format that you want and copy the URL.
 
 |File|Content|Count|
 |----|-------|-----|
-|[data.txt](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.txt)|`ip_address:port` combined (seperated new line)|99|
-|[data.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.json)|`ip, port`|99|
-|[data-with-geolocation.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data-with-geolocation.json)|`ip, port, geolocation`|99|
+|[data.txt](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.txt)|`ip_address:port` combined (seperated new line)|105|
+|[data.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.json)|`ip, port`|105|
+|[data-with-geolocation.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data-with-geolocation.json)|`ip, port, geolocation`|105|
 
 ## Sources
 
@@ -39,26 +39,26 @@ Click the file format that you want and copy the URL.
 
 |#|Ip|Port|Country|City|Internet Service Provider|
 |-|--|----|-------|----|-------------------------|
-|1|159.203.61.169|3128|Canada|Toronto|DigitalOcean, LLC|
+|1|36.93.173.108|8118|Indonesia|West Jakarta|Telekomunikasi Indonesia|
 |2|198.199.86.11|3128|United States|North Bergen|DigitalOcean, LLC|
-|3|20.98.234.24|8080|United States|Boydton|Microsoft Corporation|
+|3|159.203.61.169|3128|Canada|Toronto|DigitalOcean, LLC|
 |4|20.235.56.94|8080|India|Chennai|Microsoft Corporation|
-|5|8.219.94.23|7890|Singapore|Singapore|Alibaba Cloud (Singapore) Private Limited|
-|6|216.49.115.7|8080|United States|Huntingburg|Perry-Spencer Communications, Inc.|
-|7|188.127.227.240|3129|Russia|Moscow|LLC Smart Ape|
-|8|177.234.217.85|999|Ecuador|Quito|Ufinet Panama S.A.|
-|9|151.243.153.157|8118|United States|Seattle|Black Apple|
-|10|157.15.62.173|8080|Indonesia|Malang|AMAN ISP Customer Malang|
-|11|190.121.4.157|999|Chile|Rauco|Telefonica del Sur S.A.|
-|12|38.44.17.142|999|Dominican Republic|Yamasá|REYNOSO, S.R.L.|
-|13|222.127.54.16|8080|Philippines|Lahug|INNOVE|
-|14|143.255.87.206|999|Venezuela|Mérida|Viginet C.A|
+|5|20.98.234.24|8080|United States|Boydton|Microsoft Corporation|
+|6|8.219.94.23|7890|Singapore|Singapore|Alibaba Cloud (Singapore) Private Limited|
+|7|102.244.78.61|8084|Cameroon|Garoua|Orange CAM INTERNET|
+|8|182.253.174.66|8080|Indonesia|North Jakarta|Biznet Metronet|
+|9|187.245.214.245|999|Mexico|Las Margaritas|Mega Cable, S.A. de C.V.|
+|10|38.19.106.44|999|Mexico|Progreso de Obregón|Hulux Telecomunicaciones|
+|11|103.175.202.165|8090|Indonesia|Batulicin|PT Ameera Mega Buana|
+|12|151.243.153.157|8118|United States|Seattle|Black Apple|
+|13|187.190.58.152|8081|Mexico|Culiacán|TOTAL PLAY TELECOMUNICACIONES, S.A.P.I. DE C.V.|
+|14|180.191.101.69|5050|Philippines|Makati City|Globe Telecom|
 |15|201.7.31.179|8080|Turkey|Adana|High Speed For Internet Services L.L.C|
-|16|103.146.137.226|8080|Pakistan|Karachi|Galaxy Broadband (pvt.) Ltd.|
-|17|203.86.122.227|3128|Hong Kong|Hong Kong|China Telecom Global Limited|
-|18|116.80.96.103|3172|Japan|Shinjuku|InfoSphere|
-|19|45.112.52.26|8080|India|Bengaluru|PRIMENET|
-|20|20.98.234.24|8080|United States|Boydton|Microsoft Corporation|
+|16|102.244.78.61|8084|Cameroon|Garoua|Orange CAM INTERNET|
+|17|173.212.207.102|1214|France|Lauterbourg|Contabo GmbH|
+|18|188.127.227.240|3129|Russia|Moscow|LLC Smart Ape|
+|19|1.4.141.42|80|Thailand|Khwaeng Thung Song Hong|TOT Public Company Limited|
+|20|116.80.96.103|3172|Japan|Shinjuku|InfoSphere|
 
 
 
