@@ -13,9 +13,9 @@ Click the file format that you want and copy the URL.
 
 |File|Content|Count|
 |----|-------|-----|
-|[data.txt](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.txt)|`ip_address:port` combined (seperated new line)|143|
-|[data.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.json)|`ip, port`|143|
-|[data-with-geolocation.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data-with-geolocation.json)|`ip, port, geolocation`|143|
+|[data.txt](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.txt)|`ip_address:port` combined (seperated new line)|114|
+|[data.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.json)|`ip, port`|114|
+|[data-with-geolocation.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data-with-geolocation.json)|`ip, port, geolocation`|114|
 
 ## Sources
 
@@ -39,26 +39,26 @@ Click the file format that you want and copy the URL.
 
 |#|Ip|Port|Country|City|Internet Service Provider|
 |-|--|----|-------|----|-------------------------|
-|1|198.199.86.11|3128|United States|North Bergen|DigitalOcean, LLC|
-|2|159.203.61.169|3128|Canada|Toronto|DigitalOcean, LLC|
-|3|210.87.93.164|8080|Indonesia|Menggala|PT Indo Telemedia Solusi|
-|4|34.43.46.91|80|United States|Mountain View|Google LLC|
-|5|139.59.59.122|8118|India|Bengaluru|DigitalOcean, LLC|
-|6|110.39.191.126|8080|Pakistan|Lahore|Wateen Telecom Limited|
-|7|180.183.150.239|8080|Thailand|Bangkok|Triple T Broadband Public Company Limited|
-|8|102.244.78.61|8083|Cameroon|Garoua|Orange CAM INTERNET|
+|1|159.203.61.169|3128|Canada|Toronto|DigitalOcean, LLC|
+|2|27.67.54.178|8080|Vietnam|Hanoi|Viettel Group|
+|3|198.199.86.11|3128|United States|North Bergen|DigitalOcean, LLC|
+|4|129.153.97.250|9443|United States|Phoenix|Oracle Corporation|
+|5|34.43.46.91|443|United States|Mountain View|Google LLC|
+|6|180.183.150.239|8080|Thailand|Bangkok|Triple T Broadband Public Company Limited|
+|7|47.76.189.189|8899|Hong Kong|Hong Kong|Alibaba Cloud LLC|
+|8|139.59.59.122|8118|India|Bengaluru|DigitalOcean, LLC|
 |9|102.244.78.61|8083|Cameroon|Garoua|Orange CAM INTERNET|
-|10|201.4.69.21|8080|Turkey|Kilis|High Speed For Internet Services L.L.C|
-|11|38.19.42.177|999|Colombia|Bucaramanga|Super Redes S.A.S|
-|12|129.153.97.250|9443|United States|Phoenix|Oracle Corporation|
-|13|103.76.46.131|8080|Bangladesh|Dhaka|MD MONIR UZ ZAMAN UL MULK|
-|14|110.93.244.217|8080|Pakistan|Karachi|Trans World Enterprise Services (Private) Limited|
-|15|190.97.232.128|999|Venezuela|Barrancas|Viginet C.A|
-|16|20.235.56.94|8080|India|Chennai|Microsoft Corporation|
-|17|103.190.120.79|10000|Vietnam|Ho Chi Minh City|KINGBOND|
-|18|124.105.196.148|8081|Philippines|Malabon|Philippine Long Distance Telephone Co.|
-|19|103.155.196.48|8181|Indonesia|Sukabumi|JEMBATANDATA|
-|20|158.180.35.21|8888|Germany|Frankfurt am Main|Oracle Corporation|
+|10|102.244.78.61|8083|Cameroon|Garoua|Orange CAM INTERNET|
+|11|113.212.109.194|8080|Bangladesh|Dhaka|City Online Ltd|
+|12|126.209.105.227|5050|Philippines|Manila|Infinivan Incorporated|
+|13|110.93.244.217|8080|Pakistan|Karachi|Trans World Enterprise Services (Private) Limited|
+|14|38.41.0.60|11201|Venezuela|Caracas|MDS TELECOM C.A.|
+|15|103.172.255.5|82|India|Hyderabad|Willaegis Online Private Limited|
+|16|20.98.234.24|8080|United States|Boydton|Microsoft Corporation|
+|17|202.183.236.220|8080|Thailand|Yala|Advanced Wireless Network Company Limited|
+|18|180.191.101.69|5050|Philippines|Makati City|Globe Telecom|
+|19|20.235.56.94|8080|India|Chennai|Microsoft Corporation|
+|20|190.97.254.235|999|Venezuela|Higuerote|Viginet C.A|
 
 
 
