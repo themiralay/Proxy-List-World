@@ -13,9 +13,9 @@ Click the file format that you want and copy the URL.
 
 |File|Content|Count|
 |----|-------|-----|
-|[data.txt](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.txt)|`ip_address:port` combined (seperated new line)|359|
-|[data.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.json)|`ip, port`|359|
-|[data-with-geolocation.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data-with-geolocation.json)|`ip, port, geolocation`|359|
+|[data.txt](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.txt)|`ip_address:port` combined (seperated new line)|388|
+|[data.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.json)|`ip, port`|388|
+|[data-with-geolocation.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data-with-geolocation.json)|`ip, port, geolocation`|388|
 
 ## Sources
 
@@ -39,26 +39,26 @@ Click the file format that you want and copy the URL.
 
 |#|Ip|Port|Country|City|Internet Service Provider|
 |-|--|----|-------|----|-------------------------|
-|1|159.203.61.169|3128|Canada|Toronto|DigitalOcean, LLC|
-|2|198.199.86.11|3128|United States|North Bergen|DigitalOcean, LLC|
-|3|201.165.162.194|999|Mexico|Tapachula|Mega Cable, S.A. de C.V.|
-|4|58.69.248.180|8080|Philippines|Makati City|Philippine Long Distance Telephone Co.|
-|5|103.103.193.194|8080|Indonesia|South Jakarta|PT. RACKH LINTAS ASIA|
-|6|36.64.241.218|8080|Indonesia|Jakarta|PT. Telekomunikasi Indonesia|
-|7|165.154.7.156|8888|Hong Kong|Hong Kong|UCLOUD INFORMATION TECHNOLOGY (HK) LIMITED|
-|8|177.93.48.137|999|Colombia|Pore|TV AZTECA SUCURSAL COLOMBIA|
-|9|195.158.8.123|3128|Uzbekistan|Tashkent|"Uzbektelekom" Joint Stock Company|
-|10|34.43.46.91|80|United States|Mountain View|Google LLC|
-|11|102.244.78.61|8090|Cameroon|Garoua|Orange CAM INTERNET|
-|12|187.172.50.220|999|Mexico|Mazatlán|Uninet S.A. de C.V.|
-|13|128.0.7.188|8085|Syria|Shuyūkh Taḩtānī|High Speed For Internet Services L.L.C|
-|14|102.244.78.61|8090|Cameroon|Garoua|Orange CAM INTERNET|
-|15|89.43.132.239|8080|Syria|Ad Dānā|High Speed For Internet Services L.L.C|
-|16|102.244.78.61|8090|Cameroon|Garoua|Orange CAM INTERNET|
-|17|103.48.71.142|82|India|Hyderabad|Country Online Services PVT LTD|
-|18|110.34.1.178|7777|Nepal|Kathmandu|Subisu Cablenet|
-|19|181.78.25.252|999|Colombia|Bogotá|Ufinet Panama S.A.|
-|20|103.255.222.33|80|India|Bettiah|Champaran Internet Private Limited|
+|1|49.147.60.191|8080|Philippines|Calamba|Philippine Long Distance Telephone Co.|
+|2|165.154.7.156|8888|Hong Kong|Hong Kong|UCLOUD INFORMATION TECHNOLOGY (HK) LIMITED|
+|3|124.243.150.41|3128|Singapore|Singapore|Huawei International Pte. LTD|
+|4|159.203.61.169|3128|Canada|Toronto|DigitalOcean, LLC|
+|5|198.199.86.11|3128|United States|North Bergen|DigitalOcean, LLC|
+|6|199.21.78.34|3128|United States|Dallas|Internap Holding LLC|
+|7|34.43.46.91|80|United States|Mountain View|Google LLC|
+|8|180.211.93.91|8080|Indonesia|Bekasi|KINGS|
+|9|114.130.147.42|8080|Bangladesh|Dhaka|Bangladesh Telegraph & Telephone Board|
+|10|151.80.58.137|3128|France|Roubaix|OVH SAS|
+|11|87.120.107.92|3128|Finland|Helsinki|Mykyta Skorobohatko|
+|12|222.127.54.16|8080|Philippines|Lahug|INNOVE|
+|13|2.139.41.14|3128|Spain|Madrid|RIMA (Red IP Multi Acceso)|
+|14|195.158.8.123|3128|Uzbekistan|Tashkent|"Uzbektelekom" Joint Stock Company|
+|15|58.69.248.180|8080|Philippines|Makati City|Philippine Long Distance Telephone Co.|
+|16|180.191.32.166|8081|Philippines|Cabanatuan City|Globe Telecom|
+|17|103.51.21.138|83|India|Raipur|Foxtel Telecommunications Pvt. Ltd.|
+|18|43.252.236.158|8080|Indonesia|Caringin|NET|
+|19|161.22.37.18|999|Venezuela|Los Dos Caminos|THUNDERNET, C.A.|
+|20|103.66.44.46|8080|Indonesia|Bogor|PT Iconmedia Lintas Nusantara|
 
 
 
