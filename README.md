@@ -13,9 +13,9 @@ Click the file format that you want and copy the URL.
 
 |File|Content|Count|
 |----|-------|-----|
-|[data.txt](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.txt)|`ip_address:port` combined (seperated new line)|182|
-|[data.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.json)|`ip, port`|182|
-|[data-with-geolocation.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data-with-geolocation.json)|`ip, port, geolocation`|182|
+|[data.txt](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.txt)|`ip_address:port` combined (seperated new line)|211|
+|[data.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.json)|`ip, port`|211|
+|[data-with-geolocation.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data-with-geolocation.json)|`ip, port, geolocation`|211|
 
 ## Sources
 
@@ -39,26 +39,26 @@ Click the file format that you want and copy the URL.
 
 |#|Ip|Port|Country|City|Internet Service Provider|
 |-|--|----|-------|----|-------------------------|
-|1|198.199.86.11|3128|United States|North Bergen|DigitalOcean, LLC|
-|2|159.203.61.169|3128|Canada|Toronto|DigitalOcean, LLC|
-|3|129.153.97.250|9443|United States|Phoenix|Oracle Corporation|
-|4|20.235.56.94|8080|India|Chennai|Microsoft Corporation|
+|1|159.203.61.169|3128|Canada|Toronto|DigitalOcean, LLC|
+|2|198.199.86.11|3128|United States|North Bergen|DigitalOcean, LLC|
+|3|20.235.56.94|8080|India|Chennai|Microsoft Corporation|
+|4|187.245.214.245|999|Mexico|Las Margaritas|Mega Cable, S.A. de C.V.|
 |5|34.43.46.91|80|United States|Mountain View|Google LLC|
-|6|49.146.130.71|8082|Philippines|Bacolod City|Philippine Long Distance Telephone Co.|
-|7|190.153.22.112|8080|Venezuela|Caracas|Net Uno, C.A.|
-|8|180.191.142.188|8080|Philippines|Santa Rita|Globe Telecom|
-|9|112.207.171.185|8082|Philippines|Paranaque City|Philippine Long Distance Telephone Co.|
-|10|45.198.20.223|8080|Indonesia|Bekasi|PT IKHLAS CIPTA TEKNOLOGI|
-|11|102.204.151.210|8080|Kenya|Litein|KONNEKT Smart Life LTD|
-|12|191.103.216.234|8085|Colombia|Betulia|EPM Telecomunicaciones S.A. E.S.P.|
-|13|116.204.166.151|8080|Turkey|Antakya|High Speed For Internet Services L.L.C|
-|14|163.61.55.171|7777|Indonesia|Probolinggo|PT INFINITY GLOBAL DATA NUSANTARA|
-|15|20.98.234.24|8080|United States|Boydton|Microsoft Corporation|
-|16|49.147.64.68|8082|Philippines|Santa Rosa|Philippine Long Distance Telephone Co.|
-|17|202.166.220.40|8080|Nepal|Kathmandu|WorldLink Communications|
-|18|38.50.165.182|999|Dominican Republic|Dajabon|NEXTELECOM, S.R.L|
-|19|210.76.195.233|7895|China|Beijing|Chinese Science & Technology Network|
-|20|171.247.238.119|8080|Vietnam|Ho Chi Minh City|Viettel Corporation|
+|6|102.244.78.61|8085|Cameroon|Garoua|Orange CAM INTERNET|
+|7|102.244.78.61|8085|Cameroon|Garoua|Orange CAM INTERNET|
+|8|195.158.8.123|3128|Uzbekistan|Tashkent|"Uzbektelekom" Joint Stock Company|
+|9|113.53.29.176|80|Thailand|Khwaeng Thung Song Hong|TOT Public Company Limited|
+|10|36.64.241.218|8080|Indonesia|Jakarta|PT. Telekomunikasi Indonesia|
+|11|103.172.42.81|1111|Indonesia|Karawang|PT Media Solusi Sukses|
+|12|49.146.130.71|8082|Philippines|Bacolod City|Philippine Long Distance Telephone Co.|
+|13|38.44.17.142|999|Dominican Republic|Yamasá|REYNOSO, S.R.L.|
+|14|103.28.120.82|8080|Bangladesh|Hāthazāri|Bangladesh Research and Education Network (BdREN)|
+|15|203.201.190.41|8080|Indonesia|Tulang Bawang Regency|PT WIRA HASTA JITU|
+|16|129.153.97.250|9443|United States|Phoenix|Oracle Corporation|
+|17|163.223.105.86|5052|Philippines|Ormoc City|Queens link technology Inc.|
+|18|180.191.142.188|8080|Philippines|Santa Rita|Globe Telecom|
+|19|78.155.65.204|8080|Syria|Qadsayyā|ISP-TARASSUL|
+|20|20.98.234.24|8080|United States|Boydton|Microsoft Corporation|
 
 
 
