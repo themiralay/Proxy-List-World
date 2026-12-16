@@ -13,9 +13,9 @@ Click the file format that you want and copy the URL.
 
 |File|Content|Count|
 |----|-------|-----|
-|[data.txt](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.txt)|`ip_address:port` combined (seperated new line)|204|
-|[data.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.json)|`ip, port`|204|
-|[data-with-geolocation.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data-with-geolocation.json)|`ip, port, geolocation`|204|
+|[data.txt](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.txt)|`ip_address:port` combined (seperated new line)|171|
+|[data.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.json)|`ip, port`|171|
+|[data-with-geolocation.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data-with-geolocation.json)|`ip, port, geolocation`|171|
 
 ## Sources
 
@@ -39,26 +39,26 @@ Click the file format that you want and copy the URL.
 
 |#|Ip|Port|Country|City|Internet Service Provider|
 |-|--|----|-------|----|-------------------------|
-|1|159.203.61.169|3128|Canada|Toronto|DigitalOcean, LLC|
-|2|198.199.86.11|3128|United States|North Bergen|DigitalOcean, LLC|
-|3|20.98.234.24|8080|United States|Boydton|Microsoft Corporation|
-|4|20.235.56.94|8080|India|Chennai|Microsoft Corporation|
-|5|145.220.227.67|8080|The Netherlands|Utrecht|SURFnet III d|
-|6|34.43.46.91|80|United States|Mountain View|Google LLC|
-|7|112.203.209.179|8082|Philippines|Quezon City|Philippine Long Distance Telephone Co.|
-|8|36.91.148.36|8080|Indonesia|Jakarta|PT. Telekomunikasi Indonesia|
-|9|45.198.10.27|8282|Indonesia|Boyolali|PT Jaringan Lintas Artha|
-|10|49.156.39.10|8080|Cambodia|Phnom Penh|WiCAM Corporation Ltd.|
-|11|210.76.195.233|7895|China|Beijing|Chinese Science & Technology Network|
-|12|103.218.27.217|8080|Bangladesh|Dhaka|Carnival Internet|
-|13|118.179.179.110|8080|Bangladesh|Dhaka|AmberIT Limited|
-|14|173.212.207.102|1214|France|Lauterbourg|Contabo GmbH|
-|15|177.234.217.85|999|Ecuador|Quito|Ufinet Panama S.A.|
-|16|103.76.46.131|8080|Bangladesh|Dhaka|MD MONIR UZ ZAMAN UL MULK|
-|17|1.4.141.40|8080|Thailand|Khwaeng Thung Song Hong|TOT Public Company Limited|
-|18|182.252.89.134|8080|Bangladesh|Dhaka|Agni Systems Limited|
-|19|47.83.130.74|3128|Hong Kong|Hong Kong|Alibaba.com LLC|
-|20|103.4.94.124|8080|Pakistan|Lahore|HEC|
+|1|43.161.236.252|8888|Hong Kong|Hong Kong|Aceville Pte.ltd|
+|2|159.203.61.169|3128|Canada|Toronto|DigitalOcean, LLC|
+|3|198.199.86.11|3128|United States|North Bergen|DigitalOcean, LLC|
+|4|20.98.234.24|8080|United States|Boydton|Microsoft Corporation|
+|5|20.235.56.94|8080|India|Chennai|Microsoft Corporation|
+|6|103.106.236.19|3128|Bangladesh|Morrelgonj|Carnival Internet|
+|7|145.220.227.67|8080|The Netherlands|Utrecht|SURFnet III d|
+|8|37.151.124.210|3128|Kazakhstan|Kyzylorda|JSC Kazakhtelecom|
+|9|129.153.97.250|9443|United States|Phoenix|Oracle Corporation|
+|10|47.83.130.74|3128|Hong Kong|Hong Kong|Alibaba.com LLC|
+|11|1.1.189.58|8080|Thailand|Khwaeng Thung Song Hong|TOT Public Company Limited|
+|12|173.212.207.102|1214|France|Lauterbourg|Contabo GmbH|
+|13|45.190.85.5|999|Venezuela|Caricuao|TELECOM.CORPORATIVAS TELECORP, C.A|
+|14|116.254.113.83|8080|Indonesia|Semarang|PT Media Sarana Data|
+|15|113.53.29.133|80|Thailand|Khwaeng Thung Song Hong|TOT Public Company Limited|
+|16|77.42.95.221|8889|Finland|Helsinki|Hetzner Online GmbH|
+|17|163.52.18.157|8087|Philippines|Makati City|United Eight Internet Exchange Systems Corporation|
+|18|181.188.203.40|999|Ecuador|Montalvo|Ufinet Panama S.A.|
+|19|202.165.47.90|55443|Indonesia|North Jakarta|Circlecom|
+|20|102.244.78.61|8082|Cameroon|Garoua|Orange CAM INTERNET|
 
 
 
