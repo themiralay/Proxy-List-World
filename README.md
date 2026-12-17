@@ -4,7 +4,7 @@
 It is a lightweight project that, every 10 minutes, scrapes lots of free-proxy sites, validates if it works, and serves a clean proxy list.
 
 
-> Scraper found **4325** proxies at the latest update. Usable proxies are below.
+> Scraper found **4290** proxies at the latest update. Usable proxies are below.
 
 ## Usage
 
@@ -13,9 +13,9 @@ Click the file format that you want and copy the URL.
 
 |File|Content|Count|
 |----|-------|-----|
-|[data.txt](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.txt)|`ip_address:port` combined (seperated new line)|298|
-|[data.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.json)|`ip, port`|298|
-|[data-with-geolocation.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data-with-geolocation.json)|`ip, port, geolocation`|298|
+|[data.txt](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.txt)|`ip_address:port` combined (seperated new line)|279|
+|[data.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.json)|`ip, port`|279|
+|[data-with-geolocation.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data-with-geolocation.json)|`ip, port, geolocation`|279|
 
 ## Sources
 
@@ -29,7 +29,7 @@ Click the file format that you want and copy the URL.
 |[vpnoverview.com](https://vpnoverview.com/privacy/anonymous-browsing/free-proxy-servers)|0|🚫|
 |[proxyscan.io](https://www.proxyscan.io)|0|🚫|
 |[proxylist.geonode.com](https://proxylist.geonode.com/api/proxy-list?limit=300&page=1&sort_by=lastChecked&sort_type=desc&protocols=http,https)|300|✅|
-|[proxyscrape.com](https://api.proxyscrape.com/v2/?request=displayproxies&protocol=http&timeout=10000&country=all&ssl=all&anonymity=all)|675|✅|
+|[proxyscrape.com](https://api.proxyscrape.com/v2/?request=displayproxies&protocol=http&timeout=10000&country=all&ssl=all&anonymity=all)|640|✅|
 |[github.com/clarketm/proxy-list](https://raw.githubusercontent.com/clarketm/proxy-list/master/proxy-list-raw.txt)|400|✅|
 |[github.com/monosans/proxy-list](https://raw.githubusercontent.com/monosans/proxy-list/main/proxies/http.txt)|901|✅|
 |[github.com/TheSpeedX/PROXY-List](https://raw.githubusercontent.com/TheSpeedX/PROXY-List/master/http.txt)|2023|✅|
@@ -39,26 +39,26 @@ Click the file format that you want and copy the URL.
 
 |#|Ip|Port|Country|City|Internet Service Provider|
 |-|--|----|-------|----|-------------------------|
-|1|198.199.86.11|3128|United States|North Bergen|DigitalOcean, LLC|
-|2|159.203.61.169|3128|Canada|Toronto|DigitalOcean, LLC|
-|3|38.211.24.26|8091|Indonesia|Bandung|PT Putra Garsel Interkoneksi|
-|4|163.223.79.65|7777|Indonesia|Mojoagung|PT Big Network Indonesia|
-|5|61.118.38.234|60808|Japan|Ishigaki|Open Computer Network|
-|6|145.220.227.38|8080|The Netherlands|Utrecht|SURFnet III d|
+|1|159.203.61.169|3128|Canada|Toronto|DigitalOcean, LLC|
+|2|198.199.86.11|3128|United States|North Bergen|DigitalOcean, LLC|
+|3|43.167.221.153|8080|Japan|Tokyo|Shenzhen Tencent Computer Systems Company Limited|
+|4|20.235.56.94|8080|India|Chennai|Microsoft Corporation|
+|5|180.191.142.188|8080|Philippines|Santa Rita|Globe Telecom|
+|6|51.195.115.17|8080|Germany|Limburg an der Lahn|OVH SAS|
 |7|145.220.227.38|8080|The Netherlands|Utrecht|SURFnet III d|
-|8|103.81.255.141|8080|Indonesia|Rengasdengklok|PT. Nusa Jaya Prasetyo|
-|9|131.222.213.148|8080|Türkiye|Istanbul|E Sim international LLC|
-|10|102.244.78.61|8084|Cameroon|Garoua|Orange CAM INTERNET|
-|11|111.119.162.248|10992|Pakistan|Tando Adam|Connect Communication|
-|12|14.241.133.207|8080|Vietnam|Ho Chi Minh City|VNPT|
-|13|190.237.238.102|999|Peru|Lima|TDP-GRS|
-|14|109.252.226.30|8080|Russia|Moscow|Moscow Local Telephone Network (OAO MGTS)|
-|15|54.37.231.212|42313|France|Roubaix|OVH SAS|
-|16|201.48.246.21|3128|Brazil|Araguari|ALGAR TELECOM S/A|
-|17|112.203.220.216|8082|Philippines|Quezon City|Philippine Long Distance Telephone Co.|
-|18|145.220.227.38|8080|The Netherlands|Utrecht|SURFnet III d|
-|19|177.234.217.46|999|Ecuador|Quito|Ufinet Panama S.A.|
-|20|103.88.237.97|84|India|Hyderabad|Mana Communications|
+|8|38.191.149.221|999|Mexico|Santa Cruz de Rosales|GRIDNED|
+|9|157.20.121.93|1111|Indonesia|South Jakarta|PT Core Digital Network|
+|10|20.98.234.24|8080|United States|Boydton|Microsoft Corporation|
+|11|102.244.78.61|8084|Cameroon|Garoua|Orange CAM INTERNET|
+|12|102.244.78.61|8084|Cameroon|Garoua|Orange CAM INTERNET|
+|13|201.48.246.21|3128|Brazil|Araguari|ALGAR TELECOM S/A|
+|14|176.88.65.178|8080|Türkiye|Kilis|Superonline Iletisim Hizmetleri A.S.|
+|15|165.101.222.42|8080|Bangladesh|Rajshahi|S.S.R.B Internet Service|
+|16|103.169.188.126|8080|Indonesia|Magetan|Sarana Media Cemerlang|
+|17|102.0.27.66|8080|Kenya|Nairobi|Airtel KE Mobile & Fixed Internet|
+|18|157.100.63.247|999|Ecuador|Quito|Ufinet Panama S.A.|
+|19|89.175.174.213|8080|Russia|Moscow|Mobile TeleSystems PJSC|
+|20|89.175.174.212|8080|Russia|Moscow|Mobile TeleSystems PJSC|
 
 
 
