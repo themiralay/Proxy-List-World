@@ -13,9 +13,9 @@ Click the file format that you want and copy the URL.
 
 |File|Content|Count|
 |----|-------|-----|
-|[data.txt](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.txt)|`ip_address:port` combined (seperated new line)|183|
-|[data.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.json)|`ip, port`|183|
-|[data-with-geolocation.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data-with-geolocation.json)|`ip, port, geolocation`|183|
+|[data.txt](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.txt)|`ip_address:port` combined (seperated new line)|178|
+|[data.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.json)|`ip, port`|178|
+|[data-with-geolocation.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data-with-geolocation.json)|`ip, port, geolocation`|178|
 
 ## Sources
 
@@ -39,26 +39,26 @@ Click the file format that you want and copy the URL.
 
 |#|Ip|Port|Country|City|Internet Service Provider|
 |-|--|----|-------|----|-------------------------|
-|1|8.219.97.248|80|Singapore|Singapore|Alibaba Cloud (Singapore) Private Limited|
-|2|159.203.61.169|3128|Canada|Toronto|DigitalOcean, LLC|
-|3|198.199.86.11|3128|United States|North Bergen|DigitalOcean, LLC|
-|4|46.70.165.138|5030|United States|Ashburn|Hosted Backbone|
-|5|20.98.234.24|8080|United States|Boydton|Microsoft Corporation|
-|6|163.227.146.38|8080|Indonesia|Cianjur|PT EXA TELEKOMUNIKASI NUSANTARA|
-|7|1.20.101.24|8080|Thailand|Phibun Mangsahan|TOT Public Company Limited|
-|8|161.97.126.254|3128|France|Lauterbourg|Contabo GmbH|
-|9|36.88.111.250|8787|Indonesia|North Jakarta|PT. Telekomunikasi Indonesia|
-|10|158.180.35.21|8888|Germany|Frankfurt am Main|Oracle Corporation|
-|11|200.70.35.2|8080|Argentina|Buenos Aires|Telefonica de Argentina|
-|12|187.172.50.220|999|Mexico|Mazatlán|Uninet S.A. de C.V.|
-|13|190.110.34.21|999|Dominican Republic|Santiago de los Caballeros|WIRELESS MULTI SERVICE VARGAS CABRERA, S. R. L|
-|14|206.135.47.109|999|Mexico|Los Ramírez|GTT Americas|
-|15|113.53.29.159|8080|Thailand|Khwaeng Thung Song Hong|TOT Public Company Limited|
-|16|212.175.50.80|8085|Turkey|Sanliurfa|Turk Telekomunikasyon Anonim Sirketi|
-|17|46.70.177.130|6455|United States|Ashburn|Hosted Backbone|
-|18|20.235.56.94|8080|India|Chennai|Microsoft Corporation|
-|19|102.244.78.61|8084|Cameroon|Garoua|Orange CAM INTERNET|
-|20|145.220.227.38|3128|The Netherlands|Utrecht|SURFnet III d|
+|1|159.203.61.169|3128|Canada|Toronto|DigitalOcean, LLC|
+|2|198.199.86.11|3128|United States|North Bergen|DigitalOcean, LLC|
+|3|46.70.165.138|5030|United States|Ashburn|Hosted Backbone|
+|4|20.98.234.24|8080|United States|Boydton|Microsoft Corporation|
+|5|110.74.206.40|8181|Cambodia|Phnom Penh|EZECOM CO., LTD.|
+|6|103.21.68.208|82|India|Hyderabad|Country Online Services PVT LTD|
+|7|102.244.78.61|8084|Cameroon|Garoua|Orange CAM INTERNET|
+|8|38.183.184.249|999|Venezuela|Santa Teresa del Tuy|TECNOCABLE IP TELECOM DEL CARIBE, C.A|
+|9|187.172.50.220|999|Mexico|Mazatlán|Uninet S.A. de C.V.|
+|10|177.234.217.85|999|Ecuador|Quito|Ufinet Panama S.A.|
+|11|113.192.30.175|8080|Indonesia|South Jakarta|PT Indo Telemedia Solusi|
+|12|46.70.177.130|6455|United States|Ashburn|Hosted Backbone|
+|13|160.19.18.243|8080|Indonesia|Kresek|PT Indo Telemedia Solusi|
+|14|145.220.227.38|3128|The Netherlands|Utrecht|SURFnet III d|
+|15|145.220.227.38|3128|The Netherlands|Utrecht|SURFnet III d|
+|16|145.220.227.13|8080|The Netherlands|Utrecht|SURFnet III d|
+|17|20.235.56.94|8080|India|Chennai|Microsoft Corporation|
+|18|102.244.78.61|8084|Cameroon|Garoua|Orange CAM INTERNET|
+|19|77.240.102.149|800|Czechia|Prague|Druzstvo EUROSIGNAL|
+|20|102.244.78.61|8084|Cameroon|Garoua|Orange CAM INTERNET|
 
 
 
