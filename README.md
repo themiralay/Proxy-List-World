@@ -13,9 +13,9 @@ Click the file format that you want and copy the URL.
 
 |File|Content|Count|
 |----|-------|-----|
-|[data.txt](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.txt)|`ip_address:port` combined (seperated new line)|257|
-|[data.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.json)|`ip, port`|257|
-|[data-with-geolocation.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data-with-geolocation.json)|`ip, port, geolocation`|257|
+|[data.txt](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.txt)|`ip_address:port` combined (seperated new line)|296|
+|[data.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.json)|`ip, port`|296|
+|[data-with-geolocation.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data-with-geolocation.json)|`ip, port, geolocation`|296|
 
 ## Sources
 
@@ -39,26 +39,26 @@ Click the file format that you want and copy the URL.
 
 |#|Ip|Port|Country|City|Internet Service Provider|
 |-|--|----|-------|----|-------------------------|
-|1|159.203.61.169|3128|Canada|Toronto|DigitalOcean, LLC|
-|2|198.199.86.11|3128|United States|North Bergen|DigitalOcean, LLC|
-|3|20.235.56.94|8080|India|Chennai|Microsoft Corporation|
-|4|145.220.227.38|1081|The Netherlands|Utrecht|SURFnet III d|
-|5|34.105.252.3|3128|United Kingdom|London|Google LLC|
-|6|38.58.116.107|8080|Indonesia|South Jakarta|PT Lintas Jaringan Nusantara|
-|7|201.48.246.21|3128|Brazil|Araguari|ALGAR TELECOM S/A|
-|8|103.175.202.138|8090|Indonesia|Batulicin|PT Ameera Mega Buana|
-|9|103.122.66.221|8080|Indonesia|Jujur|PT. Jinom Network Indonesia|
+|1|198.199.86.11|3128|United States|North Bergen|DigitalOcean, LLC|
+|2|159.203.61.169|3128|Canada|Toronto|DigitalOcean, LLC|
+|3|38.49.138.197|999|Mexico|Zacualpan|IENTC S de RL de CV|
+|4|20.235.56.94|8080|India|Chennai|Microsoft Corporation|
+|5|173.205.202.241|8181|United States|Frankton|Swayzee Telephone Company, Inc.|
+|6|145.220.227.38|1081|The Netherlands|Utrecht|SURFnet III d|
+|7|103.124.136.219|8080|Indonesia|Subang|Global Media Data Prima|
+|8|202.125.155.121|8080|Pakistan|Kharian|Micronet|
+|9|182.52.136.70|80|Thailand|Bangkok|TOT Public Company Limited|
 |10|102.244.78.61|8084|Cameroon|Garoua|Orange CAM INTERNET|
-|11|102.244.78.61|8084|Cameroon|Garoua|Orange CAM INTERNET|
-|12|202.62.67.89|53281|India|Rasapūdipalem|CityOnline Services|
-|13|36.66.130.147|8080|Indonesia|Jakarta|PT. Telekomunikasi Indonesia|
-|14|43.252.106.99|8080|Indonesia|Pekuncen|PT Lintas Data Prima|
-|15|116.212.151.190|8080|Cambodia|Phnom Penh|MekongNet|
-|16|181.121.65.62|999|Paraguay|Encarnación|Telecel S.A.|
-|17|103.82.20.76|8080|Vietnam|Dich Vong|INETACADEMY|
-|18|115.77.59.72|8080|Vietnam|Ho Chi Minh City|Viettel Group|
-|19|1.20.101.33|8080|Thailand|Phibun Mangsahan|TOT Public Company Limited|
-|20|34.43.46.91|80|United States|Mountain View|Google LLC|
+|11|38.224.32.188|999|Venezuela|Valera|SPEEDNET, C.A|
+|12|102.244.78.61|8084|Cameroon|Garoua|Orange CAM INTERNET|
+|13|206.135.80.78|999|Mexico|Santa Catarina Villanueva|GTT Americas|
+|14|103.48.69.98|84|India|Hyderabad|Country Online Services PVT LTD|
+|15|34.105.252.3|3128|United Kingdom|London|Google LLC|
+|16|111.119.162.248|10995|Pakistan|Tando Adam|Connect Communication|
+|17|201.48.246.21|3128|Brazil|Araguari|ALGAR TELECOM S/A|
+|18|116.204.166.151|8080|Turkey|Antakya|High Speed For Internet Services L.L.C|
+|19|182.52.136.73|80|Thailand|Bangkok|TOT Public Company Limited|
+|20|43.252.106.99|8080|Indonesia|Pekuncen|PT Lintas Data Prima|
 
 
 
