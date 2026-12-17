@@ -13,9 +13,9 @@ Click the file format that you want and copy the URL.
 
 |File|Content|Count|
 |----|-------|-----|
-|[data.txt](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.txt)|`ip_address:port` combined (seperated new line)|789|
-|[data.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.json)|`ip, port`|789|
-|[data-with-geolocation.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data-with-geolocation.json)|`ip, port, geolocation`|789|
+|[data.txt](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.txt)|`ip_address:port` combined (seperated new line)|516|
+|[data.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.json)|`ip, port`|516|
+|[data-with-geolocation.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data-with-geolocation.json)|`ip, port, geolocation`|516|
 
 ## Sources
 
@@ -39,26 +39,26 @@ Click the file format that you want and copy the URL.
 
 |#|Ip|Port|Country|City|Internet Service Provider|
 |-|--|----|-------|----|-------------------------|
-|1|124.105.79.237|8080|Philippines|Makati City|Philippine Long Distance Telephone Co.|
-|2|180.190.184.233|8082|Philippines|Lahug|Globe Telecom|
-|3|159.203.61.169|3128|Canada|Toronto|DigitalOcean, LLC|
-|4|103.76.12.158|8080|Indonesia|Bekasi|PT Mora Telematika Indonesia|
-|5|198.199.86.11|3128|United States|North Bergen|DigitalOcean, LLC|
-|6|103.66.47.10|8080|Indonesia|Bogor|PT Iconmedia Lintas Nusantara|
-|7|103.251.153.75|8282|Indonesia|Ponorogo|APEXNET|
-|8|1.4.141.10|8080|Thailand|Khwaeng Thung Song Hong|TOT Public Company Limited|
-|9|114.130.147.42|8080|Bangladesh|Dhaka|Bangladesh Telegraph & Telephone Board|
-|10|103.153.134.89|8080|Indonesia|Cikupa|WMINET|
-|11|180.148.25.46|8181|Indonesia|Ngamprah|PT GIGA NETWORK INDONESIA|
-|12|165.154.7.156|8888|Hong Kong|Hong Kong|UCLOUD INFORMATION TECHNOLOGY (HK) LIMITED|
-|13|203.190.53.177|8080|Indonesia|Bandung|PT POWER TELECOM|
-|14|138.2.217.100|8888|United States|Ashburn|Oracle Corporation|
-|15|38.225.45.18|999|Mexico|Yurécuaro|Optical Line Terminal SAS De CV|
-|16|20.235.56.94|8080|India|Chennai|Microsoft Corporation|
-|17|46.70.177.130|6455|United States|Ashburn|Hosted Backbone|
-|18|107.191.40.150|2011|United States|Piscataway|The Constant Company|
-|19|154.201.127.46|8080|India|Noida|Real Time Data Services Private Limited|
-|20|190.97.254.254|999|Venezuela|Higuerote|Viginet C.A|
+|1|159.203.61.169|3128|Canada|Toronto|DigitalOcean, LLC|
+|2|198.199.86.11|3128|United States|North Bergen|DigitalOcean, LLC|
+|3|46.70.177.130|6455|United States|Ashburn|Hosted Backbone|
+|4|45.198.8.110|8080|Indonesia|Siwa|PT Citra Celebas Multimedia|
+|5|107.191.40.150|2011|United States|Piscataway|The Constant Company|
+|6|132.145.164.194|2192|United States|Ashburn|Oracle Corporation|
+|7|179.253.72.49|1080|The Netherlands|Amsterdam|U1 DIGITAL SERVICES LTD|
+|8|145.220.227.38|1081|The Netherlands|Utrecht|SURFnet III d|
+|9|145.220.227.18|8080|The Netherlands|Utrecht|SURFnet III d|
+|10|160.191.173.53|8080|Indonesia|Salatiga|PT Citra Angkasa Lintas Media|
+|11|20.235.56.94|8080|India|Chennai|Microsoft Corporation|
+|12|177.234.217.84|999|Ecuador|Quito|Ufinet Panama S.A.|
+|13|145.220.227.23|1080|The Netherlands|Utrecht|SURFnet III d|
+|14|202.146.230.102|8080|Indonesia|Surabaya|PT Centrin Utama|
+|15|187.172.50.220|999|Mexico|Mazatlán|Uninet S.A. de C.V.|
+|16|43.167.221.153|8080|Japan|Tokyo|Shenzhen Tencent Computer Systems Company Limited|
+|17|182.53.197.41|3128|Thailand|Chiang Mai|TOT Public Company Limited|
+|18|187.251.224.167|80|Mexico|San José de Durán|TOTAL PLAY TELECOMUNICACIONES, S.A.P.I. DE C.V.|
+|19|165.154.7.156|8888|Hong Kong|Hong Kong|UCLOUD INFORMATION TECHNOLOGY (HK) LIMITED|
+|20|36.88.163.36|8080|Indonesia|Jakarta|PT. Telekomunikasi Indonesia|
 
 
 
