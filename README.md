@@ -13,9 +13,9 @@ Click the file format that you want and copy the URL.
 
 |File|Content|Count|
 |----|-------|-----|
-|[data.txt](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.txt)|`ip_address:port` combined (seperated new line)|320|
-|[data.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.json)|`ip, port`|320|
-|[data-with-geolocation.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data-with-geolocation.json)|`ip, port, geolocation`|320|
+|[data.txt](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.txt)|`ip_address:port` combined (seperated new line)|321|
+|[data.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.json)|`ip, port`|321|
+|[data-with-geolocation.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data-with-geolocation.json)|`ip, port, geolocation`|321|
 
 ## Sources
 
@@ -39,26 +39,26 @@ Click the file format that you want and copy the URL.
 
 |#|Ip|Port|Country|City|Internet Service Provider|
 |-|--|----|-------|----|-------------------------|
-|1|112.203.60.86|3128|Philippines|Quezon City|Philippine Long Distance Telephone Co.|
-|2|222.127.76.123|8082|Philippines|Lahug|INNOVE|
-|3|198.199.86.11|3128|United States|North Bergen|DigitalOcean, LLC|
-|4|159.203.61.169|3128|Canada|Toronto|DigitalOcean, LLC|
-|5|101.96.122.196|8080|Vietnam|Hanoi|NetNam Corporation|
-|6|122.3.87.41|8080|Philippines|Tarlac City|Philippine Long Distance Telephone Co.|
-|7|103.234.19.238|8080|Indonesia|Bandung|PT Widjaja Piranti Teknologi|
-|8|112.203.209.179|8082|Philippines|Quezon City|Philippine Long Distance Telephone Co.|
-|9|157.15.139.227|3125|Indonesia|Purworejo|PT Ring Media Nusantara|
-|10|165.22.99.36|8013|Singapore|Singapore|DigitalOcean, LLC|
-|11|103.154.77.62|1111|Indonesia|Sleman|T2NET|
-|12|223.207.97.249|8080|Thailand|Udon Thani|Triple T Broadband Public Company Limited|
-|13|125.25.167.135|80|Thailand|Bangkok|TOT Public Company Limited|
-|14|103.172.122.54|8080|Indonesia|Rasabou|PRIME|
-|15|1.10.248.249|80|Thailand|Bangkok|TOT Public Company Limited|
-|16|113.53.29.48|8080|Thailand|Khwaeng Thung Song Hong|TOT Public Company Limited|
-|17|38.58.174.8|999|Mexico|Guadalupe Coté|Cogent Communications|
-|18|112.203.209.179|8082|Philippines|Quezon City|Philippine Long Distance Telephone Co.|
-|19|154.58.138.231|8088|Indonesia|Baturaden|Cogent Communications|
-|20|46.70.165.138|5030|United States|Ashburn|Hosted Backbone|
+|1|159.203.61.169|3128|Canada|Toronto|DigitalOcean, LLC|
+|2|198.199.86.11|3128|United States|North Bergen|DigitalOcean, LLC|
+|3|9.154.240.122|8085|Indonesia|Surabaya|PT Mora Telematika Indonesia TBK|
+|4|165.22.99.36|8013|Singapore|Singapore|DigitalOcean, LLC|
+|5|54.39.158.138|3128|Canada|Beauharnois|OVH SAS|
+|6|46.70.165.138|5030|United States|Ashburn|Hosted Backbone|
+|7|91.107.186.23|8081|Germany|Frankfurt Am Main|Hetzner Online AG|
+|8|103.15.140.177|44759|Bangladesh|Dhaka|ICC COMMUNICATION|
+|9|145.220.227.18|1080|The Netherlands|Utrecht|SURFnet III d|
+|10|111.119.162.248|10988|Pakistan|Tando Adam|Connect Communication|
+|11|223.207.97.249|8080|Thailand|Udon Thani|Triple T Broadband Public Company Limited|
+|12|103.229.255.237|8080|Bangladesh|Bhulta|Cloud Online|
+|13|83.143.29.225|80|Botswana|Gaborone|VBN Services|
+|14|83.143.29.225|80|Botswana|Gaborone|VBN Services|
+|15|54.37.231.212|42313|France|Roubaix|OVH SAS|
+|16|43.167.221.153|8080|Japan|Tokyo|Shenzhen Tencent Computer Systems Company Limited|
+|17|20.235.56.94|8080|India|Chennai|Microsoft Corporation|
+|18|160.19.203.241|999|Chile|Santiago|Makronet Consulting Tecnologia E Informatica Limitada|
+|19|46.70.177.130|6455|United States|Ashburn|Hosted Backbone|
+|20|20.98.234.24|8080|United States|Boydton|Microsoft Corporation|
 
 
 
