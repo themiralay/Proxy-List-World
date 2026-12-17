@@ -13,9 +13,9 @@ Click the file format that you want and copy the URL.
 
 |File|Content|Count|
 |----|-------|-----|
-|[data.txt](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.txt)|`ip_address:port` combined (seperated new line)|197|
-|[data.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.json)|`ip, port`|197|
-|[data-with-geolocation.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data-with-geolocation.json)|`ip, port, geolocation`|197|
+|[data.txt](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.txt)|`ip_address:port` combined (seperated new line)|188|
+|[data.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.json)|`ip, port`|188|
+|[data-with-geolocation.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data-with-geolocation.json)|`ip, port, geolocation`|188|
 
 ## Sources
 
@@ -43,22 +43,22 @@ Click the file format that you want and copy the URL.
 |2|159.203.61.169|3128|Canada|Toronto|DigitalOcean, LLC|
 |3|46.70.177.130|6455|United States|Ashburn|Hosted Backbone|
 |4|46.70.165.138|5030|United States|Ashburn|Hosted Backbone|
-|5|145.220.227.23|1080|The Netherlands|Utrecht|SURFnet III d|
-|6|145.220.227.13|8080|The Netherlands|Utrecht|SURFnet III d|
+|5|145.220.227.23|3128|The Netherlands|Utrecht|SURFnet III d|
+|6|125.25.167.124|443|Thailand|Bangkok|TOT Public Company Limited|
 |7|20.98.234.24|8080|United States|Boydton|Microsoft Corporation|
-|8|54.37.231.212|42313|France|Roubaix|OVH SAS|
+|8|1.4.141.10|8080|Thailand|Khwaeng Thung Song Hong|TOT Public Company Limited|
 |9|145.220.227.13|8080|The Netherlands|Utrecht|SURFnet III d|
-|10|145.220.227.38|3128|The Netherlands|Utrecht|SURFnet III d|
-|11|1.20.178.200|8080|Thailand|Pattaya|TOT Public Company Limited|
-|12|102.244.78.61|8083|Cameroon|Garoua|Orange CAM INTERNET|
-|13|102.244.78.61|8083|Cameroon|Garoua|Orange CAM INTERNET|
-|14|145.220.227.18|1080|The Netherlands|Utrecht|SURFnet III d|
-|15|102.244.78.61|8083|Cameroon|Garoua|Orange CAM INTERNET|
-|16|130.250.199.73|999|Mexico|Hermosillo|NGX Networks|
-|17|103.15.140.177|44759|Bangladesh|Dhaka|ICC COMMUNICATION|
-|18|43.167.221.153|8080|Japan|Tokyo|Shenzhen Tencent Computer Systems Company Limited|
-|19|1.10.248.240|80|Thailand|Bangkok|TOT Public Company Limited|
-|20|20.235.56.94|8080|India|Chennai|Microsoft Corporation|
+|10|154.58.138.231|8088|Indonesia|Baturaden|Cogent Communications|
+|11|154.27.196.249|999|Mexico|Ciudad de Villa de Álvarez|Cogent Communications|
+|12|145.220.227.13|8080|The Netherlands|Utrecht|SURFnet III d|
+|13|87.76.138.196|8080|Turkey|Kilis|High Speed For Internet Services L.L.C|
+|14|145.220.227.38|3128|The Netherlands|Utrecht|SURFnet III d|
+|15|61.118.38.234|60808|Japan|Ishigaki|Open Computer Network|
+|16|43.167.221.153|8080|Japan|Tokyo|Shenzhen Tencent Computer Systems Company Limited|
+|17|145.220.227.18|1080|The Netherlands|Utrecht|SURFnet III d|
+|18|20.235.56.94|8080|India|Chennai|Microsoft Corporation|
+|19|120.28.169.31|5050|Philippines|Iloilo City|Globe Telecom|
+|20|182.52.113.105|8080|Thailand|Bangkok|TOT Public Company Limited|
 
 
 
