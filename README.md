@@ -4,7 +4,7 @@
 It is a lightweight project that, every 10 minutes, scrapes lots of free-proxy sites, validates if it works, and serves a clean proxy list.
 
 
-> Scraper found **3440** proxies at the latest update. Usable proxies are below.
+> Scraper found **3462** proxies at the latest update. Usable proxies are below.
 
 ## Usage
 
@@ -13,9 +13,9 @@ Click the file format that you want and copy the URL.
 
 |File|Content|Count|
 |----|-------|-----|
-|[data.txt](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.txt)|`ip_address:port` combined (seperated new line)|202|
-|[data.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.json)|`ip, port`|202|
-|[data-with-geolocation.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data-with-geolocation.json)|`ip, port, geolocation`|202|
+|[data.txt](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.txt)|`ip_address:port` combined (seperated new line)|205|
+|[data.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.json)|`ip, port`|205|
+|[data-with-geolocation.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data-with-geolocation.json)|`ip, port, geolocation`|205|
 
 ## Sources
 
@@ -29,7 +29,7 @@ Click the file format that you want and copy the URL.
 |[vpnoverview.com](https://vpnoverview.com/privacy/anonymous-browsing/free-proxy-servers)|0|🚫|
 |[proxyscan.io](https://www.proxyscan.io)|0|🚫|
 |[proxylist.geonode.com](https://proxylist.geonode.com/api/proxy-list?limit=300&page=1&sort_by=lastChecked&sort_type=desc&protocols=http,https)|300|✅|
-|[proxyscrape.com](https://api.proxyscrape.com/v2/?request=displayproxies&protocol=http&timeout=10000&country=all&ssl=all&anonymity=all)|551|✅|
+|[proxyscrape.com](https://api.proxyscrape.com/v2/?request=displayproxies&protocol=http&timeout=10000&country=all&ssl=all&anonymity=all)|573|✅|
 |[github.com/clarketm/proxy-list](https://raw.githubusercontent.com/clarketm/proxy-list/master/proxy-list-raw.txt)|400|✅|
 |[github.com/monosans/proxy-list](https://raw.githubusercontent.com/monosans/proxy-list/main/proxies/http.txt)|579|✅|
 |[github.com/TheSpeedX/PROXY-List](https://raw.githubusercontent.com/TheSpeedX/PROXY-List/master/http.txt)|1584|✅|
@@ -39,26 +39,26 @@ Click the file format that you want and copy the URL.
 
 |#|Ip|Port|Country|City|Internet Service Provider|
 |-|--|----|-------|----|-------------------------|
-|1|20.235.56.94|8080|India|Chennai|Microsoft Corporation|
-|2|159.203.61.169|3128|Canada|Toronto|DigitalOcean, LLC|
-|3|198.199.86.11|3128|United States|North Bergen|DigitalOcean, LLC|
-|4|46.70.165.138|5030|United States|Ashburn|Hosted Backbone|
-|5|20.235.56.94|8080|India|Chennai|Microsoft Corporation|
-|6|38.49.138.202|999|Mexico|Pachuquilla|IENTC S de RL de CV|
-|7|46.70.177.130|6455|United States|Ashburn|Hosted Backbone|
-|8|200.53.2.161|8402|Brazil|Taperoá|HQV INFORMATICA LTDA|
-|9|203.177.85.162|8080|Philippines|Pakiad|Globe Telecom|
-|10|190.94.212.244|999|Venezuela|Caracas|IFX Networks Venezuela C.A.|
-|11|75.148.159.121|8080|United States|Houston|Comcast Cable Communications|
-|12|103.179.126.149|8080|Bangladesh|Narayanganj|Winer Communication|
-|13|103.193.144.81|8080|Indonesia|Batam|PT Lintas Jaringan Nusantara|
-|14|173.212.207.102|1214|France|Lauterbourg|Contabo GmbH|
-|15|103.11.218.223|8787|Cambodia|Phnom Penh|M.A.T Co., Ltd.|
-|16|157.15.186.71|8080|Indonesia|Situbondo|HAPPYINET|
-|17|154.18.255.115|1111|Indonesia|Karawang|PT Media Solusi Sukses|
-|18|103.156.248.247|8080|Indonesia|Kota Batam|Trans Media Telekomunikasi|
-|19|157.15.139.13|8080|Indonesia|Purworejo|PT Ring Media Nusantara|
-|20|20.98.234.24|8080|United States|Boydton|Microsoft Corporation|
+|1|47.79.33.142|3128|Japan|Tokyo|Alibaba.com LLC|
+|2|198.199.86.11|3128|United States|North Bergen|DigitalOcean, LLC|
+|3|159.203.61.169|3128|Canada|Toronto|DigitalOcean, LLC|
+|4|38.225.45.18|999|Mexico|Yurécuaro|Optical Line Terminal SAS De CV|
+|5|20.98.234.24|8080|United States|Boydton|Microsoft Corporation|
+|6|20.235.56.94|8080|India|Chennai|Microsoft Corporation|
+|7|46.70.165.138|5030|United States|Ashburn|Hosted Backbone|
+|8|38.194.253.83|999|Mexico|Apaseo el Alto|Cogent Communications|
+|9|38.7.22.165|999|Mexico|Ciudad Hidalgo|Internet Telefonia Y TV De Michoacan SA De CV|
+|10|148.224.14.252|999|Mexico|Uruapan|Jorge Luis Torres Fernandez|
+|11|103.84.210.30|8080|Indonesia|Padang|CINOXMEDIANET|
+|12|200.107.142.38|3128|Peru|San Ignacio|Telefonica del Peru S.A.A.|
+|13|103.139.212.87|7890|China|Beijing|China Networks Inter-Exchange|
+|14|177.93.33.76|999|Colombia|Consacá|TV AZTECA SUCURSAL COLOMBIA|
+|15|45.194.90.225|8080|India|Noida|Shanxi Liyun Breeding Co|
+|16|1.20.101.26|80|Thailand|Phibun Mangsahan|TOT Public Company Limited|
+|17|38.191.149.221|999|Mexico|Santa Cruz de Rosales|GRIDNED|
+|18|104.168.132.89|3128|United States|Seattle|HostPapa|
+|19|38.7.17.83|999|Mexico|Zacapu|Internet Telefonia Y TV De Michoacan SA De CV|
+|20|125.25.167.208|80|Thailand|Bangkok|TOT Public Company Limited|
 
 
 
