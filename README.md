@@ -13,9 +13,9 @@ Click the file format that you want and copy the URL.
 
 |File|Content|Count|
 |----|-------|-----|
-|[data.txt](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.txt)|`ip_address:port` combined (seperated new line)|186|
-|[data.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.json)|`ip, port`|186|
-|[data-with-geolocation.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data-with-geolocation.json)|`ip, port, geolocation`|186|
+|[data.txt](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.txt)|`ip_address:port` combined (seperated new line)|203|
+|[data.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.json)|`ip, port`|203|
+|[data-with-geolocation.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data-with-geolocation.json)|`ip, port, geolocation`|203|
 
 ## Sources
 
@@ -39,26 +39,26 @@ Click the file format that you want and copy the URL.
 
 |#|Ip|Port|Country|City|Internet Service Provider|
 |-|--|----|-------|----|-------------------------|
-|1|159.203.61.169|3128|Canada|Toronto|DigitalOcean, LLC|
-|2|198.199.86.11|3128|United States|North Bergen|DigitalOcean, LLC|
+|1|198.199.86.11|3128|United States|North Bergen|DigitalOcean, LLC|
+|2|159.203.61.169|3128|Canada|Toronto|DigitalOcean, LLC|
 |3|46.70.165.138|5030|United States|Ashburn|Hosted Backbone|
-|4|46.70.177.130|6455|United States|Ashburn|Hosted Backbone|
-|5|20.235.56.94|8080|India|Chennai|Microsoft Corporation|
+|4|20.235.56.94|8080|India|Chennai|Microsoft Corporation|
+|5|46.70.177.130|6455|United States|Ashburn|Hosted Backbone|
 |6|20.98.234.24|8080|United States|Boydton|Microsoft Corporation|
-|7|102.244.78.61|8084|Cameroon|Garoua|Orange CAM INTERNET|
+|7|103.139.98.118|8080|Indonesia|Bandar Lampung|Digital Network Setiawan|
 |8|102.244.78.61|8084|Cameroon|Garoua|Orange CAM INTERNET|
 |9|102.244.78.61|8084|Cameroon|Garoua|Orange CAM INTERNET|
 |10|102.244.78.61|8084|Cameroon|Garoua|Orange CAM INTERNET|
-|11|58.69.208.243|8081|Philippines|San Luis|Philippine Long Distance Telephone Co.|
-|12|103.230.150.58|8080|India|Ulhasnagar|Zess Networks Private Limited|
-|13|201.4.68.243|8080|Turkey|Adana|High Speed For Internet Services L.L.C|
-|14|42.62.177.65|8080|Indonesia|Mataram|PT Andira IT Solutions|
+|11|102.244.78.61|8084|Cameroon|Garoua|Orange CAM INTERNET|
+|12|158.180.35.21|8888|Germany|Frankfurt am Main|Oracle Corporation|
+|13|212.175.50.80|8085|Turkey|Sanliurfa|Turk Telekomunikasyon Anonim Sirketi|
+|14|103.4.95.90|8080|Pakistan|Islamabad|HEC|
 |15|145.220.227.38|3128|The Netherlands|Utrecht|SURFnet III d|
-|16|145.220.227.38|3128|The Netherlands|Utrecht|SURFnet III d|
-|17|151.243.153.157|8118|United States|Seattle|Black Apple|
-|18|103.193.145.155|8080|Indonesia|Batam|PT Lintas Jaringan Nusantara|
-|19|103.176.96.195|8090|Indonesia|Jakarta|PT Global Sarana Elektronika|
-|20|102.244.78.61|8084|Cameroon|Garoua|Orange CAM INTERNET|
+|16|191.44.71.200|8080|The Netherlands|Amsterdam|High Speed For Internet Services L.L.C|
+|17|43.252.106.99|8080|Indonesia|Pekuncen|PT Lintas Data Prima|
+|18|38.183.184.249|999|Venezuela|Santa Teresa del Tuy|TECNOCABLE IP TELECOM DEL CARIBE, C.A|
+|19|1.4.141.80|8080|Thailand|Khwaeng Thung Song Hong|TOT Public Company Limited|
+|20|38.103.250.107|8080|Indonesia|Kudus|PT Erajaya Telco Indonesia / Eratel /Eratelindo|
 
 
 
