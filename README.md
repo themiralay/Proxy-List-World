@@ -13,9 +13,9 @@ Click the file format that you want and copy the URL.
 
 |File|Content|Count|
 |----|-------|-----|
-|[data.txt](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.txt)|`ip_address:port` combined (seperated new line)|250|
-|[data.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.json)|`ip, port`|250|
-|[data-with-geolocation.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data-with-geolocation.json)|`ip, port, geolocation`|250|
+|[data.txt](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.txt)|`ip_address:port` combined (seperated new line)|216|
+|[data.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.json)|`ip, port`|216|
+|[data-with-geolocation.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data-with-geolocation.json)|`ip, port, geolocation`|216|
 
 ## Sources
 
@@ -44,21 +44,21 @@ Click the file format that you want and copy the URL.
 |3|20.235.56.94|8080|India|Chennai|Microsoft Corporation|
 |4|20.98.234.24|8080|United States|Boydton|Microsoft Corporation|
 |5|46.70.177.130|6455|United States|Ashburn|Hosted Backbone|
-|6|46.70.165.138|5030|United States|Ashburn|Hosted Backbone|
+|6|157.15.62.167|7777|Indonesia|Malang|AMAN ISP Customer Malang|
 |7|20.235.56.94|8080|India|Chennai|Microsoft Corporation|
-|8|223.207.102.130|8080|Thailand|Udon Thani|Triple T Broadband Public Company Limited|
-|9|197.248.210.41|8080|Kenya|Nairobi|Safaricom Limited|
-|10|176.202.183.113|8080|Qatar|Doha|Ooredoo-MBB|
-|11|180.180.156.95|80|Thailand|Khwaeng Thung Song Hong|TOT Public Company Limited|
-|12|103.247.23.204|8080|Indonesia|Ngawi|PT wifian Solution|
-|13|145.220.227.38|1081|The Netherlands|Utrecht|SURFnet III d|
-|14|180.183.150.239|8080|Thailand|Bangkok|Triple T Broadband Public Company Limited|
-|15|103.69.59.38|8080|Bangladesh|Sātkania|MD ABDUR RAHMAN SAHIN|
-|16|103.120.175.243|9191|Indonesia|Bekasi|PT. Eka Mas Republik|
-|17|103.11.218.223|8787|Cambodia|Phnom Penh|M.A.T Co., Ltd.|
-|18|38.191.211.252|999|Colombia|Saravena|Servicios De Telecomunicaciones E Informatica S.A.S.|
-|19|38.58.116.107|8080|Indonesia|South Jakarta|PT Lintas Jaringan Nusantara|
-|20|193.33.157.87|8080|Syria|Aleppo|High Speed For Internet Services L.L.C|
+|8|103.159.170.49|8080|Bangladesh|Dhaka|A S ONLINE|
+|9|180.180.156.95|80|Thailand|Khwaeng Thung Song Hong|TOT Public Company Limited|
+|10|38.7.17.83|999|Mexico|Zacapu|Internet Telefonia Y TV De Michoacan SA De CV|
+|11|103.153.83.47|8080|Indonesia|Pagar Alam|STREAKY|
+|12|181.78.195.137|999|Ecuador|Naranjito|Ufinet Panama S.A.|
+|13|180.125.216.109|8118|China|Nanjing|China Telecom|
+|14|79.98.32.68|8080|Turkey|Adana|High Speed For Internet Services L.L.C|
+|15|177.23.152.230|18800|Brazil|Anápolis|netstore tecnologia ltda|
+|16|103.71.160.38|8080|Indonesia|Surabaya|PT. Menaksopal Link Nusantara|
+|17|115.186.138.170|3128|Pakistan|Islamabad|Nayatel (Pvt) Ltd|
+|18|122.54.160.148|8082|Philippines|Magarao|Philippine Long Distance Telephone Co.|
+|19|20.98.234.24|8080|United States|Boydton|Microsoft Corporation|
+|20|165.22.99.36|8017|Singapore|Singapore|DigitalOcean, LLC|
 
 
 
