@@ -13,9 +13,9 @@ Click the file format that you want and copy the URL.
 
 |File|Content|Count|
 |----|-------|-----|
-|[data.txt](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.txt)|`ip_address:port` combined (seperated new line)|157|
-|[data.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.json)|`ip, port`|157|
-|[data-with-geolocation.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data-with-geolocation.json)|`ip, port, geolocation`|157|
+|[data.txt](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.txt)|`ip_address:port` combined (seperated new line)|160|
+|[data.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.json)|`ip, port`|160|
+|[data-with-geolocation.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data-with-geolocation.json)|`ip, port, geolocation`|160|
 
 ## Sources
 
@@ -45,20 +45,20 @@ Click the file format that you want and copy the URL.
 |4|20.235.56.94|8080|India|Chennai|Microsoft Corporation|
 |5|46.70.165.138|5030|United States|Ashburn|Hosted Backbone|
 |6|46.70.177.130|6455|United States|Ashburn|Hosted Backbone|
-|7|20.98.234.24|8080|United States|Boydton|Microsoft Corporation|
-|8|20.235.56.94|8080|India|Chennai|Microsoft Corporation|
-|9|74.50.211.62|8080|Myanmar|Kalemyo|Nine Communications Company Limited|
-|10|187.245.214.244|999|Mexico|Las Margaritas|Mega Cable, S.A. de C.V.|
-|11|54.37.231.212|42313|France|Roubaix|OVH SAS|
-|12|54.37.231.212|42313|France|Roubaix|OVH SAS|
-|13|8.219.97.248|80|Singapore|Singapore|Alibaba Cloud (Singapore) Private Limited|
-|14|173.212.207.102|1214|France|Lauterbourg|Contabo GmbH|
-|15|171.240.119.156|10001|Vietnam|Haiphong|Viettel Corporation|
-|16|186.96.111.214|999|Colombia|Kennedy|TV AZTECA SUCURSAL COLOMBIA|
-|17|182.52.113.109|80|Thailand|Bangkok|TOT Public Company Limited|
-|18|103.189.250.65|8082|Indonesia|Banyuwangi|PT Pandawa Lima Java Network|
-|19|173.212.207.102|1214|France|Lauterbourg|Contabo GmbH|
-|20|103.178.41.46|9291|Indonesia|Purwokerto|PT Cakrawala Media Data|
+|7|151.243.153.157|8118|United States|Seattle|Black Apple|
+|8|20.98.234.24|8080|United States|Boydton|Microsoft Corporation|
+|9|20.235.56.94|8080|India|Chennai|Microsoft Corporation|
+|10|103.15.140.177|44759|Bangladesh|Dhaka|ICC COMMUNICATION|
+|11|173.212.207.102|1214|France|Lauterbourg|Contabo GmbH|
+|12|173.212.207.102|1214|France|Lauterbourg|Contabo GmbH|
+|13|188.132.249.99|8080|Turkey|Kilis|High Speed For Internet Services L.L.C|
+|14|187.245.214.244|999|Mexico|Las Margaritas|Mega Cable, S.A. de C.V.|
+|15|103.189.250.65|8082|Indonesia|Banyuwangi|PT Pandawa Lima Java Network|
+|16|181.78.195.137|999|Ecuador|Naranjito|Ufinet Panama S.A.|
+|17|191.44.91.59|8080|France|Paris|High Speed For Internet Services L.L.C|
+|18|54.37.231.212|42313|France|Roubaix|OVH SAS|
+|19|34.43.46.91|443|United States|Mountain View|Google LLC|
+|20|54.37.231.212|42313|France|Roubaix|OVH SAS|
 
 
 
