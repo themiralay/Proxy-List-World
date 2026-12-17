@@ -4,7 +4,7 @@
 It is a lightweight project that, every 10 minutes, scrapes lots of free-proxy sites, validates if it works, and serves a clean proxy list.
 
 
-> Scraper found **3624** proxies at the latest update. Usable proxies are below.
+> Scraper found **3669** proxies at the latest update. Usable proxies are below.
 
 ## Usage
 
@@ -13,9 +13,9 @@ Click the file format that you want and copy the URL.
 
 |File|Content|Count|
 |----|-------|-----|
-|[data.txt](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.txt)|`ip_address:port` combined (seperated new line)|244|
-|[data.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.json)|`ip, port`|244|
-|[data-with-geolocation.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data-with-geolocation.json)|`ip, port, geolocation`|244|
+|[data.txt](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.txt)|`ip_address:port` combined (seperated new line)|220|
+|[data.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.json)|`ip, port`|220|
+|[data-with-geolocation.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data-with-geolocation.json)|`ip, port, geolocation`|220|
 
 ## Sources
 
@@ -29,7 +29,7 @@ Click the file format that you want and copy the URL.
 |[vpnoverview.com](https://vpnoverview.com/privacy/anonymous-browsing/free-proxy-servers)|0|🚫|
 |[proxyscan.io](https://www.proxyscan.io)|0|🚫|
 |[proxylist.geonode.com](https://proxylist.geonode.com/api/proxy-list?limit=300&page=1&sort_by=lastChecked&sort_type=desc&protocols=http,https)|300|✅|
-|[proxyscrape.com](https://api.proxyscrape.com/v2/?request=displayproxies&protocol=http&timeout=10000&country=all&ssl=all&anonymity=all)|479|✅|
+|[proxyscrape.com](https://api.proxyscrape.com/v2/?request=displayproxies&protocol=http&timeout=10000&country=all&ssl=all&anonymity=all)|524|✅|
 |[github.com/clarketm/proxy-list](https://raw.githubusercontent.com/clarketm/proxy-list/master/proxy-list-raw.txt)|400|✅|
 |[github.com/monosans/proxy-list](https://raw.githubusercontent.com/monosans/proxy-list/main/proxies/http.txt)|835|✅|
 |[github.com/TheSpeedX/PROXY-List](https://raw.githubusercontent.com/TheSpeedX/PROXY-List/master/http.txt)|1584|✅|
@@ -39,26 +39,26 @@ Click the file format that you want and copy the URL.
 
 |#|Ip|Port|Country|City|Internet Service Provider|
 |-|--|----|-------|----|-------------------------|
-|1|47.79.33.142|3128|Japan|Tokyo|Alibaba.com LLC|
+|1|198.199.86.11|3128|United States|North Bergen|DigitalOcean, LLC|
 |2|159.203.61.169|3128|Canada|Toronto|DigitalOcean, LLC|
-|3|198.199.86.11|3128|United States|North Bergen|DigitalOcean, LLC|
-|4|20.98.234.24|8080|United States|Boydton|Microsoft Corporation|
-|5|20.98.234.24|8080|United States|Boydton|Microsoft Corporation|
-|6|46.70.177.130|6455|United States|Ashburn|Hosted Backbone|
-|7|20.235.56.94|8080|India|Chennai|Microsoft Corporation|
-|8|154.201.127.46|8080|India|Noida|Real Time Data Services Private Limited|
-|9|145.220.227.38|8080|The Netherlands|Utrecht|SURFnet III d|
-|10|145.220.227.18|3128|The Netherlands|Utrecht|SURFnet III d|
-|11|45.194.2.104|8080|India|Noida|Infinivan Inc|
-|12|54.37.231.212|42313|France|Roubaix|OVH SAS|
-|13|34.101.229.7|80|Indonesia|Jakarta|Google LLC|
-|14|187.172.50.220|999|Mexico|Mazatlán|Uninet S.A. de C.V.|
-|15|145.220.227.23|3128|The Netherlands|Utrecht|SURFnet III d|
-|16|206.135.47.109|999|Mexico|Los Ramírez|GTT Americas|
-|17|158.140.181.116|8080|Indonesia|South Tangerang|MYREPUBLIC|
-|18|161.22.33.94|999|Venezuela|Caracas|THUNDERNET, C.A|
-|19|153.56.246.169|8080|Turkey|Istanbul|High Speed For Internet Services L.L.C|
-|20|145.220.227.18|3128|The Netherlands|Utrecht|SURFnet III d|
+|3|20.98.234.24|8080|United States|Boydton|Microsoft Corporation|
+|4|20.235.56.94|8080|India|Chennai|Microsoft Corporation|
+|5|46.70.165.138|5030|United States|Ashburn|Hosted Backbone|
+|6|20.98.234.24|8080|United States|Boydton|Microsoft Corporation|
+|7|46.70.177.130|6455|United States|Ashburn|Hosted Backbone|
+|8|179.253.72.49|1080|The Netherlands|Amsterdam|U1 DIGITAL SERVICES LTD|
+|9|145.220.227.13|3128|The Netherlands|Utrecht|SURFnet III d|
+|10|103.153.83.47|8080|Indonesia|Pagar Alam|STREAKY|
+|11|54.37.231.212|42313|France|Roubaix|OVH SAS|
+|12|153.56.246.169|8080|Turkey|Istanbul|High Speed For Internet Services L.L.C|
+|13|119.17.211.204|8080|Vietnam|Hanoi|Netnam Corporation|
+|14|160.25.35.206|8181|Indonesia|Pandeglang|PT AURORA SENTRAL INFORMATIKA|
+|15|165.154.162.73|8888|United States|Los Angeles|UCLOUD INFORMATION TECHNOLOGY (HK) LIMITED|
+|16|103.144.102.239|8181|Indonesia|Jatiwangi|PANDAWANET|
+|17|20.235.56.94|8080|India|Chennai|Microsoft Corporation|
+|18|45.194.90.165|8080|India|Noida|Shanxi Liyun Breeding Co|
+|19|125.25.167.208|80|Thailand|Bangkok|TOT Public Company Limited|
+|20|115.77.235.46|8080|Vietnam|Ho Chi Minh City|Viettel Group|
 
 
 
