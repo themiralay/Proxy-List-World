@@ -4,7 +4,7 @@
 It is a lightweight project that, every 10 minutes, scrapes lots of free-proxy sites, validates if it works, and serves a clean proxy list.
 
 
-> Scraper found **3724** proxies at the latest update. Usable proxies are below.
+> Scraper found **3725** proxies at the latest update. Usable proxies are below.
 
 ## Usage
 
@@ -13,9 +13,9 @@ Click the file format that you want and copy the URL.
 
 |File|Content|Count|
 |----|-------|-----|
-|[data.txt](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.txt)|`ip_address:port` combined (seperated new line)|203|
-|[data.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.json)|`ip, port`|203|
-|[data-with-geolocation.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data-with-geolocation.json)|`ip, port, geolocation`|203|
+|[data.txt](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.txt)|`ip_address:port` combined (seperated new line)|163|
+|[data.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.json)|`ip, port`|163|
+|[data-with-geolocation.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data-with-geolocation.json)|`ip, port, geolocation`|163|
 
 ## Sources
 
@@ -29,7 +29,7 @@ Click the file format that you want and copy the URL.
 |[vpnoverview.com](https://vpnoverview.com/privacy/anonymous-browsing/free-proxy-servers)|0|🚫|
 |[proxyscan.io](https://www.proxyscan.io)|0|🚫|
 |[proxylist.geonode.com](https://proxylist.geonode.com/api/proxy-list?limit=300&page=1&sort_by=lastChecked&sort_type=desc&protocols=http,https)|300|✅|
-|[proxyscrape.com](https://api.proxyscrape.com/v2/?request=displayproxies&protocol=http&timeout=10000&country=all&ssl=all&anonymity=all)|371|✅|
+|[proxyscrape.com](https://api.proxyscrape.com/v2/?request=displayproxies&protocol=http&timeout=10000&country=all&ssl=all&anonymity=all)|372|✅|
 |[github.com/clarketm/proxy-list](https://raw.githubusercontent.com/clarketm/proxy-list/master/proxy-list-raw.txt)|400|✅|
 |[github.com/monosans/proxy-list](https://raw.githubusercontent.com/monosans/proxy-list/main/proxies/http.txt)|690|✅|
 |[github.com/TheSpeedX/PROXY-List](https://raw.githubusercontent.com/TheSpeedX/PROXY-List/master/http.txt)|1937|✅|
@@ -39,26 +39,26 @@ Click the file format that you want and copy the URL.
 
 |#|Ip|Port|Country|City|Internet Service Provider|
 |-|--|----|-------|----|-------------------------|
-|1|159.203.61.169|3128|Canada|Toronto|DigitalOcean, LLC|
+|1|157.66.50.125|1111|Indonesia|Rengasdengklok|PT BARAYA TELEKOMUNIKASI INDONESIA|
 |2|198.199.86.11|3128|United States|North Bergen|DigitalOcean, LLC|
-|3|45.194.90.165|8080|India|Noida|Shanxi Liyun Breeding Co|
-|4|20.98.234.24|8080|United States|Boydton|Microsoft Corporation|
-|5|46.70.165.138|5030|United States|Ashburn|Hosted Backbone|
-|6|102.244.78.61|8085|Cameroon|Garoua|Orange CAM INTERNET|
-|7|149.86.132.179|8085|Türkiye|Selçuklu|Gibirnet Iletisim Hizmetleri Sanayi VE Ticaret Limited Sirketi|
-|8|77.42.95.221|8889|Finland|Helsinki|Hetzner Online GmbH|
-|9|102.244.78.61|8085|Cameroon|Garoua|Orange CAM INTERNET|
-|10|46.70.177.130|6455|United States|Ashburn|Hosted Backbone|
-|11|171.5.20.30|8080|Thailand|Phuket|Advanced Wireless Network Company Limited|
-|12|103.139.98.118|8080|Indonesia|Bandar Lampung|Digital Network Setiawan|
-|13|171.5.20.30|8080|Thailand|Phuket|Advanced Wireless Network Company Limited|
-|14|180.191.229.218|8080|Philippines|Talisay City|Globe Telecom|
-|15|193.33.157.87|8080|Syria|Aleppo|High Speed For Internet Services L.L.C|
-|16|151.243.153.157|8118|United States|Seattle|Black Apple|
-|17|173.212.207.102|1214|France|Lauterbourg|Contabo GmbH|
-|18|145.220.227.38|3128|The Netherlands|Utrecht|SURFnet III d|
-|19|113.53.29.159|80|Thailand|Khwaeng Thung Song Hong|TOT Public Company Limited|
-|20|103.189.231.209|8181|Indonesia|Nempel|PT Media Access Telematika|
+|3|159.203.61.169|3128|Canada|Toronto|DigitalOcean, LLC|
+|4|46.70.165.138|5030|United States|Ashburn|Hosted Backbone|
+|5|46.70.177.130|6455|United States|Ashburn|Hosted Backbone|
+|6|51.38.120.110|10013|Germany|Limburg an der Lahn|OVH SAS|
+|7|102.244.78.61|8084|Cameroon|Garoua|Orange CAM INTERNET|
+|8|102.244.78.61|8084|Cameroon|Garoua|Orange CAM INTERNET|
+|9|102.244.78.61|8084|Cameroon|Garoua|Orange CAM INTERNET|
+|10|182.53.202.229|80|Thailand|Songkhla|TOT Public Company Limited|
+|11|203.2.151.21|8080|Indonesia|Subang|PT BARAYA BARENG SADULUR|
+|12|102.244.78.61|8084|Cameroon|Garoua|Orange CAM INTERNET|
+|13|213.169.33.8|8001|Bulgaria|Sofia|A1 Bulgaria EAD|
+|14|111.95.160.233|8080|Indonesia|South Tangerang|Linknet-Fastnet ASN|
+|15|102.244.78.61|8084|Cameroon|Garoua|Orange CAM INTERNET|
+|16|77.42.95.221|8888|Finland|Helsinki|Hetzner Online GmbH|
+|17|79.98.32.73|8080|Turkey|Adana|High Speed For Internet Services L.L.C|
+|18|43.167.221.153|8080|Japan|Tokyo|Shenzhen Tencent Computer Systems Company Limited|
+|19|20.98.234.24|8080|United States|Boydton|Microsoft Corporation|
+|20|20.235.56.94|8080|India|Chennai|Microsoft Corporation|
 
 
 
