@@ -13,9 +13,9 @@ Click the file format that you want and copy the URL.
 
 |File|Content|Count|
 |----|-------|-----|
-|[data.txt](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.txt)|`ip_address:port` combined (seperated new line)|485|
-|[data.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.json)|`ip, port`|485|
-|[data-with-geolocation.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data-with-geolocation.json)|`ip, port, geolocation`|485|
+|[data.txt](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.txt)|`ip_address:port` combined (seperated new line)|468|
+|[data.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.json)|`ip, port`|468|
+|[data-with-geolocation.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data-with-geolocation.json)|`ip, port, geolocation`|468|
 
 ## Sources
 
@@ -42,23 +42,23 @@ Click the file format that you want and copy the URL.
 |1|203.86.122.227|3128|Hong Kong|Hong Kong|China Telecom Global Limited|
 |2|159.203.61.169|3128|Canada|Toronto|DigitalOcean, LLC|
 |3|198.199.86.11|3128|United States|North Bergen|DigitalOcean, LLC|
-|4|139.135.182.132|8081|Philippines|Santo Tomas|ComClark Network & Technology Corp|
-|5|20.235.56.94|8080|India|Chennai|Microsoft Corporation|
-|6|20.98.234.24|8080|United States|Boydton|Microsoft Corporation|
-|7|74.62.179.122|8080|United States|Anaheim|Charter Communications Inc|
-|8|20.235.56.94|8080|India|Chennai|Microsoft Corporation|
-|9|122.52.202.231|8080|Philippines|Mandaluyong|Philippine Long Distance Telephone Co.|
-|10|103.131.18.198|8080|Indonesia|Weleri|PT Global Media Data Prima|
-|11|171.5.20.30|8080|Thailand|Phuket|Advanced Wireless Network Company Limited|
-|12|177.234.217.84|999|Ecuador|Quito|Ufinet Panama S.A.|
-|13|49.48.84.198|8080|Thailand|Nakhon Ratchasima|Advanced Wireless Network Company Limited|
-|14|37.221.202.30|8080|Kazakhstan|Urzhar|Obit Telecommunications|
-|15|103.48.68.6|82|India|Hyderabad|Country Online Services PVT LTD|
-|16|202.142.159.71|8080|Pakistan|Karachi|Gerrys Information Technology (PVT) Ltd|
-|17|182.52.113.84|8080|Thailand|Bangkok|TOT Public Company Limited|
-|18|103.149.239.42|8080|Indonesia|Mojokerto|PT BITNIAGA CIPTA GEMILANG|
-|19|103.156.17.253|8085|Indonesia|Indramayu|RSTNET|
-|20|148.224.14.195|999|Mexico|Uruapan|Jorge Luis Torres Fernandez|
+|4|20.235.56.94|8080|India|Chennai|Microsoft Corporation|
+|5|113.53.29.159|8080|Thailand|Khwaeng Thung Song Hong|TOT Public Company Limited|
+|6|171.5.20.30|8080|Thailand|Phuket|Advanced Wireless Network Company Limited|
+|7|20.98.234.24|8080|United States|Boydton|Microsoft Corporation|
+|8|1.20.178.200|8080|Thailand|Pattaya|TOT Public Company Limited|
+|9|34.96.238.40|8080|Hong Kong|Hong Kong|Google LLC|
+|10|20.235.56.94|8080|India|Chennai|Microsoft Corporation|
+|11|170.244.91.1|999|Venezuela|San Francisco de Yare|WELLCOMM TECNOLOGÍA, C.A.|
+|12|1.20.101.32|8080|Thailand|Phibun Mangsahan|TOT Public Company Limited|
+|13|177.234.192.15|999|Ecuador|Durán|Ufinet Panama S.A.|
+|14|116.212.151.190|8080|Cambodia|Phnom Penh|MekongNet|
+|15|87.76.138.220|8080|Turkey|Kilis|High Speed For Internet Services L.L.C|
+|16|103.66.12.225|8080|India|Gopālasamudram|Alacriy Net System Service Private Limited|
+|17|190.43.92.37|3128|Peru|Tacna|Telefonica Del Peru|
+|18|201.7.31.179|8080|Turkey|Adana|High Speed For Internet Services L.L.C|
+|19|182.252.89.130|8080|Bangladesh|Dhaka|Agni Systems Limited|
+|20|49.151.22.201|8080|Philippines|Baguio City|Philippine Long Distance Telephone Co.|
 
 
 
