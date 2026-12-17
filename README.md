@@ -13,9 +13,9 @@ Click the file format that you want and copy the URL.
 
 |File|Content|Count|
 |----|-------|-----|
-|[data.txt](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.txt)|`ip_address:port` combined (seperated new line)|211|
-|[data.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.json)|`ip, port`|211|
-|[data-with-geolocation.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data-with-geolocation.json)|`ip, port, geolocation`|211|
+|[data.txt](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.txt)|`ip_address:port` combined (seperated new line)|251|
+|[data.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.json)|`ip, port`|251|
+|[data-with-geolocation.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data-with-geolocation.json)|`ip, port, geolocation`|251|
 
 ## Sources
 
@@ -41,24 +41,24 @@ Click the file format that you want and copy the URL.
 |-|--|----|-------|----|-------------------------|
 |1|159.203.61.169|3128|Canada|Toronto|DigitalOcean, LLC|
 |2|198.199.86.11|3128|United States|North Bergen|DigitalOcean, LLC|
-|3|165.154.7.156|8888|Hong Kong|Hong Kong|UCLOUD INFORMATION TECHNOLOGY (HK) LIMITED|
-|4|20.235.56.94|8080|India|Chennai|Microsoft Corporation|
+|3|20.235.56.94|8080|India|Chennai|Microsoft Corporation|
+|4|165.154.7.156|8888|Hong Kong|Hong Kong|UCLOUD INFORMATION TECHNOLOGY (HK) LIMITED|
 |5|20.98.234.24|8080|United States|Boydton|Microsoft Corporation|
 |6|20.235.56.94|8080|India|Chennai|Microsoft Corporation|
 |7|46.70.177.130|6455|United States|Ashburn|Hosted Backbone|
 |8|20.98.234.24|8080|United States|Boydton|Microsoft Corporation|
-|9|145.220.227.23|1081|The Netherlands|Utrecht|SURFnet III d|
-|10|157.15.186.71|8080|Indonesia|Situbondo|HAPPYINET|
-|11|145.220.227.18|1081|The Netherlands|Utrecht|SURFnet III d|
-|12|188.119.98.126|9999|Czechia|Uherské Hradiště|O2 Czech Republic, a.s.|
-|13|20.33.10.79|9443|South Africa|Johannesburg|Microsoft Corporation|
-|14|202.125.155.121|8080|Pakistan|Kharian|Micronet|
-|15|173.212.207.102|1214|France|Lauterbourg|Contabo GmbH|
-|16|38.49.138.202|999|Mexico|Pachuquilla|IENTC S de RL de CV|
-|17|38.49.152.198|999|Mexico|Rancho Nuevo|IENTC S de RL de CV|
-|18|46.70.165.138|5030|United States|Ashburn|Hosted Backbone|
-|19|138.121.113.179|999|Argentina|Formosa|Refsa Telecomunicaciones|
-|20|165.154.162.73|8888|United States|Los Angeles|UCLOUD INFORMATION TECHNOLOGY (HK) LIMITED|
+|9|145.220.227.18|3128|The Netherlands|Utrecht|SURFnet III d|
+|10|145.220.227.23|1081|The Netherlands|Utrecht|SURFnet III d|
+|11|118.179.179.110|8080|Bangladesh|Dhaka|AmberIT Limited|
+|12|125.25.167.208|80|Thailand|Bangkok|TOT Public Company Limited|
+|13|181.176.2.246|8443|Peru|San Francisco De Borja|VIETTEL PERÚ S.A.C.|
+|14|181.78.1.230|999|Colombia|Bogotá|Ufinet Panama S.A.|
+|15|79.98.32.68|8080|Turkey|Adana|High Speed For Internet Services L.L.C|
+|16|46.70.165.138|5030|United States|Ashburn|Hosted Backbone|
+|17|154.201.127.198|8080|India|Noida|Real Time Data Services Private Limited|
+|18|145.220.227.23|1081|The Netherlands|Utrecht|SURFnet III d|
+|19|49.146.131.31|5050|Philippines|Bacolod City|Philippine Long Distance Telephone Co.|
+|20|103.155.196.183|8080|Indonesia|Sukabumi|JEMBATANDATA|
 
 
 
