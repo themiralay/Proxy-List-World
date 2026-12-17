@@ -4,7 +4,7 @@
 It is a lightweight project that, every 10 minutes, scrapes lots of free-proxy sites, validates if it works, and serves a clean proxy list.
 
 
-> Scraper found **4298** proxies at the latest update. Usable proxies are below.
+> Scraper found **4293** proxies at the latest update. Usable proxies are below.
 
 ## Usage
 
@@ -13,9 +13,9 @@ Click the file format that you want and copy the URL.
 
 |File|Content|Count|
 |----|-------|-----|
-|[data.txt](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.txt)|`ip_address:port` combined (seperated new line)|265|
-|[data.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.json)|`ip, port`|265|
-|[data-with-geolocation.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data-with-geolocation.json)|`ip, port, geolocation`|265|
+|[data.txt](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.txt)|`ip_address:port` combined (seperated new line)|245|
+|[data.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.json)|`ip, port`|245|
+|[data-with-geolocation.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data-with-geolocation.json)|`ip, port, geolocation`|245|
 
 ## Sources
 
@@ -29,7 +29,7 @@ Click the file format that you want and copy the URL.
 |[vpnoverview.com](https://vpnoverview.com/privacy/anonymous-browsing/free-proxy-servers)|0|🚫|
 |[proxyscan.io](https://www.proxyscan.io)|0|🚫|
 |[proxylist.geonode.com](https://proxylist.geonode.com/api/proxy-list?limit=300&page=1&sort_by=lastChecked&sort_type=desc&protocols=http,https)|300|✅|
-|[proxyscrape.com](https://api.proxyscrape.com/v2/?request=displayproxies&protocol=http&timeout=10000&country=all&ssl=all&anonymity=all)|442|✅|
+|[proxyscrape.com](https://api.proxyscrape.com/v2/?request=displayproxies&protocol=http&timeout=10000&country=all&ssl=all&anonymity=all)|437|✅|
 |[github.com/clarketm/proxy-list](https://raw.githubusercontent.com/clarketm/proxy-list/master/proxy-list-raw.txt)|400|✅|
 |[github.com/monosans/proxy-list](https://raw.githubusercontent.com/monosans/proxy-list/main/proxies/http.txt)|741|✅|
 |[github.com/TheSpeedX/PROXY-List](https://raw.githubusercontent.com/TheSpeedX/PROXY-List/master/http.txt)|2389|✅|
@@ -41,24 +41,24 @@ Click the file format that you want and copy the URL.
 |-|--|----|-------|----|-------------------------|
 |1|159.203.61.169|3128|Canada|Toronto|DigitalOcean, LLC|
 |2|198.199.86.11|3128|United States|North Bergen|DigitalOcean, LLC|
-|3|20.98.234.24|8080|United States|Boydton|Microsoft Corporation|
-|4|46.70.165.138|5030|United States|Ashburn|Hosted Backbone|
-|5|46.70.177.130|6455|United States|Ashburn|Hosted Backbone|
-|6|45.194.2.104|8080|India|Noida|Infinivan Inc|
-|7|204.168.225.55|8888|Finland|Helsinki|Hetzner Online GmbH|
-|8|20.235.56.94|8080|India|Chennai|Microsoft Corporation|
-|9|165.154.162.73|8888|United States|Los Angeles|UCLOUD INFORMATION TECHNOLOGY (HK) LIMITED|
-|10|111.119.162.248|10907|Pakistan|Tando Adam|Connect Communication|
-|11|102.244.78.61|8089|Cameroon|Garoua|Orange CAM INTERNET|
-|12|45.190.184.105|8080|Honduras|Tegucigalpa|Ufinet Panama S.A.|
-|13|187.245.214.245|999|Mexico|Las Margaritas|Mega Cable, S.A. de C.V.|
-|14|157.66.239.17|8080|Indonesia|Ponorogo|ADILINKINA|
-|15|145.220.227.18|1081|The Netherlands|Utrecht|SURFnet III d|
-|16|200.70.35.2|8080|Argentina|Buenos Aires|Telefonica de Argentina|
-|17|8.219.97.248|80|Singapore|Singapore|Alibaba Cloud (Singapore) Private Limited|
-|18|200.110.218.12|999|Argentina|Guernica|CPS|
-|19|107.191.40.150|2011|United States|Piscataway|The Constant Company|
-|20|45.194.90.165|8080|India|Noida|Shanxi Liyun Breeding Co|
+|3|165.154.7.156|8888|Hong Kong|Hong Kong|UCLOUD INFORMATION TECHNOLOGY (HK) LIMITED|
+|4|20.235.56.94|8080|India|Chennai|Microsoft Corporation|
+|5|20.98.234.24|8080|United States|Boydton|Microsoft Corporation|
+|6|46.70.177.130|6455|United States|Ashburn|Hosted Backbone|
+|7|138.2.217.100|8888|United States|Ashburn|Oracle Corporation|
+|8|165.154.162.73|8888|United States|Los Angeles|UCLOUD INFORMATION TECHNOLOGY (HK) LIMITED|
+|9|126.209.3.199|5050|Philippines|Marawi City|Infinivan Incorporated|
+|10|180.191.140.185|8082|Philippines|Pasig|Globe Telecom|
+|11|182.52.149.42|80|Thailand|Bangkok|TOT Public Company Limited|
+|12|187.190.58.152|8081|Mexico|Culiacán|TOTAL PLAY TELECOMUNICACIONES, S.A.P.I. DE C.V.|
+|13|177.234.217.235|999|Ecuador|Quito|Ufinet Panama S.A.|
+|14|171.5.20.30|8080|Thailand|Phuket|Advanced Wireless Network Company Limited|
+|15|46.70.165.138|5030|United States|Ashburn|Hosted Backbone|
+|16|45.194.2.104|8080|India|Noida|Infinivan Inc|
+|17|145.220.227.23|3128|The Netherlands|Utrecht|SURFnet III d|
+|18|204.168.225.55|8888|Finland|Helsinki|Hetzner Online GmbH|
+|19|111.119.162.248|10904|Pakistan|Tando Adam|Connect Communication|
+|20|109.172.80.158|443|The Netherlands|Rotterdam|RACKTECH CO., LTD.|
 
 
 
