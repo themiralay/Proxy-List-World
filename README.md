@@ -13,9 +13,9 @@ Click the file format that you want and copy the URL.
 
 |File|Content|Count|
 |----|-------|-----|
-|[data.txt](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.txt)|`ip_address:port` combined (seperated new line)|209|
-|[data.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.json)|`ip, port`|209|
-|[data-with-geolocation.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data-with-geolocation.json)|`ip, port, geolocation`|209|
+|[data.txt](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.txt)|`ip_address:port` combined (seperated new line)|195|
+|[data.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.json)|`ip, port`|195|
+|[data-with-geolocation.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data-with-geolocation.json)|`ip, port, geolocation`|195|
 
 ## Sources
 
@@ -42,23 +42,23 @@ Click the file format that you want and copy the URL.
 |1|198.199.86.11|3128|United States|North Bergen|DigitalOcean, LLC|
 |2|159.203.61.169|3128|Canada|Toronto|DigitalOcean, LLC|
 |3|20.98.234.24|8080|United States|Boydton|Microsoft Corporation|
-|4|34.43.46.91|80|United States|Mountain View|Google LLC|
-|5|145.220.227.38|1080|The Netherlands|Utrecht|SURFnet III d|
-|6|145.220.227.18|1080|The Netherlands|Utrecht|SURFnet III d|
+|4|34.43.46.91|443|United States|Mountain View|Google LLC|
+|5|145.220.227.38|8080|The Netherlands|Utrecht|SURFnet III d|
+|6|145.220.227.18|3128|The Netherlands|Utrecht|SURFnet III d|
 |7|134.209.92.170|2244|The Netherlands|Amsterdam|DigitalOcean, LLC|
-|8|103.66.62.125|8080|Indonesia|Bangko|PT Buana Visualnet Sentra|
-|9|110.76.147.157|8080|Indonesia|Kutoarjo|PT Pika Media Komunika|
-|10|102.244.78.61|8084|Cameroon|Garoua|Orange CAM INTERNET|
+|8|54.37.231.212|42313|France|Roubaix|OVH SAS|
+|9|165.154.162.73|8888|United States|Los Angeles|UCLOUD INFORMATION TECHNOLOGY (HK) LIMITED|
+|10|187.172.50.220|999|Mexico|Mazatlán|Uninet S.A. de C.V.|
 |11|102.244.78.61|8084|Cameroon|Garoua|Orange CAM INTERNET|
-|12|201.48.246.21|3128|Brazil|Araguari|ALGAR TELECOM S/A|
-|13|102.0.27.66|8080|Kenya|Nairobi|Airtel KE Mobile & Fixed Internet|
-|14|54.37.231.212|42313|France|Roubaix|OVH SAS|
-|15|202.152.134.202|8071|Indonesia|Yogyakarta|PT Jembatan Citra Nusantara|
-|16|158.180.35.21|8888|Germany|Frankfurt am Main|Oracle Corporation|
-|17|43.161.236.252|8888|Hong Kong|Hong Kong|Aceville Pte.ltd|
-|18|138.0.143.120|8080|Brazil|Valparaíso|F.B. BABETO ME|
-|19|49.156.39.10|8080|Cambodia|Phnom Penh|WiCAM Corporation Ltd.|
-|20|20.235.56.94|8080|India|Chennai|Microsoft Corporation|
+|12|177.93.48.137|999|Colombia|Pore|TV AZTECA SUCURSAL COLOMBIA|
+|13|206.135.47.106|999|Mexico|Los Ramírez|GTT Americas|
+|14|43.251.215.2|8080|India|New Delhi|World Phone Infrastructure services private ltd|
+|15|158.180.35.21|8888|Germany|Frankfurt am Main|Oracle Corporation|
+|16|46.10.209.230|8080|Bulgaria|Sofia|BTC-BROADBAND|
+|17|49.156.39.10|8080|Cambodia|Phnom Penh|WiCAM Corporation Ltd.|
+|18|201.48.246.21|3128|Brazil|Araguari|ALGAR TELECOM S/A|
+|19|20.235.56.94|8080|India|Chennai|Microsoft Corporation|
+|20|173.212.207.102|1214|France|Lauterbourg|Contabo GmbH|
 
 
 
