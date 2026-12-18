@@ -13,9 +13,9 @@ Click the file format that you want and copy the URL.
 
 |File|Content|Count|
 |----|-------|-----|
-|[data.txt](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.txt)|`ip_address:port` combined (seperated new line)|254|
-|[data.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.json)|`ip, port`|254|
-|[data-with-geolocation.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data-with-geolocation.json)|`ip, port, geolocation`|254|
+|[data.txt](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.txt)|`ip_address:port` combined (seperated new line)|252|
+|[data.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.json)|`ip, port`|252|
+|[data-with-geolocation.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data-with-geolocation.json)|`ip, port, geolocation`|252|
 
 ## Sources
 
@@ -39,26 +39,26 @@ Click the file format that you want and copy the URL.
 
 |#|Ip|Port|Country|City|Internet Service Provider|
 |-|--|----|-------|----|-------------------------|
-|1|198.199.86.11|3128|United States|North Bergen|DigitalOcean, LLC|
-|2|159.203.61.169|3128|Canada|Toronto|DigitalOcean, LLC|
-|3|118.33.124.132|58857|South Korea|Yongsan-gu|Korea Telecom|
-|4|179.253.72.49|1080|The Netherlands|Amsterdam|U1 DIGITAL SERVICES LTD|
-|5|102.244.78.61|8086|Cameroon|Garoua|Orange CAM INTERNET|
+|1|43.167.221.153|8080|Japan|Tokyo|Shenzhen Tencent Computer Systems Company Limited|
+|2|198.199.86.11|3128|United States|North Bergen|DigitalOcean, LLC|
+|3|159.203.61.169|3128|Canada|Toronto|DigitalOcean, LLC|
+|4|165.154.162.73|8888|United States|Los Angeles|UCLOUD INFORMATION TECHNOLOGY (HK) LIMITED|
+|5|34.105.252.3|3128|United Kingdom|London|Google LLC|
 |6|102.244.78.61|8086|Cameroon|Garoua|Orange CAM INTERNET|
-|7|102.244.78.61|8086|Cameroon|Garoua|Orange CAM INTERNET|
-|8|102.244.78.61|8086|Cameroon|Garoua|Orange CAM INTERNET|
-|9|173.212.207.102|1214|France|Lauterbourg|Contabo GmbH|
-|10|196.251.222.162|8103|South Africa|Brits|Info-Gro (PTY) Ltd|
-|11|195.158.8.123|3128|Uzbekistan|Tashkent|"Uzbektelekom" Joint Stock Company|
-|12|54.37.231.212|42313|France|Roubaix|OVH SAS|
-|13|34.43.46.91|443|United States|Mountain View|Google LLC|
-|14|180.125.216.109|8118|China|Nanjing|China Telecom|
-|15|34.43.46.91|443|United States|Mountain View|Google LLC|
-|16|20.235.56.94|8080|India|Chennai|Microsoft Corporation|
-|17|38.158.83.241|999|Peru|Arequipa|Fiberred SAC|
-|18|125.25.167.199|80|Thailand|Bangkok|TOT Public Company Limited|
-|19|209.97.204.27|8080|Canada|Kelowna|Hut 8 Mining Corp.|
-|20|20.98.234.24|8080|United States|Boydton|Microsoft Corporation|
+|7|54.37.231.212|42313|France|Roubaix|OVH SAS|
+|8|34.43.46.91|443|United States|Mountain View|Google LLC|
+|9|102.244.78.61|8086|Cameroon|Garoua|Orange CAM INTERNET|
+|10|195.158.8.123|3128|Uzbekistan|Tashkent|"Uzbektelekom" Joint Stock Company|
+|11|102.244.78.61|8086|Cameroon|Garoua|Orange CAM INTERNET|
+|12|102.244.78.61|8086|Cameroon|Garoua|Orange CAM INTERNET|
+|13|201.4.69.19|8080|Turkey|Kilis|High Speed For Internet Services L.L.C|
+|14|34.43.46.91|443|United States|Mountain View|Google LLC|
+|15|20.235.56.94|8080|India|Chennai|Microsoft Corporation|
+|16|110.232.92.49|8080|Indonesia|Bandung|PT. Media Antar Nusa|
+|17|187.172.50.220|999|Mexico|Mazatlán|Uninet S.A. de C.V.|
+|18|20.98.234.24|8080|United States|Boydton|Microsoft Corporation|
+|19|173.212.207.102|1214|France|Lauterbourg|Contabo GmbH|
+|20|46.70.165.138|5030|United States|Ashburn|Hosted Backbone|
 
 
 
