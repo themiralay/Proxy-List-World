@@ -13,9 +13,9 @@ Click the file format that you want and copy the URL.
 
 |File|Content|Count|
 |----|-------|-----|
-|[data.txt](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.txt)|`ip_address:port` combined (seperated new line)|232|
-|[data.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.json)|`ip, port`|232|
-|[data-with-geolocation.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data-with-geolocation.json)|`ip, port, geolocation`|232|
+|[data.txt](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.txt)|`ip_address:port` combined (seperated new line)|213|
+|[data.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.json)|`ip, port`|213|
+|[data-with-geolocation.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data-with-geolocation.json)|`ip, port, geolocation`|213|
 
 ## Sources
 
@@ -42,23 +42,23 @@ Click the file format that you want and copy the URL.
 |1|198.199.86.11|3128|United States|North Bergen|DigitalOcean, LLC|
 |2|159.203.61.169|3128|Canada|Toronto|DigitalOcean, LLC|
 |3|46.70.165.138|5030|United States|Ashburn|Hosted Backbone|
-|4|20.235.56.94|8080|India|Chennai|Microsoft Corporation|
-|5|20.98.234.24|8080|United States|Boydton|Microsoft Corporation|
+|4|20.98.234.24|8080|United States|Boydton|Microsoft Corporation|
+|5|145.220.227.13|1080|The Netherlands|Utrecht|SURFnet III d|
 |6|145.220.227.23|8080|The Netherlands|Utrecht|SURFnet III d|
-|7|145.220.227.13|1080|The Netherlands|Utrecht|SURFnet III d|
-|8|37.59.138.176|8080|Spain|Madrid|OVH SAS|
-|9|34.43.46.91|80|United States|Mountain View|Google LLC|
-|10|46.70.177.130|6455|United States|Ashburn|Hosted Backbone|
-|11|43.249.227.186|83|India|Hyderabad|Pioneer Elabs Ltd.|
-|12|87.106.70.153|8118|Germany|Berlin|IONOS SE|
-|13|1.10.185.111|8080|Thailand|Bangkok|TOT Public Company Limited|
-|14|89.43.133.122|8080|Syria|Ḩīsh|High Speed For Internet Services L.L.C|
-|15|157.66.236.209|1111|Indonesia|Kediri|PT DHAHA PRIMA NET|
-|16|176.202.16.185|8080|Qatar|Doha|Ooredoo Q.S.C.|
-|17|187.172.50.220|999|Mexico|Mazatlán|Uninet S.A. de C.V.|
-|18|46.70.177.161|8080|United States|Ashburn|Hosted Backbone|
-|19|45.194.90.225|8080|India|Noida|Shanxi Liyun Breeding Co|
-|20|182.160.127.29|12331|Bangladesh|Dhaka|Aamra Networks Limited|
+|7|20.235.56.94|8080|India|Chennai|Microsoft Corporation|
+|8|165.154.162.73|8888|United States|Los Angeles|UCLOUD INFORMATION TECHNOLOGY (HK) LIMITED|
+|9|46.70.177.130|6455|United States|Ashburn|Hosted Backbone|
+|10|87.106.70.153|8118|Germany|Berlin|IONOS SE|
+|11|77.42.95.221|8888|Finland|Helsinki|Hetzner Online GmbH|
+|12|177.234.217.43|999|Ecuador|Quito|Ufinet Panama S.A.|
+|13|34.43.46.91|443|United States|Mountain View|Google LLC|
+|14|46.70.177.161|8080|United States|Ashburn|Hosted Backbone|
+|15|145.220.227.18|8080|The Netherlands|Utrecht|SURFnet III d|
+|16|187.172.50.220|999|Mexico|Mazatlán|Uninet S.A. de C.V.|
+|17|111.119.162.248|10909|Pakistan|Tando Adam|Connect Communication|
+|18|102.244.78.61|8090|Cameroon|Garoua|Orange CAM INTERNET|
+|19|102.244.78.61|8090|Cameroon|Garoua|Orange CAM INTERNET|
+|20|180.191.235.27|5050|Philippines|Davao City|Globe Telecom|
 
 
 
