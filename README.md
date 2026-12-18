@@ -13,9 +13,9 @@ Click the file format that you want and copy the URL.
 
 |File|Content|Count|
 |----|-------|-----|
-|[data.txt](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.txt)|`ip_address:port` combined (seperated new line)|664|
-|[data.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.json)|`ip, port`|664|
-|[data-with-geolocation.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data-with-geolocation.json)|`ip, port, geolocation`|664|
+|[data.txt](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.txt)|`ip_address:port` combined (seperated new line)|487|
+|[data.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.json)|`ip, port`|487|
+|[data-with-geolocation.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data-with-geolocation.json)|`ip, port, geolocation`|487|
 
 ## Sources
 
@@ -41,24 +41,24 @@ Click the file format that you want and copy the URL.
 |-|--|----|-------|----|-------------------------|
 |1|203.86.122.227|3128|Hong Kong|Hong Kong|China Telecom Global Limited|
 |2|159.203.61.169|3128|Canada|Toronto|DigitalOcean, LLC|
-|3|165.154.7.156|8888|Hong Kong|Hong Kong|UCLOUD INFORMATION TECHNOLOGY (HK) LIMITED|
-|4|198.199.86.11|3128|United States|North Bergen|DigitalOcean, LLC|
-|5|182.52.136.68|80|Thailand|Bangkok|TOT Public Company Limited|
-|6|38.103.250.204|8080|Indonesia|Kudus|PT Erajaya Telco Indonesia / Eratel /Eratelindo|
-|7|171.5.20.30|8080|Thailand|Phuket|Advanced Wireless Network Company Limited|
-|8|20.98.234.24|8080|United States|Boydton|Microsoft Corporation|
-|9|20.235.56.94|8080|India|Chennai|Microsoft Corporation|
-|10|43.167.221.153|8080|Japan|Tokyo|Shenzhen Tencent Computer Systems Company Limited|
-|11|103.124.136.70|8080|Indonesia|Subang|Global Media Data Prima|
-|12|112.202.47.34|3128|Philippines|Santa Barbara|Philippine Long Distance Telephone Co.|
-|13|157.66.239.17|8080|Indonesia|Ponorogo|ADILINKINA|
-|14|34.105.252.3|3128|United Kingdom|London|Google LLC|
-|15|157.15.0.144|8112|Indonesia|Ngawi|Gopalnet|
-|16|160.187.174.239|8080|Indonesia|Deli Serdang|PT Netindo Persada Nusantara|
-|17|187.172.50.220|999|Mexico|Mazatlán|Uninet S.A. de C.V.|
-|18|81.168.119.85|5443|United Kingdom|Maidenhead|Iomart Cloud Services Limited|
-|19|203.99.183.197|3128|Pakistan|Islamabad|Pakistan Telecommuication company limited|
-|20|113.53.29.143|443|Thailand|Khwaeng Thung Song Hong|TOT Public Company Limited|
+|3|8.219.97.248|80|Singapore|Singapore|Alibaba Cloud (Singapore) Private Limited|
+|4|20.98.234.24|8080|United States|Boydton|Microsoft Corporation|
+|5|20.235.56.94|8080|India|Chennai|Microsoft Corporation|
+|6|198.199.86.11|3128|United States|North Bergen|DigitalOcean, LLC|
+|7|165.154.7.156|8888|Hong Kong|Hong Kong|UCLOUD INFORMATION TECHNOLOGY (HK) LIMITED|
+|8|34.105.252.3|3128|United Kingdom|London|Google LLC|
+|9|54.37.231.212|42313|France|Roubaix|OVH SAS|
+|10|38.58.117.201|8080|Indonesia|Batam|PT Lintas Jaringan Nusantara|
+|11|43.167.221.153|8080|Japan|Tokyo|Shenzhen Tencent Computer Systems Company Limited|
+|12|103.124.136.70|8080|Indonesia|Subang|Global Media Data Prima|
+|13|187.172.50.220|999|Mexico|Mazatlán|Uninet S.A. de C.V.|
+|14|180.180.156.74|80|Thailand|Khwaeng Thung Song Hong|TOT Public Company Limited|
+|15|157.66.239.17|8080|Indonesia|Ponorogo|ADILINKINA|
+|16|27.74.247.173|8080|Vietnam|Ho Chi Minh City|Newass2011xDSLHN|
+|17|180.180.156.126|80|Thailand|Khwaeng Thung Song Hong|TOT Public Company Limited|
+|18|187.172.50.220|999|Mexico|Mazatlán|Uninet S.A. de C.V.|
+|19|103.28.120.82|8080|Bangladesh|Hāthazāri|Bangladesh Research and Education Network (BdREN)|
+|20|203.99.183.197|3128|Pakistan|Islamabad|Pakistan Telecommuication company limited|
 
 
 
