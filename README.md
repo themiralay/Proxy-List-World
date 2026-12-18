@@ -13,9 +13,9 @@ Click the file format that you want and copy the URL.
 
 |File|Content|Count|
 |----|-------|-----|
-|[data.txt](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.txt)|`ip_address:port` combined (seperated new line)|327|
-|[data.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.json)|`ip, port`|327|
-|[data-with-geolocation.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data-with-geolocation.json)|`ip, port, geolocation`|327|
+|[data.txt](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.txt)|`ip_address:port` combined (seperated new line)|465|
+|[data.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.json)|`ip, port`|465|
+|[data-with-geolocation.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data-with-geolocation.json)|`ip, port, geolocation`|465|
 
 ## Sources
 
@@ -39,26 +39,26 @@ Click the file format that you want and copy the URL.
 
 |#|Ip|Port|Country|City|Internet Service Provider|
 |-|--|----|-------|----|-------------------------|
-|1|159.203.61.169|3128|Canada|Toronto|DigitalOcean, LLC|
-|2|198.199.86.11|3128|United States|North Bergen|DigitalOcean, LLC|
-|3|20.98.234.24|8080|United States|Boydton|Microsoft Corporation|
+|1|198.199.86.11|3128|United States|North Bergen|DigitalOcean, LLC|
+|2|159.203.61.169|3128|Canada|Toronto|DigitalOcean, LLC|
+|3|203.86.122.227|3128|Hong Kong|Hong Kong|China Telecom Global Limited|
 |4|20.235.56.94|8080|India|Chennai|Microsoft Corporation|
-|5|46.70.177.161|8080|United States|Ashburn|Hosted Backbone|
-|6|20.235.56.94|8080|India|Chennai|Microsoft Corporation|
-|7|46.70.165.138|5030|United States|Ashburn|Hosted Backbone|
-|8|145.220.227.25|1080|The Netherlands|Utrecht|SURFnet III d|
-|9|49.147.98.150|5050|Philippines|Bacolod City|Philippine Long Distance Telephone Co.|
-|10|91.107.186.23|8081|Germany|Frankfurt Am Main|Hetzner Online AG|
-|11|41.33.173.84|8080|Egypt|Cairo|TE Data|
-|12|145.220.227.23|8080|The Netherlands|Utrecht|SURFnet III d|
-|13|126.209.112.164|8082|Philippines|Hinapalanan|Infinivan Incorporated|
-|14|210.23.184.223|8082|Philippines|Manila|Pacific Internet Philippines, Inc.|
-|15|113.53.29.245|80|Thailand|Khwaeng Thung Song Hong|TOT Public Company Limited|
-|16|46.70.177.130|6455|United States|Ashburn|Hosted Backbone|
-|17|173.212.207.102|1214|France|Lauterbourg|Contabo GmbH|
-|18|163.223.117.201|7777|Indonesia|Kuningan|PT Signall Network Nusantara|
-|19|103.19.59.186|8080|Indonesia|Banyuwangi|BITSNET|
-|20|145.220.227.13|1080|The Netherlands|Utrecht|SURFnet III d|
+|5|20.98.234.24|8080|United States|Boydton|Microsoft Corporation|
+|6|8.219.97.248|80|Singapore|Singapore|Alibaba Cloud (Singapore) Private Limited|
+|7|46.70.177.161|8080|United States|Ashburn|Hosted Backbone|
+|8|20.235.56.94|8080|India|Chennai|Microsoft Corporation|
+|9|145.220.227.25|1080|The Netherlands|Utrecht|SURFnet III d|
+|10|46.70.165.138|5030|United States|Ashburn|Hosted Backbone|
+|11|15.204.129.229|8080|United States|Reston|OVH SAS|
+|12|154.201.127.46|8080|India|Noida|Real Time Data Services Private Limited|
+|13|206.135.12.154|999|Mexico|Ciudad Manuel Doblado|GTT Americas|
+|14|38.7.17.82|999|Mexico|Ururuta|Internet Telefonia Y TV De Michoacan SA De CV|
+|15|126.209.112.164|8082|Philippines|Hinapalanan|Infinivan Incorporated|
+|16|145.220.227.23|8080|The Netherlands|Utrecht|SURFnet III d|
+|17|185.225.43.28|8085|Syria|Shaykh Miskīn|sy-samaweb|
+|18|182.52.136.62|80|Thailand|Bangkok|TOT Public Company Limited|
+|19|92.241.108.185|8080|Russia|Smolensk|Smoltelecom Ltd|
+|20|46.70.177.130|6455|United States|Ashburn|Hosted Backbone|
 
 
 
