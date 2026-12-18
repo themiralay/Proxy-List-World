@@ -13,9 +13,9 @@ Click the file format that you want and copy the URL.
 
 |File|Content|Count|
 |----|-------|-----|
-|[data.txt](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.txt)|`ip_address:port` combined (seperated new line)|931|
-|[data.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.json)|`ip, port`|931|
-|[data-with-geolocation.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data-with-geolocation.json)|`ip, port, geolocation`|931|
+|[data.txt](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.txt)|`ip_address:port` combined (seperated new line)|454|
+|[data.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.json)|`ip, port`|454|
+|[data-with-geolocation.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data-with-geolocation.json)|`ip, port, geolocation`|454|
 
 ## Sources
 
@@ -39,26 +39,26 @@ Click the file format that you want and copy the URL.
 
 |#|Ip|Port|Country|City|Internet Service Provider|
 |-|--|----|-------|----|-------------------------|
-|1|159.203.61.169|3128|Canada|Toronto|DigitalOcean, LLC|
-|2|198.199.86.11|3128|United States|North Bergen|DigitalOcean, LLC|
-|3|163.223.117.211|7777|Indonesia|Kuningan|PT Signall Network Nusantara|
-|4|103.120.40.122|8080|Indonesia|Karangbaru|PT Aceh Digital Fenam|
-|5|175.29.174.122|8080|Bangladesh|Dhaka|Access Telecom (BD) Ltd|
-|6|124.107.170.40|8080|Philippines|Marikina City|Philippine Long Distance Telephone Co.|
-|7|165.101.43.181|8080|Indonesia|Panaragan|PT Lintas Jaringan Nusantara|
-|8|36.93.92.250|8080|Indonesia|West Jakarta|Telekomunikasi Indonesia|
-|9|49.151.180.194|8082|Philippines|Clark Freeport Zone|Philippine Long Distance Telephone Co.|
-|10|203.190.46.158|1111|Indonesia|Sewon|PT Jaring Lintas Utara|
-|11|200.110.105.25|999|Mexico|Yahualica de González Gallo|Wistarip S De RL De CV|
-|12|118.69.176.114|8080|Vietnam|Ho Chi Minh City|Vietnam Internet Network Information Center|
-|13|103.179.84.185|8089|Indonesia|Boyolali|PT CYB Media Group|
-|14|130.250.199.73|999|Mexico|Hermosillo|NGX Networks|
-|15|203.201.190.67|8080|Indonesia|Tulang Bawang Regency|PT WIRA HASTA JITU|
-|16|87.76.138.51|8080|Turkey|Kilis|High Speed For Internet Services L.L.C|
-|17|103.174.122.121|8080|Indonesia|Sumedang|PT Jaya Sejahtra Nugraha|
-|18|180.191.101.69|5050|Philippines|Makati City|Globe Telecom|
-|19|49.48.84.198|8080|Thailand|Nakhon Ratchasima|Advanced Wireless Network Company Limited|
-|20|103.18.145.50|8080|Indonesia|Jakarta|PT. Usaha Mediantara Intranet|
+|1|198.199.86.11|3128|United States|North Bergen|DigitalOcean, LLC|
+|2|159.203.61.169|3128|Canada|Toronto|DigitalOcean, LLC|
+|3|103.97.140.127|3125|Indonesia|Bandung|PT Jembatan Data Pangrango|
+|4|103.97.140.127|3125|Indonesia|Bandung|PT Jembatan Data Pangrango|
+|5|103.179.84.185|8089|Indonesia|Boyolali|PT CYB Media Group|
+|6|103.76.46.131|8080|Bangladesh|Dhaka|MD MONIR UZ ZAMAN UL MULK|
+|7|36.93.92.250|8080|Indonesia|West Jakarta|Telekomunikasi Indonesia|
+|8|124.107.170.40|8080|Philippines|Marikina City|Philippine Long Distance Telephone Co.|
+|9|203.201.190.67|8080|Indonesia|Tulang Bawang Regency|PT WIRA HASTA JITU|
+|10|87.76.138.51|8080|Turkey|Kilis|High Speed For Internet Services L.L.C|
+|11|103.76.46.131|8080|Bangladesh|Dhaka|MD MONIR UZ ZAMAN UL MULK|
+|12|42.115.19.128|3128|Vietnam|Hanoi|FPT Telecom Company|
+|13|103.120.40.122|8080|Indonesia|Karangbaru|PT Aceh Digital Fenam|
+|14|131.222.244.3|8888|Türkiye|Istanbul|E Sim international LLC|
+|15|49.151.180.194|8082|Philippines|Clark Freeport Zone|Philippine Long Distance Telephone Co.|
+|16|177.234.217.84|999|Ecuador|Quito|Ufinet Panama S.A.|
+|17|49.48.84.198|8080|Thailand|Nakhon Ratchasima|Advanced Wireless Network Company Limited|
+|18|163.223.117.211|7777|Indonesia|Kuningan|PT Signall Network Nusantara|
+|19|175.29.174.122|8080|Bangladesh|Dhaka|Access Telecom (BD) Ltd|
+|20|130.250.199.73|999|Mexico|Hermosillo|NGX Networks|
 
 
 
