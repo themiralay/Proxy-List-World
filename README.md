@@ -13,9 +13,9 @@ Click the file format that you want and copy the URL.
 
 |File|Content|Count|
 |----|-------|-----|
-|[data.txt](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.txt)|`ip_address:port` combined (seperated new line)|672|
-|[data.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.json)|`ip, port`|672|
-|[data-with-geolocation.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data-with-geolocation.json)|`ip, port, geolocation`|672|
+|[data.txt](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.txt)|`ip_address:port` combined (seperated new line)|773|
+|[data.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.json)|`ip, port`|773|
+|[data-with-geolocation.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data-with-geolocation.json)|`ip, port, geolocation`|773|
 
 ## Sources
 
@@ -39,26 +39,26 @@ Click the file format that you want and copy the URL.
 
 |#|Ip|Port|Country|City|Internet Service Provider|
 |-|--|----|-------|----|-------------------------|
-|1|159.203.61.169|3128|Canada|Toronto|DigitalOcean, LLC|
-|2|198.199.86.11|3128|United States|North Bergen|DigitalOcean, LLC|
-|3|45.43.60.220|8080|Japan|Tokyo|Zenlayer Inc|
-|4|46.70.177.130|6455|United States|Ashburn|Hosted Backbone|
-|5|206.135.80.94|999|Mexico|Santa Catarina Villanueva|GTT Americas|
-|6|34.43.46.91|80|United States|Mountain View|Google LLC|
-|7|54.39.158.138|3128|Canada|Beauharnois|OVH SAS|
-|8|124.217.15.175|8081|Philippines|Cebu City|Philippine Long Distance Telephone Co.|
-|9|43.167.221.153|8080|Japan|Tokyo|Shenzhen Tencent Computer Systems Company Limited|
-|10|125.25.167.128|80|Thailand|Bangkok|TOT Public Company Limited|
-|11|179.253.72.49|1080|The Netherlands|Amsterdam|U1 DIGITAL SERVICES LTD|
-|12|154.88.132.50|8080|Dominican Republic|Santiago de los Caballeros|DOMINICAN CABLE GROUP DCG, S.R.L.|
-|13|144.48.49.217|8080|India|Kanchipuram|Niss Internet Services Private Limited|
-|14|103.15.140.121|44759|Bangladesh|Dhaka|ICC COMMUNICATION|
-|15|157.15.139.13|8080|Indonesia|Purworejo|PT Ring Media Nusantara|
-|16|176.202.183.113|8080|Qatar|Doha|Ooredoo-MBB|
-|17|189.46.228.84|9010|Brazil|São Paulo|Vivo|
-|18|119.159.251.90|8080|Pakistan|Kotla Arab Ali Khan|Pakistan Telecommuication company limited|
-|19|195.158.8.123|3128|Uzbekistan|Tashkent|"Uzbektelekom" Joint Stock Company|
-|20|124.217.0.170|8081|Philippines|Cebu City|Philippine Long Distance Telephone Co.|
+|1|124.217.0.170|8081|Philippines|Cebu City|Philippine Long Distance Telephone Co.|
+|2|159.203.61.169|3128|Canada|Toronto|DigitalOcean, LLC|
+|3|198.199.86.11|3128|United States|North Bergen|DigitalOcean, LLC|
+|4|157.66.239.17|8080|Indonesia|Ponorogo|ADILINKINA|
+|5|157.15.139.13|8080|Indonesia|Purworejo|PT Ring Media Nusantara|
+|6|43.167.221.153|8080|Japan|Tokyo|Shenzhen Tencent Computer Systems Company Limited|
+|7|23.185.192.66|8181|United States|Frankfort|Swayzee Telephone Company, Inc.|
+|8|45.43.60.220|8080|Japan|Tokyo|Zenlayer Inc|
+|9|46.70.177.130|6455|United States|Ashburn|Hosted Backbone|
+|10|27.74.247.173|8080|Vietnam|Ho Chi Minh City|Newass2011xDSLHN|
+|11|176.202.183.113|8080|Qatar|Doha|Ooredoo-MBB|
+|12|163.227.87.123|5050|Philippines|Mabini|Clian Internet and I.T. Services|
+|13|23.185.192.66|8181|United States|Frankfort|Swayzee Telephone Company, Inc.|
+|14|122.54.223.187|5050|Philippines|Mandaluyong|Philippine Long Distance Telephone Co.|
+|15|49.145.255.88|5050|Philippines|Lala|Philippine Long Distance Telephone Co.|
+|16|1.20.178.251|443|Thailand|Pattaya|TOT Public Company Limited|
+|17|111.118.149.40|8080|Cambodia|Phnom Penh|VIETTEL (CAMBODIA) PTE., LTD|
+|18|144.48.49.217|8080|India|Kanchipuram|Niss Internet Services Private Limited|
+|19|49.146.131.31|5050|Philippines|Bacolod City|Philippine Long Distance Telephone Co.|
+|20|45.143.108.118|8080|Georgia|Tbilisi|Airmax LLC|
 
 
 
