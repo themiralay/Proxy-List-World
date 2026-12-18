@@ -13,9 +13,9 @@ Click the file format that you want and copy the URL.
 
 |File|Content|Count|
 |----|-------|-----|
-|[data.txt](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.txt)|`ip_address:port` combined (seperated new line)|458|
-|[data.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.json)|`ip, port`|458|
-|[data-with-geolocation.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data-with-geolocation.json)|`ip, port, geolocation`|458|
+|[data.txt](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.txt)|`ip_address:port` combined (seperated new line)|720|
+|[data.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.json)|`ip, port`|720|
+|[data-with-geolocation.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data-with-geolocation.json)|`ip, port, geolocation`|720|
 
 ## Sources
 
@@ -40,25 +40,25 @@ Click the file format that you want and copy the URL.
 |#|Ip|Port|Country|City|Internet Service Provider|
 |-|--|----|-------|----|-------------------------|
 |1|159.203.61.169|3128|Canada|Toronto|DigitalOcean, LLC|
-|2|20.235.56.94|8080|India|Chennai|Microsoft Corporation|
+|2|43.252.106.99|8080|Indonesia|Pekuncen|PT Lintas Data Prima|
 |3|198.199.86.11|3128|United States|North Bergen|DigitalOcean, LLC|
-|4|46.70.165.138|5030|United States|Ashburn|Hosted Backbone|
-|5|145.220.227.18|8080|The Netherlands|Utrecht|SURFnet III d|
-|6|145.220.227.23|8080|The Netherlands|Utrecht|SURFnet III d|
-|7|46.70.177.161|8080|United States|Ashburn|Hosted Backbone|
-|8|180.180.156.126|80|Thailand|Khwaeng Thung Song Hong|TOT Public Company Limited|
-|9|206.135.47.110|999|Mexico|Los Ramírez|GTT Americas|
-|10|102.244.78.61|8090|Cameroon|Garoua|Orange CAM INTERNET|
-|11|45.198.10.194|9191|Indonesia|Karawang|PT Jaringan Lintas Artha|
-|12|145.220.227.23|8080|The Netherlands|Utrecht|SURFnet III d|
-|13|103.80.214.188|8080|Indonesia|Sidoarjo|PT Redi Revolusi Digital Solusi|
-|14|45.90.163.5|8080|France|Paris|Sapinet SAS|
-|15|201.150.6.201|8081|Mexico|Monterrey|Administradora de Servicios de Internet Sandur S.A. de C.V.|
-|16|38.58.116.17|3125|Indonesia|South Jakarta|PT Lintas Jaringan Nusantara|
-|17|165.154.162.73|8888|United States|Los Angeles|UCLOUD INFORMATION TECHNOLOGY (HK) LIMITED|
-|18|38.156.23.250|999|Dominican Republic|Santo Domingo Este|Visnetwork SRL|
-|19|102.244.78.61|8090|Cameroon|Garoua|Orange CAM INTERNET|
-|20|38.226.243.145|8080|Indonesia|Santosa|PT Putra Garsel Interkoneksi|
+|4|203.9.195.102|9000|Philippines|Zamboanga City|Go Wiser Corporation|
+|5|180.232.127.250|3128|Philippines|Manila|Eastern Telecommunications Philippines, Inc.|
+|6|180.191.229.218|8080|Philippines|Talisay City|Globe Telecom|
+|7|20.235.56.94|8080|India|Chennai|Microsoft Corporation|
+|8|182.53.202.218|8080|Thailand|Songkhla|TOT Public Company Limited|
+|9|112.208.165.218|8081|Philippines|Makati City|Philippine Long Distance Telephone Co.|
+|10|46.70.165.138|5030|United States|Ashburn|Hosted Backbone|
+|11|138.2.217.100|8888|United States|Ashburn|Oracle Corporation|
+|12|180.180.156.126|80|Thailand|Khwaeng Thung Song Hong|TOT Public Company Limited|
+|13|124.107.170.40|8080|Philippines|Marikina City|Philippine Long Distance Telephone Co.|
+|14|145.220.227.23|8080|The Netherlands|Utrecht|SURFnet III d|
+|15|145.220.227.18|8080|The Netherlands|Utrecht|SURFnet III d|
+|16|59.153.82.236|8080|Indonesia|North Jakarta|ATSINDO|
+|17|46.70.177.161|8080|United States|Ashburn|Hosted Backbone|
+|18|103.120.40.122|8080|Indonesia|Karangbaru|PT Aceh Digital Fenam|
+|19|41.33.173.84|8080|Egypt|Cairo|TE Data|
+|20|185.225.43.28|8085|Syria|Shaykh Miskīn|sy-samaweb|
 
 
 
