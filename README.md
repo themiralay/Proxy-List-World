@@ -13,9 +13,9 @@ Click the file format that you want and copy the URL.
 
 |File|Content|Count|
 |----|-------|-----|
-|[data.txt](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.txt)|`ip_address:port` combined (seperated new line)|445|
-|[data.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.json)|`ip, port`|445|
-|[data-with-geolocation.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data-with-geolocation.json)|`ip, port, geolocation`|445|
+|[data.txt](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.txt)|`ip_address:port` combined (seperated new line)|890|
+|[data.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.json)|`ip, port`|890|
+|[data-with-geolocation.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data-with-geolocation.json)|`ip, port, geolocation`|890|
 
 ## Sources
 
@@ -39,26 +39,26 @@ Click the file format that you want and copy the URL.
 
 |#|Ip|Port|Country|City|Internet Service Provider|
 |-|--|----|-------|----|-------------------------|
-|1|198.199.86.11|3128|United States|North Bergen|DigitalOcean, LLC|
-|2|159.203.61.169|3128|Canada|Toronto|DigitalOcean, LLC|
-|3|62.146.235.9|8080|Singapore|Singapore|Contabo Asia Private Limited|
-|4|45.198.10.130|8080|Indonesia|Colomadu|PT Jaringan Lintas Artha|
-|5|8.219.97.248|80|Singapore|Singapore|Alibaba Cloud (Singapore) Private Limited|
-|6|151.80.58.137|3128|France|Roubaix|OVH SAS|
-|7|20.235.56.94|8080|India|Chennai|Microsoft Corporation|
-|8|181.119.177.229|999|Guatemala|Santa Eulalia|Ufinet Panama S.A.|
-|9|182.160.100.142|12331|Bangladesh|Dhaka|Aamra Networks Limited|
-|10|154.27.196.249|999|Mexico|Ciudad de Villa de Álvarez|Cogent Communications|
-|11|103.149.239.42|8080|Indonesia|Mojokerto|PT BITNIAGA CIPTA GEMILANG|
-|12|177.234.217.84|999|Ecuador|Quito|Ufinet Panama S.A.|
-|13|217.119.19.170|8080|Russia|St Petersburg|Smart Telecom Limited|
-|14|212.252.73.83|8080|Türkiye|Istanbul|Superonline Iletisim Hizmetleri A.S.|
-|15|38.158.83.65|999|Peru|Arequipa|Fiberred SAC|
-|16|78.9.234.55|8080|Poland|Wroclaw|Netia SA|
-|17|103.190.84.222|8080|Bangladesh|Mānikganj|Saadid bd Trusted Net|
-|18|182.52.113.101|80|Thailand|Bangkok|TOT Public Company Limited|
-|19|43.252.236.215|8080|Indonesia|Bogor|NET|
-|20|122.54.160.148|8082|Philippines|Magarao|Philippine Long Distance Telephone Co.|
+|1|8.219.97.248|80|Singapore|Singapore|Alibaba Cloud (Singapore) Private Limited|
+|2|103.193.144.41|8080|Indonesia|Batam|PT Lintas Jaringan Nusantara|
+|3|199.21.78.35|3128|United States|Dallas|Internap Holding LLC|
+|4|165.101.43.125|8080|Indonesia|Surulangun Rawas|PT Lintas Jaringan Nusantara|
+|5|159.203.61.169|3128|Canada|Toronto|DigitalOcean, LLC|
+|6|49.48.83.45|8080|Thailand|Nakhon Ratchasima|Advanced Wireless Network Company Limited|
+|7|222.252.97.26|8008|Vietnam|Phú Thương|VietNam Post and Telecom Corporation|
+|8|202.137.117.211|8080|Philippines|Cagayan de Oro|DC Tech Micro Services Inc.|
+|9|198.199.86.11|3128|United States|North Bergen|DigitalOcean, LLC|
+|10|49.145.48.165|8080|Philippines|Mandaue City|Philippine Long Distance Telephone Co.|
+|11|82.41.42.130|8181|Singapore|Singapore|PT Perwira Media Solusi|
+|12|1.4.141.34|80|Thailand|Khwaeng Thung Song Hong|TOT Public Company Limited|
+|13|1.20.101.19|443|Thailand|Phibun Mangsahan|TOT Public Company Limited|
+|14|182.52.113.71|80|Thailand|Bangkok|TOT Public Company Limited|
+|15|49.0.79.138|8080|Thailand|Bangkok|AIS-Fibre|
+|16|182.52.136.41|80|Thailand|Bangkok|TOT Public Company Limited|
+|17|111.90.188.156|8080|Cambodia|Phnom Penh|MekongNet|
+|18|103.229.255.237|8080|Bangladesh|Bhulta|Cloud Online|
+|19|182.52.136.39|80|Thailand|Bangkok|TOT Public Company Limited|
+|20|45.194.3.132|8080|India|Noida|CtrlS|
 
 
 
