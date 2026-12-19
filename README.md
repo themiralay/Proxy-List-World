@@ -4,7 +4,7 @@
 It is a lightweight project that, every 10 minutes, scrapes lots of free-proxy sites, validates if it works, and serves a clean proxy list.
 
 
-> Scraper found **5309** proxies at the latest update. Usable proxies are below.
+> Scraper found **5387** proxies at the latest update. Usable proxies are below.
 
 ## Usage
 
@@ -13,9 +13,9 @@ Click the file format that you want and copy the URL.
 
 |File|Content|Count|
 |----|-------|-----|
-|[data.txt](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.txt)|`ip_address:port` combined (seperated new line)|587|
-|[data.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.json)|`ip, port`|587|
-|[data-with-geolocation.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data-with-geolocation.json)|`ip, port, geolocation`|587|
+|[data.txt](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.txt)|`ip_address:port` combined (seperated new line)|545|
+|[data.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.json)|`ip, port`|545|
+|[data-with-geolocation.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data-with-geolocation.json)|`ip, port, geolocation`|545|
 
 ## Sources
 
@@ -29,7 +29,7 @@ Click the file format that you want and copy the URL.
 |[vpnoverview.com](https://vpnoverview.com/privacy/anonymous-browsing/free-proxy-servers)|0|🚫|
 |[proxyscan.io](https://www.proxyscan.io)|0|🚫|
 |[proxylist.geonode.com](https://proxylist.geonode.com/api/proxy-list?limit=300&page=1&sort_by=lastChecked&sort_type=desc&protocols=http,https)|300|✅|
-|[proxyscrape.com](https://api.proxyscrape.com/v2/?request=displayproxies&protocol=http&timeout=10000&country=all&ssl=all&anonymity=all)|906|✅|
+|[proxyscrape.com](https://api.proxyscrape.com/v2/?request=displayproxies&protocol=http&timeout=10000&country=all&ssl=all&anonymity=all)|984|✅|
 |[github.com/clarketm/proxy-list](https://raw.githubusercontent.com/clarketm/proxy-list/master/proxy-list-raw.txt)|400|✅|
 |[github.com/monosans/proxy-list](https://raw.githubusercontent.com/monosans/proxy-list/main/proxies/http.txt)|1415|✅|
 |[github.com/TheSpeedX/PROXY-List](https://raw.githubusercontent.com/TheSpeedX/PROXY-List/master/http.txt)|2262|✅|
@@ -40,25 +40,25 @@ Click the file format that you want and copy the URL.
 |#|Ip|Port|Country|City|Internet Service Provider|
 |-|--|----|-------|----|-------------------------|
 |1|34.96.238.40|8080|Hong Kong|Hong Kong|Google LLC|
-|2|180.190.25.55|8082|Philippines|Marikina City|Globe Telecom|
-|3|159.203.61.169|3128|Canada|Toronto|DigitalOcean, LLC|
-|4|198.199.86.11|8080|United States|North Bergen|DigitalOcean, LLC|
-|5|180.190.76.153|8082|Philippines|Cagayan de Oro|Globe Telecom|
-|6|20.98.234.24|8080|United States|Boydton|Microsoft Corporation|
+|2|159.203.61.169|3128|Canada|Toronto|DigitalOcean, LLC|
+|3|198.199.86.11|8080|United States|North Bergen|DigitalOcean, LLC|
+|4|45.43.60.220|8080|Japan|Tokyo|Zenlayer Inc|
+|5|145.220.227.18|1080|The Netherlands|Utrecht|SURFnet III d|
+|6|145.220.227.13|8080|The Netherlands|Utrecht|SURFnet III d|
 |7|145.220.227.38|3128|The Netherlands|Utrecht|SURFnet III d|
-|8|62.220.129.81|8080|Switzerland|Lausanne|Saitis Network, N.Desir|
-|9|89.251.21.179|8080|Turkey|Kilis|High Speed For Internet Services L.L.C|
-|10|27.67.54.178|8080|Vietnam|Hanoi|Viettel Group|
-|11|77.240.102.149|800|Czechia|Prague|Druzstvo EUROSIGNAL|
-|12|49.48.84.198|8080|Thailand|Nakhon Ratchasima|Advanced Wireless Network Company Limited|
-|13|45.190.78.74|999|Mexico|Zapopan|Meta Networks SA De CV|
-|14|45.190.87.241|999|Ecuador|Quito|Rimtel S.A.S.|
-|15|103.18.145.50|8080|Indonesia|Jakarta|PT. Usaha Mediantara Intranet|
-|16|112.202.47.34|3128|Philippines|Santa Barbara|Philippine Long Distance Telephone Co.|
-|17|92.241.108.185|8080|Russia|Smolensk|Smoltelecom Ltd|
-|18|138.2.217.100|8888|United States|Ashburn|Oracle Corporation|
-|19|148.224.7.82|999|Mexico|Uruapan|Jorge Luis Torres Fernandez|
-|20|103.138.223.233|8080|Pakistan|Lahore|WellNetworks (Private) Limited|
+|8|116.80.49.152|6000|Japan|Shinjuku|InfoSphere|
+|9|204.13.153.61|80|United States|Santa Clarita|Multacom Corporation|
+|10|130.250.199.73|999|Mexico|Hermosillo|NGX Networks|
+|11|175.158.40.224|1616|Indonesia|North Jakarta|Indonesia Network Information Center|
+|12|101.255.210.9|3125|Indonesia|West Jakarta|PT Remala Abadi|
+|13|47.83.130.74|3128|Hong Kong|Hong Kong|Alibaba.com LLC|
+|14|171.5.20.30|8080|Thailand|Phuket|Advanced Wireless Network Company Limited|
+|15|154.58.138.18|8080|Indonesia|Songgon|Cogent Communications|
+|16|210.61.216.63|60808|Taiwan|Taipei|Chunghwa Telecom Co., Ltd.|
+|17|183.88.231.188|34599|Thailand|Bangkok|Triple T Broadband Public Company Limited|
+|18|203.177.85.162|8080|Philippines|Pakiad|Globe Telecom|
+|19|202.125.155.121|8080|Pakistan|Kharian|Micronet|
+|20|195.154.233.154|8156|France|Paris|Scaleway SAS|
 
 
 
