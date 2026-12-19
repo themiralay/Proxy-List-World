@@ -13,9 +13,9 @@ Click the file format that you want and copy the URL.
 
 |File|Content|Count|
 |----|-------|-----|
-|[data.txt](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.txt)|`ip_address:port` combined (seperated new line)|326|
-|[data.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.json)|`ip, port`|326|
-|[data-with-geolocation.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data-with-geolocation.json)|`ip, port, geolocation`|326|
+|[data.txt](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.txt)|`ip_address:port` combined (seperated new line)|245|
+|[data.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.json)|`ip, port`|245|
+|[data-with-geolocation.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data-with-geolocation.json)|`ip, port, geolocation`|245|
 
 ## Sources
 
@@ -39,26 +39,26 @@ Click the file format that you want and copy the URL.
 
 |#|Ip|Port|Country|City|Internet Service Provider|
 |-|--|----|-------|----|-------------------------|
-|1|165.22.99.36|8017|Singapore|Singapore|DigitalOcean, LLC|
+|1|159.203.61.169|3128|Canada|Toronto|DigitalOcean, LLC|
 |2|198.199.86.11|3128|United States|North Bergen|DigitalOcean, LLC|
-|3|159.203.61.169|3128|Canada|Toronto|DigitalOcean, LLC|
-|4|145.220.227.13|1081|The Netherlands|Utrecht|SURFnet III d|
-|5|154.18.255.146|1111|Indonesia|Karawang|PT Media Solusi Sukses|
+|3|145.220.227.13|1081|The Netherlands|Utrecht|SURFnet III d|
+|4|102.244.78.61|8085|Cameroon|Garoua|Orange CAM INTERNET|
+|5|102.244.78.61|8085|Cameroon|Garoua|Orange CAM INTERNET|
 |6|102.244.78.61|8085|Cameroon|Garoua|Orange CAM INTERNET|
-|7|102.244.78.61|8085|Cameroon|Garoua|Orange CAM INTERNET|
-|8|102.244.78.61|8085|Cameroon|Garoua|Orange CAM INTERNET|
-|9|115.178.55.221|8080|Indonesia|Lembang|NOC SIMAYA|
-|10|125.25.167.132|80|Thailand|Bangkok|TOT Public Company Limited|
-|11|180.125.216.109|8118|China|Nanjing|China Telecom|
-|12|180.180.156.69|80|Thailand|Khwaeng Thung Song Hong|TOT Public Company Limited|
-|13|111.118.149.40|8080|Cambodia|Phnom Penh|VIETTEL (CAMBODIA) PTE., LTD|
-|14|160.25.196.31|8080|Indonesia|Bojonegoro|PT Rnet Mitra Sentosa|
-|15|45.198.20.246|8080|Indonesia|Bekasi|PT IKHLAS CIPTA TEKNOLOGI|
-|16|191.102.68.203|999|Colombia|Cachipay|TV AZTECA SUCURSAL COLOMBIA|
-|17|38.156.14.66|999|Dominican Republic|Santo Domingo|Cogent Communications|
-|18|78.155.66.84|8080|Syria|Douma|ISP-TARASSUL|
-|19|45.43.60.220|8080|Japan|Tokyo|Zenlayer Inc|
-|20|103.226.26.26|8080|Myanmar|Hmaw Bi|FIND SOLUTION AND SERVICES CO., LTD.|
+|7|107.191.40.150|2011|United States|Piscataway|The Constant Company|
+|8|1.10.248.249|80|Thailand|Bangkok|TOT Public Company Limited|
+|9|138.2.217.100|8888|United States|Ashburn|Oracle Corporation|
+|10|203.190.14.205|8080|Bangladesh|Singārbīl|Daffodil Online Ltd.|
+|11|38.226.243.129|8080|Indonesia|Kubang|PT Putra Garsel Interkoneksi|
+|12|38.210.160.159|8080|Costa Rica|San José|Comunicaciones Metropolitanas METROCOM, S.A.|
+|13|20.235.56.94|8080|India|Chennai|Microsoft Corporation|
+|14|20.98.234.24|8080|United States|Boydton|Microsoft Corporation|
+|15|154.18.255.146|1111|Indonesia|Karawang|PT Media Solusi Sukses|
+|16|103.82.246.129|8181|Indonesia|Ciputat|PT Master Star Network|
+|17|119.2.44.96|8080|Indonesia|Bogor|PT. Laxo Global Akses|
+|18|1.20.101.25|80|Thailand|Phibun Mangsahan|TOT Public Company Limited|
+|19|145.220.227.38|8080|The Netherlands|Utrecht|SURFnet III d|
+|20|123.0.24.118|9108|Bangladesh|Dhaka|Icon Infotech Limited|
 
 
 
