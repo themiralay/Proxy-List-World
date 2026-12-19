@@ -13,9 +13,9 @@ Click the file format that you want and copy the URL.
 
 |File|Content|Count|
 |----|-------|-----|
-|[data.txt](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.txt)|`ip_address:port` combined (seperated new line)|306|
-|[data.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.json)|`ip, port`|306|
-|[data-with-geolocation.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data-with-geolocation.json)|`ip, port, geolocation`|306|
+|[data.txt](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.txt)|`ip_address:port` combined (seperated new line)|295|
+|[data.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.json)|`ip, port`|295|
+|[data-with-geolocation.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data-with-geolocation.json)|`ip, port, geolocation`|295|
 
 ## Sources
 
@@ -41,24 +41,24 @@ Click the file format that you want and copy the URL.
 |-|--|----|-------|----|-------------------------|
 |1|198.199.86.11|3128|United States|North Bergen|DigitalOcean, LLC|
 |2|159.203.61.169|3128|Canada|Toronto|DigitalOcean, LLC|
-|3|20.98.234.24|8080|United States|Boydton|Microsoft Corporation|
-|4|179.253.72.49|1080|The Netherlands|Amsterdam|U1 DIGITAL SERVICES LTD|
-|5|20.235.56.94|8080|India|Chennai|Microsoft Corporation|
-|6|134.209.92.170|2244|The Netherlands|Amsterdam|DigitalOcean, LLC|
-|7|103.139.212.87|7890|China|Beijing|China Networks Inter-Exchange|
-|8|102.244.78.61|8090|Cameroon|Garoua|Orange CAM INTERNET|
-|9|102.244.78.61|8090|Cameroon|Garoua|Orange CAM INTERNET|
-|10|102.244.78.61|8090|Cameroon|Garoua|Orange CAM INTERNET|
-|11|103.129.214.52|8080|Bangladesh|Jirāba|Speed|
-|12|111.119.162.248|10927|Pakistan|Tando Adam|Connect Communication|
-|13|173.212.207.102|1214|France|Lauterbourg|Contabo GmbH|
-|14|187.172.50.220|999|Mexico|Mazatlán|Uninet S.A. de C.V.|
-|15|111.119.162.248|10927|Pakistan|Tando Adam|Connect Communication|
-|16|91.126.244.112|8080|Spain|Barcelona|Adamo Telecom Iberia S.A Catalonia|
-|17|181.119.84.134|8080|Colombia|Pradera|IFX Networks Argentina S.R.L|
-|18|180.180.156.95|80|Thailand|Khwaeng Thung Song Hong|TOT Public Company Limited|
-|19|182.253.174.66|8080|Indonesia|North Jakarta|Biznet Metronet|
-|20|107.191.40.150|2011|United States|Piscataway|The Constant Company|
+|3|158.101.99.182|1080|United States|Ashburn|Oracle Corporation|
+|4|20.98.234.24|8080|United States|Boydton|Microsoft Corporation|
+|5|179.253.72.49|1080|The Netherlands|Amsterdam|U1 DIGITAL SERVICES LTD|
+|6|161.22.33.20|999|Venezuela|Caracas|THUNDERNET, C.A|
+|7|180.191.98.117|8080|Philippines|Cebu City|Globe Telecom|
+|8|20.235.56.94|8080|India|Chennai|Microsoft Corporation|
+|9|187.172.50.220|999|Mexico|Mazatlán|Uninet S.A. de C.V.|
+|10|103.224.65.82|8080|Indonesia|Jember|BLAMBANGAN|
+|11|134.209.92.170|2244|The Netherlands|Amsterdam|DigitalOcean, LLC|
+|12|139.135.182.132|8081|Philippines|Santo Tomas|ComClark Network & Technology Corp|
+|13|102.244.78.61|8090|Cameroon|Garoua|Orange CAM INTERNET|
+|14|102.244.78.61|8090|Cameroon|Garoua|Orange CAM INTERNET|
+|15|102.244.78.61|8090|Cameroon|Garoua|Orange CAM INTERNET|
+|16|173.212.207.102|1214|France|Lauterbourg|Contabo GmbH|
+|17|157.10.19.31|8080|Indonesia|Ponorogo|SKYNETASIA|
+|18|38.226.243.161|8080|Indonesia|Cikampek|PT Putra Garsel Interkoneksi|
+|19|160.25.69.14|8080|Indonesia|Pandaan|PT Bening Artha Lintas Data|
+|20|103.135.224.98|8080|Indonesia|Pekalongan|SUPERCORRIDOR|
 
 
 
