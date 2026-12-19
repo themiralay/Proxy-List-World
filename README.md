@@ -13,9 +13,9 @@ Click the file format that you want and copy the URL.
 
 |File|Content|Count|
 |----|-------|-----|
-|[data.txt](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.txt)|`ip_address:port` combined (seperated new line)|521|
-|[data.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.json)|`ip, port`|521|
-|[data-with-geolocation.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data-with-geolocation.json)|`ip, port, geolocation`|521|
+|[data.txt](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.txt)|`ip_address:port` combined (seperated new line)|895|
+|[data.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.json)|`ip, port`|895|
+|[data-with-geolocation.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data-with-geolocation.json)|`ip, port, geolocation`|895|
 
 ## Sources
 
@@ -39,26 +39,26 @@ Click the file format that you want and copy the URL.
 
 |#|Ip|Port|Country|City|Internet Service Provider|
 |-|--|----|-------|----|-------------------------|
-|1|198.199.86.11|8080|United States|North Bergen|DigitalOcean, LLC|
-|2|159.203.61.169|3128|Canada|Toronto|DigitalOcean, LLC|
-|3|1.2.248.34|443|Thailand|Khwaeng Thung Song Hong|TOT Public Company Limited|
-|4|20.98.234.24|8080|United States|Boydton|Microsoft Corporation|
-|5|157.230.219.85|8118|United States|North Bergen|DigitalOcean, LLC|
-|6|20.235.56.94|8080|India|Chennai|Microsoft Corporation|
-|7|45.194.2.104|8080|India|Noida|Infinivan Inc|
-|8|124.106.122.97|8086|Philippines|Peñaranda|Philippine Long Distance Telephone Co.|
-|9|179.253.72.49|1080|The Netherlands|Amsterdam|U1 DIGITAL SERVICES LTD|
-|10|202.137.117.211|8080|Philippines|Cagayan de Oro|DC Tech Micro Services Inc.|
-|11|134.209.92.170|2244|The Netherlands|Amsterdam|DigitalOcean, LLC|
-|12|145.220.227.13|8080|The Netherlands|Utrecht|SURFnet III d|
-|13|204.13.153.61|8443|United States|Santa Clarita|Multacom Corporation|
-|14|20.235.56.94|8080|India|Chennai|Microsoft Corporation|
-|15|1.20.178.212|80|Thailand|Pattaya|TOT Public Company Limited|
-|16|103.132.40.72|8080|Indonesia|Wonosobo|PT Kalimasada Inti Sarana|
-|17|54.37.231.212|42313|France|Roubaix|OVH SAS|
-|18|175.158.40.224|1616|Indonesia|North Jakarta|Indonesia Network Information Center|
-|19|102.244.78.61|8083|Cameroon|Garoua|Orange CAM INTERNET|
-|20|45.117.60.149|80|Bangladesh|Dhaka|Paradise Technologies Limited|
+|1|49.147.64.68|8082|Philippines|Santa Rosa|Philippine Long Distance Telephone Co.|
+|2|202.137.117.211|8080|Philippines|Cagayan de Oro|DC Tech Micro Services Inc.|
+|3|159.203.61.169|3128|Canada|Toronto|DigitalOcean, LLC|
+|4|198.199.86.11|8080|United States|North Bergen|DigitalOcean, LLC|
+|5|111.90.189.175|8080|Cambodia|Phnom Penh|MekongNet|
+|6|20.98.234.24|8080|United States|Boydton|Microsoft Corporation|
+|7|210.87.93.57|8080|Indonesia|Lawang|PT Indo Telemedia Solusi|
+|8|27.65.255.66|3128|Vietnam|Hanoi|Viettel Group|
+|9|20.235.56.94|8080|India|Chennai|Microsoft Corporation|
+|10|49.145.48.147|8080|Philippines|Mandaue City|Philippine Long Distance Telephone Co.|
+|11|20.235.56.94|8080|India|Chennai|Microsoft Corporation|
+|12|223.207.102.130|8080|Thailand|Udon Thani|Triple T Broadband Public Company Limited|
+|13|182.253.69.95|8080|Indonesia|Ciputat|BIZNET|
+|14|179.253.72.49|1080|The Netherlands|Amsterdam|U1 DIGITAL SERVICES LTD|
+|15|217.119.19.170|8080|Russia|St Petersburg|Smart Telecom Limited|
+|16|204.13.153.61|8080|United States|Santa Clarita|Multacom Corporation|
+|17|103.234.35.237|8082|Indonesia|Jember|PT. EXABIT GROUP NETWORK|
+|18|59.153.82.236|8080|Indonesia|North Jakarta|ATSINDO|
+|19|161.97.138.117|3128|France|Lauterbourg|Contabo GmbH|
+|20|206.135.16.114|999|Mexico|Chalco de Díaz Covarrubias|GTT Americas|
 
 
 
