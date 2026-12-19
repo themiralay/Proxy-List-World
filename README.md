@@ -13,9 +13,9 @@ Click the file format that you want and copy the URL.
 
 |File|Content|Count|
 |----|-------|-----|
-|[data.txt](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.txt)|`ip_address:port` combined (seperated new line)|406|
-|[data.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.json)|`ip, port`|406|
-|[data-with-geolocation.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data-with-geolocation.json)|`ip, port, geolocation`|406|
+|[data.txt](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.txt)|`ip_address:port` combined (seperated new line)|401|
+|[data.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.json)|`ip, port`|401|
+|[data-with-geolocation.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data-with-geolocation.json)|`ip, port, geolocation`|401|
 
 ## Sources
 
@@ -41,24 +41,24 @@ Click the file format that you want and copy the URL.
 |-|--|----|-------|----|-------------------------|
 |1|159.203.61.169|3128|Canada|Toronto|DigitalOcean, LLC|
 |2|198.199.86.11|8080|United States|North Bergen|DigitalOcean, LLC|
-|3|20.235.56.94|8080|India|Chennai|Microsoft Corporation|
+|3|38.226.243.95|8080|Indonesia|Soreang|PT Putra Garsel Interkoneksi|
 |4|20.98.234.24|8080|United States|Boydton|Microsoft Corporation|
-|5|113.53.29.142|8080|Thailand|Khwaeng Thung Song Hong|TOT Public Company Limited|
+|5|20.235.56.94|8080|India|Chennai|Microsoft Corporation|
 |6|20.235.56.94|8080|India|Chennai|Microsoft Corporation|
-|7|203.28.53.57|8090|Indonesia|Sungguminasa|PT DELTA SKY TECH|
-|8|45.194.3.132|8080|India|Noida|CtrlS|
-|9|145.220.227.38|1080|The Netherlands|Utrecht|SURFnet III d|
-|10|180.180.156.69|8080|Thailand|Khwaeng Thung Song Hong|TOT Public Company Limited|
-|11|145.220.227.38|1080|The Netherlands|Utrecht|SURFnet III d|
-|12|91.203.242.66|222|Russia|Moscow|JSC Advanced Business Network|
-|13|145.220.227.23|1081|The Netherlands|Utrecht|SURFnet III d|
+|7|204.13.153.61|443|United States|Santa Clarita|Multacom Corporation|
+|8|187.190.58.152|8081|Mexico|Culiacán|TOTAL PLAY TELECOMUNICACIONES, S.A.P.I. DE C.V.|
+|9|45.194.3.132|8080|India|Noida|CtrlS|
+|10|145.220.227.38|1080|The Netherlands|Utrecht|SURFnet III d|
+|11|38.103.250.204|8080|Indonesia|Kudus|PT Erajaya Telco Indonesia / Eratel /Eratelindo|
+|12|145.220.227.38|1080|The Netherlands|Utrecht|SURFnet III d|
+|13|180.180.217.52|80|Thailand|Bang Khun Thian|TOT Public Company Limited|
 |14|102.244.78.61|8083|Cameroon|Garoua|Orange CAM INTERNET|
-|15|190.242.46.52|999|Colombia|Cali|Liberty Networks De Colombia|
-|16|102.244.78.61|8083|Cameroon|Garoua|Orange CAM INTERNET|
+|15|217.154.195.87|8888|Germany|Berlin|IONOS SE|
+|16|157.15.62.74|8080|Indonesia|Malang|AMAN ISP Customer Malang|
 |17|102.244.78.61|8083|Cameroon|Garoua|Orange CAM INTERNET|
-|18|185.196.182.22|8080|Albania|Krume|shqiponjaisp.al LLC|
-|19|154.27.196.249|999|Mexico|Ciudad de Villa de Álvarez|Cogent Communications|
-|20|49.147.64.68|8082|Philippines|Santa Rosa|Philippine Long Distance Telephone Co.|
+|18|145.220.227.23|1081|The Netherlands|Utrecht|SURFnet III d|
+|19|102.244.78.61|8083|Cameroon|Garoua|Orange CAM INTERNET|
+|20|180.180.217.53|8080|Thailand|Bang Khun Thian|TOT Public Company Limited|
 
 
 
