@@ -13,9 +13,9 @@ Click the file format that you want and copy the URL.
 
 |File|Content|Count|
 |----|-------|-----|
-|[data.txt](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.txt)|`ip_address:port` combined (seperated new line)|601|
-|[data.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.json)|`ip, port`|601|
-|[data-with-geolocation.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data-with-geolocation.json)|`ip, port, geolocation`|601|
+|[data.txt](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.txt)|`ip_address:port` combined (seperated new line)|633|
+|[data.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.json)|`ip, port`|633|
+|[data-with-geolocation.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data-with-geolocation.json)|`ip, port, geolocation`|633|
 
 ## Sources
 
@@ -39,26 +39,26 @@ Click the file format that you want and copy the URL.
 
 |#|Ip|Port|Country|City|Internet Service Provider|
 |-|--|----|-------|----|-------------------------|
-|1|159.203.61.169|3128|Canada|Toronto|DigitalOcean, LLC|
+|1|34.96.238.40|8080|Hong Kong|Hong Kong|Google LLC|
 |2|198.199.86.11|8080|United States|North Bergen|DigitalOcean, LLC|
-|3|49.48.88.132|8080|Thailand|Nakhon Ratchasima|Advanced Wireless Network Company Limited|
-|4|34.105.252.3|3128|United Kingdom|London|Google LLC|
-|5|103.28.120.82|8080|Bangladesh|Hāthazāri|Bangladesh Research and Education Network (BdREN)|
-|6|145.220.227.18|8080|The Netherlands|Utrecht|SURFnet III d|
-|7|145.220.227.23|1081|The Netherlands|Utrecht|SURFnet III d|
-|8|113.53.29.142|8080|Thailand|Khwaeng Thung Song Hong|TOT Public Company Limited|
-|9|145.220.227.13|8080|The Netherlands|Utrecht|SURFnet III d|
-|10|45.194.90.165|8080|India|Noida|Shanxi Liyun Breeding Co|
-|11|1.10.248.226|80|Thailand|Bangkok|TOT Public Company Limited|
-|12|54.37.231.212|42313|France|Roubaix|OVH SAS|
-|13|180.180.156.126|80|Thailand|Khwaeng Thung Song Hong|TOT Public Company Limited|
-|14|1.20.101.34|80|Thailand|Phibun Mangsahan|TOT Public Company Limited|
-|15|103.69.59.38|8080|Bangladesh|Sātkania|MD ABDUR RAHMAN SAHIN|
-|16|182.52.136.44|80|Thailand|Bangkok|TOT Public Company Limited|
-|17|1.20.101.25|443|Thailand|Phibun Mangsahan|TOT Public Company Limited|
-|18|38.183.184.249|999|Venezuela|Santa Teresa del Tuy|TECNOCABLE IP TELECOM DEL CARIBE, C.A|
-|19|38.210.179.39|999|Mexico|Alfajayucan|Jair Lozano / Intercom Internet|
-|20|138.2.217.100|8888|United States|Ashburn|Oracle Corporation|
+|3|159.203.61.169|3128|Canada|Toronto|DigitalOcean, LLC|
+|4|58.69.208.243|8081|Philippines|San Luis|Philippine Long Distance Telephone Co.|
+|5|36.93.42.195|8080|Indonesia|West Jakarta|Telekomunikasi Indonesia|
+|6|113.53.29.74|80|Thailand|Khwaeng Thung Song Hong|TOT Public Company Limited|
+|7|1.4.141.68|80|Thailand|Khwaeng Thung Song Hong|TOT Public Company Limited|
+|8|34.105.252.3|3128|United Kingdom|London|Google LLC|
+|9|145.220.227.23|1081|The Netherlands|Utrecht|SURFnet III d|
+|10|145.220.227.18|8080|The Netherlands|Utrecht|SURFnet III d|
+|11|145.220.227.13|8080|The Netherlands|Utrecht|SURFnet III d|
+|12|103.175.202.165|8090|Indonesia|Batulicin|PT Ameera Mega Buana|
+|13|36.253.25.10|8181|Nepal|Kathmandu|Ncell Pty. Ltd.|
+|14|204.13.153.61|443|United States|Santa Clarita|Multacom Corporation|
+|15|103.28.120.82|8080|Bangladesh|Hāthazāri|Bangladesh Research and Education Network (BdREN)|
+|16|54.37.231.212|42313|France|Roubaix|OVH SAS|
+|17|197.248.59.159|8082|Kenya|Nairobi|Safaricom Limited|
+|18|103.172.255.5|83|India|Hyderabad|Willaegis Online Private Limited|
+|19|1.20.101.34|80|Thailand|Phibun Mangsahan|TOT Public Company Limited|
+|20|187.245.214.245|999|Mexico|Las Margaritas|Mega Cable, S.A. de C.V.|
 
 
 
