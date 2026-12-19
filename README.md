@@ -13,9 +13,9 @@ Click the file format that you want and copy the URL.
 
 |File|Content|Count|
 |----|-------|-----|
-|[data.txt](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.txt)|`ip_address:port` combined (seperated new line)|1104|
-|[data.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.json)|`ip, port`|1104|
-|[data-with-geolocation.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data-with-geolocation.json)|`ip, port, geolocation`|1104|
+|[data.txt](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.txt)|`ip_address:port` combined (seperated new line)|1070|
+|[data.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.json)|`ip, port`|1070|
+|[data-with-geolocation.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data-with-geolocation.json)|`ip, port, geolocation`|1070|
 
 ## Sources
 
@@ -39,26 +39,26 @@ Click the file format that you want and copy the URL.
 
 |#|Ip|Port|Country|City|Internet Service Provider|
 |-|--|----|-------|----|-------------------------|
-|1|203.86.122.227|3128|Hong Kong|Hong Kong|China Telecom Global Limited|
-|2|101.96.96.241|8080|Vietnam|Hanoi|NetNam Corporation|
-|3|159.203.61.169|3128|Canada|Toronto|DigitalOcean, LLC|
-|4|198.199.86.11|3128|United States|North Bergen|DigitalOcean, LLC|
-|5|124.105.196.148|8081|Philippines|Malabon|Philippine Long Distance Telephone Co.|
-|6|182.52.136.59|80|Thailand|Bangkok|TOT Public Company Limited|
-|7|182.52.136.39|80|Thailand|Bangkok|TOT Public Company Limited|
-|8|38.103.250.204|8080|Indonesia|Kudus|PT Erajaya Telco Indonesia / Eratel /Eratelindo|
-|9|157.66.50.125|1111|Indonesia|Rengasdengklok|PT BARAYA TELEKOMUNIKASI INDONESIA|
-|10|202.145.5.208|8080|Indonesia|Semarang|PT Jala Lintas Media|
-|11|204.13.153.61|443|United States|Santa Clarita|Multacom Corporation|
-|12|182.52.113.61|80|Thailand|Bangkok|TOT Public Company Limited|
-|13|103.18.145.50|8080|Indonesia|Jakarta|PT. Usaha Mediantara Intranet|
-|14|124.40.249.207|8080|Indonesia|Gombong|PT Lintas Data Prima|
-|15|45.198.8.118|8080|Indonesia|Siwa|PT Citra Celebas Multimedia|
-|16|182.52.149.67|80|Thailand|Bangkok|TOT Public Company Limited|
-|17|182.53.202.228|80|Thailand|Songkhla|TOT Public Company Limited|
-|18|1.20.178.201|80|Thailand|Pattaya|TOT Public Company Limited|
-|19|182.176.164.41|8080|Pakistan|Lahore|Pakistan Telecommuication company limited|
-|20|113.53.29.212|80|Thailand|Khwaeng Thung Song Hong|TOT Public Company Limited|
+|1|38.103.250.204|8080|Indonesia|Kudus|PT Erajaya Telco Indonesia / Eratel /Eratelindo|
+|2|49.151.127.10|5050|Philippines|Baguio City|Philippine Long Distance Telephone Co.|
+|3|198.199.86.11|3128|United States|North Bergen|DigitalOcean, LLC|
+|4|159.203.61.169|3128|Canada|Toronto|DigitalOcean, LLC|
+|5|182.52.136.73|80|Thailand|Bangkok|TOT Public Company Limited|
+|6|49.149.28.3|8082|Philippines|Cagayan de Oro|Philippine Long Distance Telephone Co.|
+|7|182.52.136.32|80|Thailand|Bangkok|TOT Public Company Limited|
+|8|103.120.40.122|8080|Indonesia|Karangbaru|PT Aceh Digital Fenam|
+|9|1.20.178.201|80|Thailand|Pattaya|TOT Public Company Limited|
+|10|180.180.156.126|80|Thailand|Khwaeng Thung Song Hong|TOT Public Company Limited|
+|11|113.53.29.68|80|Thailand|Khwaeng Thung Song Hong|TOT Public Company Limited|
+|12|182.53.202.218|80|Thailand|Songkhla|TOT Public Company Limited|
+|13|103.102.13.93|1111|Indonesia|Legok|FISNET|
+|14|157.15.139.13|8080|Indonesia|Purworejo|PT Ring Media Nusantara|
+|15|182.52.113.84|8080|Thailand|Bangkok|TOT Public Company Limited|
+|16|203.86.122.227|3128|Hong Kong|Hong Kong|China Telecom Global Limited|
+|17|182.52.66.89|8080|Thailand|Pa Daet|TOT Public Company Limited|
+|18|103.51.204.190|8080|Indonesia|Gatak|Lintas Data Prima, PT|
+|19|101.96.96.241|8080|Vietnam|Hanoi|NetNam Corporation|
+|20|1.4.141.44|80|Thailand|Khwaeng Thung Song Hong|TOT Public Company Limited|
 
 
 
