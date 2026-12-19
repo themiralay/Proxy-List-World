@@ -4,7 +4,7 @@
 It is a lightweight project that, every 10 minutes, scrapes lots of free-proxy sites, validates if it works, and serves a clean proxy list.
 
 
-> Scraper found **5415** proxies at the latest update. Usable proxies are below.
+> Scraper found **5396** proxies at the latest update. Usable proxies are below.
 
 ## Usage
 
@@ -29,7 +29,7 @@ Click the file format that you want and copy the URL.
 |[vpnoverview.com](https://vpnoverview.com/privacy/anonymous-browsing/free-proxy-servers)|0|🚫|
 |[proxyscan.io](https://www.proxyscan.io)|0|🚫|
 |[proxylist.geonode.com](https://proxylist.geonode.com/api/proxy-list?limit=300&page=1&sort_by=lastChecked&sort_type=desc&protocols=http,https)|300|✅|
-|[proxyscrape.com](https://api.proxyscrape.com/v2/?request=displayproxies&protocol=http&timeout=10000&country=all&ssl=all&anonymity=all)|907|✅|
+|[proxyscrape.com](https://api.proxyscrape.com/v2/?request=displayproxies&protocol=http&timeout=10000&country=all&ssl=all&anonymity=all)|888|✅|
 |[github.com/clarketm/proxy-list](https://raw.githubusercontent.com/clarketm/proxy-list/master/proxy-list-raw.txt)|400|✅|
 |[github.com/monosans/proxy-list](https://raw.githubusercontent.com/monosans/proxy-list/main/proxies/http.txt)|1520|✅|
 |[github.com/TheSpeedX/PROXY-List](https://raw.githubusercontent.com/TheSpeedX/PROXY-List/master/http.txt)|2262|✅|
@@ -39,26 +39,26 @@ Click the file format that you want and copy the URL.
 
 |#|Ip|Port|Country|City|Internet Service Provider|
 |-|--|----|-------|----|-------------------------|
-|1|34.96.238.40|8080|Hong Kong|Hong Kong|Google LLC|
-|2|198.199.86.11|8080|United States|North Bergen|DigitalOcean, LLC|
-|3|159.203.61.169|3128|Canada|Toronto|DigitalOcean, LLC|
-|4|20.98.234.24|8080|United States|Boydton|Microsoft Corporation|
-|5|180.232.127.250|3128|Philippines|Manila|Eastern Telecommunications Philippines, Inc.|
-|6|37.211.40.43|8080|Qatar|Doha|Ooredoo|
-|7|102.244.78.61|8090|Cameroon|Garoua|Orange CAM INTERNET|
-|8|74.50.211.62|8080|Myanmar|Kalemyo|Nine Communications Company Limited|
-|9|124.105.196.148|8081|Philippines|Malabon|Philippine Long Distance Telephone Co.|
-|10|37.187.109.70|10111|France|Roubaix|OVH SAS|
-|11|43.167.221.153|8080|Japan|Tokyo|Shenzhen Tencent Computer Systems Company Limited|
-|12|189.199.230.122|8080|Mexico|Villa Emiliano Zapata|Mega Cable, S.A. de C.V.|
-|13|43.242.241.47|8080|Mongolia|Ulan Bator|MCS Com Co Ltd|
-|14|145.220.227.38|3128|The Netherlands|Utrecht|SURFnet III d|
-|15|145.220.227.23|1080|The Netherlands|Utrecht|SURFnet III d|
-|16|34.96.238.40|8080|Hong Kong|Hong Kong|Google LLC|
-|17|157.66.236.209|1111|Indonesia|Kediri|PT DHAHA PRIMA NET|
-|18|170.244.91.33|999|Venezuela|San Francisco de Yare|WELLCOMM TECNOLOGÍA, C.A.|
-|19|103.131.19.51|8080|Indonesia|Bilo|PT Global Media Data Prima|
-|20|103.190.62.137|3125|Indonesia|Jakarta|PT Retbizz Exabit Indonesia|
+|1|198.199.86.11|8080|United States|North Bergen|DigitalOcean, LLC|
+|2|159.203.61.169|3128|Canada|Toronto|DigitalOcean, LLC|
+|3|165.22.99.36|8007|Singapore|Singapore|DigitalOcean, LLC|
+|4|112.203.209.179|8082|Philippines|Quezon City|Philippine Long Distance Telephone Co.|
+|5|145.220.227.23|1080|The Netherlands|Utrecht|SURFnet III d|
+|6|103.15.140.177|44759|Bangladesh|Dhaka|ICC COMMUNICATION|
+|7|163.223.116.41|8080|Indonesia|Kuningan|PT Signall Network Nusantara|
+|8|145.220.227.13|8080|The Netherlands|Utrecht|SURFnet III d|
+|9|204.13.153.61|8080|United States|Santa Clarita|Multacom Corporation|
+|10|181.78.195.137|999|Ecuador|Naranjito|Ufinet Panama S.A.|
+|11|102.244.78.61|8090|Cameroon|Garoua|Orange CAM INTERNET|
+|12|102.244.78.61|8090|Cameroon|Garoua|Orange CAM INTERNET|
+|13|1.20.101.26|80|Thailand|Phibun Mangsahan|TOT Public Company Limited|
+|14|102.244.78.61|8090|Cameroon|Garoua|Orange CAM INTERNET|
+|15|177.66.42.70|999|Brazil|Santo Cristo|Magnos A. Both e Cia Ltda|
+|16|157.66.236.209|1111|Indonesia|Kediri|PT DHAHA PRIMA NET|
+|17|173.212.207.102|1214|France|Lauterbourg|Contabo GmbH|
+|18|38.226.243.91|8080|Indonesia|Soreang|PT Putra Garsel Interkoneksi|
+|19|180.180.156.74|80|Thailand|Khwaeng Thung Song Hong|TOT Public Company Limited|
+|20|103.4.94.124|8080|Pakistan|Lahore|HEC|
 
 
 
