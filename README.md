@@ -13,9 +13,9 @@ Click the file format that you want and copy the URL.
 
 |File|Content|Count|
 |----|-------|-----|
-|[data.txt](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.txt)|`ip_address:port` combined (seperated new line)|217|
-|[data.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.json)|`ip, port`|217|
-|[data-with-geolocation.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data-with-geolocation.json)|`ip, port, geolocation`|217|
+|[data.txt](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.txt)|`ip_address:port` combined (seperated new line)|250|
+|[data.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.json)|`ip, port`|250|
+|[data-with-geolocation.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data-with-geolocation.json)|`ip, port, geolocation`|250|
 
 ## Sources
 
@@ -39,26 +39,26 @@ Click the file format that you want and copy the URL.
 
 |#|Ip|Port|Country|City|Internet Service Provider|
 |-|--|----|-------|----|-------------------------|
-|1|34.96.238.40|8080|Hong Kong|Hong Kong|Google LLC|
+|1|198.199.86.11|3128|United States|North Bergen|DigitalOcean, LLC|
 |2|159.203.61.169|3128|Canada|Toronto|DigitalOcean, LLC|
-|3|198.199.86.11|3128|United States|North Bergen|DigitalOcean, LLC|
-|4|151.243.153.157|8118|United States|Seattle|Black Apple|
-|5|145.220.227.38|1080|The Netherlands|Utrecht|SURFnet III d|
-|6|145.220.227.18|8080|The Netherlands|Utrecht|SURFnet III d|
-|7|145.220.227.23|1081|The Netherlands|Utrecht|SURFnet III d|
-|8|145.220.227.23|1081|The Netherlands|Utrecht|SURFnet III d|
-|9|103.129.214.52|8080|Bangladesh|Jirāba|Speed|
-|10|154.88.129.10|999|Dominican Republic|Santiago de los Caballeros|DOMINICAN CABLE GROUP DCG, S.R.L.|
-|11|120.28.82.207|8082|Philippines|Caloocan|Globe Telecom|
-|12|111.90.189.175|8080|Cambodia|Phnom Penh|MekongNet|
-|13|125.25.167.164|80|Thailand|Bangkok|TOT Public Company Limited|
-|14|197.248.59.159|8082|Kenya|Nairobi|Safaricom Limited|
-|15|200.107.142.38|3128|Peru|San Ignacio|Telefonica del Peru S.A.A.|
-|16|102.244.78.61|8083|Cameroon|Garoua|Orange CAM INTERNET|
-|17|102.244.78.61|8083|Cameroon|Garoua|Orange CAM INTERNET|
-|18|217.76.46.230|8080|Russia|Moscow|OOO NIIR-RadioNet|
-|19|181.48.234.214|8080|Colombia|Bogotá|Telmex Colombia S.A.|
-|20|182.52.136.76|80|Thailand|Bangkok|TOT Public Company Limited|
+|3|145.220.227.38|1080|The Netherlands|Utrecht|SURFnet III d|
+|4|145.220.227.23|1081|The Netherlands|Utrecht|SURFnet III d|
+|5|145.220.227.18|8080|The Netherlands|Utrecht|SURFnet III d|
+|6|145.220.227.23|1081|The Netherlands|Utrecht|SURFnet III d|
+|7|187.245.214.245|999|Mexico|Las Margaritas|Mega Cable, S.A. de C.V.|
+|8|59.145.184.190|80|India|Ghaziabad|Bharti Airtel Limited|
+|9|204.13.153.61|80|United States|Santa Clarita|Multacom Corporation|
+|10|102.244.78.61|8083|Cameroon|Garoua|Orange CAM INTERNET|
+|11|102.244.78.61|8083|Cameroon|Garoua|Orange CAM INTERNET|
+|12|78.155.65.204|8080|Syria|Qadsayyā|ISP-TARASSUL|
+|13|161.22.33.152|999|Venezuela|Caracas|THUNDERNET, C.A|
+|14|212.252.73.18|8080|Türkiye|Istanbul|Superonline Iletisim Hizmetleri A.S.|
+|15|175.158.40.224|1616|Indonesia|North Jakarta|Indonesia Network Information Center|
+|16|103.97.140.64|8080|Indonesia|Bandung|PT Jembatan Data Pangrango|
+|17|173.212.207.102|1214|France|Lauterbourg|Contabo GmbH|
+|18|38.19.43.106|999|Colombia|Bogotá|Super Redes S.A.S|
+|19|20.98.234.24|8080|United States|Boydton|Microsoft Corporation|
+|20|119.93.158.162|9090|Philippines|Caloocan|Philippine Long Distance Telephone Co.|
 
 
 
