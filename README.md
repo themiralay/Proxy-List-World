@@ -13,9 +13,9 @@ Click the file format that you want and copy the URL.
 
 |File|Content|Count|
 |----|-------|-----|
-|[data.txt](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.txt)|`ip_address:port` combined (seperated new line)|993|
-|[data.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.json)|`ip, port`|993|
-|[data-with-geolocation.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data-with-geolocation.json)|`ip, port, geolocation`|993|
+|[data.txt](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.txt)|`ip_address:port` combined (seperated new line)|836|
+|[data.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.json)|`ip, port`|836|
+|[data-with-geolocation.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data-with-geolocation.json)|`ip, port, geolocation`|836|
 
 ## Sources
 
@@ -41,24 +41,24 @@ Click the file format that you want and copy the URL.
 |-|--|----|-------|----|-------------------------|
 |1|159.203.61.169|3128|Canada|Toronto|DigitalOcean, LLC|
 |2|198.199.86.11|3128|United States|North Bergen|DigitalOcean, LLC|
-|3|34.105.252.3|3128|United Kingdom|London|Google LLC|
-|4|37.187.109.70|10111|France|Roubaix|OVH SAS|
-|5|37.187.109.70|10111|France|Roubaix|OVH SAS|
+|3|2.26.234.3|8080|Indonesia|Jakarta|PT. Fiber Networks Indonesia|
+|4|34.105.252.3|3128|United Kingdom|London|Google LLC|
+|5|165.154.162.73|8888|United States|Los Angeles|UCLOUD INFORMATION TECHNOLOGY (HK) LIMITED|
 |6|54.37.231.212|42313|France|Roubaix|OVH SAS|
-|7|165.154.162.73|8888|United States|Los Angeles|UCLOUD INFORMATION TECHNOLOGY (HK) LIMITED|
-|8|178.124.195.80|8080|Belarus|Minsk|Republican Unitary Telecommunication Enterprise Beltelecom|
-|9|45.43.60.220|8080|Japan|Tokyo|Zenlayer Inc|
+|7|104.168.132.240|3128|United States|Seattle|HostPapa|
+|8|45.43.60.220|8080|Japan|Tokyo|Zenlayer Inc|
+|9|34.51.53.7|443|Mexico|Queretaro|Google LLC|
 |10|102.244.78.61|8082|Cameroon|Garoua|Orange CAM INTERNET|
 |11|102.244.78.61|8082|Cameroon|Garoua|Orange CAM INTERNET|
-|12|1.20.101.25|80|Thailand|Phibun Mangsahan|TOT Public Company Limited|
-|13|45.194.3.132|8080|India|Noida|CtrlS|
-|14|110.232.92.49|8080|Indonesia|Bandung|PT. Media Antar Nusa|
-|15|38.51.74.134|3128|Argentina|Rosario|Cogent Communications|
-|16|1.20.101.24|80|Thailand|Phibun Mangsahan|TOT Public Company Limited|
-|17|110.34.1.178|7777|Nepal|Kathmandu|Subisu Cablenet|
-|18|115.146.242.194|3128|Philippines|Taguig|Philippine Long Distance Telephone Co.|
-|19|171.240.119.156|11409|Vietnam|Haiphong|Viettel Corporation|
-|20|148.230.17.252|999|Guatemala|Santa Catarina Pinula|Navega.com S.A.|
+|12|206.135.38.38|999|Mexico|San Cristóbal de las Casas|GTT Americas|
+|13|103.229.255.237|8080|Bangladesh|Bhulta|Cloud Online|
+|14|201.7.31.122|8080|Turkey|Adana|High Speed For Internet Services L.L.C|
+|15|177.242.132.38|999|Mexico|Guasave|Mega Cable, S.A. de C.V.|
+|16|115.186.150.118|8080|Pakistan|Islamabad|Nayatel (Pvt) Ltd|
+|17|102.0.32.118|8080|Kenya|Nairobi|Airtel KE Mobile & Fixed Internet|
+|18|38.49.138.202|999|Mexico|Pachuquilla|IENTC S de RL de CV|
+|19|38.50.165.182|999|Dominican Republic|Dajabon|NEXTELECOM, S.R.L|
+|20|218.207.164.174|7890|China|Guangzhou|China Mobile communications corporation|
 
 
 
