@@ -13,9 +13,9 @@ Click the file format that you want and copy the URL.
 
 |File|Content|Count|
 |----|-------|-----|
-|[data.txt](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.txt)|`ip_address:port` combined (seperated new line)|286|
-|[data.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.json)|`ip, port`|286|
-|[data-with-geolocation.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data-with-geolocation.json)|`ip, port, geolocation`|286|
+|[data.txt](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.txt)|`ip_address:port` combined (seperated new line)|325|
+|[data.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.json)|`ip, port`|325|
+|[data-with-geolocation.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data-with-geolocation.json)|`ip, port, geolocation`|325|
 
 ## Sources
 
@@ -39,26 +39,26 @@ Click the file format that you want and copy the URL.
 
 |#|Ip|Port|Country|City|Internet Service Provider|
 |-|--|----|-------|----|-------------------------|
-|1|45.43.60.220|8080|Japan|Tokyo|Zenlayer Inc|
+|1|198.199.86.11|3128|United States|North Bergen|DigitalOcean, LLC|
 |2|159.203.61.169|3128|Canada|Toronto|DigitalOcean, LLC|
-|3|198.199.86.11|3128|United States|North Bergen|DigitalOcean, LLC|
-|4|112.203.219.11|8082|Philippines|Quezon City|Philippine Long Distance Telephone Co.|
-|5|145.220.227.27|1080|The Netherlands|Utrecht|SURFnet III d|
-|6|145.220.227.67|8080|The Netherlands|Utrecht|SURFnet III d|
-|7|176.202.183.113|8080|Qatar|Doha|Ooredoo-MBB|
-|8|20.235.56.94|8080|India|Chennai|Microsoft Corporation|
-|9|192.203.193.249|8080|Indonesia|Wirodayan|PT Josu Global Teknologi|
-|10|103.196.156.38|8080|Indonesia|Paledang|PT Data Cyber Nusantara|
-|11|82.41.42.243|8080|Singapore|Singapore|PT Perwira Media Solusi|
-|12|187.172.50.220|999|Mexico|Mazatlán|Uninet S.A. de C.V.|
-|13|49.145.48.165|8080|Philippines|Mandaue City|Philippine Long Distance Telephone Co.|
-|14|202.180.21.213|80|Indonesia|Bekasi|PT. HIPERNET INDODATA|
-|15|119.2.44.96|8080|Indonesia|Bogor|PT. Laxo Global Akses|
-|16|165.154.7.156|8888|Hong Kong|Hong Kong|UCLOUD INFORMATION TECHNOLOGY (HK) LIMITED|
-|17|161.22.33.72|999|Venezuela|Caracas|THUNDERNET, C.A|
-|18|202.62.84.210|53281|India|Hyderabad|CityOnline Services Ltd|
-|19|124.217.109.153|8082|Philippines|Manila|Philippine Long Distance Telephone Co.|
-|20|173.205.202.225|8181|United States|Frankton|Swayzee Telephone Company, Inc.|
+|3|112.203.219.11|8082|Philippines|Quezon City|Philippine Long Distance Telephone Co.|
+|4|145.220.227.27|1080|The Netherlands|Utrecht|SURFnet III d|
+|5|145.220.227.67|8080|The Netherlands|Utrecht|SURFnet III d|
+|6|103.106.236.19|3128|Bangladesh|Morrelgonj|Carnival Internet|
+|7|1.10.248.235|80|Thailand|Bangkok|TOT Public Company Limited|
+|8|201.4.64.248|8080|Turkey|Adana|High Speed For Internet Services L.L.C|
+|9|77.42.95.221|8889|Finland|Helsinki|Hetzner Online GmbH|
+|10|187.172.122.19|999|Mexico|Mazatlán|Uninet S.A. de C.V.|
+|11|79.127.30.251|8080|Iran|Tehran|Asiatech Data Transmission company|
+|12|45.190.184.105|8080|Honduras|Tegucigalpa|Ufinet Panama S.A.|
+|13|103.138.223.233|8080|Pakistan|Lahore|WellNetworks (Private) Limited|
+|14|202.51.121.59|80|Indonesia|South Tangerang|PT iForte Global Internet|
+|15|103.148.62.1|8080|India|Thane|Rae Internet Service Provider Private Limited|
+|16|145.220.227.23|1081|The Netherlands|Utrecht|SURFnet III d|
+|17|27.74.247.173|8080|Vietnam|Ho Chi Minh City|Newass2011xDSLHN|
+|18|49.145.48.165|8080|Philippines|Mandaue City|Philippine Long Distance Telephone Co.|
+|19|122.54.226.216|8082|Philippines|Pasay|Philippine Long Distance Telephone Co.|
+|20|116.80.49.78|6000|Japan|Shinjuku|InfoSphere|
 
 
 
