@@ -13,9 +13,9 @@ Click the file format that you want and copy the URL.
 
 |File|Content|Count|
 |----|-------|-----|
-|[data.txt](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.txt)|`ip_address:port` combined (seperated new line)|332|
-|[data.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.json)|`ip, port`|332|
-|[data-with-geolocation.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data-with-geolocation.json)|`ip, port, geolocation`|332|
+|[data.txt](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.txt)|`ip_address:port` combined (seperated new line)|346|
+|[data.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.json)|`ip, port`|346|
+|[data-with-geolocation.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data-with-geolocation.json)|`ip, port, geolocation`|346|
 
 ## Sources
 
@@ -39,26 +39,26 @@ Click the file format that you want and copy the URL.
 
 |#|Ip|Port|Country|City|Internet Service Provider|
 |-|--|----|-------|----|-------------------------|
-|1|180.191.233.16|8085|Philippines|Davao City|Globe Telecom|
+|1|198.199.86.11|8080|United States|North Bergen|DigitalOcean, LLC|
 |2|159.203.61.169|3128|Canada|Toronto|DigitalOcean, LLC|
-|3|198.199.86.11|8080|United States|North Bergen|DigitalOcean, LLC|
-|4|103.82.20.76|8080|Vietnam|Dich Vong|INETACADEMY|
-|5|103.67.46.221|8080|Indonesia|Jakarta|PT JARINGANKU SARANA NUSANTARA|
-|6|145.220.227.38|1080|The Netherlands|Utrecht|SURFnet III d|
-|7|145.220.227.18|1081|The Netherlands|Utrecht|SURFnet III d|
-|8|187.172.122.19|999|Mexico|Mazatlán|Uninet S.A. de C.V.|
-|9|204.168.225.55|8888|Finland|Helsinki|Hetzner Online GmbH|
-|10|204.13.153.61|8080|United States|Santa Clarita|Multacom Corporation|
-|11|20.235.56.94|8080|India|Chennai|Microsoft Corporation|
-|12|204.168.225.55|8888|Finland|Helsinki|Hetzner Online GmbH|
-|13|103.102.13.119|8080|Indonesia|Legok|FISNET|
-|14|36.88.163.36|8080|Indonesia|Jakarta|PT. Telekomunikasi Indonesia|
-|15|187.245.214.245|999|Mexico|Las Margaritas|Mega Cable, S.A. de C.V.|
-|16|187.245.214.244|999|Mexico|Las Margaritas|Mega Cable, S.A. de C.V.|
-|17|201.4.69.21|8080|Turkey|Kilis|High Speed For Internet Services L.L.C|
-|18|157.15.40.222|8080|Indonesia|Madiun|PT Trisari Data Indonusa|
-|19|45.198.10.194|9191|Indonesia|Karawang|PT Jaringan Lintas Artha|
-|20|157.66.239.17|8080|Indonesia|Ponorogo|ADILINKINA|
+|3|103.82.20.76|8080|Vietnam|Dich Vong|INETACADEMY|
+|4|145.220.227.38|1080|The Netherlands|Utrecht|SURFnet III d|
+|5|145.220.227.18|1081|The Netherlands|Utrecht|SURFnet III d|
+|6|124.217.109.153|8082|Philippines|Manila|Philippine Long Distance Telephone Co.|
+|7|187.172.122.19|999|Mexico|Mazatlán|Uninet S.A. de C.V.|
+|8|204.13.153.61|8443|United States|Santa Clarita|Multacom Corporation|
+|9|204.13.153.61|8443|United States|Santa Clarita|Multacom Corporation|
+|10|20.235.56.94|8080|India|Chennai|Microsoft Corporation|
+|11|102.244.78.61|8082|Cameroon|Garoua|Orange CAM INTERNET|
+|12|102.244.78.61|8082|Cameroon|Garoua|Orange CAM INTERNET|
+|13|38.76.138.46|999|Venezuela|Caracas|CORPORACIÓN GALA IT C.A|
+|14|157.15.40.222|8080|Indonesia|Madiun|PT Trisari Data Indonusa|
+|15|103.67.46.221|8080|Indonesia|Jakarta|PT JARINGANKU SARANA NUSANTARA|
+|16|149.86.132.179|8085|Türkiye|Selçuklu|Gibirnet Iletisim Hizmetleri Sanayi VE Ticaret Limited Sirketi|
+|17|36.88.163.36|8080|Indonesia|Jakarta|PT. Telekomunikasi Indonesia|
+|18|45.198.8.118|8080|Indonesia|Siwa|PT Citra Celebas Multimedia|
+|19|180.191.233.16|8085|Philippines|Davao City|Globe Telecom|
+|20|36.88.163.36|8080|Indonesia|Jakarta|PT. Telekomunikasi Indonesia|
 
 
 
