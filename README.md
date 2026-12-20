@@ -13,9 +13,9 @@ Click the file format that you want and copy the URL.
 
 |File|Content|Count|
 |----|-------|-----|
-|[data.txt](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.txt)|`ip_address:port` combined (seperated new line)|323|
-|[data.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.json)|`ip, port`|323|
-|[data-with-geolocation.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data-with-geolocation.json)|`ip, port, geolocation`|323|
+|[data.txt](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.txt)|`ip_address:port` combined (seperated new line)|315|
+|[data.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.json)|`ip, port`|315|
+|[data-with-geolocation.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data-with-geolocation.json)|`ip, port, geolocation`|315|
 
 ## Sources
 
@@ -39,26 +39,26 @@ Click the file format that you want and copy the URL.
 
 |#|Ip|Port|Country|City|Internet Service Provider|
 |-|--|----|-------|----|-------------------------|
-|1|159.203.61.169|3128|Canada|Toronto|DigitalOcean, LLC|
-|2|198.199.86.11|3128|United States|North Bergen|DigitalOcean, LLC|
-|3|124.105.196.148|8081|Philippines|Malabon|Philippine Long Distance Telephone Co.|
-|4|20.98.234.24|8080|United States|Boydton|Microsoft Corporation|
-|5|145.220.227.27|1080|The Netherlands|Utrecht|SURFnet III d|
-|6|145.220.227.67|8080|The Netherlands|Utrecht|SURFnet III d|
+|1|198.199.86.11|3128|United States|North Bergen|DigitalOcean, LLC|
+|2|159.203.61.169|3128|Canada|Toronto|DigitalOcean, LLC|
+|3|20.98.234.24|8080|United States|Boydton|Microsoft Corporation|
+|4|145.220.227.27|1080|The Netherlands|Utrecht|SURFnet III d|
+|5|145.220.227.67|8080|The Netherlands|Utrecht|SURFnet III d|
+|6|187.172.122.19|999|Mexico|Mazatlán|Uninet S.A. de C.V.|
 |7|145.220.227.18|1080|The Netherlands|Utrecht|SURFnet III d|
-|8|145.220.227.38|3128|The Netherlands|Utrecht|SURFnet III d|
+|8|113.212.109.194|8080|Bangladesh|Dhaka|City Online Ltd|
 |9|145.220.227.38|3128|The Netherlands|Utrecht|SURFnet III d|
-|10|20.235.56.94|8080|India|Chennai|Microsoft Corporation|
-|11|38.49.142.174|999|Mexico|Rincón de Centeno|IENTC S de RL de CV|
-|12|203.177.85.162|8080|Philippines|Pakiad|Globe Telecom|
-|13|204.13.153.61|8080|United States|Santa Clarita|Multacom Corporation|
-|14|61.247.182.154|1048|Bangladesh|Dhaka|OptiMax Communication Ltd|
-|15|1.20.101.32|443|Thailand|Phibun Mangsahan|TOT Public Company Limited|
-|16|187.172.122.19|999|Mexico|Mazatlán|Uninet S.A. de C.V.|
-|17|118.179.179.110|8080|Bangladesh|Dhaka|AmberIT Limited|
-|18|103.193.144.223|8080|Indonesia|Batam|PT Lintas Jaringan Nusantara|
-|19|27.147.28.73|8080|Taiwan|Xindian District|Extra-Lan Technologies Co., LTD|
-|20|160.202.146.48|8080|Bangladesh|Paltan|Antaranga Dot Com Ltd|
+|10|103.140.167.232|8080|Bangladesh|Sonargaon|Access Communication|
+|11|145.220.227.38|3128|The Netherlands|Utrecht|SURFnet III d|
+|12|151.243.153.157|8118|United States|Seattle|Black Apple|
+|13|172.232.85.95|8118|India|Mumbai|Akamai Technologies, Inc.|
+|14|102.244.78.61|8083|Cameroon|Garoua|Orange CAM INTERNET|
+|15|20.235.56.94|8080|India|Chennai|Microsoft Corporation|
+|16|102.244.78.61|8083|Cameroon|Garoua|Orange CAM INTERNET|
+|17|61.247.182.154|1048|Bangladesh|Dhaka|OptiMax Communication Ltd|
+|18|201.4.68.243|8080|Turkey|Adana|High Speed For Internet Services L.L.C|
+|19|116.80.49.78|6000|Japan|Shinjuku|InfoSphere|
+|20|27.147.28.73|8080|Taiwan|Xindian District|Extra-Lan Technologies Co., LTD|
 
 
 
