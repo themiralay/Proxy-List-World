@@ -13,9 +13,9 @@ Click the file format that you want and copy the URL.
 
 |File|Content|Count|
 |----|-------|-----|
-|[data.txt](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.txt)|`ip_address:port` combined (seperated new line)|340|
-|[data.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.json)|`ip, port`|340|
-|[data-with-geolocation.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data-with-geolocation.json)|`ip, port, geolocation`|340|
+|[data.txt](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.txt)|`ip_address:port` combined (seperated new line)|270|
+|[data.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.json)|`ip, port`|270|
+|[data-with-geolocation.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data-with-geolocation.json)|`ip, port, geolocation`|270|
 
 ## Sources
 
@@ -39,26 +39,26 @@ Click the file format that you want and copy the URL.
 
 |#|Ip|Port|Country|City|Internet Service Provider|
 |-|--|----|-------|----|-------------------------|
-|1|198.199.86.11|3128|United States|North Bergen|DigitalOcean, LLC|
-|2|159.203.61.169|3128|Canada|Toronto|DigitalOcean, LLC|
+|1|159.203.61.169|3128|Canada|Toronto|DigitalOcean, LLC|
+|2|198.199.86.11|3128|United States|North Bergen|DigitalOcean, LLC|
 |3|20.235.56.94|8080|India|Chennai|Microsoft Corporation|
 |4|20.98.234.24|8080|United States|Boydton|Microsoft Corporation|
-|5|134.209.92.170|2244|The Netherlands|Amsterdam|DigitalOcean, LLC|
-|6|187.172.122.19|999|Mexico|Mazatlán|Uninet S.A. de C.V.|
-|7|103.143.8.126|8089|India|Mumbai|Promptnet Broadband Pvt Ltd|
-|8|103.179.126.149|8080|Bangladesh|Narayanganj|Winer Communication|
-|9|37.187.109.70|10111|France|Roubaix|OVH SAS|
-|10|195.62.50.208|8080|Turkey|Istanbul|High Speed For Internet Services L.L.C|
-|11|101.53.9.226|3128|Vietnam|Ho Chi Minh City|NetNam Corporation|
-|12|200.24.154.198|8080|Ecuador|Portoviejo|Ufinet Panama S.A.|
-|13|165.101.42.97|8080|Indonesia|Utan|PT Lintas Jaringan Nusantara|
-|14|160.22.134.95|1111|Indonesia|Pasarkemis|PT GALAXY SINERGI NETWORK|
-|15|103.217.109.202|8080|Bangladesh|Dhaka|DotCom|
-|16|181.78.195.136|999|Ecuador|Naranjito|Ufinet Panama S.A.|
-|17|201.4.69.40|8080|Turkey|Kilis|High Speed For Internet Services L.L.C|
-|18|180.190.76.153|8082|Philippines|Cagayan de Oro|Globe Telecom|
-|19|89.117.55.26|3128|France|Lauterbourg|Contabo GmbH|
-|20|145.220.227.18|8080|The Netherlands|Utrecht|SURFnet III d|
+|5|187.172.122.19|999|Mexico|Mazatlán|Uninet S.A. de C.V.|
+|6|113.118.159.127|9000|China|Shenzhen|Chinanet|
+|7|177.53.153.168|999|Peru|Lima|Moreno Yanoc Nemias Bernardo|
+|8|118.103.236.153|8080|Pakistan|Karachi|Connect Communication|
+|9|43.167.221.153|8080|Japan|Tokyo|Shenzhen Tencent Computer Systems Company Limited|
+|10|203.190.46.187|1111|Indonesia|Buaran|PT Jaring Lintas Utara|
+|11|38.41.27.150|11201|Venezuela|Caracas|MDS TELECOM C.A.|
+|12|145.220.227.18|8080|The Netherlands|Utrecht|SURFnet III d|
+|13|145.220.227.23|8080|The Netherlands|Utrecht|SURFnet III d|
+|14|145.220.227.18|8080|The Netherlands|Utrecht|SURFnet III d|
+|15|165.22.99.36|8002|Singapore|Singapore|DigitalOcean, LLC|
+|16|165.154.7.156|8888|Hong Kong|Hong Kong|UCLOUD INFORMATION TECHNOLOGY (HK) LIMITED|
+|17|187.172.50.220|999|Mexico|Mazatlán|Uninet S.A. de C.V.|
+|18|103.196.156.38|8080|Indonesia|Paledang|PT Data Cyber Nusantara|
+|19|119.159.251.98|8080|Pakistan|Kotla Arab Ali Khan|Pakistan Telecommuication company limited|
+|20|38.183.146.158|8181|Indonesia|Bekasi|PT Ikhlas Cipta Teknologi|
 
 
 
