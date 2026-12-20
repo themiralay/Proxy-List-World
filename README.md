@@ -13,9 +13,9 @@ Click the file format that you want and copy the URL.
 
 |File|Content|Count|
 |----|-------|-----|
-|[data.txt](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.txt)|`ip_address:port` combined (seperated new line)|600|
-|[data.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.json)|`ip, port`|600|
-|[data-with-geolocation.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data-with-geolocation.json)|`ip, port, geolocation`|600|
+|[data.txt](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.txt)|`ip_address:port` combined (seperated new line)|580|
+|[data.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.json)|`ip, port`|580|
+|[data-with-geolocation.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data-with-geolocation.json)|`ip, port, geolocation`|580|
 
 ## Sources
 
@@ -41,24 +41,24 @@ Click the file format that you want and copy the URL.
 |-|--|----|-------|----|-------------------------|
 |1|159.203.61.169|3128|Canada|Toronto|DigitalOcean, LLC|
 |2|198.199.86.11|3128|United States|North Bergen|DigitalOcean, LLC|
-|3|103.139.212.87|7890|China|Beijing|China Networks Inter-Exchange|
-|4|45.194.2.104|8080|India|Noida|Infinivan Inc|
-|5|139.135.182.132|8081|Philippines|Santo Tomas|ComClark Network & Technology Corp|
-|6|145.220.227.67|8080|The Netherlands|Utrecht|SURFnet III d|
-|7|145.220.227.13|8080|The Netherlands|Utrecht|SURFnet III d|
-|8|145.220.227.14|3128|The Netherlands|Utrecht|SURFnet III d|
-|9|145.220.227.23|8080|The Netherlands|Utrecht|SURFnet III d|
-|10|145.220.227.38|3128|The Netherlands|Utrecht|SURFnet III d|
-|11|202.152.37.86|8080|Indonesia|Depok|PT Aplikanusa Lintasarta|
-|12|187.172.122.19|999|Mexico|Mazatlán|Uninet S.A. de C.V.|
-|13|113.53.29.48|80|Thailand|Khwaeng Thung Song Hong|TOT Public Company Limited|
-|14|45.198.11.2|8090|Indonesia|Kebunjeruk|PT Jaringan Lintas Artha|
-|15|38.80.12.142|999|Dominican Republic|San Cristobal|Cogent Communications|
-|16|38.211.35.225|999|Peru|Satipo|Wimaxperu E.I.R.L.|
-|17|182.160.127.29|12331|Bangladesh|Dhaka|Aamra Networks Limited|
-|18|206.135.47.108|999|Mexico|Los Ramírez|GTT Americas|
-|19|103.138.27.125|8080|Bangladesh|Dhaka|HelloTech Limited|
-|20|195.62.50.208|8080|Turkey|Istanbul|High Speed For Internet Services L.L.C|
+|3|129.213.162.27|17777|United States|Ashburn|Oracle Corporation|
+|4|145.220.227.13|8080|The Netherlands|Utrecht|SURFnet III d|
+|5|145.220.227.23|8080|The Netherlands|Utrecht|SURFnet III d|
+|6|145.220.227.38|3128|The Netherlands|Utrecht|SURFnet III d|
+|7|160.19.19.227|8080|Indonesia|Pamanukan|PT Indo Telemedia Solusi|
+|8|103.131.18.198|8080|Indonesia|Weleri|PT Global Media Data Prima|
+|9|204.13.153.61|80|United States|Santa Clarita|Multacom Corporation|
+|10|178.124.195.80|8080|Belarus|Minsk|Republican Unitary Telecommunication Enterprise Beltelecom|
+|11|154.88.189.130|999|Dominican Republic|Santiago de los Caballeros|Telemarch S.R.L|
+|12|209.97.204.27|8080|Canada|Kelowna|Hut 8 Mining Corp.|
+|13|103.155.196.161|8181|Indonesia|Sukabumi|JEMBATANDATA|
+|14|41.222.159.15|8081|South Africa|Brits|Info-Gro (PTY) Ltd|
+|15|45.198.11.2|8090|Indonesia|Kebunjeruk|PT Jaringan Lintas Artha|
+|16|87.76.138.51|8080|Turkey|Kilis|High Speed For Internet Services L.L.C|
+|17|151.80.58.137|3128|France|Roubaix|OVH SAS|
+|18|116.80.49.152|6000|Japan|Shinjuku|InfoSphere|
+|19|112.202.47.34|3128|Philippines|Santa Barbara|Philippine Long Distance Telephone Co.|
+|20|177.184.195.168|8080|Brazil|Brasília|Fibrion Internet Ltda|
 
 
 
