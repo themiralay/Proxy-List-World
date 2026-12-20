@@ -13,9 +13,9 @@ Click the file format that you want and copy the URL.
 
 |File|Content|Count|
 |----|-------|-----|
-|[data.txt](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.txt)|`ip_address:port` combined (seperated new line)|355|
-|[data.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.json)|`ip, port`|355|
-|[data-with-geolocation.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data-with-geolocation.json)|`ip, port, geolocation`|355|
+|[data.txt](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.txt)|`ip_address:port` combined (seperated new line)|348|
+|[data.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.json)|`ip, port`|348|
+|[data-with-geolocation.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data-with-geolocation.json)|`ip, port, geolocation`|348|
 
 ## Sources
 
@@ -39,26 +39,26 @@ Click the file format that you want and copy the URL.
 
 |#|Ip|Port|Country|City|Internet Service Provider|
 |-|--|----|-------|----|-------------------------|
-|1|159.203.61.169|3128|Canada|Toronto|DigitalOcean, LLC|
+|1|221.167.189.46|8080|South Korea|Ulsan|Korea Telecom|
 |2|198.199.86.11|3128|United States|North Bergen|DigitalOcean, LLC|
-|3|20.235.56.94|8080|India|Chennai|Microsoft Corporation|
-|4|20.98.234.24|8080|United States|Boydton|Microsoft Corporation|
-|5|187.172.122.19|999|Mexico|Mazatlán|Uninet S.A. de C.V.|
+|3|159.203.61.169|3128|Canada|Toronto|DigitalOcean, LLC|
+|4|20.235.56.94|8080|India|Chennai|Microsoft Corporation|
+|5|20.98.234.24|8080|United States|Boydton|Microsoft Corporation|
 |6|145.220.227.38|1080|The Netherlands|Utrecht|SURFnet III d|
-|7|145.220.227.18|1081|The Netherlands|Utrecht|SURFnet III d|
+|7|145.220.227.18|8080|The Netherlands|Utrecht|SURFnet III d|
 |8|145.220.227.13|1081|The Netherlands|Utrecht|SURFnet III d|
-|9|204.157.171.42|8080|Myanmar|Yangon|Global Technology Co., Ltd.|
-|10|160.22.205.55|7777|Indonesia|Kisaran|PT Dream Network Solusindo|
-|11|157.15.139.13|8080|Indonesia|Purworejo|PT Ring Media Nusantara|
-|12|103.134.222.182|8888|Indonesia|Boyolali|PT GLOBAL MEDIA PRATAMA SOLUSINDO|
-|13|102.244.78.61|8085|Cameroon|Garoua|Orange CAM INTERNET|
-|14|102.244.78.61|8085|Cameroon|Garoua|Orange CAM INTERNET|
-|15|102.244.78.61|8085|Cameroon|Garoua|Orange CAM INTERNET|
-|16|112.201.184.64|8080|Philippines|Taguig|Philippine Long Distance Telephone Co.|
-|17|145.220.227.23|8080|The Netherlands|Utrecht|SURFnet III d|
-|18|20.98.234.24|8080|United States|Boydton|Microsoft Corporation|
-|19|116.80.49.78|6000|Japan|Shinjuku|InfoSphere|
-|20|157.15.186.71|8080|Indonesia|Situbondo|HAPPYINET|
+|9|145.220.227.23|8080|The Netherlands|Utrecht|SURFnet III d|
+|10|187.172.122.19|999|Mexico|Mazatlán|Uninet S.A. de C.V.|
+|11|103.103.8.222|8080|India|Chennai|F2h Networks Pvt Ltd|
+|12|180.180.156.126|80|Thailand|Khwaeng Thung Song Hong|TOT Public Company Limited|
+|13|116.80.49.78|6000|Japan|Shinjuku|InfoSphere|
+|14|20.98.234.24|8080|United States|Boydton|Microsoft Corporation|
+|15|103.140.167.232|8080|Bangladesh|Sonargaon|Access Communication|
+|16|20.235.56.94|8080|India|Chennai|Microsoft Corporation|
+|17|103.172.120.102|8097|Indonesia|Purwodadi Grobogan|PT Digital Akses Nusantara|
+|18|145.220.227.13|1081|The Netherlands|Utrecht|SURFnet III d|
+|19|145.220.227.23|8080|The Netherlands|Utrecht|SURFnet III d|
+|20|145.220.227.38|1080|The Netherlands|Utrecht|SURFnet III d|
 
 
 
