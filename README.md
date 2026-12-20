@@ -13,9 +13,9 @@ Click the file format that you want and copy the URL.
 
 |File|Content|Count|
 |----|-------|-----|
-|[data.txt](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.txt)|`ip_address:port` combined (seperated new line)|369|
-|[data.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.json)|`ip, port`|369|
-|[data-with-geolocation.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data-with-geolocation.json)|`ip, port, geolocation`|369|
+|[data.txt](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.txt)|`ip_address:port` combined (seperated new line)|385|
+|[data.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.json)|`ip, port`|385|
+|[data-with-geolocation.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data-with-geolocation.json)|`ip, port, geolocation`|385|
 
 ## Sources
 
@@ -41,24 +41,24 @@ Click the file format that you want and copy the URL.
 |-|--|----|-------|----|-------------------------|
 |1|159.203.61.169|3128|Canada|Toronto|DigitalOcean, LLC|
 |2|198.199.86.11|8080|United States|North Bergen|DigitalOcean, LLC|
-|3|45.198.10.106|8080|Indonesia|Colomadu|PT Jaringan Lintas Artha|
-|4|45.195.91.59|8080|India|Noida|Real Time Data Services Private Limited|
-|5|45.194.2.104|8080|India|Noida|Infinivan Inc|
-|6|180.191.142.241|8081|Philippines|Santa Rita|Globe Telecom|
+|3|34.96.238.40|8080|Hong Kong|Hong Kong|Google LLC|
+|4|45.194.2.104|8080|India|Noida|Infinivan Inc|
+|5|145.220.227.38|1080|The Netherlands|Utrecht|SURFnet III d|
+|6|145.220.227.23|1081|The Netherlands|Utrecht|SURFnet III d|
 |7|145.220.227.38|1080|The Netherlands|Utrecht|SURFnet III d|
-|8|145.220.227.23|1081|The Netherlands|Utrecht|SURFnet III d|
-|9|145.220.227.38|1080|The Netherlands|Utrecht|SURFnet III d|
-|10|204.13.153.61|443|United States|Santa Clarita|Multacom Corporation|
-|11|45.198.8.118|8080|Indonesia|Siwa|PT Citra Celebas Multimedia|
-|12|205.234.123.22|8080|Türkiye|Istanbul|High Speed For Internet Services L.L.C|
-|13|145.220.227.38|1080|The Netherlands|Utrecht|SURFnet III d|
-|14|206.42.117.129|8080|Pakistan|Lahore|Cogent Communications|
-|15|102.244.78.61|8082|Cameroon|Garoua|Orange CAM INTERNET|
-|16|182.252.89.134|8080|Bangladesh|Dhaka|Agni Systems Limited|
-|17|173.212.207.102|1214|France|Lauterbourg|Contabo GmbH|
-|18|27.147.28.73|8080|Taiwan|Xindian District|Extra-Lan Technologies Co., LTD|
-|19|145.220.227.23|1081|The Netherlands|Utrecht|SURFnet III d|
-|20|45.4.202.147|999|Ecuador|Quito|Eliana Vanessa Morocho Oña|
+|8|145.220.227.38|1080|The Netherlands|Utrecht|SURFnet III d|
+|9|38.41.27.150|11201|Venezuela|Caracas|MDS TELECOM C.A.|
+|10|102.244.78.61|8082|Cameroon|Garoua|Orange CAM INTERNET|
+|11|173.212.207.102|1214|France|Lauterbourg|Contabo GmbH|
+|12|38.49.159.54|999|Mexico|Querétaro City|IENTC S de RL de CV|
+|13|116.68.162.174|8080|Indonesia|Kediri|PT. Sumber Data Indonesia|
+|14|103.205.82.246|8080|Indonesia|Magetan|Pemerintah Kabupaten Magetan|
+|15|145.220.227.23|1081|The Netherlands|Utrecht|SURFnet III d|
+|16|182.52.136.62|8080|Thailand|Bangkok|TOT Public Company Limited|
+|17|43.167.221.153|8080|Japan|Tokyo|Shenzhen Tencent Computer Systems Company Limited|
+|18|116.80.49.152|6000|Japan|Shinjuku|InfoSphere|
+|19|165.154.7.156|8888|Hong Kong|Hong Kong|UCLOUD INFORMATION TECHNOLOGY (HK) LIMITED|
+|20|58.136.6.231|8080|Thailand|Bangkok|AIS-Fibre|
 
 
 
