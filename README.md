@@ -13,9 +13,9 @@ Click the file format that you want and copy the URL.
 
 |File|Content|Count|
 |----|-------|-----|
-|[data.txt](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.txt)|`ip_address:port` combined (seperated new line)|578|
-|[data.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.json)|`ip, port`|578|
-|[data-with-geolocation.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data-with-geolocation.json)|`ip, port, geolocation`|578|
+|[data.txt](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.txt)|`ip_address:port` combined (seperated new line)|549|
+|[data.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.json)|`ip, port`|549|
+|[data-with-geolocation.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data-with-geolocation.json)|`ip, port, geolocation`|549|
 
 ## Sources
 
@@ -39,26 +39,26 @@ Click the file format that you want and copy the URL.
 
 |#|Ip|Port|Country|City|Internet Service Provider|
 |-|--|----|-------|----|-------------------------|
-|1|43.167.221.153|8080|Japan|Tokyo|Shenzhen Tencent Computer Systems Company Limited|
+|1|198.199.86.11|8080|United States|North Bergen|DigitalOcean, LLC|
 |2|159.203.61.169|3128|Canada|Toronto|DigitalOcean, LLC|
-|3|198.199.86.11|8080|United States|North Bergen|DigitalOcean, LLC|
+|3|43.167.221.153|8080|Japan|Tokyo|Shenzhen Tencent Computer Systems Company Limited|
 |4|165.154.7.156|8888|Hong Kong|Hong Kong|UCLOUD INFORMATION TECHNOLOGY (HK) LIMITED|
-|5|204.13.153.61|80|United States|Santa Clarita|Multacom Corporation|
-|6|204.13.153.61|80|United States|Santa Clarita|Multacom Corporation|
-|7|145.220.227.18|1081|The Netherlands|Utrecht|SURFnet III d|
-|8|171.5.20.30|8080|Thailand|Phuket|Advanced Wireless Network Company Limited|
-|9|187.245.214.244|999|Mexico|Las Margaritas|Mega Cable, S.A. de C.V.|
+|5|145.220.227.18|1081|The Netherlands|Utrecht|SURFnet III d|
+|6|204.13.153.61|8080|United States|Santa Clarita|Multacom Corporation|
+|7|187.245.214.244|999|Mexico|Las Margaritas|Mega Cable, S.A. de C.V.|
+|8|173.212.207.102|1214|France|Lauterbourg|Contabo GmbH|
+|9|102.244.78.61|8082|Cameroon|Garoua|Orange CAM INTERNET|
 |10|102.244.78.61|8082|Cameroon|Garoua|Orange CAM INTERNET|
-|11|102.244.78.61|8082|Cameroon|Garoua|Orange CAM INTERNET|
-|12|103.125.19.94|8080|Indonesia|Kresek|JAVAMEDIA|
-|13|193.19.190.59|8095|Russia|Voronezh|Voronezh Telecom LLC|
-|14|173.212.207.102|1214|France|Lauterbourg|Contabo GmbH|
-|15|167.99.3.26|6101|United States|North Bergen|DigitalOcean, LLC|
-|16|181.79.57.57|8080|Colombia|Ciudad Bolívar|IFX Corporation|
-|17|177.234.217.84|999|Ecuador|Quito|Ufinet Panama S.A.|
-|18|91.107.186.23|8081|Germany|Frankfurt Am Main|Hetzner Online AG|
-|19|180.125.216.109|8118|China|Nanjing|China Telecom|
-|20|177.66.42.70|999|Brazil|Santo Cristo|Magnos A. Both e Cia Ltda|
+|11|180.190.76.153|8082|Philippines|Cagayan de Oro|Globe Telecom|
+|12|46.122.16.54|8080|Slovenia|Pivka|A1 Slovenija|
+|13|206.135.47.106|999|Mexico|Los Ramírez|GTT Americas|
+|14|202.148.13.182|8080|Indonesia|Mojosari|DNET-SBY|
+|15|182.52.136.39|80|Thailand|Bangkok|TOT Public Company Limited|
+|16|107.6.73.191|3128|United States|Santa Clara|Internap Holding LLC|
+|17|38.49.159.54|999|Mexico|Querétaro City|IENTC S de RL de CV|
+|18|202.70.156.250|8080|Pakistan|Sohbatpur|Pakistan Telecommuication company limited|
+|19|206.42.117.129|8080|Pakistan|Lahore|Cogent Communications|
+|20|185.222.30.155|31623|India|Mumbai|Anton Levin|
 
 
 
