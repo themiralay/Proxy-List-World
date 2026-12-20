@@ -13,9 +13,9 @@ Click the file format that you want and copy the URL.
 
 |File|Content|Count|
 |----|-------|-----|
-|[data.txt](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.txt)|`ip_address:port` combined (seperated new line)|257|
-|[data.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.json)|`ip, port`|257|
-|[data-with-geolocation.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data-with-geolocation.json)|`ip, port, geolocation`|257|
+|[data.txt](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.txt)|`ip_address:port` combined (seperated new line)|233|
+|[data.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.json)|`ip, port`|233|
+|[data-with-geolocation.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data-with-geolocation.json)|`ip, port, geolocation`|233|
 
 ## Sources
 
@@ -41,24 +41,24 @@ Click the file format that you want and copy the URL.
 |-|--|----|-------|----|-------------------------|
 |1|159.203.61.169|3128|Canada|Toronto|DigitalOcean, LLC|
 |2|198.199.86.11|3128|United States|North Bergen|DigitalOcean, LLC|
-|3|45.195.91.59|8080|India|Noida|Real Time Data Services Private Limited|
-|4|20.98.234.24|8080|United States|Boydton|Microsoft Corporation|
-|5|134.209.92.170|2244|The Netherlands|Amsterdam|DigitalOcean, LLC|
-|6|102.244.78.61|8086|Cameroon|Garoua|Orange CAM INTERNET|
-|7|102.244.78.61|8086|Cameroon|Garoua|Orange CAM INTERNET|
-|8|145.220.227.23|1081|The Netherlands|Utrecht|SURFnet III d|
-|9|103.120.40.122|8080|Indonesia|Karangbaru|PT Aceh Digital Fenam|
-|10|145.220.227.38|1080|The Netherlands|Utrecht|SURFnet III d|
-|11|206.42.117.129|8080|Pakistan|Lahore|Cogent Communications|
-|12|20.235.56.94|8080|India|Chennai|Microsoft Corporation|
-|13|181.78.203.3|999|Ecuador|Quito|Ufinet Panama S.A.|
-|14|102.244.78.61|8086|Cameroon|Garoua|Orange CAM INTERNET|
-|15|103.82.20.76|8080|Vietnam|Dich Vong|INETACADEMY|
-|16|102.244.78.61|8086|Cameroon|Garoua|Orange CAM INTERNET|
-|17|145.220.227.23|1081|The Netherlands|Utrecht|SURFnet III d|
-|18|145.220.227.18|1081|The Netherlands|Utrecht|SURFnet III d|
-|19|204.13.153.61|80|United States|Santa Clarita|Multacom Corporation|
-|20|36.91.220.132|8080|Indonesia|Bandung|PT. Telekomunikasi Indonesia|
+|3|20.98.234.24|8080|United States|Boydton|Microsoft Corporation|
+|4|134.209.92.170|2244|The Netherlands|Amsterdam|DigitalOcean, LLC|
+|5|102.244.78.61|8082|Cameroon|Garoua|Orange CAM INTERNET|
+|6|102.244.78.61|8082|Cameroon|Garoua|Orange CAM INTERNET|
+|7|187.172.50.220|999|Mexico|Mazatlán|Uninet S.A. de C.V.|
+|8|102.244.78.61|8082|Cameroon|Garoua|Orange CAM INTERNET|
+|9|145.220.227.23|1081|The Netherlands|Utrecht|SURFnet III d|
+|10|122.54.120.79|8080|Philippines|Makati City|Philippine Long Distance Telephone Co.|
+|11|177.93.57.85|12345|Colombia|Bucarasica|TV AZTECA SUCURSAL COLOMBIA|
+|12|145.220.227.38|1080|The Netherlands|Utrecht|SURFnet III d|
+|13|20.235.56.94|8080|India|Chennai|Microsoft Corporation|
+|14|103.82.20.76|8080|Vietnam|Dich Vong|INETACADEMY|
+|15|138.2.217.100|8888|United States|Ashburn|Oracle Corporation|
+|16|91.224.77.229|8090|Russia|Moscow|LLC Telecom MPK|
+|17|145.220.227.18|1081|The Netherlands|Utrecht|SURFnet III d|
+|18|145.220.227.23|1081|The Netherlands|Utrecht|SURFnet III d|
+|19|126.209.112.164|8082|Philippines|Hinapalanan|Infinivan Incorporated|
+|20|204.13.153.61|8443|United States|Santa Clarita|Multacom Corporation|
 
 
 
