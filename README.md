@@ -13,9 +13,9 @@ Click the file format that you want and copy the URL.
 
 |File|Content|Count|
 |----|-------|-----|
-|[data.txt](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.txt)|`ip_address:port` combined (seperated new line)|592|
-|[data.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.json)|`ip, port`|592|
-|[data-with-geolocation.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data-with-geolocation.json)|`ip, port, geolocation`|592|
+|[data.txt](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.txt)|`ip_address:port` combined (seperated new line)|581|
+|[data.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.json)|`ip, port`|581|
+|[data-with-geolocation.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data-with-geolocation.json)|`ip, port, geolocation`|581|
 
 ## Sources
 
@@ -40,25 +40,25 @@ Click the file format that you want and copy the URL.
 |#|Ip|Port|Country|City|Internet Service Provider|
 |-|--|----|-------|----|-------------------------|
 |1|159.203.61.169|3128|Canada|Toronto|DigitalOcean, LLC|
-|2|20.98.234.24|8080|United States|Boydton|Microsoft Corporation|
-|3|198.199.86.11|3128|United States|North Bergen|DigitalOcean, LLC|
-|4|1.20.101.16|8080|Thailand|Phibun Mangsahan|TOT Public Company Limited|
-|5|157.10.19.31|8080|Indonesia|Ponorogo|SKYNETASIA|
-|6|1.20.101.34|80|Thailand|Phibun Mangsahan|TOT Public Company Limited|
-|7|1.20.101.21|80|Thailand|Phibun Mangsahan|TOT Public Company Limited|
-|8|20.235.56.94|8080|India|Chennai|Microsoft Corporation|
-|9|107.191.40.150|2011|United States|Piscataway|The Constant Company|
-|10|103.82.20.76|8080|Vietnam|Dich Vong|INETACADEMY|
-|11|113.53.29.133|8080|Thailand|Khwaeng Thung Song Hong|TOT Public Company Limited|
-|12|145.220.227.23|3128|The Netherlands|Utrecht|SURFnet III d|
-|13|160.19.16.66|8080|Indonesia|Tanjungbalai|PT Media Balai Nusa|
-|14|222.252.49.24|3128|Vietnam|Hanoi|VietNam Post and Telecom Corporation|
-|15|145.220.227.38|8080|The Netherlands|Utrecht|SURFnet III d|
-|16|187.172.50.220|999|Mexico|Mazatlán|Uninet S.A. de C.V.|
-|17|145.220.227.18|1080|The Netherlands|Utrecht|SURFnet III d|
-|18|34.105.252.3|3128|United Kingdom|London|Google LLC|
-|19|145.220.227.27|1080|The Netherlands|Utrecht|SURFnet III d|
-|20|145.220.227.14|3128|The Netherlands|Utrecht|SURFnet III d|
+|2|198.199.86.11|3128|United States|North Bergen|DigitalOcean, LLC|
+|3|20.98.234.24|8080|United States|Boydton|Microsoft Corporation|
+|4|20.235.56.94|8080|India|Chennai|Microsoft Corporation|
+|5|107.6.73.191|3128|United States|Santa Clara|Internap Holding LLC|
+|6|145.220.227.23|1081|The Netherlands|Utrecht|SURFnet III d|
+|7|145.220.227.38|8080|The Netherlands|Utrecht|SURFnet III d|
+|8|34.105.252.3|3128|United Kingdom|London|Google LLC|
+|9|103.82.20.76|8080|Vietnam|Dich Vong|INETACADEMY|
+|10|145.220.227.27|1080|The Netherlands|Utrecht|SURFnet III d|
+|11|145.220.227.14|3128|The Netherlands|Utrecht|SURFnet III d|
+|12|54.39.158.138|3128|Canada|Beauharnois|OVH SAS|
+|13|145.220.227.13|1081|The Netherlands|Utrecht|SURFnet III d|
+|14|204.13.153.61|8080|United States|Santa Clarita|Multacom Corporation|
+|15|145.220.227.23|1081|The Netherlands|Utrecht|SURFnet III d|
+|16|91.107.186.23|8081|Germany|Frankfurt Am Main|Hetzner Online AG|
+|17|145.220.227.13|1081|The Netherlands|Utrecht|SURFnet III d|
+|18|160.19.16.66|8080|Indonesia|Tanjungbalai|PT Media Balai Nusa|
+|19|102.244.78.61|8089|Cameroon|Garoua|Orange CAM INTERNET|
+|20|91.107.186.23|8081|Germany|Frankfurt Am Main|Hetzner Online AG|
 
 
 
