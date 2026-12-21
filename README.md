@@ -13,9 +13,9 @@ Click the file format that you want and copy the URL.
 
 |File|Content|Count|
 |----|-------|-----|
-|[data.txt](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.txt)|`ip_address:port` combined (seperated new line)|445|
-|[data.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.json)|`ip, port`|445|
-|[data-with-geolocation.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data-with-geolocation.json)|`ip, port, geolocation`|445|
+|[data.txt](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.txt)|`ip_address:port` combined (seperated new line)|324|
+|[data.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.json)|`ip, port`|324|
+|[data-with-geolocation.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data-with-geolocation.json)|`ip, port, geolocation`|324|
 
 ## Sources
 
@@ -40,25 +40,25 @@ Click the file format that you want and copy the URL.
 |#|Ip|Port|Country|City|Internet Service Provider|
 |-|--|----|-------|----|-------------------------|
 |1|116.80.49.152|6000|Japan|Shinjuku|InfoSphere|
-|2|159.203.61.169|3128|Canada|Toronto|DigitalOcean, LLC|
+|2|38.226.243.91|8080|Indonesia|Soreang|PT Putra Garsel Interkoneksi|
 |3|198.199.86.11|3128|United States|North Bergen|DigitalOcean, LLC|
-|4|151.243.153.157|8118|United States|Seattle|Black Apple|
-|5|20.235.56.94|8080|India|Chennai|Microsoft Corporation|
-|6|145.220.227.38|3128|The Netherlands|Utrecht|SURFnet III d|
-|7|145.220.227.18|1080|The Netherlands|Utrecht|SURFnet III d|
-|8|180.125.216.109|8118|China|Nanjing|China Telecom|
-|9|148.224.14.197|999|Mexico|Uruapan|Jorge Luis Torres Fernandez|
-|10|111.68.122.154|8080|Indonesia|Jakarta|Varnion Technology Semesta, PT|
-|11|180.191.233.16|8085|Philippines|Davao City|Globe Telecom|
-|12|145.220.227.23|1080|The Netherlands|Utrecht|SURFnet III d|
-|13|175.142.220.61|8080|Malaysia|Petaling Jaya|TM TECHNOLOGY SERVICES SDN BHD|
-|14|109.172.80.158|443|The Netherlands|Rotterdam|RACKTECH CO., LTD.|
-|15|187.172.122.19|999|Mexico|Mazatlán|Uninet S.A. de C.V.|
-|16|181.119.185.194|999|Ecuador|Guayaquil|Ufinet Panama S.A.|
-|17|102.244.78.61|8090|Cameroon|Garoua|Orange CAM INTERNET|
-|18|102.244.78.61|8090|Cameroon|Garoua|Orange CAM INTERNET|
-|19|110.39.41.11|8080|Pakistan|Lahore|Wateen Telecom Limited|
-|20|103.208.103.41|80|Indonesia|Bandung|PT Tidar Lintas Nusa|
+|4|159.203.61.169|3128|Canada|Toronto|DigitalOcean, LLC|
+|5|103.82.20.76|8080|Vietnam|Dich Vong|INETACADEMY|
+|6|20.235.56.94|8080|India|Chennai|Microsoft Corporation|
+|7|145.220.227.38|3128|The Netherlands|Utrecht|SURFnet III d|
+|8|145.220.227.18|1080|The Netherlands|Utrecht|SURFnet III d|
+|9|170.78.208.28|999|Mexico|San Juan del Río|Wantelco SAS de CV|
+|10|126.209.107.170|8082|Philippines|Cavite|Infinivan Incorporated|
+|11|1.20.101.21|80|Thailand|Phibun Mangsahan|TOT Public Company Limited|
+|12|175.29.174.122|8080|Bangladesh|Dhaka|Access Telecom (BD) Ltd|
+|13|145.220.227.23|1080|The Netherlands|Utrecht|SURFnet III d|
+|14|102.244.78.61|8090|Cameroon|Garoua|Orange CAM INTERNET|
+|15|103.152.148.15|8080|Indonesia|South Jakarta|PT Satu Nusa Bangsa|
+|16|165.154.162.73|8888|United States|Los Angeles|UCLOUD INFORMATION TECHNOLOGY (HK) LIMITED|
+|17|113.53.29.212|80|Thailand|Khwaeng Thung Song Hong|TOT Public Company Limited|
+|18|103.112.163.131|8080|Indonesia|Jakarta|24AS|
+|19|217.119.19.170|8080|Russia|St Petersburg|Smart Telecom Limited|
+|20|182.252.89.134|8080|Bangladesh|Dhaka|Agni Systems Limited|
 
 
 
