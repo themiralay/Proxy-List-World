@@ -13,9 +13,9 @@ Click the file format that you want and copy the URL.
 
 |File|Content|Count|
 |----|-------|-----|
-|[data.txt](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.txt)|`ip_address:port` combined (seperated new line)|272|
-|[data.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.json)|`ip, port`|272|
-|[data-with-geolocation.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data-with-geolocation.json)|`ip, port, geolocation`|272|
+|[data.txt](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.txt)|`ip_address:port` combined (seperated new line)|258|
+|[data.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.json)|`ip, port`|258|
+|[data-with-geolocation.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data-with-geolocation.json)|`ip, port, geolocation`|258|
 
 ## Sources
 
@@ -41,24 +41,24 @@ Click the file format that you want and copy the URL.
 |-|--|----|-------|----|-------------------------|
 |1|198.199.86.11|3128|United States|North Bergen|DigitalOcean, LLC|
 |2|159.203.61.169|3128|Canada|Toronto|DigitalOcean, LLC|
-|3|223.205.177.16|8080|Thailand|Pak Kret|TRIPLETNET|
-|4|38.226.242.61|8080|Indonesia|Jakarta|PT Putra Garsel Interkoneksi|
-|5|145.220.227.23|3128|The Netherlands|Utrecht|SURFnet III d|
-|6|171.5.20.30|8080|Thailand|Phuket|Advanced Wireless Network Company Limited|
-|7|20.235.56.94|8080|India|Chennai|Microsoft Corporation|
-|8|165.154.162.73|8888|United States|Los Angeles|UCLOUD INFORMATION TECHNOLOGY (HK) LIMITED|
-|9|102.244.78.61|8085|Cameroon|Garoua|Orange CAM INTERNET|
+|3|145.220.227.23|3128|The Netherlands|Utrecht|SURFnet III d|
+|4|20.235.56.94|8080|India|Chennai|Microsoft Corporation|
+|5|103.234.35.237|8082|Indonesia|Jember|PT. EXABIT GROUP NETWORK|
+|6|195.158.8.123|3128|Uzbekistan|Tashkent|"Uzbektelekom" Joint Stock Company|
+|7|187.172.50.220|999|Mexico|Mazatlán|Uninet S.A. de C.V.|
+|8|102.244.78.61|8085|Cameroon|Garoua|Orange CAM INTERNET|
+|9|103.120.40.114|8080|Indonesia|Karangbaru|PT Aceh Digital Fenam|
 |10|102.244.78.61|8085|Cameroon|Garoua|Orange CAM INTERNET|
-|11|204.13.153.61|80|United States|Santa Clarita|Multacom Corporation|
-|12|145.220.227.38|3128|The Netherlands|Utrecht|SURFnet III d|
-|13|187.172.122.19|999|Mexico|Mazatlán|Uninet S.A. de C.V.|
-|14|103.77.189.138|8080|Bangladesh|Narsingdi|NETSCOPE|
-|15|157.15.211.48|8080|Indonesia|Serang|PT Gaisar Teknologi Bersama|
-|16|109.172.80.158|443|The Netherlands|Rotterdam|RACKTECH CO., LTD.|
-|17|1.20.178.212|80|Thailand|Pattaya|TOT Public Company Limited|
-|18|205.234.123.108|8080|Türkiye|Istanbul|High Speed For Internet Services L.L.C|
-|19|213.217.34.2|8080|Syria|Ālbū Kamāl|ISP-TARASSUL|
-|20|124.107.121.65|8082|Philippines|Makati City|Philippine Long Distance Telephone Co.|
+|11|145.220.227.38|3128|The Netherlands|Utrecht|SURFnet III d|
+|12|103.217.179.216|8080|Pakistan|Lahore|Trans World Enterprise Services (Private) Limited|
+|13|131.222.213.148|8080|Türkiye|Istanbul|E Sim international LLC|
+|14|109.172.80.158|443|The Netherlands|Rotterdam|RACKTECH CO., LTD.|
+|15|194.124.36.132|8080|Türkiye|Antakya|High Speed Telekomunikasyon ve Hab. Hiz. Ltd. Sti.|
+|16|8.219.94.23|7890|Singapore|Singapore|Alibaba Cloud (Singapore) Private Limited|
+|17|103.41.97.225|83|India|Hyderabad|Pioneer Elabs Ltd.|
+|18|103.172.24.218|8080|Indonesia|East Jakarta|PT Integrasi Jaringan Ekosistem|
+|19|175.100.35.103|8080|Cambodia|Phnom Penh|VIETTEL (CAMBODIA) PTE., LTD|
+|20|145.220.227.23|3128|The Netherlands|Utrecht|SURFnet III d|
 
 
 
