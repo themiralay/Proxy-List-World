@@ -4,7 +4,7 @@
 It is a lightweight project that, every 10 minutes, scrapes lots of free-proxy sites, validates if it works, and serves a clean proxy list.
 
 
-> Scraper found **5699** proxies at the latest update. Usable proxies are below.
+> Scraper found **5734** proxies at the latest update. Usable proxies are below.
 
 ## Usage
 
@@ -13,9 +13,9 @@ Click the file format that you want and copy the URL.
 
 |File|Content|Count|
 |----|-------|-----|
-|[data.txt](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.txt)|`ip_address:port` combined (seperated new line)|585|
-|[data.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.json)|`ip, port`|585|
-|[data-with-geolocation.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data-with-geolocation.json)|`ip, port, geolocation`|585|
+|[data.txt](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.txt)|`ip_address:port` combined (seperated new line)|562|
+|[data.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.json)|`ip, port`|562|
+|[data-with-geolocation.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data-with-geolocation.json)|`ip, port, geolocation`|562|
 
 ## Sources
 
@@ -29,7 +29,7 @@ Click the file format that you want and copy the URL.
 |[vpnoverview.com](https://vpnoverview.com/privacy/anonymous-browsing/free-proxy-servers)|0|🚫|
 |[proxyscan.io](https://www.proxyscan.io)|0|🚫|
 |[proxylist.geonode.com](https://proxylist.geonode.com/api/proxy-list?limit=300&page=1&sort_by=lastChecked&sort_type=desc&protocols=http,https)|300|✅|
-|[proxyscrape.com](https://api.proxyscrape.com/v2/?request=displayproxies&protocol=http&timeout=10000&country=all&ssl=all&anonymity=all)|848|✅|
+|[proxyscrape.com](https://api.proxyscrape.com/v2/?request=displayproxies&protocol=http&timeout=10000&country=all&ssl=all&anonymity=all)|883|✅|
 |[github.com/clarketm/proxy-list](https://raw.githubusercontent.com/clarketm/proxy-list/master/proxy-list-raw.txt)|400|✅|
 |[github.com/monosans/proxy-list](https://raw.githubusercontent.com/monosans/proxy-list/main/proxies/http.txt)|1384|✅|
 |[github.com/TheSpeedX/PROXY-List](https://raw.githubusercontent.com/TheSpeedX/PROXY-List/master/http.txt)|2741|✅|
@@ -39,26 +39,26 @@ Click the file format that you want and copy the URL.
 
 |#|Ip|Port|Country|City|Internet Service Provider|
 |-|--|----|-------|----|-------------------------|
-|1|203.86.122.227|3128|Hong Kong|Hong Kong|China Telecom Global Limited|
-|2|165.154.7.156|8888|Hong Kong|Hong Kong|UCLOUD INFORMATION TECHNOLOGY (HK) LIMITED|
-|3|180.191.101.69|5050|Philippines|Makati City|Globe Telecom|
-|4|159.203.61.169|3128|Canada|Toronto|DigitalOcean, LLC|
-|5|198.199.86.11|3128|United States|North Bergen|DigitalOcean, LLC|
-|6|20.235.56.94|8080|India|Chennai|Microsoft Corporation|
-|7|202.145.5.208|8080|Indonesia|Semarang|PT Jala Lintas Media|
-|8|145.220.227.23|3128|The Netherlands|Utrecht|SURFnet III d|
-|9|187.172.50.220|999|Mexico|Mazatlán|Uninet S.A. de C.V.|
-|10|20.235.56.94|8080|India|Chennai|Microsoft Corporation|
-|11|181.119.177.229|999|Guatemala|Santa Eulalia|Ufinet Panama S.A.|
-|12|101.255.211.46|8181|Indonesia|West Jakarta|PT Remala Abadi|
-|13|206.135.47.110|999|Mexico|Los Ramírez|GTT Americas|
-|14|203.190.14.205|8080|Bangladesh|Singārbīl|Daffodil Online Ltd.|
-|15|124.106.83.244|8083|Philippines|Quezon City|Philippine Long Distance Telephone Co.|
-|16|145.220.227.18|3128|The Netherlands|Utrecht|SURFnet III d|
-|17|113.176.46.96|8080|Vietnam|Bac Ninh|VNPT|
-|18|145.220.227.38|1081|The Netherlands|Utrecht|SURFnet III d|
-|19|49.145.255.88|5050|Philippines|Lala|Philippine Long Distance Telephone Co.|
-|20|110.232.92.49|8080|Indonesia|Bandung|PT. Media Antar Nusa|
+|1|159.203.61.169|3128|Canada|Toronto|DigitalOcean, LLC|
+|2|198.199.86.11|3128|United States|North Bergen|DigitalOcean, LLC|
+|3|20.235.56.94|8080|India|Chennai|Microsoft Corporation|
+|4|20.98.234.24|8080|United States|Boydton|Microsoft Corporation|
+|5|165.154.7.156|8888|Hong Kong|Hong Kong|UCLOUD INFORMATION TECHNOLOGY (HK) LIMITED|
+|6|165.154.7.156|8888|Hong Kong|Hong Kong|UCLOUD INFORMATION TECHNOLOGY (HK) LIMITED|
+|7|145.220.227.23|3128|The Netherlands|Utrecht|SURFnet III d|
+|8|103.51.204.190|8080|Indonesia|Gatak|Lintas Data Prima, PT|
+|9|103.233.207.34|8080|Myanmar|Yangon|Global technology|
+|10|145.220.227.38|1081|The Netherlands|Utrecht|SURFnet III d|
+|11|161.22.33.94|999|Venezuela|Caracas|THUNDERNET, C.A|
+|12|206.135.47.110|999|Mexico|Los Ramírez|GTT Americas|
+|13|160.25.69.14|8080|Indonesia|Pandaan|PT Bening Artha Lintas Data|
+|14|187.172.122.19|999|Mexico|Mazatlán|Uninet S.A. de C.V.|
+|15|27.67.54.178|8080|Vietnam|Hanoi|Viettel Group|
+|16|202.138.242.31|9090|Indonesia|Bandung|PT Melvar Lintasnusa|
+|17|115.178.55.221|8080|Indonesia|Lembang|NOC SIMAYA|
+|18|37.187.109.70|10111|France|Roubaix|OVH SAS|
+|19|103.69.59.38|8080|Bangladesh|Sātkania|MD ABDUR RAHMAN SAHIN|
+|20|139.135.170.12|8082|Philippines|Tarlac City|Converge Information and Communications Technology Solutions|
 
 
 
