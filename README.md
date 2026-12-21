@@ -13,9 +13,9 @@ Click the file format that you want and copy the URL.
 
 |File|Content|Count|
 |----|-------|-----|
-|[data.txt](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.txt)|`ip_address:port` combined (seperated new line)|251|
-|[data.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.json)|`ip, port`|251|
-|[data-with-geolocation.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data-with-geolocation.json)|`ip, port, geolocation`|251|
+|[data.txt](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.txt)|`ip_address:port` combined (seperated new line)|283|
+|[data.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.json)|`ip, port`|283|
+|[data-with-geolocation.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data-with-geolocation.json)|`ip, port, geolocation`|283|
 
 ## Sources
 
@@ -39,26 +39,26 @@ Click the file format that you want and copy the URL.
 
 |#|Ip|Port|Country|City|Internet Service Provider|
 |-|--|----|-------|----|-------------------------|
-|1|159.203.61.169|3128|Canada|Toronto|DigitalOcean, LLC|
+|1|180.191.34.111|8081|Philippines|Cabanatuan City|Globe Telecom|
 |2|198.199.86.11|3128|United States|North Bergen|DigitalOcean, LLC|
-|3|154.201.126.44|8080|India|Noida|CtrlS|
-|4|20.235.56.94|8080|India|Chennai|Microsoft Corporation|
-|5|145.220.227.18|1080|The Netherlands|Utrecht|SURFnet III d|
-|6|145.220.227.23|1080|The Netherlands|Utrecht|SURFnet III d|
-|7|145.220.227.13|3128|The Netherlands|Utrecht|SURFnet III d|
+|3|159.203.61.169|3128|Canada|Toronto|DigitalOcean, LLC|
+|4|181.119.111.53|999|Guatemala|Flores Costa Cuca|Ufinet Panama S.A.|
+|5|20.235.56.94|8080|India|Chennai|Microsoft Corporation|
+|6|145.220.227.18|1080|The Netherlands|Utrecht|SURFnet III d|
+|7|145.220.227.23|1080|The Netherlands|Utrecht|SURFnet III d|
 |8|145.220.227.23|1080|The Netherlands|Utrecht|SURFnet III d|
-|9|116.80.49.152|6000|Japan|Shinjuku|InfoSphere|
-|10|102.244.78.61|8090|Cameroon|Garoua|Orange CAM INTERNET|
-|11|187.172.122.19|999|Mexico|Mazatlán|Uninet S.A. de C.V.|
-|12|91.107.186.23|8081|Germany|Frankfurt Am Main|Hetzner Online AG|
+|9|145.220.227.13|3128|The Netherlands|Utrecht|SURFnet III d|
+|10|157.20.121.149|8080|Indonesia|South Jakarta|PT Core Digital Network|
+|11|116.80.49.152|6000|Japan|Shinjuku|InfoSphere|
+|12|102.244.78.61|8090|Cameroon|Garoua|Orange CAM INTERNET|
 |13|102.244.78.61|8090|Cameroon|Garoua|Orange CAM INTERNET|
-|14|111.119.162.248|10925|Pakistan|Tando Adam|Connect Communication|
-|15|178.124.195.80|8080|Belarus|Minsk|Republican Unitary Telecommunication Enterprise Beltelecom|
-|16|154.58.138.231|8088|Indonesia|Baturaden|Cogent Communications|
-|17|38.49.138.197|999|Mexico|Zacualpan|IENTC S de RL de CV|
-|18|116.80.49.78|6000|Japan|Shinjuku|InfoSphere|
-|19|182.52.113.54|80|Thailand|Bangkok|TOT Public Company Limited|
-|20|20.98.234.24|8080|United States|Boydton|Microsoft Corporation|
+|14|38.49.138.197|999|Mexico|Zacualpan|IENTC S de RL de CV|
+|15|185.174.208.195|8080|Kosovo|Vushtrri|Podujeve-Broadband|
+|16|37.211.40.43|8080|Qatar|Doha|Ooredoo|
+|17|201.165.131.14|999|Mexico|Guadalajara|Mega Cable, S.A. de C.V.|
+|18|182.53.202.218|80|Thailand|Songkhla|TOT Public Company Limited|
+|19|157.66.239.17|8080|Indonesia|Ponorogo|ADILINKINA|
+|20|82.41.42.140|8181|Singapore|Singapore|PT Perwira Media Solusi|
 
 
 
