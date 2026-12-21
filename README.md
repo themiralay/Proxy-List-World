@@ -13,9 +13,9 @@ Click the file format that you want and copy the URL.
 
 |File|Content|Count|
 |----|-------|-----|
-|[data.txt](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.txt)|`ip_address:port` combined (seperated new line)|521|
-|[data.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.json)|`ip, port`|521|
-|[data-with-geolocation.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data-with-geolocation.json)|`ip, port, geolocation`|521|
+|[data.txt](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.txt)|`ip_address:port` combined (seperated new line)|461|
+|[data.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.json)|`ip, port`|461|
+|[data-with-geolocation.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data-with-geolocation.json)|`ip, port, geolocation`|461|
 
 ## Sources
 
@@ -40,25 +40,25 @@ Click the file format that you want and copy the URL.
 |#|Ip|Port|Country|City|Internet Service Provider|
 |-|--|----|-------|----|-------------------------|
 |1|203.86.122.227|3128|Hong Kong|Hong Kong|China Telecom Global Limited|
-|2|159.203.61.169|3128|Canada|Toronto|DigitalOcean, LLC|
-|3|198.199.86.11|3128|United States|North Bergen|DigitalOcean, LLC|
+|2|198.199.86.11|3128|United States|North Bergen|DigitalOcean, LLC|
+|3|159.203.61.169|3128|Canada|Toronto|DigitalOcean, LLC|
 |4|20.235.56.94|8080|India|Chennai|Microsoft Corporation|
-|5|49.145.48.165|8080|Philippines|Mandaue City|Philippine Long Distance Telephone Co.|
-|6|20.98.234.24|8080|United States|Boydton|Microsoft Corporation|
-|7|103.102.13.93|1111|Indonesia|Legok|FISNET|
-|8|45.198.20.223|8080|Indonesia|Bekasi|PT IKHLAS CIPTA TEKNOLOGI|
-|9|103.120.40.114|8080|Indonesia|Karangbaru|PT Aceh Digital Fenam|
-|10|103.193.144.41|8080|Indonesia|Batam|PT Lintas Jaringan Nusantara|
-|11|103.11.218.223|8787|Cambodia|Phnom Penh|M.A.T Co., Ltd.|
-|12|36.93.42.195|8080|Indonesia|West Jakarta|Telekomunikasi Indonesia|
-|13|163.128.183.71|8818|Indonesia|Ngamprah|PT Sinergi Multidata Utama|
-|14|49.145.255.88|5050|Philippines|Lala|Philippine Long Distance Telephone Co.|
-|15|49.151.127.10|5050|Philippines|Baguio City|Philippine Long Distance Telephone Co.|
-|16|103.76.46.131|8080|Bangladesh|Dhaka|MD MONIR UZ ZAMAN UL MULK|
-|17|187.172.50.220|999|Mexico|Mazatlán|Uninet S.A. de C.V.|
-|18|124.217.0.170|8081|Philippines|Cebu City|Philippine Long Distance Telephone Co.|
-|19|161.22.37.17|999|Venezuela|Los Dos Caminos|THUNDERNET, C.A.|
-|20|134.209.92.170|2244|The Netherlands|Amsterdam|DigitalOcean, LLC|
+|5|20.98.234.24|8080|United States|Boydton|Microsoft Corporation|
+|6|124.217.0.170|8081|Philippines|Cebu City|Philippine Long Distance Telephone Co.|
+|7|8.219.97.248|80|Singapore|Singapore|Alibaba Cloud (Singapore) Private Limited|
+|8|187.172.122.19|999|Mexico|Mazatlán|Uninet S.A. de C.V.|
+|9|20.98.234.24|8080|United States|Boydton|Microsoft Corporation|
+|10|102.244.78.61|8085|Cameroon|Garoua|Orange CAM INTERNET|
+|11|103.102.13.93|1111|Indonesia|Legok|FISNET|
+|12|103.82.20.76|8080|Vietnam|Dich Vong|INETACADEMY|
+|13|14.225.240.23|8562|Vietnam|Ho Chi Minh City|Vietnam Posts and Telecommunications Group|
+|14|107.191.40.150|2011|United States|Piscataway|The Constant Company|
+|15|78.188.165.244|808|Türkiye|Istanbul|Turk Telekomunikasyon A.S|
+|16|1.10.248.238|80|Thailand|Bangkok|TOT Public Company Limited|
+|17|82.117.211.42|8085|Serbia|Ečka|Serbia BroadBand|
+|18|165.101.43.125|8080|Indonesia|Surulangun Rawas|PT Lintas Jaringan Nusantara|
+|19|180.191.16.9|8085|Philippines|Cabanatuan City|Globe Telecom|
+|20|195.226.213.254|8888|Ukraine|Fontanka|Private Enterprise KTV AIDA|
 
 
 
