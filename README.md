@@ -13,9 +13,9 @@ Click the file format that you want and copy the URL.
 
 |File|Content|Count|
 |----|-------|-----|
-|[data.txt](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.txt)|`ip_address:port` combined (seperated new line)|346|
-|[data.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.json)|`ip, port`|346|
-|[data-with-geolocation.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data-with-geolocation.json)|`ip, port, geolocation`|346|
+|[data.txt](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.txt)|`ip_address:port` combined (seperated new line)|362|
+|[data.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.json)|`ip, port`|362|
+|[data-with-geolocation.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data-with-geolocation.json)|`ip, port, geolocation`|362|
 
 ## Sources
 
@@ -41,24 +41,24 @@ Click the file format that you want and copy the URL.
 |-|--|----|-------|----|-------------------------|
 |1|198.199.86.11|3128|United States|North Bergen|DigitalOcean, LLC|
 |2|159.203.61.169|3128|Canada|Toronto|DigitalOcean, LLC|
-|3|175.184.236.50|1111|Indonesia|Cikarang|Indonesia Network Information Center|
-|4|111.68.26.237|8080|Indonesia|Pugeran Maguwoharjo|GMEDIA|
-|5|124.105.196.148|8081|Philippines|Malabon|Philippine Long Distance Telephone Co.|
-|6|20.235.56.94|8080|India|Chennai|Microsoft Corporation|
-|7|103.147.77.212|8080|Indonesia|Madiun|TRIDATA|
-|8|145.220.227.23|3128|The Netherlands|Utrecht|SURFnet III d|
-|9|103.55.22.52|8090|Indonesia|Kisaran|PT General Media Network|
-|10|181.119.111.53|999|Guatemala|Flores Costa Cuca|Ufinet Panama S.A.|
-|11|43.252.106.99|8080|Indonesia|Pekuncen|PT Lintas Data Prima|
-|12|20.98.234.24|8080|United States|Boydton|Microsoft Corporation|
-|13|103.76.46.131|8080|Bangladesh|Dhaka|MD MONIR UZ ZAMAN UL MULK|
-|14|200.36.152.6|999|Venezuela|Maracaibo|NAVEGANTE NETWORK, C.A.|
-|15|125.25.167.128|8080|Thailand|Bangkok|TOT Public Company Limited|
-|16|49.48.88.132|8080|Thailand|Nakhon Ratchasima|Advanced Wireless Network Company Limited|
-|17|103.165.157.107|8080|Indonesia|Taman|MEGADATA-ISP|
-|18|102.244.78.61|8082|Cameroon|Garoua|Orange CAM INTERNET|
-|19|102.244.78.61|8082|Cameroon|Garoua|Orange CAM INTERNET|
-|20|102.244.78.61|8082|Cameroon|Garoua|Orange CAM INTERNET|
+|3|20.235.56.94|8080|India|Chennai|Microsoft Corporation|
+|4|145.220.227.23|3128|The Netherlands|Utrecht|SURFnet III d|
+|5|165.22.99.36|8018|Singapore|Singapore|DigitalOcean, LLC|
+|6|20.98.234.24|8080|United States|Boydton|Microsoft Corporation|
+|7|102.244.78.61|8082|Cameroon|Garoua|Orange CAM INTERNET|
+|8|102.244.78.61|8082|Cameroon|Garoua|Orange CAM INTERNET|
+|9|102.244.78.61|8082|Cameroon|Garoua|Orange CAM INTERNET|
+|10|157.15.40.219|8080|Indonesia|Madiun|PT Trisari Data Indonusa|
+|11|165.99.95.3|8080|Indonesia|Cicurug|PT Timeless Network Group|
+|12|126.209.112.164|8082|Philippines|Hinapalanan|Infinivan Incorporated|
+|13|203.142.71.51|8080|Indonesia|South Tangerang|BIZNET|
+|14|201.165.187.252|999|Mexico|Las Margaritas|Mega Cable, S.A. de C.V.|
+|15|103.146.17.148|8080|Bangladesh|Sonargaon|Md. Shohag Mia|
+|16|180.190.25.55|8082|Philippines|Marikina City|Globe Telecom|
+|17|115.187.29.25|89|Indonesia|Karangranjong|PT Lintas Jaringan Mandiri|
+|18|112.203.209.179|8082|Philippines|Quezon City|Philippine Long Distance Telephone Co.|
+|19|103.217.108.231|8080|Bangladesh|Dhaka|Dot Internet|
+|20|103.227.187.11|6090|Indonesia|Wirodayan|PT Master Star Network|
 
 
 
