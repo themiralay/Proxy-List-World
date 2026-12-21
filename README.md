@@ -13,9 +13,9 @@ Click the file format that you want and copy the URL.
 
 |File|Content|Count|
 |----|-------|-----|
-|[data.txt](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.txt)|`ip_address:port` combined (seperated new line)|259|
-|[data.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.json)|`ip, port`|259|
-|[data-with-geolocation.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data-with-geolocation.json)|`ip, port, geolocation`|259|
+|[data.txt](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.txt)|`ip_address:port` combined (seperated new line)|242|
+|[data.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.json)|`ip, port`|242|
+|[data-with-geolocation.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data-with-geolocation.json)|`ip, port, geolocation`|242|
 
 ## Sources
 
@@ -40,25 +40,25 @@ Click the file format that you want and copy the URL.
 |#|Ip|Port|Country|City|Internet Service Provider|
 |-|--|----|-------|----|-------------------------|
 |1|116.80.49.78|6000|Japan|Shinjuku|InfoSphere|
-|2|159.203.61.169|3128|Canada|Toronto|DigitalOcean, LLC|
-|3|198.199.86.11|3128|United States|North Bergen|DigitalOcean, LLC|
-|4|20.235.56.94|8080|India|Chennai|Microsoft Corporation|
-|5|20.98.234.24|8080|United States|Boydton|Microsoft Corporation|
-|6|154.201.127.198|8080|India|Noida|Real Time Data Services Private Limited|
+|2|198.199.86.11|3128|United States|North Bergen|DigitalOcean, LLC|
+|3|159.203.61.169|3128|Canada|Toronto|DigitalOcean, LLC|
+|4|20.98.234.24|8080|United States|Boydton|Microsoft Corporation|
+|5|20.235.56.94|8080|India|Chennai|Microsoft Corporation|
+|6|145.220.227.38|3128|The Netherlands|Utrecht|SURFnet III d|
 |7|145.220.227.38|3128|The Netherlands|Utrecht|SURFnet III d|
-|8|145.220.227.38|3128|The Netherlands|Utrecht|SURFnet III d|
-|9|20.98.234.24|8080|United States|Boydton|Microsoft Corporation|
-|10|206.135.47.107|999|Mexico|Los Ramírez|GTT Americas|
-|11|103.82.246.21|6080|Indonesia|Segorotambak|PT Master Star Network|
-|12|139.255.74.124|8080|Indonesia|Jakarta|PT. LINKNET|
-|13|118.137.63.115|8080|Indonesia|Surabaya|Linknet-Fastnet ASN|
-|14|45.230.38.193|999|Chile|María Pinto|Servicios Zonales De Internet Limitada|
-|15|1.10.248.235|80|Thailand|Bangkok|TOT Public Company Limited|
-|16|122.52.64.238|8081|Philippines|Manila|Philippine Long Distance Telephone Co.|
-|17|187.172.122.19|999|Mexico|Mazatlán|Uninet S.A. de C.V.|
-|18|103.31.103.71|8080|Pakistan|Karachi|Cyber Internet Services Pakistan|
-|19|185.103.134.36|8080|Russia|Moscow|Address AS 57191|
-|20|38.226.243.161|8080|Indonesia|Cikampek|PT Putra Garsel Interkoneksi|
+|8|20.98.234.24|8080|United States|Boydton|Microsoft Corporation|
+|9|206.135.47.107|999|Mexico|Los Ramírez|GTT Americas|
+|10|8.243.126.136|8801|Peru|Lima|Corporacion Tarazona Catv Sociedad Anonima Cerrada - .A.C.|
+|11|201.4.69.164|8080|Turkey|Kilis|High Speed For Internet Services L.L.C|
+|12|38.51.74.134|3128|Argentina|Rosario|Cogent Communications|
+|13|179.1.213.232|999|Colombia|Pereira|Internexa S.a. E.S.P|
+|14|145.220.227.13|1080|The Netherlands|Utrecht|SURFnet III d|
+|15|145.220.227.13|1080|The Netherlands|Utrecht|SURFnet III d|
+|16|145.220.227.18|1080|The Netherlands|Utrecht|SURFnet III d|
+|17|212.200.223.89|8080|Serbia|Novi Sad|TELEKOM SRBIJA a.d.|
+|18|206.135.47.106|999|Mexico|Los Ramírez|GTT Americas|
+|19|145.220.227.38|3128|The Netherlands|Utrecht|SURFnet III d|
+|20|181.78.195.136|999|Ecuador|Naranjito|Ufinet Panama S.A.|
 
 
 
