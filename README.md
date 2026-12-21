@@ -4,7 +4,7 @@
 It is a lightweight project that, every 10 minutes, scrapes lots of free-proxy sites, validates if it works, and serves a clean proxy list.
 
 
-> Scraper found **4173** proxies at the latest update. Usable proxies are below.
+> Scraper found **4056** proxies at the latest update. Usable proxies are below.
 
 ## Usage
 
@@ -13,9 +13,9 @@ Click the file format that you want and copy the URL.
 
 |File|Content|Count|
 |----|-------|-----|
-|[data.txt](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.txt)|`ip_address:port` combined (seperated new line)|242|
-|[data.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.json)|`ip, port`|242|
-|[data-with-geolocation.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data-with-geolocation.json)|`ip, port, geolocation`|242|
+|[data.txt](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.txt)|`ip_address:port` combined (seperated new line)|199|
+|[data.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.json)|`ip, port`|199|
+|[data-with-geolocation.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data-with-geolocation.json)|`ip, port, geolocation`|199|
 
 ## Sources
 
@@ -29,9 +29,9 @@ Click the file format that you want and copy the URL.
 |[vpnoverview.com](https://vpnoverview.com/privacy/anonymous-browsing/free-proxy-servers)|0|🚫|
 |[proxyscan.io](https://www.proxyscan.io)|0|🚫|
 |[proxylist.geonode.com](https://proxylist.geonode.com/api/proxy-list?limit=300&page=1&sort_by=lastChecked&sort_type=desc&protocols=http,https)|300|✅|
-|[proxyscrape.com](https://api.proxyscrape.com/v2/?request=displayproxies&protocol=http&timeout=10000&country=all&ssl=all&anonymity=all)|435|✅|
+|[proxyscrape.com](https://api.proxyscrape.com/v2/?request=displayproxies&protocol=http&timeout=10000&country=all&ssl=all&anonymity=all)|378|✅|
 |[github.com/clarketm/proxy-list](https://raw.githubusercontent.com/clarketm/proxy-list/master/proxy-list-raw.txt)|400|✅|
-|[github.com/monosans/proxy-list](https://raw.githubusercontent.com/monosans/proxy-list/main/proxies/http.txt)|785|✅|
+|[github.com/monosans/proxy-list](https://raw.githubusercontent.com/monosans/proxy-list/main/proxies/http.txt)|725|✅|
 |[github.com/TheSpeedX/PROXY-List](https://raw.githubusercontent.com/TheSpeedX/PROXY-List/master/http.txt)|2227|✅|
 
 
@@ -41,24 +41,24 @@ Click the file format that you want and copy the URL.
 |-|--|----|-------|----|-------------------------|
 |1|159.203.61.169|3128|Canada|Toronto|DigitalOcean, LLC|
 |2|198.199.86.11|3128|United States|North Bergen|DigitalOcean, LLC|
-|3|20.98.234.24|8080|United States|Boydton|Microsoft Corporation|
-|4|20.235.56.94|8080|India|Chennai|Microsoft Corporation|
-|5|187.172.122.19|999|Mexico|Mazatlán|Uninet S.A. de C.V.|
-|6|49.151.182.69|8082|Philippines|Clark Freeport Zone|Philippine Long Distance Telephone Co.|
-|7|182.52.136.41|80|Thailand|Bangkok|TOT Public Company Limited|
-|8|157.100.63.247|999|Ecuador|Quito|Ufinet Panama S.A.|
+|3|20.235.56.94|8080|India|Chennai|Microsoft Corporation|
+|4|20.98.234.24|8080|United States|Boydton|Microsoft Corporation|
+|5|145.220.227.38|3128|The Netherlands|Utrecht|SURFnet III d|
+|6|145.220.227.18|1080|The Netherlands|Utrecht|SURFnet III d|
+|7|45.198.11.164|9191|Indonesia|Colomadu|PT Jaringan Lintas Artha|
+|8|80.225.250.95|8888|India|Mumbai|Oracle Corporation|
 |9|178.124.195.80|8080|Belarus|Minsk|Republican Unitary Telecommunication Enterprise Beltelecom|
-|10|210.87.92.54|8080|Indonesia|Kediri|PT Indo Telemedia Solusi|
-|11|116.80.49.152|6000|Japan|Shinjuku|InfoSphere|
-|12|177.11.151.185|12323|Brazil|Goiânia|Apn - Processamento de Dados e Soluçoes em Interne|
-|13|201.4.69.43|8080|Turkey|Kilis|High Speed For Internet Services L.L.C|
-|14|62.105.221.81|8080|The Netherlands|Amsterdam|Matteo Martelloni trading as DELUXHOST|
-|15|145.220.227.38|3128|The Netherlands|Utrecht|SURFnet III d|
-|16|14.224.183.185|8080|Vietnam|Hanoi|VNPT|
-|17|103.244.39.168|8080|Indonesia|Gubengairlangga|PT. Cross Network Indonesia|
-|18|161.49.91.13|1337|Philippines|Pasig|Converge ICT Solution Inc|
-|19|80.225.250.95|8888|India|Mumbai|Oracle Corporation|
-|20|116.212.149.218|8080|Cambodia|Phnom Penh|MekongNet|
+|10|45.198.8.118|8080|Indonesia|Siwa|PT Citra Celebas Multimedia|
+|11|122.52.202.231|8080|Philippines|Mandaluyong|Philippine Long Distance Telephone Co.|
+|12|187.172.122.19|999|Mexico|Mazatlán|Uninet S.A. de C.V.|
+|13|202.51.121.59|80|Indonesia|South Tangerang|PT iForte Global Internet|
+|14|43.167.221.153|8080|Japan|Tokyo|Shenzhen Tencent Computer Systems Company Limited|
+|15|145.220.227.18|1080|The Netherlands|Utrecht|SURFnet III d|
+|16|222.127.167.169|8085|Philippines|Iloilo City|Globe Telecom|
+|17|177.234.217.235|999|Ecuador|Quito|Ufinet Panama S.A.|
+|18|201.165.162.194|999|Mexico|Tapachula|Mega Cable, S.A. de C.V.|
+|19|77.42.95.221|8888|Finland|Helsinki|Hetzner Online GmbH|
+|20|103.14.111.188|8080|Indonesia|Jakarta|PT Asia Teknologi Solusi|
 
 
 
