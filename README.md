@@ -13,9 +13,9 @@ Click the file format that you want and copy the URL.
 
 |File|Content|Count|
 |----|-------|-----|
-|[data.txt](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.txt)|`ip_address:port` combined (seperated new line)|242|
-|[data.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.json)|`ip, port`|242|
-|[data-with-geolocation.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data-with-geolocation.json)|`ip, port, geolocation`|242|
+|[data.txt](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.txt)|`ip_address:port` combined (seperated new line)|245|
+|[data.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.json)|`ip, port`|245|
+|[data-with-geolocation.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data-with-geolocation.json)|`ip, port, geolocation`|245|
 
 ## Sources
 
@@ -41,24 +41,24 @@ Click the file format that you want and copy the URL.
 |-|--|----|-------|----|-------------------------|
 |1|198.199.86.11|3128|United States|North Bergen|DigitalOcean, LLC|
 |2|159.203.61.169|3128|Canada|Toronto|DigitalOcean, LLC|
-|3|20.235.56.94|8080|India|Chennai|Microsoft Corporation|
-|4|145.220.227.13|3128|The Netherlands|Utrecht|SURFnet III d|
-|5|103.133.201.133|8090|Bangladesh|Dhaka|Antaranga Networks|
-|6|20.98.234.24|8080|United States|Boydton|Microsoft Corporation|
-|7|103.138.27.125|8080|Bangladesh|Dhaka|HelloTech Limited|
-|8|160.22.134.235|1111|Indonesia|Pasarkemis|PT GALAXY SINERGI NETWORK|
-|9|177.234.217.235|999|Ecuador|Quito|Ufinet Panama S.A.|
-|10|187.172.122.19|999|Mexico|Mazatlán|Uninet S.A. de C.V.|
-|11|139.135.170.12|8082|Philippines|Tarlac City|Converge Information and Communications Technology Solutions|
-|12|41.79.9.229|8080|Kenya|Nairobi|Frontier Optical Networks Ltd|
-|13|187.245.214.243|999|Mexico|Las Margaritas|Mega Cable, S.A. de C.V.|
-|14|191.44.71.208|8080|The Netherlands|Amsterdam|High Speed For Internet Services L.L.C|
-|15|38.226.251.66|999|Argentina|San Juan|SAN JUAN INNOVA S.E.|
-|16|151.80.58.137|3128|France|Roubaix|OVH SAS|
-|17|103.188.168.225|8080|Indonesia|Karawang|PT Lintas Jaringan Nusantara|
-|18|160.25.196.31|8080|Indonesia|Bojonegoro|PT Rnet Mitra Sentosa|
-|19|36.66.130.147|8080|Indonesia|Jakarta|PT. Telekomunikasi Indonesia|
-|20|179.1.203.98|999|Colombia|Bogotá|Internexa S.a. E.S.P|
+|3|145.220.227.38|3128|The Netherlands|Utrecht|SURFnet III d|
+|4|187.172.122.19|999|Mexico|Mazatlán|Uninet S.A. de C.V.|
+|5|103.230.48.110|8082|Indonesia|Bandar Lampung|PT Mandala Lintas Nusa|
+|6|157.66.239.17|8080|Indonesia|Ponorogo|ADILINKINA|
+|7|163.61.55.171|7777|Indonesia|Probolinggo|PT INFINITY GLOBAL DATA NUSANTARA|
+|8|178.124.195.80|8080|Belarus|Minsk|Republican Unitary Telecommunication Enterprise Beltelecom|
+|9|182.52.149.68|80|Thailand|Bangkok|TOT Public Company Limited|
+|10|38.49.142.174|999|Mexico|Rincón de Centeno|IENTC S de RL de CV|
+|11|152.231.29.36|999|Colombia|Cali|Ufinet Panama S.A.|
+|12|179.1.182.26|999|Colombia|Villavieja|Internexa S.a. E.S.P|
+|13|180.180.156.117|80|Thailand|Khwaeng Thung Song Hong|TOT Public Company Limited|
+|14|177.234.226.83|1994|Ecuador|Quito|Ufinet Panama S.A.|
+|15|38.226.48.46|999|Mexico|Coatzacoalcos|Gotv S De RL De CV|
+|16|116.80.49.152|6000|Japan|Shinjuku|InfoSphere|
+|17|20.235.56.94|8080|India|Chennai|Microsoft Corporation|
+|18|49.151.182.69|8082|Philippines|Clark Freeport Zone|Philippine Long Distance Telephone Co.|
+|19|157.20.35.34|8181|Indonesia|Jakarta|PT Desible Eradata Komunikasi|
+|20|154.58.138.18|8080|Indonesia|Songgon|Cogent Communications|
 
 
 
