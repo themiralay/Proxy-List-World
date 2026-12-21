@@ -4,7 +4,7 @@
 It is a lightweight project that, every 10 minutes, scrapes lots of free-proxy sites, validates if it works, and serves a clean proxy list.
 
 
-> Scraper found **4652** proxies at the latest update. Usable proxies are below.
+> Scraper found **4578** proxies at the latest update. Usable proxies are below.
 
 ## Usage
 
@@ -29,7 +29,7 @@ Click the file format that you want and copy the URL.
 |[vpnoverview.com](https://vpnoverview.com/privacy/anonymous-browsing/free-proxy-servers)|0|🚫|
 |[proxyscan.io](https://www.proxyscan.io)|0|🚫|
 |[proxylist.geonode.com](https://proxylist.geonode.com/api/proxy-list?limit=300&page=1&sort_by=lastChecked&sort_type=desc&protocols=http,https)|300|✅|
-|[proxyscrape.com](https://api.proxyscrape.com/v2/?request=displayproxies&protocol=http&timeout=10000&country=all&ssl=all&anonymity=all)|724|✅|
+|[proxyscrape.com](https://api.proxyscrape.com/v2/?request=displayproxies&protocol=http&timeout=10000&country=all&ssl=all&anonymity=all)|650|✅|
 |[github.com/clarketm/proxy-list](https://raw.githubusercontent.com/clarketm/proxy-list/master/proxy-list-raw.txt)|400|✅|
 |[github.com/monosans/proxy-list](https://raw.githubusercontent.com/monosans/proxy-list/main/proxies/http.txt)|1114|✅|
 |[github.com/TheSpeedX/PROXY-List](https://raw.githubusercontent.com/TheSpeedX/PROXY-List/master/http.txt)|2088|✅|
@@ -41,24 +41,24 @@ Click the file format that you want and copy the URL.
 |-|--|----|-------|----|-------------------------|
 |1|159.203.61.169|3128|Canada|Toronto|DigitalOcean, LLC|
 |2|198.199.86.11|3128|United States|North Bergen|DigitalOcean, LLC|
-|3|101.255.210.11|3125|Indonesia|West Jakarta|PT Remala Abadi|
-|4|37.187.109.70|10111|France|Roubaix|OVH SAS|
-|5|151.243.153.157|8118|United States|Seattle|Black Apple|
-|6|38.44.17.142|999|Dominican Republic|Yamasá|REYNOSO, S.R.L.|
-|7|180.180.156.96|80|Thailand|Khwaeng Thung Song Hong|TOT Public Company Limited|
-|8|47.83.130.74|3128|Hong Kong|Hong Kong|Alibaba.com LLC|
-|9|182.53.202.229|80|Thailand|Songkhla|TOT Public Company Limited|
-|10|38.19.43.79|999|Colombia|Bogotá|Super Redes S.A.S|
-|11|103.161.130.167|8080|Indonesia|Kresek|PT Jaringan Internet Nusantara|
-|12|145.220.227.18|1081|The Netherlands|Utrecht|SURFnet III d|
-|13|145.220.227.38|1081|The Netherlands|Utrecht|SURFnet III d|
-|14|103.144.102.239|8181|Indonesia|Jatiwangi|PANDAWANET|
-|15|157.66.236.209|1111|Indonesia|Kediri|PT DHAHA PRIMA NET|
-|16|36.37.251.137|8080|Cambodia|Phnom Penh|VIETTEL (CAMBODIA) PTE., LTD|
-|17|121.101.130.135|8181|Indonesia|Temanggung|PT SELARAS CITRA TERABIT|
-|18|110.232.92.49|8080|Indonesia|Bandung|PT. Media Antar Nusa|
-|19|102.244.78.61|8082|Cameroon|Garoua|Orange CAM INTERNET|
-|20|38.58.66.234|999|Mexico|La Estanzuela|Velocom SA De CV|
+|3|199.21.78.38|3128|United States|Dallas|Internap Holding LLC|
+|4|20.235.56.94|8080|India|Chennai|Microsoft Corporation|
+|5|38.188.63.195|8080|Indonesia|Margasari|PT Nesta Indo Media|
+|6|74.91.31.148|3128|United States|Kansas City|Nocix, LLC|
+|7|36.64.162.194|8080|Indonesia|Jakarta|PT. Telekomunikasi Indonesia|
+|8|36.95.245.7|8090|Indonesia|Cikomara|PT. Telekomunikasi Indonesia|
+|9|146.196.109.86|8080|Indonesia|Surabaya|PT Maxindo Mitra Solusi|
+|10|118.137.63.115|8080|Indonesia|Surabaya|Linknet-Fastnet ASN|
+|11|203.177.85.162|8080|Philippines|Pakiad|Globe Telecom|
+|12|219.94.75.2|8080|Malaysia|Seremban|TMnet|
+|13|175.100.103.170|1256|Cambodia|Phnom Penh|VIETTEL (CAMBODIA) PTE., LTD|
+|14|202.47.185.90|8080|Indonesia|South Jakarta|PT Putra Garsel Interkoneksi|
+|15|189.90.248.95|8080|Brazil|João Monlevade|Companhia Itabirana Telecomunicações Ltda|
+|16|154.18.255.118|1111|Indonesia|Karawang|PT Media Solusi Sukses|
+|17|103.193.144.101|8080|Indonesia|Batam|PT Lintas Jaringan Nusantara|
+|18|177.53.153.168|999|Peru|Lima|Moreno Yanoc Nemias Bernardo|
+|19|193.33.157.195|8080|Syria|Aleppo|High Speed For Internet Services L.L.C|
+|20|103.239.253.66|8080|Bangladesh|Dhaka|Carnival Internet|
 
 
 
