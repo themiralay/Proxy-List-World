@@ -13,9 +13,9 @@ Click the file format that you want and copy the URL.
 
 |File|Content|Count|
 |----|-------|-----|
-|[data.txt](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.txt)|`ip_address:port` combined (seperated new line)|296|
-|[data.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.json)|`ip, port`|296|
-|[data-with-geolocation.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data-with-geolocation.json)|`ip, port, geolocation`|296|
+|[data.txt](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.txt)|`ip_address:port` combined (seperated new line)|336|
+|[data.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.json)|`ip, port`|336|
+|[data-with-geolocation.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data-with-geolocation.json)|`ip, port, geolocation`|336|
 
 ## Sources
 
@@ -47,18 +47,18 @@ Click the file format that you want and copy the URL.
 |6|195.158.8.123|3128|Uzbekistan|Tashkent|"Uzbektelekom" Joint Stock Company|
 |7|102.244.78.61|8085|Cameroon|Garoua|Orange CAM INTERNET|
 |8|102.244.78.61|8085|Cameroon|Garoua|Orange CAM INTERNET|
-|9|102.244.78.61|8085|Cameroon|Garoua|Orange CAM INTERNET|
-|10|187.172.122.19|999|Mexico|Mazatlán|Uninet S.A. de C.V.|
-|11|201.87.250.16|5050|Brazil|Brasília|Allrede Telecom Ltda|
-|12|181.78.195.137|999|Ecuador|Naranjito|Ufinet Panama S.A.|
-|13|179.48.25.1|8097|Brazil|Timon|Viana Telecom LTDA|
-|14|45.198.32.137|8080|Indonesia|Weleri|PT Global Media Data Prima|
-|15|145.220.227.23|3128|The Netherlands|Utrecht|SURFnet III d|
-|16|161.22.33.185|999|Venezuela|Caracas|THUNDERNET, C.A|
-|17|177.234.217.84|999|Ecuador|Quito|Ufinet Panama S.A.|
-|18|163.223.150.78|8090|Indonesia|Sragen|PT Microcyber Data Indonesia|
-|19|181.188.203.40|999|Ecuador|Montalvo|Ufinet Panama S.A.|
-|20|103.70.146.71|8080|India|Faridabad|ELXIRE|
+|9|177.234.217.46|999|Ecuador|Quito|Ufinet Panama S.A.|
+|10|161.22.33.185|999|Venezuela|Caracas|THUNDERNET, C.A|
+|11|102.0.35.228|8080|Kenya|Nairobi|Airtel KE Mobile & Fixed Internet|
+|12|38.44.17.142|999|Dominican Republic|Yamasá|REYNOSO, S.R.L.|
+|13|193.19.190.59|8095|Russia|Voronezh|Voronezh Telecom LLC|
+|14|145.220.227.23|3128|The Netherlands|Utrecht|SURFnet III d|
+|15|82.41.42.140|8181|Singapore|Singapore|PT Perwira Media Solusi|
+|16|204.13.153.61|443|United States|Santa Clarita|Multacom Corporation|
+|17|49.145.255.88|5050|Philippines|Lala|Philippine Long Distance Telephone Co.|
+|18|103.55.22.52|8090|Indonesia|Kisaran|PT General Media Network|
+|19|187.172.50.220|999|Mexico|Mazatlán|Uninet S.A. de C.V.|
+|20|180.190.24.163|9999|Philippines|Marikina City|Globe Telecom|
 
 
 
