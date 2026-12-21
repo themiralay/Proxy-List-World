@@ -13,9 +13,9 @@ Click the file format that you want and copy the URL.
 
 |File|Content|Count|
 |----|-------|-----|
-|[data.txt](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.txt)|`ip_address:port` combined (seperated new line)|265|
-|[data.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.json)|`ip, port`|265|
-|[data-with-geolocation.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data-with-geolocation.json)|`ip, port, geolocation`|265|
+|[data.txt](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.txt)|`ip_address:port` combined (seperated new line)|206|
+|[data.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.json)|`ip, port`|206|
+|[data-with-geolocation.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data-with-geolocation.json)|`ip, port, geolocation`|206|
 
 ## Sources
 
@@ -41,24 +41,24 @@ Click the file format that you want and copy the URL.
 |-|--|----|-------|----|-------------------------|
 |1|159.203.61.169|3128|Canada|Toronto|DigitalOcean, LLC|
 |2|198.199.86.11|3128|United States|North Bergen|DigitalOcean, LLC|
-|3|125.25.167.135|80|Thailand|Bangkok|TOT Public Company Limited|
-|4|195.158.8.123|3128|Uzbekistan|Tashkent|"Uzbektelekom" Joint Stock Company|
+|3|102.244.78.61|8090|Cameroon|Garoua|Orange CAM INTERNET|
+|4|79.98.32.137|8080|Turkey|Adana|High Speed For Internet Services L.L.C|
 |5|102.244.78.61|8090|Cameroon|Garoua|Orange CAM INTERNET|
-|6|102.244.78.61|8090|Cameroon|Garoua|Orange CAM INTERNET|
-|7|109.172.80.158|443|The Netherlands|Rotterdam|RACKTECH CO., LTD.|
-|8|112.211.184.62|8282|Philippines|Porac|Philippine Long Distance Telephone Co.|
-|9|154.18.255.118|1111|Indonesia|Karawang|PT Media Solusi Sukses|
-|10|116.80.49.78|6000|Japan|Shinjuku|InfoSphere|
-|11|113.118.159.127|9000|China|Shenzhen|Chinanet|
-|12|20.235.56.94|8080|India|Chennai|Microsoft Corporation|
-|13|20.98.234.24|8080|United States|Boydton|Microsoft Corporation|
-|14|145.220.227.18|1080|The Netherlands|Utrecht|SURFnet III d|
-|15|145.220.227.23|1080|The Netherlands|Utrecht|SURFnet III d|
-|16|187.172.122.19|999|Mexico|Mazatlán|Uninet S.A. de C.V.|
-|17|213.169.33.7|8001|Bulgaria|Sofia|A1 Bulgaria EAD|
+|6|204.13.153.61|80|United States|Santa Clarita|Multacom Corporation|
+|7|1.10.248.238|80|Thailand|Bangkok|TOT Public Company Limited|
+|8|116.80.49.78|6000|Japan|Shinjuku|InfoSphere|
+|9|20.235.56.94|8080|India|Chennai|Microsoft Corporation|
+|10|82.41.42.140|8181|Singapore|Singapore|PT Perwira Media Solusi|
+|11|20.98.234.24|8080|United States|Boydton|Microsoft Corporation|
+|12|185.146.138.151|8080|Syria|Al Ḩaffah|Abdul Rahman Mustafa trading as Alfateh Company for Communications|
+|13|145.220.227.23|1080|The Netherlands|Utrecht|SURFnet III d|
+|14|126.209.3.199|5050|Philippines|Marawi City|Infinivan Incorporated|
+|15|145.220.227.18|1080|The Netherlands|Utrecht|SURFnet III d|
+|16|175.106.15.189|8989|Indonesia|Jakarta|Quantum Dist Cyber|
+|17|102.244.78.61|8090|Cameroon|Garoua|Orange CAM INTERNET|
 |18|102.244.78.61|8090|Cameroon|Garoua|Orange CAM INTERNET|
-|19|101.255.211.46|8181|Indonesia|West Jakarta|PT Remala Abadi|
-|20|1.10.248.226|80|Thailand|Bangkok|TOT Public Company Limited|
+|19|102.244.78.61|8090|Cameroon|Garoua|Orange CAM INTERNET|
+|20|49.48.104.190|8080|Thailand|Nakhon Ratchasima|Advanced Wireless Network Company Limited|
 
 
 
