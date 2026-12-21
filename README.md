@@ -4,7 +4,7 @@
 It is a lightweight project that, every 10 minutes, scrapes lots of free-proxy sites, validates if it works, and serves a clean proxy list.
 
 
-> Scraper found **4625** proxies at the latest update. Usable proxies are below.
+> Scraper found **4652** proxies at the latest update. Usable proxies are below.
 
 ## Usage
 
@@ -13,9 +13,9 @@ Click the file format that you want and copy the URL.
 
 |File|Content|Count|
 |----|-------|-----|
-|[data.txt](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.txt)|`ip_address:port` combined (seperated new line)|412|
-|[data.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.json)|`ip, port`|412|
-|[data-with-geolocation.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data-with-geolocation.json)|`ip, port, geolocation`|412|
+|[data.txt](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.txt)|`ip_address:port` combined (seperated new line)|384|
+|[data.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.json)|`ip, port`|384|
+|[data-with-geolocation.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data-with-geolocation.json)|`ip, port, geolocation`|384|
 
 ## Sources
 
@@ -29,7 +29,7 @@ Click the file format that you want and copy the URL.
 |[vpnoverview.com](https://vpnoverview.com/privacy/anonymous-browsing/free-proxy-servers)|0|🚫|
 |[proxyscan.io](https://www.proxyscan.io)|0|🚫|
 |[proxylist.geonode.com](https://proxylist.geonode.com/api/proxy-list?limit=300&page=1&sort_by=lastChecked&sort_type=desc&protocols=http,https)|300|✅|
-|[proxyscrape.com](https://api.proxyscrape.com/v2/?request=displayproxies&protocol=http&timeout=10000&country=all&ssl=all&anonymity=all)|697|✅|
+|[proxyscrape.com](https://api.proxyscrape.com/v2/?request=displayproxies&protocol=http&timeout=10000&country=all&ssl=all&anonymity=all)|724|✅|
 |[github.com/clarketm/proxy-list](https://raw.githubusercontent.com/clarketm/proxy-list/master/proxy-list-raw.txt)|400|✅|
 |[github.com/monosans/proxy-list](https://raw.githubusercontent.com/monosans/proxy-list/main/proxies/http.txt)|1114|✅|
 |[github.com/TheSpeedX/PROXY-List](https://raw.githubusercontent.com/TheSpeedX/PROXY-List/master/http.txt)|2088|✅|
@@ -39,26 +39,26 @@ Click the file format that you want and copy the URL.
 
 |#|Ip|Port|Country|City|Internet Service Provider|
 |-|--|----|-------|----|-------------------------|
-|1|198.199.86.11|3128|United States|North Bergen|DigitalOcean, LLC|
-|2|159.203.61.169|3128|Canada|Toronto|DigitalOcean, LLC|
-|3|74.91.31.148|3128|United States|Kansas City|Nocix, LLC|
-|4|45.194.2.70|8080|India|Noida|Infinivan Inc|
-|5|123.253.96.213|3214|Bangladesh|Dhaka|Md Rezaul Karim|
-|6|145.220.227.38|1081|The Netherlands|Utrecht|SURFnet III d|
-|7|38.188.63.195|8080|Indonesia|Margasari|PT Nesta Indo Media|
-|8|145.220.227.13|3128|The Netherlands|Utrecht|SURFnet III d|
-|9|190.153.22.112|8080|Venezuela|Caracas|Net Uno, C.A.|
-|10|202.21.101.37|8088|Mongolia|Ulan Bator|Mobinet LLC|
-|11|114.130.147.42|8080|Bangladesh|Dhaka|Bangladesh Telegraph & Telephone Board|
-|12|49.145.48.147|8080|Philippines|Mandaue City|Philippine Long Distance Telephone Co.|
-|13|38.44.17.142|999|Dominican Republic|Yamasá|REYNOSO, S.R.L.|
-|14|37.187.109.70|10111|France|Roubaix|OVH SAS|
-|15|161.22.37.20|999|Venezuela|Los Dos Caminos|THUNDERNET, C.A.|
-|16|112.207.171.185|8082|Philippines|Paranaque City|Philippine Long Distance Telephone Co.|
-|17|190.97.254.180|8080|Venezuela|Upata|Viginet C.A|
-|18|209.97.204.27|8080|Canada|Kelowna|Hut 8 Mining Corp.|
-|19|189.90.248.95|8080|Brazil|João Monlevade|Companhia Itabirana Telecomunicações Ltda|
-|20|154.208.58.89|8080|Pakistan|Lahore|IN CABLE INTERNET PRIVATE LIMITED|
+|1|159.203.61.169|3128|Canada|Toronto|DigitalOcean, LLC|
+|2|198.199.86.11|3128|United States|North Bergen|DigitalOcean, LLC|
+|3|101.255.210.11|3125|Indonesia|West Jakarta|PT Remala Abadi|
+|4|37.187.109.70|10111|France|Roubaix|OVH SAS|
+|5|151.243.153.157|8118|United States|Seattle|Black Apple|
+|6|38.44.17.142|999|Dominican Republic|Yamasá|REYNOSO, S.R.L.|
+|7|180.180.156.96|80|Thailand|Khwaeng Thung Song Hong|TOT Public Company Limited|
+|8|47.83.130.74|3128|Hong Kong|Hong Kong|Alibaba.com LLC|
+|9|182.53.202.229|80|Thailand|Songkhla|TOT Public Company Limited|
+|10|38.19.43.79|999|Colombia|Bogotá|Super Redes S.A.S|
+|11|103.161.130.167|8080|Indonesia|Kresek|PT Jaringan Internet Nusantara|
+|12|145.220.227.18|1081|The Netherlands|Utrecht|SURFnet III d|
+|13|145.220.227.38|1081|The Netherlands|Utrecht|SURFnet III d|
+|14|103.144.102.239|8181|Indonesia|Jatiwangi|PANDAWANET|
+|15|157.66.236.209|1111|Indonesia|Kediri|PT DHAHA PRIMA NET|
+|16|36.37.251.137|8080|Cambodia|Phnom Penh|VIETTEL (CAMBODIA) PTE., LTD|
+|17|121.101.130.135|8181|Indonesia|Temanggung|PT SELARAS CITRA TERABIT|
+|18|110.232.92.49|8080|Indonesia|Bandung|PT. Media Antar Nusa|
+|19|102.244.78.61|8082|Cameroon|Garoua|Orange CAM INTERNET|
+|20|38.58.66.234|999|Mexico|La Estanzuela|Velocom SA De CV|
 
 
 
