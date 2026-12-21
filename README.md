@@ -13,9 +13,9 @@ Click the file format that you want and copy the URL.
 
 |File|Content|Count|
 |----|-------|-----|
-|[data.txt](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.txt)|`ip_address:port` combined (seperated new line)|297|
-|[data.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.json)|`ip, port`|297|
-|[data-with-geolocation.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data-with-geolocation.json)|`ip, port, geolocation`|297|
+|[data.txt](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.txt)|`ip_address:port` combined (seperated new line)|350|
+|[data.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.json)|`ip, port`|350|
+|[data-with-geolocation.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data-with-geolocation.json)|`ip, port, geolocation`|350|
 
 ## Sources
 
@@ -39,26 +39,26 @@ Click the file format that you want and copy the URL.
 
 |#|Ip|Port|Country|City|Internet Service Provider|
 |-|--|----|-------|----|-------------------------|
-|1|198.199.86.11|3128|United States|North Bergen|DigitalOcean, LLC|
-|2|159.203.61.169|3128|Canada|Toronto|DigitalOcean, LLC|
+|1|159.203.61.169|3128|Canada|Toronto|DigitalOcean, LLC|
+|2|198.199.86.11|3128|United States|North Bergen|DigitalOcean, LLC|
 |3|20.98.234.24|8080|United States|Boydton|Microsoft Corporation|
 |4|20.235.56.94|8080|India|Chennai|Microsoft Corporation|
-|5|145.220.227.13|3128|The Netherlands|Utrecht|SURFnet III d|
-|6|145.220.227.38|3128|The Netherlands|Utrecht|SURFnet III d|
-|7|145.220.227.18|1080|The Netherlands|Utrecht|SURFnet III d|
-|8|27.74.247.173|8080|Vietnam|Ho Chi Minh City|Newass2011xDSLHN|
-|9|103.152.148.29|8080|Indonesia|South Jakarta|PT Satu Nusa Bangsa|
-|10|145.220.227.23|1080|The Netherlands|Utrecht|SURFnet III d|
-|11|38.226.243.91|8080|Indonesia|Soreang|PT Putra Garsel Interkoneksi|
-|12|45.198.10.169|9191|Indonesia|Colomadu|PT Jaringan Lintas Artha|
-|13|177.11.151.185|12323|Brazil|Goiânia|Apn - Processamento de Dados e Soluçoes em Interne|
-|14|192.81.249.2|999|Mexico|San Felipe|Wifimax Connection S.a.s De C.V|
-|15|200.110.173.240|999|Colombia|Suárez|Media Commerce Partners S.A|
-|16|148.230.17.253|999|Guatemala|Santa Catarina Pinula|Navega.com S.A.|
-|17|178.238.229.197|1953|France|Lauterbourg|Contabo GmbH|
-|18|191.5.126.28|8080|Brazil|Olímpia|Via Fibra Internet Banda Larga EIRELI|
-|19|109.224.2.58|8080|Iraq|Baghdad|Hulum|
-|20|150.107.136.205|39843|Indonesia|Jakarta|PT. Media Antar Nusa|
+|5|80.225.250.95|8888|India|Mumbai|Oracle Corporation|
+|6|145.220.227.13|3128|The Netherlands|Utrecht|SURFnet III d|
+|7|145.220.227.38|3128|The Netherlands|Utrecht|SURFnet III d|
+|8|145.220.227.18|1080|The Netherlands|Utrecht|SURFnet III d|
+|9|202.145.5.208|8080|Indonesia|Semarang|PT Jala Lintas Media|
+|10|178.124.195.80|8080|Belarus|Minsk|Republican Unitary Telecommunication Enterprise Beltelecom|
+|11|145.220.227.23|1080|The Netherlands|Utrecht|SURFnet III d|
+|12|38.7.18.119|999|Mexico|Poturo|Internet Telefonia Y TV De Michoacan SA De CV|
+|13|103.213.131.79|8085|Indonesia|Jakarta|PT. MNC Kabel Mediacom|
+|14|36.67.194.162|8042|Indonesia|North Jakarta|PT. Telekomunikasi Indonesia|
+|15|181.114.61.17|8085|Argentina|Villa Ramallo|INTERAIR|
+|16|38.194.246.34|999|Mexico|Los Ramírez|Cogent Communications|
+|17|49.151.182.69|8082|Philippines|Clark Freeport Zone|Philippine Long Distance Telephone Co.|
+|18|9.154.47.60|8080|Indonesia|Jakarta|PT Mora Telematika Indonesia TBK|
+|19|103.152.148.29|8080|Indonesia|South Jakarta|PT Satu Nusa Bangsa|
+|20|103.234.35.237|8082|Indonesia|Jember|PT. EXABIT GROUP NETWORK|
 
 
 
