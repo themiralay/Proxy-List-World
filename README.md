@@ -13,9 +13,9 @@ Click the file format that you want and copy the URL.
 
 |File|Content|Count|
 |----|-------|-----|
-|[data.txt](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.txt)|`ip_address:port` combined (seperated new line)|273|
-|[data.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.json)|`ip, port`|273|
-|[data-with-geolocation.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data-with-geolocation.json)|`ip, port, geolocation`|273|
+|[data.txt](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.txt)|`ip_address:port` combined (seperated new line)|268|
+|[data.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.json)|`ip, port`|268|
+|[data-with-geolocation.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data-with-geolocation.json)|`ip, port, geolocation`|268|
 
 ## Sources
 
@@ -43,21 +43,21 @@ Click the file format that you want and copy the URL.
 |2|159.203.61.169|3128|Canada|Toronto|DigitalOcean, LLC|
 |3|116.80.49.152|6000|Japan|Shinjuku|InfoSphere|
 |4|20.235.56.94|8080|India|Chennai|Microsoft Corporation|
-|5|134.209.92.170|2244|The Netherlands|Amsterdam|DigitalOcean, LLC|
-|6|212.252.73.18|8080|Türkiye|Istanbul|Superonline Iletisim Hizmetleri A.S.|
+|5|161.22.33.94|999|Venezuela|Caracas|THUNDERNET, C.A|
+|6|182.52.113.101|80|Thailand|Bangkok|TOT Public Company Limited|
 |7|102.244.78.61|8086|Cameroon|Garoua|Orange CAM INTERNET|
 |8|102.244.78.61|8086|Cameroon|Garoua|Orange CAM INTERNET|
-|9|27.49.232.48|8095|Philippines|Paranaque City|Converge ICT|
-|10|206.135.47.110|999|Mexico|Los Ramírez|GTT Americas|
-|11|116.80.49.78|6000|Japan|Shinjuku|InfoSphere|
-|12|38.80.12.142|999|Dominican Republic|San Cristobal|Cogent Communications|
-|13|20.98.234.24|8080|United States|Boydton|Microsoft Corporation|
-|14|212.41.0.183|58080|Russia|Moscow|JSC Selectel|
-|15|114.130.147.42|8080|Bangladesh|Dhaka|Bangladesh Telegraph & Telephone Board|
-|16|167.99.3.26|6234|United States|North Bergen|DigitalOcean, LLC|
-|17|177.234.217.235|999|Ecuador|Quito|Ufinet Panama S.A.|
-|18|101.255.104.54|8080|Indonesia|West Jakarta|PT Remala Abadi|
-|19|163.52.18.203|8087|Philippines|Makati City|United Eight Internet Exchange Systems Corporation|
+|9|222.252.14.70|8443|Vietnam|Hanoi|VietNam Post and Telecom Corporation|
+|10|116.80.49.78|6000|Japan|Shinjuku|InfoSphere|
+|11|195.158.8.123|3128|Uzbekistan|Tashkent|"Uzbektelekom" Joint Stock Company|
+|12|103.147.247.193|8080|Indonesia|Cikupa|PLBNET|
+|13|38.44.17.142|999|Dominican Republic|Yamasá|REYNOSO, S.R.L.|
+|14|20.98.234.24|8080|United States|Boydton|Microsoft Corporation|
+|15|212.41.0.183|58080|Russia|Moscow|JSC Selectel|
+|16|38.7.18.105|999|Mexico|La Huacana|Internet Telefonia Y TV De Michoacan SA De CV|
+|17|187.19.201.217|8080|Brazil|Jaguaribe|Brisanet Servicos De Telecomunicacoes S.A|
+|18|182.52.113.101|80|Thailand|Bangkok|TOT Public Company Limited|
+|19|102.244.78.61|8086|Cameroon|Garoua|Orange CAM INTERNET|
 |20|102.244.78.61|8086|Cameroon|Garoua|Orange CAM INTERNET|
 
 
