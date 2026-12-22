@@ -13,9 +13,9 @@ Click the file format that you want and copy the URL.
 
 |File|Content|Count|
 |----|-------|-----|
-|[data.txt](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.txt)|`ip_address:port` combined (seperated new line)|448|
-|[data.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.json)|`ip, port`|448|
-|[data-with-geolocation.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data-with-geolocation.json)|`ip, port, geolocation`|448|
+|[data.txt](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.txt)|`ip_address:port` combined (seperated new line)|420|
+|[data.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.json)|`ip, port`|420|
+|[data-with-geolocation.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data-with-geolocation.json)|`ip, port, geolocation`|420|
 
 ## Sources
 
@@ -41,24 +41,24 @@ Click the file format that you want and copy the URL.
 |-|--|----|-------|----|-------------------------|
 |1|159.203.61.169|3128|Canada|Toronto|DigitalOcean, LLC|
 |2|198.199.86.11|3128|United States|North Bergen|DigitalOcean, LLC|
-|3|82.22.54.135|5050|Philippines|Ormoc City|Code Asset LTD|
-|4|145.220.227.13|3128|The Netherlands|Utrecht|SURFnet III d|
-|5|145.220.227.38|8080|The Netherlands|Utrecht|SURFnet III d|
+|3|122.54.120.79|8080|Philippines|Makati City|Philippine Long Distance Telephone Co.|
+|4|103.25.79.150|8054|Myanmar|Yangon|Global Technology Co|
+|5|110.74.206.40|8181|Cambodia|Phnom Penh|EZECOM CO., LTD.|
 |6|145.220.227.38|8080|The Netherlands|Utrecht|SURFnet III d|
-|7|165.99.150.24|8080|Indonesia|Temanggung|PT BAGUS CITRA PERSADA UTAMA|
-|8|102.244.78.61|8085|Cameroon|Garoua|Orange CAM INTERNET|
-|9|102.244.78.61|8085|Cameroon|Garoua|Orange CAM INTERNET|
-|10|102.244.78.61|8085|Cameroon|Garoua|Orange CAM INTERNET|
-|11|200.81.249.75|999|Argentina|Colonia Caroya|Ertach S.A|
-|12|177.234.217.235|999|Ecuador|Quito|Ufinet Panama S.A.|
-|13|79.98.32.90|8080|Turkey|Adana|High Speed For Internet Services L.L.C|
-|14|125.25.167.135|80|Thailand|Bangkok|TOT Public Company Limited|
-|15|38.194.231.66|999|Mexico|Puebla City|Cogent Communications|
-|16|147.45.72.17|3128|Sweden|Stockholm|Aeza Group LLC|
-|17|134.249.86.47|8080|Ukraine|Kyiv|Kyivstar UA|
-|18|201.7.31.56|8080|Turkey|Adana|High Speed For Internet Services L.L.C|
-|19|49.145.48.165|8080|Philippines|Mandaue City|Philippine Long Distance Telephone Co.|
-|20|200.70.35.2|8080|Argentina|Buenos Aires|Telefonica de Argentina|
+|7|145.220.227.38|8080|The Netherlands|Utrecht|SURFnet III d|
+|8|145.220.227.13|3128|The Netherlands|Utrecht|SURFnet III d|
+|9|112.203.219.11|8082|Philippines|Quezon City|Philippine Long Distance Telephone Co.|
+|10|154.27.196.249|999|Mexico|Ciudad de Villa de Álvarez|Cogent Communications|
+|11|158.140.181.116|80|Indonesia|South Tangerang|MYREPUBLIC|
+|12|157.15.186.71|8080|Indonesia|Situbondo|HAPPYINET|
+|13|102.244.78.61|8084|Cameroon|Garoua|Orange CAM INTERNET|
+|14|102.244.78.61|8084|Cameroon|Garoua|Orange CAM INTERNET|
+|15|102.244.78.61|8084|Cameroon|Garoua|Orange CAM INTERNET|
+|16|111.95.160.233|8080|Indonesia|South Tangerang|Linknet-Fastnet ASN|
+|17|190.106.216.26|999|Guatemala|San Andrés Sajcabajá|Comcel Guatemala S.A|
+|18|9.246.73.92|8080|Yemen|Aden|Starlink Nrbiken1|
+|19|160.22.221.29|8080|Indonesia|Tegal|PT Tomihonk Network Nusantara|
+|20|103.213.131.167|8080|Indonesia|Jakarta|PT. MNC Kabel Mediacom|
 
 
 
