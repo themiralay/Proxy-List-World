@@ -13,9 +13,9 @@ Click the file format that you want and copy the URL.
 
 |File|Content|Count|
 |----|-------|-----|
-|[data.txt](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.txt)|`ip_address:port` combined (seperated new line)|500|
-|[data.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.json)|`ip, port`|500|
-|[data-with-geolocation.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data-with-geolocation.json)|`ip, port, geolocation`|500|
+|[data.txt](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.txt)|`ip_address:port` combined (seperated new line)|421|
+|[data.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.json)|`ip, port`|421|
+|[data-with-geolocation.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data-with-geolocation.json)|`ip, port, geolocation`|421|
 
 ## Sources
 
@@ -39,26 +39,26 @@ Click the file format that you want and copy the URL.
 
 |#|Ip|Port|Country|City|Internet Service Provider|
 |-|--|----|-------|----|-------------------------|
-|1|203.177.85.162|8080|Philippines|Pakiad|Globe Telecom|
-|2|159.203.61.169|3128|Canada|Toronto|DigitalOcean, LLC|
-|3|198.199.86.11|8080|United States|North Bergen|DigitalOcean, LLC|
-|4|200.94.24.47|999|Mexico|Nacajuca|Alestra, S. de R.L. de C.V.|
+|1|38.58.117.201|8080|Indonesia|Batam|PT Lintas Jaringan Nusantara|
+|2|198.199.86.11|8080|United States|North Bergen|DigitalOcean, LLC|
+|3|159.203.61.169|3128|Canada|Toronto|DigitalOcean, LLC|
+|4|210.213.119.28|3128|Philippines|Makati City|Philippine Long Distance Telephone Co.|
 |5|20.235.56.94|8080|India|Chennai|Microsoft Corporation|
-|6|113.53.29.115|80|Thailand|Khwaeng Thung Song Hong|TOT Public Company Limited|
-|7|111.90.189.175|8080|Cambodia|Phnom Penh|MekongNet|
-|8|118.172.43.253|80|Thailand|Khwaeng Thung Song Hong|TOT Public Company Limited|
-|9|171.253.93.203|2056|Vietnam|Hanoi|Viettel Corporation|
-|10|122.252.225.148|8080|India|Tirupati|RailTel Corporation of India Ltd.|
-|11|90.38.232.85|8118|France|Saint-Etienne|Orange|
-|12|103.84.210.30|8080|Indonesia|Padang|CINOXMEDIANET|
-|13|1.20.101.17|80|Thailand|Phibun Mangsahan|TOT Public Company Limited|
-|14|180.191.101.69|5050|Philippines|Makati City|Globe Telecom|
+|6|180.191.101.69|5050|Philippines|Makati City|Globe Telecom|
+|7|87.76.138.196|8080|Turkey|Kilis|High Speed For Internet Services L.L.C|
+|8|113.53.29.68|80|Thailand|Khwaeng Thung Song Hong|TOT Public Company Limited|
+|9|161.49.84.3|8081|Philippines|Pasig|Converge ICT Solution Inc|
+|10|154.27.196.249|999|Mexico|Ciudad de Villa de Álvarez|Cogent Communications|
+|11|103.84.210.30|8080|Indonesia|Padang|CINOXMEDIANET|
+|12|113.53.29.48|80|Thailand|Khwaeng Thung Song Hong|TOT Public Company Limited|
+|13|185.146.138.159|8080|Syria|Al Ḩaffah|Abdul Rahman Mustafa trading as Alfateh Company for Communications|
+|14|118.172.43.253|80|Thailand|Khwaeng Thung Song Hong|TOT Public Company Limited|
 |15|102.244.78.61|8085|Cameroon|Garoua|Orange CAM INTERNET|
-|16|38.44.17.142|999|Dominican Republic|Yamasá|REYNOSO, S.R.L.|
-|17|87.76.138.196|8080|Turkey|Kilis|High Speed For Internet Services L.L.C|
-|18|180.191.124.206|8081|Philippines|Cagayan de Oro|Globe Telecom|
-|19|103.97.141.142|8080|Indonesia|Cianjur|PT Jembatan Data Pangrango|
-|20|102.244.78.61|8085|Cameroon|Garoua|Orange CAM INTERNET|
+|16|125.25.167.199|80|Thailand|Bangkok|TOT Public Company Limited|
+|17|113.53.29.115|80|Thailand|Khwaeng Thung Song Hong|TOT Public Company Limited|
+|18|122.252.225.148|8080|India|Tirupati|RailTel Corporation of India Ltd.|
+|19|102.244.78.61|8085|Cameroon|Garoua|Orange CAM INTERNET|
+|20|165.101.25.186|8080|Indonesia|Boyolali|PT ALPHA DATA CONNECSINDO|
 
 
 
