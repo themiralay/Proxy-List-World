@@ -13,9 +13,9 @@ Click the file format that you want and copy the URL.
 
 |File|Content|Count|
 |----|-------|-----|
-|[data.txt](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.txt)|`ip_address:port` combined (seperated new line)|323|
-|[data.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.json)|`ip, port`|323|
-|[data-with-geolocation.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data-with-geolocation.json)|`ip, port, geolocation`|323|
+|[data.txt](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.txt)|`ip_address:port` combined (seperated new line)|344|
+|[data.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.json)|`ip, port`|344|
+|[data-with-geolocation.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data-with-geolocation.json)|`ip, port, geolocation`|344|
 
 ## Sources
 
@@ -41,24 +41,24 @@ Click the file format that you want and copy the URL.
 |-|--|----|-------|----|-------------------------|
 |1|198.199.86.11|3128|United States|North Bergen|DigitalOcean, LLC|
 |2|159.203.61.169|3128|Canada|Toronto|DigitalOcean, LLC|
-|3|27.49.68.66|9999|Philippines|Cebu City|Converge ICT|
+|3|38.226.243.95|8080|Indonesia|Soreang|PT Putra Garsel Interkoneksi|
 |4|20.235.56.94|8080|India|Chennai|Microsoft Corporation|
 |5|20.98.234.24|8080|United States|Boydton|Microsoft Corporation|
-|6|49.48.88.132|8080|Thailand|Nakhon Ratchasima|Advanced Wireless Network Company Limited|
-|7|113.176.46.96|8080|Vietnam|Bac Ninh|VNPT|
-|8|110.92.72.204|8081|Indonesia|Bojonegoro|NEXIS|
-|9|102.244.78.61|8086|Cameroon|Garoua|Orange CAM INTERNET|
-|10|36.85.231.211|8080|Indonesia|Bandung|PT. Telekomunikasi Indonesia|
-|11|91.126.244.112|8080|Spain|Barcelona|Adamo Telecom Iberia S.A Catalonia|
-|12|49.48.88.132|8080|Thailand|Nakhon Ratchasima|Advanced Wireless Network Company Limited|
-|13|202.70.156.250|8080|Pakistan|Sohbatpur|Pakistan Telecommuication company limited|
-|14|103.124.138.213|8090|Indonesia|Pasarkemis|Global Media Data Prima|
-|15|163.227.248.61|8818|Indonesia|Sukabumi|PT Rajasa Sinergi Komunikasi|
-|16|182.160.127.29|12331|Bangladesh|Dhaka|Aamra Networks Limited|
-|17|27.67.54.178|8080|Vietnam|Hanoi|Viettel Group|
-|18|102.0.14.30|8080|Kenya|Nairobi|Airtel KE Mobile & Fixed Internet|
-|19|103.67.46.221|8080|Indonesia|Jakarta|PT JARINGANKU SARANA NUSANTARA|
-|20|203.150.166.170|8080|Thailand|Vadhana|Internet Thailand Company Ltd.|
+|6|103.120.40.122|8080|Indonesia|Karangbaru|PT Aceh Digital Fenam|
+|7|165.154.162.73|8888|United States|Los Angeles|UCLOUD INFORMATION TECHNOLOGY (HK) LIMITED|
+|8|195.158.8.123|3128|Uzbekistan|Tashkent|"Uzbektelekom" Joint Stock Company|
+|9|195.5.168.41|8080|Syria|Damascus|High Speed For Internet Services L.L.C|
+|10|116.204.166.4|8080|Turkey|Antakya|High Speed For Internet Services L.L.C|
+|11|61.19.30.194|8188|Thailand|Khlong San|Data Comm. Dept. National Telecom Public Company Limited|
+|12|177.234.217.85|999|Ecuador|Quito|Ufinet Panama S.A.|
+|13|45.198.10.178|9191|Indonesia|Colomadu|PT Jaringan Lintas Artha|
+|14|192.232.48.21|8181|Indonesia|Pringsewu|PT Axindo Infinitas Network|
+|15|90.38.232.85|8118|France|Saint-Etienne|Orange|
+|16|36.85.231.211|8080|Indonesia|Bandung|PT. Telekomunikasi Indonesia|
+|17|163.128.137.235|8080|Indonesia|Godean|PT DIGITAL MYFREND SOLUSINDO|
+|18|89.175.174.212|8080|Russia|Moscow|Mobile TeleSystems PJSC|
+|19|113.53.29.68|80|Thailand|Khwaeng Thung Song Hong|TOT Public Company Limited|
+|20|103.67.46.221|8080|Indonesia|Jakarta|PT JARINGANKU SARANA NUSANTARA|
 
 
 
