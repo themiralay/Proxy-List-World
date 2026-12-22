@@ -13,9 +13,9 @@ Click the file format that you want and copy the URL.
 
 |File|Content|Count|
 |----|-------|-----|
-|[data.txt](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.txt)|`ip_address:port` combined (seperated new line)|368|
-|[data.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.json)|`ip, port`|368|
-|[data-with-geolocation.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data-with-geolocation.json)|`ip, port, geolocation`|368|
+|[data.txt](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.txt)|`ip_address:port` combined (seperated new line)|338|
+|[data.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.json)|`ip, port`|338|
+|[data-with-geolocation.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data-with-geolocation.json)|`ip, port, geolocation`|338|
 
 ## Sources
 
@@ -40,25 +40,25 @@ Click the file format that you want and copy the URL.
 |#|Ip|Port|Country|City|Internet Service Provider|
 |-|--|----|-------|----|-------------------------|
 |1|198.199.86.11|3128|United States|North Bergen|DigitalOcean, LLC|
-|2|159.203.61.169|3128|Canada|Toronto|DigitalOcean, LLC|
-|3|49.151.180.194|8082|Philippines|Clark Freeport Zone|Philippine Long Distance Telephone Co.|
-|4|138.252.253.3|8080|Indonesia|Kandangan|PT Adhifa Nasha Saqeena|
-|5|45.195.105.20|8080|India|Mumbai|Real Time Data Services Private Limited|
-|6|134.209.92.170|2244|The Netherlands|Amsterdam|DigitalOcean, LLC|
-|7|112.203.101.195|8082|Philippines|Quezon City|Philippine Long Distance Telephone Co.|
-|8|171.253.88.221|2102|Vietnam|Hanoi|Viettel Corporation|
-|9|89.251.21.175|8080|Turkey|Kilis|High Speed For Internet Services L.L.C|
-|10|102.244.78.61|8084|Cameroon|Garoua|Orange CAM INTERNET|
-|11|102.244.78.61|8084|Cameroon|Garoua|Orange CAM INTERNET|
-|12|102.244.78.61|8084|Cameroon|Garoua|Orange CAM INTERNET|
-|13|182.160.127.29|12331|Bangladesh|Dhaka|Aamra Networks Limited|
-|14|49.151.180.194|8082|Philippines|Clark Freeport Zone|Philippine Long Distance Telephone Co.|
-|15|134.249.86.47|8080|Ukraine|Kyiv|Kyivstar UA|
-|16|103.163.103.212|8080|Indonesia|Jatiroto|PT Mamura Inter Media|
-|17|113.53.29.212|80|Thailand|Khwaeng Thung Song Hong|TOT Public Company Limited|
-|18|171.253.93.203|2053|Vietnam|Hanoi|Viettel Corporation|
-|19|202.62.84.210|53281|India|Hyderabad|CityOnline Services Ltd|
-|20|177.11.151.185|12323|Brazil|Goiânia|Apn - Processamento de Dados e Soluçoes em Interne|
+|2|112.203.101.195|8082|Philippines|Quezon City|Philippine Long Distance Telephone Co.|
+|3|159.203.61.169|3128|Canada|Toronto|DigitalOcean, LLC|
+|4|20.98.234.24|8080|United States|Boydton|Microsoft Corporation|
+|5|138.252.253.3|8080|Indonesia|Kandangan|PT Adhifa Nasha Saqeena|
+|6|45.195.105.20|8080|India|Mumbai|Real Time Data Services Private Limited|
+|7|160.19.19.9|8080|Indonesia|Pamanukan|PT Indo Telemedia Solusi|
+|8|134.209.92.170|2244|The Netherlands|Amsterdam|DigitalOcean, LLC|
+|9|180.180.217.53|80|Thailand|Bang Khun Thian|TOT Public Company Limited|
+|10|175.184.236.50|1111|Indonesia|Cikarang|Indonesia Network Information Center|
+|11|187.245.220.100|999|Mexico|Monterrey|Mega Cable, S.A. de C.V.|
+|12|161.22.33.213|999|Venezuela|Caracas|THUNDERNET, C.A|
+|13|82.22.54.135|5050|Philippines|Ormoc City|Code Asset LTD|
+|14|102.244.78.61|8084|Cameroon|Garoua|Orange CAM INTERNET|
+|15|102.244.78.61|8084|Cameroon|Garoua|Orange CAM INTERNET|
+|16|102.244.78.61|8084|Cameroon|Garoua|Orange CAM INTERNET|
+|17|122.54.135.210|2020|Philippines|Manila|Philippine Long Distance Telephone Co.|
+|18|151.243.153.157|8118|United States|Seattle|Black Apple|
+|19|115.178.50.73|3125|Indonesia|Pameungpeuk|NOC SIMAYA|
+|20|201.7.31.230|8080|Turkey|Adana|High Speed For Internet Services L.L.C|
 
 
 
