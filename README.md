@@ -13,9 +13,9 @@ Click the file format that you want and copy the URL.
 
 |File|Content|Count|
 |----|-------|-----|
-|[data.txt](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.txt)|`ip_address:port` combined (seperated new line)|266|
-|[data.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.json)|`ip, port`|266|
-|[data-with-geolocation.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data-with-geolocation.json)|`ip, port, geolocation`|266|
+|[data.txt](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.txt)|`ip_address:port` combined (seperated new line)|250|
+|[data.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.json)|`ip, port`|250|
+|[data-with-geolocation.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data-with-geolocation.json)|`ip, port, geolocation`|250|
 
 ## Sources
 
@@ -39,26 +39,26 @@ Click the file format that you want and copy the URL.
 
 |#|Ip|Port|Country|City|Internet Service Provider|
 |-|--|----|-------|----|-------------------------|
-|1|203.86.122.227|3128|Hong Kong|Hong Kong|China Telecom Global Limited|
+|1|159.203.61.169|3128|Canada|Toronto|DigitalOcean, LLC|
 |2|198.199.86.11|3128|United States|North Bergen|DigitalOcean, LLC|
-|3|159.203.61.169|3128|Canada|Toronto|DigitalOcean, LLC|
-|4|20.235.56.94|8080|India|Chennai|Microsoft Corporation|
-|5|20.98.234.24|8080|United States|Boydton|Microsoft Corporation|
-|6|103.82.20.76|8080|Vietnam|Dich Vong|INETACADEMY|
-|7|145.220.227.13|3128|The Netherlands|Utrecht|SURFnet III d|
-|8|20.98.234.24|8080|United States|Boydton|Microsoft Corporation|
+|3|20.235.56.94|8080|India|Chennai|Microsoft Corporation|
+|4|203.86.122.227|3128|Hong Kong|Hong Kong|China Telecom Global Limited|
+|5|103.69.107.190|8080|Indonesia|Ciruas|PT. Berkat Dunia Digital Cikande|
+|6|145.220.227.13|3128|The Netherlands|Utrecht|SURFnet III d|
+|7|20.98.234.24|8080|United States|Boydton|Microsoft Corporation|
+|8|37.187.109.70|10111|France|Roubaix|OVH SAS|
 |9|102.244.78.61|8082|Cameroon|Garoua|Orange CAM INTERNET|
-|10|8.219.97.248|80|Singapore|Singapore|Alibaba Cloud (Singapore) Private Limited|
-|11|38.44.17.142|999|Dominican Republic|Yamasá|REYNOSO, S.R.L.|
-|12|20.235.56.94|8080|India|Chennai|Microsoft Corporation|
-|13|145.220.227.18|1081|The Netherlands|Utrecht|SURFnet III d|
-|14|126.209.49.156|8082|Philippines|Manila|Infinivan Incoporated|
-|15|180.180.156.74|80|Thailand|Khwaeng Thung Song Hong|TOT Public Company Limited|
-|16|102.244.78.61|8082|Cameroon|Garoua|Orange CAM INTERNET|
-|17|201.4.69.21|8080|Turkey|Kilis|High Speed For Internet Services L.L.C|
-|18|9.154.231.197|8080|Indonesia|Tangerang|PT Mora Telematika Indonesia TBK|
-|19|145.220.227.23|3128|The Netherlands|Utrecht|SURFnet III d|
-|20|145.220.227.13|3128|The Netherlands|Utrecht|SURFnet III d|
+|10|20.235.56.94|8080|India|Chennai|Microsoft Corporation|
+|11|145.220.227.18|1081|The Netherlands|Utrecht|SURFnet III d|
+|12|1.20.101.25|80|Thailand|Phibun Mangsahan|TOT Public Company Limited|
+|13|187.172.122.19|999|Mexico|Mazatlán|Uninet S.A. de C.V.|
+|14|171.253.93.203|2056|Vietnam|Hanoi|Viettel Corporation|
+|15|180.191.121.151|8080|Philippines|Quezon City|Globe Telecom|
+|16|8.219.97.248|80|Singapore|Singapore|Alibaba Cloud (Singapore) Private Limited|
+|17|193.19.190.59|8095|Russia|Voronezh|Voronezh Telecom LLC|
+|18|118.172.43.253|80|Thailand|Khwaeng Thung Song Hong|TOT Public Company Limited|
+|19|41.220.135.11|8080|Tanzania|Arusha|Habari Node Ltd|
+|20|102.244.78.61|8082|Cameroon|Garoua|Orange CAM INTERNET|
 
 
 
