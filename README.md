@@ -13,9 +13,9 @@ Click the file format that you want and copy the URL.
 
 |File|Content|Count|
 |----|-------|-----|
-|[data.txt](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.txt)|`ip_address:port` combined (seperated new line)|432|
-|[data.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.json)|`ip, port`|432|
-|[data-with-geolocation.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data-with-geolocation.json)|`ip, port, geolocation`|432|
+|[data.txt](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.txt)|`ip_address:port` combined (seperated new line)|435|
+|[data.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.json)|`ip, port`|435|
+|[data-with-geolocation.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data-with-geolocation.json)|`ip, port, geolocation`|435|
 
 ## Sources
 
@@ -39,26 +39,26 @@ Click the file format that you want and copy the URL.
 
 |#|Ip|Port|Country|City|Internet Service Provider|
 |-|--|----|-------|----|-------------------------|
-|1|43.167.221.153|8080|Japan|Tokyo|Shenzhen Tencent Computer Systems Company Limited|
-|2|198.199.86.11|3128|United States|North Bergen|DigitalOcean, LLC|
-|3|159.203.61.169|3128|Canada|Toronto|DigitalOcean, LLC|
-|4|20.98.234.24|8080|United States|Boydton|Microsoft Corporation|
-|5|37.187.109.70|10111|France|Roubaix|OVH SAS|
-|6|134.209.92.170|2244|The Netherlands|Amsterdam|DigitalOcean, LLC|
-|7|103.204.178.120|8080|Myanmar|Mandalay|The Next Success Company Limited|
-|8|1.20.101.21|80|Thailand|Phibun Mangsahan|TOT Public Company Limited|
-|9|102.244.78.61|8086|Cameroon|Garoua|Orange CAM INTERNET|
-|10|1.20.101.22|80|Thailand|Phibun Mangsahan|TOT Public Company Limited|
-|11|103.188.252.21|8080|Indonesia|Ungaran|PT Data Lintas Media Indonesia|
-|12|38.103.250.204|8080|Indonesia|Kudus|PT Erajaya Telco Indonesia / Eratel /Eratelindo|
-|13|194.124.36.162|8080|Türkiye|Antakya|High Speed Telekomunikasyon ve Hab. Hiz. Ltd. Sti.|
-|14|131.221.65.109|8090|Argentina|San Miguel de Tucumán|Level Seven SRL|
-|15|115.186.150.118|8080|Pakistan|Islamabad|Nayatel (Pvt) Ltd|
-|16|116.204.166.148|8080|Turkey|Antakya|High Speed For Internet Services L.L.C|
-|17|20.235.56.94|8080|India|Chennai|Microsoft Corporation|
-|18|45.198.8.222|8080|Indonesia|Siwa|PT Citra Celebas Multimedia|
-|19|101.255.45.46|8080|Indonesia|Jakarta|PT Remala Abadi|
-|20|171.242.190.90|3128|Vietnam|Hanoi|Viettel Corporation|
+|1|198.199.86.11|3128|United States|North Bergen|DigitalOcean, LLC|
+|2|159.203.61.169|3128|Canada|Toronto|DigitalOcean, LLC|
+|3|180.191.101.69|5050|Philippines|Makati City|Globe Telecom|
+|4|69.171.214.160|999|Mexico|Cortazar|Ipxo LLC|
+|5|43.167.221.153|8080|Japan|Tokyo|Shenzhen Tencent Computer Systems Company Limited|
+|6|180.191.101.69|5050|Philippines|Makati City|Globe Telecom|
+|7|20.98.234.24|8080|United States|Boydton|Microsoft Corporation|
+|8|36.67.194.162|8042|Indonesia|North Jakarta|PT. Telekomunikasi Indonesia|
+|9|58.69.248.180|8080|Philippines|Makati City|Philippine Long Distance Telephone Co.|
+|10|103.147.246.124|8080|Indonesia|Curug|PLBNET|
+|11|38.210.201.192|999|Mexico|Aguascalientes|Cogent Communications|
+|12|5.58.97.89|8080|Ukraine|Ternopil|Columbus|
+|13|103.140.167.232|8080|Bangladesh|Sonargaon|Access Communication|
+|14|20.235.56.94|8080|India|Chennai|Microsoft Corporation|
+|15|170.244.91.1|999|Venezuela|San Francisco de Yare|WELLCOMM TECNOLOGÍA, C.A.|
+|16|160.202.42.156|80|Indonesia|Jakarta|Jakarta 5 8 Iconpln|
+|17|125.25.167.135|8080|Thailand|Bangkok|TOT Public Company Limited|
+|18|147.45.72.17|3128|Sweden|Stockholm|Aeza Group LLC|
+|19|38.49.142.174|999|Mexico|Rincón de Centeno|IENTC S de RL de CV|
+|20|190.61.44.91|999|Colombia|Pueblorrico|Ufinet Panama S.A.|
 
 
 
