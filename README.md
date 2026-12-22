@@ -13,9 +13,9 @@ Click the file format that you want and copy the URL.
 
 |File|Content|Count|
 |----|-------|-----|
-|[data.txt](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.txt)|`ip_address:port` combined (seperated new line)|314|
-|[data.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.json)|`ip, port`|314|
-|[data-with-geolocation.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data-with-geolocation.json)|`ip, port, geolocation`|314|
+|[data.txt](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.txt)|`ip_address:port` combined (seperated new line)|319|
+|[data.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.json)|`ip, port`|319|
+|[data-with-geolocation.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data-with-geolocation.json)|`ip, port, geolocation`|319|
 
 ## Sources
 
@@ -39,26 +39,26 @@ Click the file format that you want and copy the URL.
 
 |#|Ip|Port|Country|City|Internet Service Provider|
 |-|--|----|-------|----|-------------------------|
-|1|116.80.49.152|6000|Japan|Shinjuku|InfoSphere|
-|2|198.199.86.11|3128|United States|North Bergen|DigitalOcean, LLC|
-|3|159.203.61.169|3128|Canada|Toronto|DigitalOcean, LLC|
-|4|20.235.56.94|8080|India|Chennai|Microsoft Corporation|
-|5|20.235.56.94|8080|India|Chennai|Microsoft Corporation|
-|6|195.158.8.123|3128|Uzbekistan|Tashkent|"Uzbektelekom" Joint Stock Company|
-|7|202.84.39.100|8674|Bangladesh|Dhaka|Bangladesh Online Ltd.|
-|8|102.244.78.61|8086|Cameroon|Garoua|Orange CAM INTERNET|
-|9|102.244.78.61|8086|Cameroon|Garoua|Orange CAM INTERNET|
-|10|102.244.78.61|8086|Cameroon|Garoua|Orange CAM INTERNET|
-|11|155.212.169.47|3128|Russia|Moscow|JSC IOT|
-|12|8.222.175.80|6128|Singapore|Singapore|Alibaba (US) Technology Co., Ltd.|
-|13|36.85.231.211|8080|Indonesia|Bandung|PT. Telekomunikasi Indonesia|
-|14|182.52.149.68|80|Thailand|Bangkok|TOT Public Company Limited|
-|15|103.55.252.43|8080|Indonesia|Surabaya|PT Arjuna Lancar Teknologi|
-|16|85.92.127.42|999|Mexico|Huixtla|Roger Edwin Monzon Mejia|
-|17|132.145.89.15|6688|South Korea|Seoul|Oracle Corporation|
-|18|103.147.246.124|8080|Indonesia|Curug|PLBNET|
-|19|38.224.32.189|999|Venezuela|Valera|SPEEDNET, C.A|
-|20|170.80.243.118|999|Mexico|Nuevo Ideal|TV CABLE DEL GUADIANA S.A DE C.V.|
+|1|8.219.97.248|80|Singapore|Singapore|Alibaba Cloud (Singapore) Private Limited|
+|2|159.203.61.169|3128|Canada|Toronto|DigitalOcean, LLC|
+|3|198.199.86.11|3128|United States|North Bergen|DigitalOcean, LLC|
+|4|20.98.234.24|8080|United States|Boydton|Microsoft Corporation|
+|5|102.244.78.61|8086|Cameroon|Garoua|Orange CAM INTERNET|
+|6|102.244.78.61|8086|Cameroon|Garoua|Orange CAM INTERNET|
+|7|36.66.54.26|3128|Indonesia|Jakarta|PT. Telekomunikasi Indonesia|
+|8|74.91.31.148|3128|United States|Kansas City|Nocix, LLC|
+|9|38.188.63.115|8081|Indonesia|Margasari|PT Nesta Indo Media|
+|10|36.95.61.186|8080|Indonesia|Bekasi|PT. Telekomunikasi Indonesia|
+|11|138.118.106.237|999|Guatemala|San José Pinula|ONNO NETWORKS, SOCIEDAD ANÓNIMA|
+|12|1.20.101.31|80|Thailand|Phibun Mangsahan|TOT Public Company Limited|
+|13|157.20.207.115|8080|Indonesia|Kudus|PT Erajaya Telco Indonesia|
+|14|23.185.192.66|8181|United States|Frankfort|Swayzee Telephone Company, Inc.|
+|15|180.191.235.172|8080|Philippines|Davao City|Globe Telecom|
+|16|103.161.130.167|8080|Indonesia|Kresek|PT Jaringan Internet Nusantara|
+|17|165.154.162.73|8888|United States|Los Angeles|UCLOUD INFORMATION TECHNOLOGY (HK) LIMITED|
+|18|36.88.163.36|8080|Indonesia|Jakarta|PT. Telekomunikasi Indonesia|
+|19|103.189.197.165|3125|Indonesia|Serang|PT Graha Sumber Teknologi|
+|20|20.235.56.94|8080|India|Chennai|Microsoft Corporation|
 
 
 
