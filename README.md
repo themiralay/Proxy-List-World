@@ -4,7 +4,7 @@
 It is a lightweight project that, every 10 minutes, scrapes lots of free-proxy sites, validates if it works, and serves a clean proxy list.
 
 
-> Scraper found **5895** proxies at the latest update. Usable proxies are below.
+> Scraper found **5907** proxies at the latest update. Usable proxies are below.
 
 ## Usage
 
@@ -13,9 +13,9 @@ Click the file format that you want and copy the URL.
 
 |File|Content|Count|
 |----|-------|-----|
-|[data.txt](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.txt)|`ip_address:port` combined (seperated new line)|834|
-|[data.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.json)|`ip, port`|834|
-|[data-with-geolocation.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data-with-geolocation.json)|`ip, port, geolocation`|834|
+|[data.txt](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.txt)|`ip_address:port` combined (seperated new line)|905|
+|[data.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.json)|`ip, port`|905|
+|[data-with-geolocation.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data-with-geolocation.json)|`ip, port, geolocation`|905|
 
 ## Sources
 
@@ -29,7 +29,7 @@ Click the file format that you want and copy the URL.
 |[vpnoverview.com](https://vpnoverview.com/privacy/anonymous-browsing/free-proxy-servers)|0|🚫|
 |[proxyscan.io](https://www.proxyscan.io)|0|🚫|
 |[proxylist.geonode.com](https://proxylist.geonode.com/api/proxy-list?limit=300&page=1&sort_by=lastChecked&sort_type=desc&protocols=http,https)|300|✅|
-|[proxyscrape.com](https://api.proxyscrape.com/v2/?request=displayproxies&protocol=http&timeout=10000&country=all&ssl=all&anonymity=all)|1160|✅|
+|[proxyscrape.com](https://api.proxyscrape.com/v2/?request=displayproxies&protocol=http&timeout=10000&country=all&ssl=all&anonymity=all)|1172|✅|
 |[github.com/clarketm/proxy-list](https://raw.githubusercontent.com/clarketm/proxy-list/master/proxy-list-raw.txt)|400|✅|
 |[github.com/monosans/proxy-list](https://raw.githubusercontent.com/monosans/proxy-list/main/proxies/http.txt)|1722|✅|
 |[github.com/TheSpeedX/PROXY-List](https://raw.githubusercontent.com/TheSpeedX/PROXY-List/master/http.txt)|2287|✅|
@@ -39,26 +39,26 @@ Click the file format that you want and copy the URL.
 
 |#|Ip|Port|Country|City|Internet Service Provider|
 |-|--|----|-------|----|-------------------------|
-|1|198.199.86.11|8080|United States|North Bergen|DigitalOcean, LLC|
-|2|159.203.61.169|3128|Canada|Toronto|DigitalOcean, LLC|
-|3|27.67.54.178|8080|Vietnam|Hanoi|Viettel Group|
-|4|103.137.126.233|8080|Indonesia|Dobo|PT JARGARIA TELEMATIKA INDONESIA|
-|5|43.167.221.153|8080|Japan|Tokyo|Shenzhen Tencent Computer Systems Company Limited|
-|6|45.194.3.132|8080|India|Noida|CtrlS|
-|7|103.86.116.234|8080|Indonesia|Lenteng|PT Link Data Sumber Barokah|
-|8|118.137.63.115|8080|Indonesia|Surabaya|Linknet-Fastnet ASN|
-|9|177.229.193.6|999|Mexico|José María Morelos|Mega Cable, S.A. de C.V.|
-|10|180.191.124.206|8081|Philippines|Cagayan de Oro|Globe Telecom|
-|11|114.131.74.26|8080|Thailand|Bangkok|National Telecom Public Company Limited|
-|12|113.53.29.115|80|Thailand|Khwaeng Thung Song Hong|TOT Public Company Limited|
-|13|1.20.101.15|80|Thailand|Phibun Mangsahan|TOT Public Company Limited|
-|14|125.25.167.199|80|Thailand|Bangkok|TOT Public Company Limited|
-|15|20.235.56.94|8080|India|Chennai|Microsoft Corporation|
-|16|112.203.209.179|8082|Philippines|Quezon City|Philippine Long Distance Telephone Co.|
-|17|103.152.148.29|8080|Indonesia|South Jakarta|PT Satu Nusa Bangsa|
-|18|177.242.147.118|999|Mexico|Puebla City|Mega Cable, S.A. de C.V.|
-|19|149.86.132.164|8085|Türkiye|Selçuklu|Gibirnet Iletisim Hizmetleri Sanayi VE Ticaret Limited Sirketi|
-|20|38.226.245.127|3128|Peru|Huancayo|Fiber Z Telecom SRL|
+|1|159.203.61.169|3128|Canada|Toronto|DigitalOcean, LLC|
+|2|198.199.86.11|8080|United States|North Bergen|DigitalOcean, LLC|
+|3|119.92.251.193|8082|Philippines|Quezon City|Philippine Long Distance Telephone Co.|
+|4|125.25.167.199|80|Thailand|Bangkok|TOT Public Company Limited|
+|5|157.20.239.127|9090|Indonesia|Mojokerto|PT Era Network Indonesia|
+|6|172.252.125.10|80|Ukraine|Kiev|2E TELEKOMUNIKASYON LTD STI|
+|7|103.69.107.70|8181|Indonesia|Ciruas|PT. Berkat Dunia Digital Cikande|
+|8|38.19.213.81|999|Colombia|Pitalito|Sinergy Soluciones Integrales|
+|9|20.235.56.94|8080|India|Chennai|Microsoft Corporation|
+|10|212.175.50.71|8085|Turkey|Sanliurfa|Turk Telekomunikasyon Anonim Sirketi|
+|11|38.226.243.161|8080|Indonesia|Cikampek|PT Putra Garsel Interkoneksi|
+|12|131.222.213.148|8080|Türkiye|Istanbul|E Sim international LLC|
+|13|103.81.65.77|8080|Indonesia|Bandar Lampung|QIUNET|
+|14|102.244.78.61|8085|Cameroon|Garoua|Orange CAM INTERNET|
+|15|45.225.207.171|999|Chile|Las Cabras|Netdelsur Telecomunicaciones SPA|
+|16|180.232.127.250|3128|Philippines|Manila|Eastern Telecommunications Philippines, Inc.|
+|17|193.187.148.95|3128|Germany|Frankfurt am Main|M247 Europe SRL|
+|18|27.67.54.178|8080|Vietnam|Hanoi|Viettel Group|
+|19|113.53.29.48|80|Thailand|Khwaeng Thung Song Hong|TOT Public Company Limited|
+|20|38.191.211.250|999|Colombia|Saravena|Servicios De Telecomunicaciones E Informatica S.A.S.|
 
 
 
