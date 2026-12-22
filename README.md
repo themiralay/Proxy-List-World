@@ -13,9 +13,9 @@ Click the file format that you want and copy the URL.
 
 |File|Content|Count|
 |----|-------|-----|
-|[data.txt](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.txt)|`ip_address:port` combined (seperated new line)|462|
-|[data.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.json)|`ip, port`|462|
-|[data-with-geolocation.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data-with-geolocation.json)|`ip, port, geolocation`|462|
+|[data.txt](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.txt)|`ip_address:port` combined (seperated new line)|343|
+|[data.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.json)|`ip, port`|343|
+|[data-with-geolocation.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data-with-geolocation.json)|`ip, port, geolocation`|343|
 
 ## Sources
 
@@ -41,24 +41,24 @@ Click the file format that you want and copy the URL.
 |-|--|----|-------|----|-------------------------|
 |1|116.80.49.78|6000|Japan|Shinjuku|InfoSphere|
 |2|159.203.61.169|3128|Canada|Toronto|DigitalOcean, LLC|
-|3|198.199.86.11|3128|United States|North Bergen|DigitalOcean, LLC|
-|4|20.98.234.24|8080|United States|Boydton|Microsoft Corporation|
+|3|20.98.234.24|8080|United States|Boydton|Microsoft Corporation|
+|4|198.199.86.11|3128|United States|North Bergen|DigitalOcean, LLC|
 |5|20.235.56.94|8080|India|Chennai|Microsoft Corporation|
-|6|49.156.39.10|8080|Cambodia|Phnom Penh|WiCAM Corporation Ltd.|
-|7|38.44.17.142|999|Dominican Republic|Yamasá|REYNOSO, S.R.L.|
-|8|175.184.236.50|1111|Indonesia|Cikarang|Indonesia Network Information Center|
-|9|51.194.196.21|999|Colombia|Choachí|TVYMAS|
-|10|119.2.44.96|8080|Indonesia|Bogor|PT. Laxo Global Akses|
-|11|103.81.65.77|8080|Indonesia|Bandar Lampung|QIUNET|
-|12|102.244.78.61|8082|Cameroon|Garoua|Orange CAM INTERNET|
-|13|38.7.20.204|3128|Mexico|Ciudad Hidalgo|Internet Telefonia Y TV De Michoacan SA De CV|
-|14|182.52.113.54|80|Thailand|Bangkok|TOT Public Company Limited|
-|15|102.244.78.61|8082|Cameroon|Garoua|Orange CAM INTERNET|
-|16|124.217.109.153|8082|Philippines|Manila|Philippine Long Distance Telephone Co.|
-|17|103.247.82.35|8087|Indonesia|Rantau Panjang|PT Multimedia Data Sentra|
-|18|147.45.72.17|3128|Sweden|Stockholm|Aeza Group LLC|
-|19|103.97.140.127|3125|Indonesia|Bandung|PT Jembatan Data Pangrango|
-|20|160.22.221.29|8080|Indonesia|Tegal|PT Tomihonk Network Nusantara|
+|6|157.20.252.229|8080|Indonesia|Tanjung Pinang|PT.Global Media Data Prima|
+|7|36.253.25.11|8181|Nepal|Kathmandu|Ncell Pty. Ltd.|
+|8|102.244.78.61|8086|Cameroon|Garoua|Orange CAM INTERNET|
+|9|102.244.78.61|8086|Cameroon|Garoua|Orange CAM INTERNET|
+|10|103.81.65.77|8080|Indonesia|Bandar Lampung|QIUNET|
+|11|222.127.54.16|8080|Philippines|Lahug|INNOVE|
+|12|175.29.174.122|8080|Bangladesh|Dhaka|Access Telecom (BD) Ltd|
+|13|210.61.216.63|60808|Taiwan|Taipei|Chunghwa Telecom Co., Ltd.|
+|14|163.227.146.38|8080|Indonesia|Cianjur|PT EXA TELEKOMUNIKASI NUSANTARA|
+|15|191.44.91.56|8080|France|Paris|High Speed For Internet Services L.L.C|
+|16|147.45.72.17|3128|Sweden|Stockholm|Aeza Group LLC|
+|17|103.97.140.127|3125|Indonesia|Bandung|PT Jembatan Data Pangrango|
+|18|160.22.221.29|8080|Indonesia|Tegal|PT Tomihonk Network Nusantara|
+|19|192.121.246.5|8118|United States|New York|PVDataNet AB|
+|20|178.124.195.80|8080|Belarus|Minsk|Republican Unitary Telecommunication Enterprise Beltelecom|
 
 
 
