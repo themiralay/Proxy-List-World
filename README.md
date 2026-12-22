@@ -13,9 +13,9 @@ Click the file format that you want and copy the URL.
 
 |File|Content|Count|
 |----|-------|-----|
-|[data.txt](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.txt)|`ip_address:port` combined (seperated new line)|424|
-|[data.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.json)|`ip, port`|424|
-|[data-with-geolocation.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data-with-geolocation.json)|`ip, port, geolocation`|424|
+|[data.txt](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.txt)|`ip_address:port` combined (seperated new line)|454|
+|[data.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.json)|`ip, port`|454|
+|[data-with-geolocation.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data-with-geolocation.json)|`ip, port, geolocation`|454|
 
 ## Sources
 
@@ -40,25 +40,25 @@ Click the file format that you want and copy the URL.
 |#|Ip|Port|Country|City|Internet Service Provider|
 |-|--|----|-------|----|-------------------------|
 |1|159.203.61.169|3128|Canada|Toronto|DigitalOcean, LLC|
-|2|198.199.86.11|8080|United States|North Bergen|DigitalOcean, LLC|
-|3|110.92.72.204|8081|Indonesia|Bojonegoro|NEXIS|
-|4|203.190.46.187|1111|Indonesia|Buaran|PT Jaring Lintas Utara|
+|2|180.190.76.153|8082|Philippines|Cagayan de Oro|Globe Telecom|
+|3|198.199.86.11|8080|United States|North Bergen|DigitalOcean, LLC|
+|4|165.154.162.73|8888|United States|Los Angeles|UCLOUD INFORMATION TECHNOLOGY (HK) LIMITED|
 |5|20.98.234.24|8080|United States|Boydton|Microsoft Corporation|
 |6|151.243.153.157|8118|United States|Seattle|Black Apple|
-|7|165.154.162.73|8888|United States|Los Angeles|UCLOUD INFORMATION TECHNOLOGY (HK) LIMITED|
-|8|180.190.24.163|9999|Philippines|Marikina City|Globe Telecom|
-|9|102.244.78.61|8085|Cameroon|Garoua|Orange CAM INTERNET|
-|10|185.146.138.159|8080|Syria|Al Ḩaffah|Abdul Rahman Mustafa trading as Alfateh Company for Communications|
+|7|125.25.167.199|80|Thailand|Bangkok|TOT Public Company Limited|
+|8|38.58.117.201|8080|Indonesia|Batam|PT Lintas Jaringan Nusantara|
+|9|110.92.72.204|8081|Indonesia|Bojonegoro|NEXIS|
+|10|203.177.85.162|8080|Philippines|Pakiad|Globe Telecom|
 |11|38.44.17.142|999|Dominican Republic|Yamasá|REYNOSO, S.R.L.|
-|12|182.160.127.29|12331|Bangladesh|Dhaka|Aamra Networks Limited|
-|13|134.249.86.47|8080|Ukraine|Kyiv|Kyivstar UA|
-|14|118.172.43.253|80|Thailand|Khwaeng Thung Song Hong|TOT Public Company Limited|
-|15|177.234.217.84|999|Ecuador|Quito|Ufinet Panama S.A.|
-|16|181.119.190.196|999|Honduras|Las Trojes|Ufinet Panama S.A.|
-|17|38.7.17.82|999|Mexico|Ururuta|Internet Telefonia Y TV De Michoacan SA De CV|
-|18|109.172.80.158|443|The Netherlands|Rotterdam|RACKTECH CO., LTD.|
-|19|2.139.41.14|3128|Spain|Madrid|RIMA (Red IP Multi Acceso)|
-|20|113.53.29.48|80|Thailand|Khwaeng Thung Song Hong|TOT Public Company Limited|
+|12|101.255.210.9|3125|Indonesia|West Jakarta|PT Remala Abadi|
+|13|182.160.127.29|12331|Bangladesh|Dhaka|Aamra Networks Limited|
+|14|109.172.80.158|443|The Netherlands|Rotterdam|RACKTECH CO., LTD.|
+|15|8.219.97.248|80|Singapore|Singapore|Alibaba Cloud (Singapore) Private Limited|
+|16|111.125.242.34|80|India|Mumbai|Microscan Internet Limited|
+|17|200.110.173.240|999|Colombia|Suárez|Media Commerce Partners S.A|
+|18|103.82.20.76|8080|Vietnam|Dich Vong|INETACADEMY|
+|19|20.235.56.94|8080|India|Chennai|Microsoft Corporation|
+|20|103.251.9.42|8080|Indonesia|Ubud|PT Trika Global Media|
 
 
 
