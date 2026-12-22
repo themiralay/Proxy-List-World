@@ -13,9 +13,9 @@ Click the file format that you want and copy the URL.
 
 |File|Content|Count|
 |----|-------|-----|
-|[data.txt](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.txt)|`ip_address:port` combined (seperated new line)|376|
-|[data.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.json)|`ip, port`|376|
-|[data-with-geolocation.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data-with-geolocation.json)|`ip, port, geolocation`|376|
+|[data.txt](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.txt)|`ip_address:port` combined (seperated new line)|401|
+|[data.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.json)|`ip, port`|401|
+|[data-with-geolocation.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data-with-geolocation.json)|`ip, port, geolocation`|401|
 
 ## Sources
 
@@ -39,26 +39,26 @@ Click the file format that you want and copy the URL.
 
 |#|Ip|Port|Country|City|Internet Service Provider|
 |-|--|----|-------|----|-------------------------|
-|1|151.243.153.157|8118|United States|Seattle|Black Apple|
-|2|203.86.122.227|3128|Hong Kong|Hong Kong|China Telecom Global Limited|
-|3|159.203.61.169|3128|Canada|Toronto|DigitalOcean, LLC|
+|1|203.86.122.227|3128|Hong Kong|Hong Kong|China Telecom Global Limited|
+|2|159.203.61.169|3128|Canada|Toronto|DigitalOcean, LLC|
+|3|20.235.56.94|8080|India|Chennai|Microsoft Corporation|
 |4|198.199.86.11|3128|United States|North Bergen|DigitalOcean, LLC|
-|5|20.235.56.94|8080|India|Chennai|Microsoft Corporation|
-|6|20.98.234.24|8080|United States|Boydton|Microsoft Corporation|
-|7|115.147.171.114|8082|Philippines|Manila|Philippine Long Distance Telephone Co.|
-|8|45.194.90.165|8080|India|Noida|Shanxi Liyun Breeding Co|
-|9|145.220.227.13|3128|The Netherlands|Utrecht|SURFnet III d|
-|10|165.22.99.36|8007|Singapore|Singapore|DigitalOcean, LLC|
-|11|113.53.29.142|8080|Thailand|Khwaeng Thung Song Hong|TOT Public Company Limited|
-|12|36.64.18.91|80|Indonesia|Depok|Telekomunikasi Indonesia|
-|13|102.244.78.61|8082|Cameroon|Garoua|Orange CAM INTERNET|
-|14|112.203.101.195|8082|Philippines|Quezon City|Philippine Long Distance Telephone Co.|
-|15|102.244.78.61|8082|Cameroon|Garoua|Orange CAM INTERNET|
-|16|103.84.231.93|8080|Indonesia|Bandung|STARNET|
-|17|181.205.204.19|999|Colombia|Medellín|EPM Telecomunicaciones S.A. E.S.P.|
-|18|179.1.203.98|999|Colombia|Bogotá|Internexa S.a. E.S.P|
-|19|199.21.78.35|3128|United States|Dallas|Internap Holding LLC|
-|20|199.21.78.38|3128|United States|Dallas|Internap Holding LLC|
+|5|20.98.234.24|8080|United States|Boydton|Microsoft Corporation|
+|6|145.220.227.13|3128|The Netherlands|Utrecht|SURFnet III d|
+|7|47.83.130.74|3128|Hong Kong|Hong Kong|Alibaba.com LLC|
+|8|103.233.207.34|8080|Myanmar|Yangon|Global technology|
+|9|102.244.78.61|8082|Cameroon|Garoua|Orange CAM INTERNET|
+|10|102.244.78.61|8082|Cameroon|Garoua|Orange CAM INTERNET|
+|11|103.226.26.26|8080|Myanmar|Hmaw Bi|FIND SOLUTION AND SERVICES CO., LTD.|
+|12|179.49.115.201|8080|Honduras|San Pedro Sula|Asociacion De Servicio De Internet S. De RL.|
+|13|36.64.193.226|8080|Indonesia|West Bandung Regency|PT. Telekomunikasi Indonesia|
+|14|103.76.46.131|8080|Bangladesh|Dhaka|MD MONIR UZ ZAMAN UL MULK|
+|15|101.255.210.11|3125|Indonesia|West Jakarta|PT Remala Abadi|
+|16|36.64.18.91|80|Indonesia|Depok|Telekomunikasi Indonesia|
+|17|38.194.251.246|999|Mexico|San Cristóbal|Cogent Communications|
+|18|151.80.58.137|3128|France|Roubaix|OVH SAS|
+|19|38.44.17.142|999|Dominican Republic|Yamasá|REYNOSO, S.R.L.|
+|20|170.244.91.1|999|Venezuela|San Francisco de Yare|WELLCOMM TECNOLOGÍA, C.A.|
 
 
 
