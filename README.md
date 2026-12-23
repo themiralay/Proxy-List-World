@@ -13,9 +13,9 @@ Click the file format that you want and copy the URL.
 
 |File|Content|Count|
 |----|-------|-----|
-|[data.txt](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.txt)|`ip_address:port` combined (seperated new line)|354|
-|[data.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.json)|`ip, port`|354|
-|[data-with-geolocation.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data-with-geolocation.json)|`ip, port, geolocation`|354|
+|[data.txt](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.txt)|`ip_address:port` combined (seperated new line)|342|
+|[data.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.json)|`ip, port`|342|
+|[data-with-geolocation.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data-with-geolocation.json)|`ip, port, geolocation`|342|
 
 ## Sources
 
@@ -40,25 +40,25 @@ Click the file format that you want and copy the URL.
 |#|Ip|Port|Country|City|Internet Service Provider|
 |-|--|----|-------|----|-------------------------|
 |1|116.80.49.152|6000|Japan|Shinjuku|InfoSphere|
-|2|182.253.21.26|46977|Indonesia|Jakarta|Biznet Networks|
-|3|159.203.61.169|3128|Canada|Toronto|DigitalOcean, LLC|
-|4|157.15.62.74|8080|Indonesia|Malang|AMAN ISP Customer Malang|
-|5|198.199.86.11|3128|United States|North Bergen|DigitalOcean, LLC|
-|6|103.77.189.138|8080|Bangladesh|Narsingdi|NETSCOPE|
-|7|119.93.120.93|8081|Philippines|Makati City|Philippine Long Distance Telephone Co.|
-|8|20.98.234.24|8080|United States|Boydton|Microsoft Corporation|
+|2|159.203.61.169|3128|Canada|Toronto|DigitalOcean, LLC|
+|3|61.19.30.194|8188|Thailand|Khlong San|Data Comm. Dept. National Telecom Public Company Limited|
+|4|198.199.86.11|3128|United States|North Bergen|DigitalOcean, LLC|
+|5|1.20.101.19|443|Thailand|Phibun Mangsahan|TOT Public Company Limited|
+|6|20.98.234.24|8080|United States|Boydton|Microsoft Corporation|
+|7|122.52.202.231|8080|Philippines|Mandaluyong|Philippine Long Distance Telephone Co.|
+|8|182.52.113.71|80|Thailand|Bangkok|TOT Public Company Limited|
 |9|154.201.126.44|8080|India|Noida|CtrlS|
-|10|171.240.119.156|18440|Vietnam|Haiphong|Viettel Corporation|
-|11|182.52.113.71|80|Thailand|Bangkok|TOT Public Company Limited|
-|12|38.51.206.73|999|Venezuela|Maracaibo|Tecnoven Services C.A|
-|13|179.48.8.1|8088|Brazil|Campo Maior|Carnaubanet Ltda|
-|14|102.244.78.61|8083|Cameroon|Garoua|Orange CAM INTERNET|
-|15|163.128.212.34|8080|Indonesia|Jakarta|PT INFOMATICS OASE|
-|16|80.225.250.95|8888|India|Mumbai|Oracle Corporation|
-|17|202.159.35.84|9933|Indonesia|Jakarta|PT IndoInternet|
-|18|38.226.243.91|8080|Indonesia|Soreang|PT Putra Garsel Interkoneksi|
-|19|116.204.166.148|8080|Turkey|Antakya|High Speed For Internet Services L.L.C|
-|20|190.94.232.3|999|Venezuela|Caracas|IFX Networks Venezuela C.A.|
+|10|103.153.202.201|8181|Myanmar|Tachilek|Shwe Mahar MAE Khong Industrial Company Limited|
+|11|103.155.130.94|8080|India|Mumbai|Haash Media|
+|12|1.4.141.40|80|Thailand|Khwaeng Thung Song Hong|TOT Public Company Limited|
+|13|180.190.76.153|8082|Philippines|Cagayan de Oro|Globe Telecom|
+|14|103.27.177.185|808|Hong Kong|Mong Kok|HONG KONG KOWLOON TELECOMMUNICATIONS CO., LIMITED|
+|15|120.28.117.92|8081|Philippines|San Juan|Globe Telecom|
+|16|122.52.202.231|8080|Philippines|Mandaluyong|Philippine Long Distance Telephone Co.|
+|17|125.25.167.135|80|Thailand|Bangkok|TOT Public Company Limited|
+|18|45.229.16.34|999|Ecuador|San Juan|Turbonet S.A.|
+|19|102.244.78.61|8083|Cameroon|Garoua|Orange CAM INTERNET|
+|20|119.93.120.93|8081|Philippines|Makati City|Philippine Long Distance Telephone Co.|
 
 
 
