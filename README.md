@@ -13,9 +13,9 @@ Click the file format that you want and copy the URL.
 
 |File|Content|Count|
 |----|-------|-----|
-|[data.txt](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.txt)|`ip_address:port` combined (seperated new line)|330|
-|[data.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.json)|`ip, port`|330|
-|[data-with-geolocation.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data-with-geolocation.json)|`ip, port, geolocation`|330|
+|[data.txt](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.txt)|`ip_address:port` combined (seperated new line)|373|
+|[data.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.json)|`ip, port`|373|
+|[data-with-geolocation.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data-with-geolocation.json)|`ip, port, geolocation`|373|
 
 ## Sources
 
@@ -41,24 +41,24 @@ Click the file format that you want and copy the URL.
 |-|--|----|-------|----|-------------------------|
 |1|159.203.61.169|3128|Canada|Toronto|DigitalOcean, LLC|
 |2|198.199.86.11|3128|United States|North Bergen|DigitalOcean, LLC|
-|3|116.80.49.78|6000|Japan|Shinjuku|InfoSphere|
-|4|20.235.56.94|8080|India|Chennai|Microsoft Corporation|
-|5|36.93.92.250|8080|Indonesia|West Jakarta|Telekomunikasi Indonesia|
-|6|206.135.20.94|999|Mexico|San Pablo Huitzo|GTT Americas|
-|7|180.191.121.151|8080|Philippines|Quezon City|Globe Telecom|
-|8|61.118.38.234|60808|Japan|Ishigaki|Open Computer Network|
-|9|195.158.8.123|3128|Uzbekistan|Tashkent|"Uzbektelekom" Joint Stock Company|
-|10|202.4.116.117|81|Bangladesh|Mymensingh|dhakaCom Limited|
-|11|201.7.31.179|8080|Turkey|Adana|High Speed For Internet Services L.L.C|
-|12|200.121.48.195|999|Peru|Pocollay|Telefonica del Peru|
-|13|95.211.153.77|2346|The Netherlands|Haarlem|LeaseWeb Netherlands B.V.|
-|14|116.80.49.152|6000|Japan|Shinjuku|InfoSphere|
-|15|34.96.238.40|8080|Hong Kong|Hong Kong|Google LLC|
-|16|20.98.234.24|8080|United States|Boydton|Microsoft Corporation|
-|17|180.190.76.153|8082|Philippines|Cagayan de Oro|Globe Telecom|
-|18|103.120.40.114|8080|Indonesia|Karangbaru|PT Aceh Digital Fenam|
-|19|161.49.84.3|8081|Philippines|Pasig|Converge ICT Solution Inc|
-|20|177.234.217.235|999|Ecuador|Quito|Ufinet Panama S.A.|
+|3|20.235.56.94|8080|India|Chennai|Microsoft Corporation|
+|4|36.93.92.250|8080|Indonesia|West Jakarta|Telekomunikasi Indonesia|
+|5|20.98.234.24|8080|United States|Boydton|Microsoft Corporation|
+|6|49.147.64.68|8082|Philippines|Santa Rosa|Philippine Long Distance Telephone Co.|
+|7|69.75.89.110|8080|United States|Los Angeles|Spectrum|
+|8|180.191.121.151|8080|Philippines|Quezon City|Globe Telecom|
+|9|102.244.78.61|8082|Cameroon|Garoua|Orange CAM INTERNET|
+|10|102.244.78.61|8082|Cameroon|Garoua|Orange CAM INTERNET|
+|11|102.244.78.61|8082|Cameroon|Garoua|Orange CAM INTERNET|
+|12|31.132.151.158|3128|Russia|Bryansk|JSC "ER-Telecom Holding"|
+|13|200.121.48.195|999|Peru|Pocollay|Telefonica del Peru|
+|14|157.100.63.247|999|Ecuador|Quito|Ufinet Panama S.A.|
+|15|181.78.174.14|8080|Colombia|Bogotá|Ufinet Panama S.A.|
+|16|103.120.40.114|8080|Indonesia|Karangbaru|PT Aceh Digital Fenam|
+|17|206.135.47.109|999|Mexico|Los Ramírez|GTT Americas|
+|18|195.158.8.123|3128|Uzbekistan|Tashkent|"Uzbektelekom" Joint Stock Company|
+|19|187.188.133.47|999|Mexico|Benito Juarez|TOTAL PLAY TELECOMUNICACIONES, S.A.P.I. DE C.V.|
+|20|116.80.49.78|6000|Japan|Shinjuku|InfoSphere|
 
 
 
