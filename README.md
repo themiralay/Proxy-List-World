@@ -4,7 +4,7 @@
 It is a lightweight project that, every 10 minutes, scrapes lots of free-proxy sites, validates if it works, and serves a clean proxy list.
 
 
-> Scraper found **4411** proxies at the latest update. Usable proxies are below.
+> Scraper found **4136** proxies at the latest update. Usable proxies are below.
 
 ## Usage
 
@@ -13,9 +13,9 @@ Click the file format that you want and copy the URL.
 
 |File|Content|Count|
 |----|-------|-----|
-|[data.txt](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.txt)|`ip_address:port` combined (seperated new line)|393|
-|[data.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.json)|`ip, port`|393|
-|[data-with-geolocation.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data-with-geolocation.json)|`ip, port, geolocation`|393|
+|[data.txt](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.txt)|`ip_address:port` combined (seperated new line)|666|
+|[data.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.json)|`ip, port`|666|
+|[data-with-geolocation.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data-with-geolocation.json)|`ip, port, geolocation`|666|
 
 ## Sources
 
@@ -29,7 +29,7 @@ Click the file format that you want and copy the URL.
 |[vpnoverview.com](https://vpnoverview.com/privacy/anonymous-browsing/free-proxy-servers)|0|🚫|
 |[proxyscan.io](https://www.proxyscan.io)|0|🚫|
 |[proxylist.geonode.com](https://proxylist.geonode.com/api/proxy-list?limit=300&page=1&sort_by=lastChecked&sort_type=desc&protocols=http,https)|300|✅|
-|[proxyscrape.com](https://api.proxyscrape.com/v2/?request=displayproxies&protocol=http&timeout=10000&country=all&ssl=all&anonymity=all)|871|✅|
+|[proxyscrape.com](https://api.proxyscrape.com/v2/?request=displayproxies&protocol=http&timeout=10000&country=all&ssl=all&anonymity=all)|596|✅|
 |[github.com/clarketm/proxy-list](https://raw.githubusercontent.com/clarketm/proxy-list/master/proxy-list-raw.txt)|400|✅|
 |[github.com/monosans/proxy-list](https://raw.githubusercontent.com/monosans/proxy-list/main/proxies/http.txt)|837|✅|
 |[github.com/TheSpeedX/PROXY-List](https://raw.githubusercontent.com/TheSpeedX/PROXY-List/master/http.txt)|1977|✅|
@@ -39,26 +39,26 @@ Click the file format that you want and copy the URL.
 
 |#|Ip|Port|Country|City|Internet Service Provider|
 |-|--|----|-------|----|-------------------------|
-|1|159.203.61.169|3128|Canada|Toronto|DigitalOcean, LLC|
+|1|103.208.103.41|80|Indonesia|Bandung|PT Tidar Lintas Nusa|
 |2|198.199.86.11|3128|United States|North Bergen|DigitalOcean, LLC|
-|3|199.21.78.35|3128|United States|Dallas|Internap Holding LLC|
-|4|151.243.153.157|8118|United States|Seattle|Black Apple|
-|5|206.135.47.109|999|Mexico|Los Ramírez|GTT Americas|
-|6|51.225.147.85|80|Germany|Berlin|Amazon Data Services European Sovereign Cloud GmbH|
-|7|195.158.8.123|3128|Uzbekistan|Tashkent|"Uzbektelekom" Joint Stock Company|
-|8|165.154.162.73|8888|United States|Los Angeles|UCLOUD INFORMATION TECHNOLOGY (HK) LIMITED|
-|9|102.244.78.61|8085|Cameroon|Garoua|Orange CAM INTERNET|
-|10|102.244.78.61|8085|Cameroon|Garoua|Orange CAM INTERNET|
-|11|165.101.43.241|8080|Indonesia|Panaragan|PT Lintas Jaringan Nusantara|
-|12|45.117.63.136|8080|Bangladesh|Tājpur|Orange Communication|
-|13|119.93.178.99|8081|Philippines|San Luis|Philippine Long Distance Telephone Co.|
-|14|95.3.92.2|8080|Türkiye|Başakşehir|Turk Telekomunikasyon Anonim Sirketi|
-|15|201.4.69.46|8080|Turkey|Kilis|High Speed For Internet Services L.L.C|
-|16|31.132.151.158|3128|Russia|Bryansk|JSC "ER-Telecom Holding"|
-|17|103.155.199.76|8080|Indonesia|Sumedang|PT Lintas Jaringan Nusantara|
-|18|78.134.20.48|8080|Italy|Campalto|NGI|
-|19|20.235.56.94|8080|India|Chennai|Microsoft Corporation|
-|20|103.76.12.158|8080|Indonesia|Bekasi|PT Mora Telematika Indonesia|
+|3|159.203.61.169|3128|Canada|Toronto|DigitalOcean, LLC|
+|4|103.120.40.114|8080|Indonesia|Karangbaru|PT Aceh Digital Fenam|
+|5|20.98.234.24|8080|United States|Boydton|Microsoft Corporation|
+|6|118.179.179.110|8080|Bangladesh|Dhaka|AmberIT Limited|
+|7|163.128.212.34|8080|Indonesia|Jakarta|PT INFOMATICS OASE|
+|8|103.166.187.22|8080|Bangladesh|Paotana Hat|Stardust Telecom Ltd|
+|9|203.190.14.205|8080|Bangladesh|Singārbīl|Daffodil Online Ltd.|
+|10|103.84.210.30|8080|Indonesia|Padang|CINOXMEDIANET|
+|11|119.2.45.55|8080|Indonesia|Bogor|PT. Laxo Global Akses|
+|12|101.53.9.226|3128|Vietnam|Ho Chi Minh City|NetNam Corporation|
+|13|180.180.217.53|80|Thailand|Bang Khun Thian|TOT Public Company Limited|
+|14|49.48.88.132|8080|Thailand|Nakhon Ratchasima|Advanced Wireless Network Company Limited|
+|15|38.196.221.146|999|Dominican Republic|Boca Chica|Cogent Communications|
+|16|161.82.141.220|8080|Thailand|Chatuchak|Symphony Communication Public Company Limited|
+|17|200.8.121.121|8080|Venezuela|Valencia|Corporación Telemic C.A.|
+|18|103.51.204.190|8080|Indonesia|Gatak|Lintas Data Prima, PT|
+|19|180.125.216.109|8118|China|Nanjing|China Telecom|
+|20|161.49.84.3|8081|Philippines|Pasig|Converge ICT Solution Inc|
 
 
 
