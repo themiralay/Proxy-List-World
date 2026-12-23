@@ -13,9 +13,9 @@ Click the file format that you want and copy the URL.
 
 |File|Content|Count|
 |----|-------|-----|
-|[data.txt](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.txt)|`ip_address:port` combined (seperated new line)|773|
-|[data.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.json)|`ip, port`|773|
-|[data-with-geolocation.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data-with-geolocation.json)|`ip, port, geolocation`|773|
+|[data.txt](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.txt)|`ip_address:port` combined (seperated new line)|623|
+|[data.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.json)|`ip, port`|623|
+|[data-with-geolocation.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data-with-geolocation.json)|`ip, port, geolocation`|623|
 
 ## Sources
 
@@ -41,24 +41,24 @@ Click the file format that you want and copy the URL.
 |-|--|----|-------|----|-------------------------|
 |1|159.203.61.169|3128|Canada|Toronto|DigitalOcean, LLC|
 |2|198.199.86.11|80|United States|North Bergen|DigitalOcean, LLC|
-|3|101.255.120.77|8085|Indonesia|Central Jakarta|PT Remala Abadi|
+|3|163.128.212.34|8080|Indonesia|Jakarta|PT INFOMATICS OASE|
 |4|146.190.60.147|8104|United States|Santa Clara|DigitalOcean, LLC|
 |5|20.98.234.24|8080|United States|Boydton|Microsoft Corporation|
-|6|160.25.69.235|1088|Indonesia|Pandaan|PT Bening Artha Lintas Data|
-|7|49.151.180.194|8082|Philippines|Clark Freeport Zone|Philippine Long Distance Telephone Co.|
-|8|122.3.87.41|8080|Philippines|Tarlac City|Philippine Long Distance Telephone Co.|
-|9|51.225.147.85|80|Germany|Berlin|Amazon Data Services European Sovereign Cloud GmbH|
-|10|41.90.103.85|8080|Kenya|Nairobi|Safaricom Limited|
-|11|177.234.217.85|999|Ecuador|Quito|Ufinet Panama S.A.|
-|12|1.20.101.25|80|Thailand|Phibun Mangsahan|TOT Public Company Limited|
-|13|181.188.203.40|999|Ecuador|Montalvo|Ufinet Panama S.A.|
-|14|182.52.113.101|80|Thailand|Bangkok|TOT Public Company Limited|
-|15|103.22.99.95|1111|Indonesia|Magetan|KHALISTAGROUP|
-|16|38.19.43.73|999|Colombia|Bogotá|Super Redes S.A.S|
-|17|59.66.29.237|7899|China|Haidian|CERNET|
-|18|102.244.78.61|8085|Cameroon|Garoua|Orange CAM INTERNET|
-|19|134.209.92.170|2244|The Netherlands|Amsterdam|DigitalOcean, LLC|
-|20|37.187.109.70|10111|France|Roubaix|OVH SAS|
+|6|103.148.45.51|8080|Indonesia|Jambi City|PT BUANA VISUALNET SENTRA|
+|7|51.225.147.85|80|Germany|Berlin|Amazon Data Services European Sovereign Cloud GmbH|
+|8|186.33.41.48|999|Ecuador|Guayaquil|Ufinet Panama S.A.|
+|9|102.244.78.61|8085|Cameroon|Garoua|Orange CAM INTERNET|
+|10|59.66.29.237|7899|China|Haidian|CERNET|
+|11|181.188.203.40|999|Ecuador|Montalvo|Ufinet Panama S.A.|
+|12|103.74.146.1|83|India|New Delhi|Airmax Internet Private Limited|
+|13|125.209.79.38|8080|Pakistan|Karachi|Multinet 125-79/24|
+|14|204.157.171.42|8080|Myanmar|Yangon|Global Technology Co., Ltd.|
+|15|109.172.80.158|443|The Netherlands|Rotterdam|RACKTECH CO., LTD.|
+|16|122.3.87.41|8080|Philippines|Tarlac City|Philippine Long Distance Telephone Co.|
+|17|182.52.149.42|80|Thailand|Bangkok|TOT Public Company Limited|
+|18|34.96.238.40|8080|Hong Kong|Hong Kong|Google LLC|
+|19|119.159.251.90|8080|Pakistan|Kotla Arab Ali Khan|Pakistan Telecommuication company limited|
+|20|181.48.234.214|8080|Colombia|Bogotá|Telmex Colombia S.A.|
 
 
 
