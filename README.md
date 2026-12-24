@@ -13,9 +13,9 @@ Click the file format that you want and copy the URL.
 
 |File|Content|Count|
 |----|-------|-----|
-|[data.txt](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.txt)|`ip_address:port` combined (seperated new line)|448|
-|[data.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.json)|`ip, port`|448|
-|[data-with-geolocation.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data-with-geolocation.json)|`ip, port, geolocation`|448|
+|[data.txt](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.txt)|`ip_address:port` combined (seperated new line)|554|
+|[data.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.json)|`ip, port`|554|
+|[data-with-geolocation.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data-with-geolocation.json)|`ip, port, geolocation`|554|
 
 ## Sources
 
@@ -39,26 +39,26 @@ Click the file format that you want and copy the URL.
 
 |#|Ip|Port|Country|City|Internet Service Provider|
 |-|--|----|-------|----|-------------------------|
-|1|20.46.182.95|8080|Japan|Tokyo|Microsoft Corporation|
+|1|159.203.61.169|3128|Canada|Toronto|DigitalOcean, LLC|
 |2|198.199.86.11|3128|United States|North Bergen|DigitalOcean, LLC|
-|3|159.203.61.169|3128|Canada|Toronto|DigitalOcean, LLC|
-|4|20.98.234.24|8080|United States|Boydton|Microsoft Corporation|
-|5|20.98.234.24|8080|United States|Boydton|Microsoft Corporation|
-|6|112.203.60.86|3128|Philippines|Quezon City|Philippine Long Distance Telephone Co.|
-|7|121.241.64.115|8080|India|Budhāna|Tata Communications Limited|
-|8|103.97.141.40|8080|Indonesia|Soreang|PT Jembatan Data Pangrango|
-|9|210.213.119.28|3128|Philippines|Makati City|Philippine Long Distance Telephone Co.|
-|10|1.4.141.68|80|Thailand|Khwaeng Thung Song Hong|TOT Public Company Limited|
-|11|103.133.24.5|8080|Indonesia|Bekasi|PT PHATRIA INTI PERSADA|
-|12|37.187.109.70|10111|France|Roubaix|OVH SAS|
-|13|38.226.243.145|8080|Indonesia|Santosa|PT Putra Garsel Interkoneksi|
-|14|177.234.217.45|999|Ecuador|Quito|Ufinet Panama S.A.|
-|15|149.86.132.179|8085|Türkiye|Selçuklu|Gibirnet Iletisim Hizmetleri Sanayi VE Ticaret Limited Sirketi|
-|16|188.132.249.99|8080|Turkey|Kilis|High Speed For Internet Services L.L.C|
-|17|185.103.134.36|8080|Russia|Moscow|Address AS 57191|
-|18|103.82.20.76|8080|Vietnam|Dich Vong|INETACADEMY|
-|19|113.53.29.245|80|Thailand|Khwaeng Thung Song Hong|TOT Public Company Limited|
-|20|119.159.233.2|8080|Pakistan|Islamabad|PTCL Triple Play Project|
+|3|20.98.234.24|8080|United States|Boydton|Microsoft Corporation|
+|4|121.241.64.115|8080|India|Budhāna|Tata Communications Limited|
+|5|65.109.189.103|443|Finland|Helsinki|Hetzner Online GmbH|
+|6|182.52.113.54|80|Thailand|Bangkok|TOT Public Company Limited|
+|7|118.69.176.114|8080|Vietnam|Ho Chi Minh City|Vietnam Internet Network Information Center|
+|8|208.67.28.29|58090|United States|Eagle River|SonicNet Inc.|
+|9|180.211.93.91|8080|Indonesia|Bekasi|KINGS|
+|10|36.64.18.91|8080|Indonesia|Depok|Telekomunikasi Indonesia|
+|11|103.155.196.183|8080|Indonesia|Sukabumi|JEMBATANDATA|
+|12|109.172.80.158|443|The Netherlands|Rotterdam|RACKTECH CO., LTD.|
+|13|187.251.224.167|80|Mexico|San José de Durán|TOTAL PLAY TELECOMUNICACIONES, S.A.P.I. DE C.V.|
+|14|119.93.151.254|8081|Philippines|Palian|Philippine Long Distance Telephone Co.|
+|15|38.49.142.174|999|Mexico|Rincón de Centeno|IENTC S de RL de CV|
+|16|110.39.41.11|8080|Pakistan|Lahore|Wateen Telecom Limited|
+|17|165.154.162.73|8888|United States|Los Angeles|UCLOUD INFORMATION TECHNOLOGY (HK) LIMITED|
+|18|202.154.17.18|8080|Indonesia|Krian|PT Eno Cyber Sentinel|
+|19|151.243.153.157|8118|United States|Seattle|Black Apple|
+|20|134.249.86.47|8080|Ukraine|Kyiv|Kyivstar UA|
 
 
 
