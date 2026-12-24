@@ -13,9 +13,9 @@ Click the file format that you want and copy the URL.
 
 |File|Content|Count|
 |----|-------|-----|
-|[data.txt](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.txt)|`ip_address:port` combined (seperated new line)|832|
-|[data.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.json)|`ip, port`|832|
-|[data-with-geolocation.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data-with-geolocation.json)|`ip, port, geolocation`|832|
+|[data.txt](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.txt)|`ip_address:port` combined (seperated new line)|889|
+|[data.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.json)|`ip, port`|889|
+|[data-with-geolocation.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data-with-geolocation.json)|`ip, port, geolocation`|889|
 
 ## Sources
 
@@ -39,26 +39,26 @@ Click the file format that you want and copy the URL.
 
 |#|Ip|Port|Country|City|Internet Service Provider|
 |-|--|----|-------|----|-------------------------|
-|1|180.191.121.151|8080|Philippines|Quezon City|Globe Telecom|
-|2|103.120.40.114|8080|Indonesia|Karangbaru|PT Aceh Digital Fenam|
-|3|159.203.61.169|3128|Canada|Toronto|DigitalOcean, LLC|
-|4|183.89.238.199|3128|Thailand|Lampang|Triple T Broadband Public Company Limited|
-|5|38.226.243.145|8080|Indonesia|Santosa|PT Putra Garsel Interkoneksi|
-|6|198.199.86.11|8080|United States|North Bergen|DigitalOcean, LLC|
-|7|20.235.56.94|8080|India|Chennai|Microsoft Corporation|
-|8|1.20.101.33|80|Thailand|Phibun Mangsahan|TOT Public Company Limited|
-|9|20.98.234.24|8080|United States|Boydton|Microsoft Corporation|
-|10|38.7.20.204|3128|Mexico|Ciudad Hidalgo|Internet Telefonia Y TV De Michoacan SA De CV|
-|11|182.253.151.19|3128|Indonesia|Tasikmalaya|BIZNET|
-|12|38.226.243.219|8080|Indonesia|Cikampek|PT Putra Garsel Interkoneksi|
-|13|207.246.121.28|2011|United States|Piscataway|Choopa|
-|14|190.116.183.178|999|Peru|Chiclayo|America Movil Peru S.A.C.|
-|15|20.98.234.24|8080|United States|Boydton|Microsoft Corporation|
-|16|157.15.139.13|8080|Indonesia|Purworejo|PT Ring Media Nusantara|
-|17|181.119.238.58|999|Paraguay|Yuty|Ufinet Paraguay S.A|
-|18|103.102.13.93|1111|Indonesia|Legok|FISNET|
-|19|102.244.78.61|8085|Cameroon|Garoua|Orange CAM INTERNET|
-|20|117.240.151.205|8080|India|New Delhi|Bharat Sanchar Nigam Ltd|
+|1|198.199.86.11|8080|United States|North Bergen|DigitalOcean, LLC|
+|2|159.203.61.169|3128|Canada|Toronto|DigitalOcean, LLC|
+|3|115.69.216.2|9911|Indonesia|Jagirsidosermo|DWP Customer Surabaya|
+|4|49.145.255.88|5050|Philippines|Lala|Philippine Long Distance Telephone Co.|
+|5|175.29.174.122|8080|Bangladesh|Dhaka|Access Telecom (BD) Ltd|
+|6|47.83.130.74|3128|Hong Kong|Hong Kong|Alibaba.com LLC|
+|7|38.156.141.96|999|Mexico|Espinal|Digy Networks S.a. De C.V|
+|8|113.53.29.159|80|Thailand|Khwaeng Thung Song Hong|TOT Public Company Limited|
+|9|119.93.238.244|5050|Philippines|Caloocan|Philippine Long Distance Telephone Co.|
+|10|119.17.211.204|8080|Vietnam|Hanoi|Netnam Corporation|
+|11|95.211.153.77|2346|The Netherlands|Haarlem|LeaseWeb Netherlands B.V.|
+|12|1.20.101.33|80|Thailand|Phibun Mangsahan|TOT Public Company Limited|
+|13|20.98.234.24|8080|United States|Boydton|Microsoft Corporation|
+|14|103.7.107.11|8080|Indonesia|Bireun|PT Bintang Elektronik Netindo|
+|15|103.18.145.50|8080|Indonesia|Jakarta|PT. Usaha Mediantara Intranet|
+|16|180.180.156.70|80|Thailand|Khwaeng Thung Song Hong|TOT Public Company Limited|
+|17|102.68.128.211|8080|Libya|Tripoli|LTT Autonomous System, Tripoli Libya|
+|18|157.15.139.13|8080|Indonesia|Purworejo|PT Ring Media Nusantara|
+|19|180.180.217.53|80|Thailand|Bang Khun Thian|TOT Public Company Limited|
+|20|107.191.40.150|2011|United States|Piscataway|The Constant Company|
 
 
 
