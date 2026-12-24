@@ -13,9 +13,9 @@ Click the file format that you want and copy the URL.
 
 |File|Content|Count|
 |----|-------|-----|
-|[data.txt](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.txt)|`ip_address:port` combined (seperated new line)|607|
-|[data.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.json)|`ip, port`|607|
-|[data-with-geolocation.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data-with-geolocation.json)|`ip, port, geolocation`|607|
+|[data.txt](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.txt)|`ip_address:port` combined (seperated new line)|573|
+|[data.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.json)|`ip, port`|573|
+|[data-with-geolocation.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data-with-geolocation.json)|`ip, port, geolocation`|573|
 
 ## Sources
 
@@ -41,24 +41,24 @@ Click the file format that you want and copy the URL.
 |-|--|----|-------|----|-------------------------|
 |1|159.203.61.169|3128|Canada|Toronto|DigitalOcean, LLC|
 |2|198.199.86.11|3128|United States|North Bergen|DigitalOcean, LLC|
-|3|103.188.168.243|8080|Indonesia|Karawang|PT Lintas Jaringan Nusantara|
-|4|112.203.219.11|8082|Philippines|Quezon City|Philippine Long Distance Telephone Co.|
-|5|123.0.24.118|9108|Bangladesh|Dhaka|Icon Infotech Limited|
-|6|203.81.81.226|8055|Myanmar|Yangon|Myanma Post & Telecommunication|
-|7|134.209.92.170|2244|The Netherlands|Amsterdam|DigitalOcean, LLC|
-|8|38.226.243.91|8080|Indonesia|Soreang|PT Putra Garsel Interkoneksi|
-|9|180.191.143.6|8085|Philippines|Talavera|Globe Telecom|
-|10|182.53.141.43|8081|Thailand|Nakhon Pathom|TOT Public Company Limited|
-|11|210.61.216.63|60808|Taiwan|Taipei|Chunghwa Telecom Co., Ltd.|
-|12|110.34.1.178|7777|Nepal|Kathmandu|Subisu Cablenet|
-|13|182.53.202.218|80|Thailand|Songkhla|TOT Public Company Limited|
-|14|177.234.217.84|999|Ecuador|Quito|Ufinet Panama S.A.|
-|15|103.46.8.85|8080|Indonesia|Denpasar|PT JARINGANKU SARANA NUSANTARA|
-|16|188.132.249.148|8080|Turkey|Kilis|High Speed For Internet Services L.L.C|
-|17|206.42.117.129|8080|Pakistan|Lahore|Cogent Communications|
-|18|38.196.221.146|999|Dominican Republic|Boca Chica|Cogent Communications|
-|19|179.1.182.22|999|Colombia|Aipe|Internexa S.a. E.S.P|
-|20|38.41.27.150|11201|Venezuela|Caracas|MDS TELECOM C.A.|
+|3|165.154.162.73|8888|United States|Los Angeles|UCLOUD INFORMATION TECHNOLOGY (HK) LIMITED|
+|4|171.5.20.30|8080|Thailand|Phuket|Advanced Wireless Network Company Limited|
+|5|202.145.5.208|8080|Indonesia|Semarang|PT Jala Lintas Media|
+|6|95.211.153.77|2346|The Netherlands|Haarlem|LeaseWeb Netherlands B.V.|
+|7|38.58.191.16|999|Venezuela|Pueblo Nuevo|NAVEGANTE NETWORK, C.A.|
+|8|102.244.78.61|8083|Cameroon|Garoua|Orange CAM INTERNET|
+|9|210.61.216.63|60808|Taiwan|Taipei|Chunghwa Telecom Co., Ltd.|
+|10|181.174.115.9|1994|Guatemala|Guatemala City|Comcel Guatemala S.A.|
+|11|191.160.36.7|8080|Brazil|Palmeirândia|MAXSERV COMERCIO E SERVIÇOS LTDA ME|
+|12|134.209.92.170|2244|The Netherlands|Amsterdam|DigitalOcean, LLC|
+|13|180.211.161.26|8080|Bangladesh|Dhaka|Bangladesh Telegraph & Telephone Board|
+|14|38.156.238.32|999|Dominican Republic|Santo Domingo Este|BITNET DOMINICANA, S.R.L|
+|15|182.52.113.101|80|Thailand|Bangkok|TOT Public Company Limited|
+|16|103.129.214.52|8080|Bangladesh|Jirāba|Speed|
+|17|202.62.67.89|53281|India|Rasapūdipalem|CityOnline Services|
+|18|109.252.226.30|8080|Russia|Moscow|Moscow Local Telephone Network (OAO MGTS)|
+|19|116.80.49.78|6000|Japan|Shinjuku|InfoSphere|
+|20|38.211.68.70|999|Colombia|Popayán|Cogent Communications|
 
 
 
