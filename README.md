@@ -13,9 +13,9 @@ Click the file format that you want and copy the URL.
 
 |File|Content|Count|
 |----|-------|-----|
-|[data.txt](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.txt)|`ip_address:port` combined (seperated new line)|745|
-|[data.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.json)|`ip, port`|745|
-|[data-with-geolocation.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data-with-geolocation.json)|`ip, port, geolocation`|745|
+|[data.txt](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.txt)|`ip_address:port` combined (seperated new line)|697|
+|[data.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.json)|`ip, port`|697|
+|[data-with-geolocation.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data-with-geolocation.json)|`ip, port, geolocation`|697|
 
 ## Sources
 
@@ -39,26 +39,26 @@ Click the file format that you want and copy the URL.
 
 |#|Ip|Port|Country|City|Internet Service Provider|
 |-|--|----|-------|----|-------------------------|
-|1|159.203.61.169|3128|Canada|Toronto|DigitalOcean, LLC|
-|2|198.199.86.11|8080|United States|North Bergen|DigitalOcean, LLC|
-|3|43.251.205.146|8080|Thailand|Bangkok|United Information Highway Co., Ltd.|
-|4|47.83.130.74|3128|Hong Kong|Hong Kong|Alibaba.com LLC|
-|5|190.112.193.64|999|Dominican Republic|Jarabacoa|LAUAM MEGARED TELECOM, S.R.L.|
-|6|206.135.47.109|999|Mexico|Los Ramírez|GTT Americas|
-|7|180.191.140.185|8082|Philippines|Pasig|Globe Telecom|
-|8|123.253.96.213|3214|Bangladesh|Dhaka|Md Rezaul Karim|
-|9|161.22.33.72|999|Venezuela|Caracas|THUNDERNET, C.A|
-|10|161.22.33.25|999|Venezuela|Caracas|THUNDERNET, C.A|
-|11|173.205.202.33|8181|United States|Frankton|Swayzee Telephone Company, Inc.|
-|12|182.52.149.42|80|Thailand|Bangkok|TOT Public Company Limited|
-|13|102.244.78.61|8085|Cameroon|Garoua|Orange CAM INTERNET|
-|14|110.232.92.49|8080|Indonesia|Bandung|PT. Media Antar Nusa|
-|15|102.244.78.61|8085|Cameroon|Garoua|Orange CAM INTERNET|
-|16|176.105.220.74|3129|Ukraine|Shtompelivka|RPC HomeNet Ltd.|
-|17|124.217.0.170|8081|Philippines|Cebu City|Philippine Long Distance Telephone Co.|
-|18|186.180.20.18|8080|Colombia|Bogotá|EPM Telecomunicaciones S.A. E.S.P.|
-|19|201.87.244.226|5050|Brazil|Brasília|Allrede Telecom Ltda|
-|20|186.97.236.99|8080|Colombia|Medellín|EPM Telecomunicaciones S.A. E.S.P.|
+|1|39.109.76.241|8080|Hong Kong|Hong Kong|Union FU WAH Digital Technology Limited|
+|2|159.203.61.169|3128|Canada|Toronto|DigitalOcean, LLC|
+|3|198.199.86.11|8080|United States|North Bergen|DigitalOcean, LLC|
+|4|201.87.250.16|5050|Brazil|Brasília|Allrede Telecom Ltda|
+|5|180.191.229.218|8080|Philippines|Talisay City|Globe Telecom|
+|6|102.244.78.61|8085|Cameroon|Garoua|Orange CAM INTERNET|
+|7|102.244.78.61|8085|Cameroon|Garoua|Orange CAM INTERNET|
+|8|89.43.133.165|8080|Syria|Ḩīsh|High Speed For Internet Services L.L.C|
+|9|186.97.236.99|8080|Colombia|Medellín|EPM Telecomunicaciones S.A. E.S.P.|
+|10|38.9.213.86|999|Colombia|Soledad|Cogent Communications|
+|11|124.107.121.65|8082|Philippines|Makati City|Philippine Long Distance Telephone Co.|
+|12|103.230.150.58|8080|India|Ulhasnagar|Zess Networks Private Limited|
+|13|173.205.202.33|8181|United States|Frankton|Swayzee Telephone Company, Inc.|
+|14|131.221.65.109|8090|Argentina|San Miguel de Tucumán|Level Seven SRL|
+|15|89.135.59.65|8090|Hungary|Budapest|2Connect Telecommunications Infrastructure & Network Services Ltd.|
+|16|85.117.61.120|8080|Georgia|Tbilisi|Caucasus Online Ltd.|
+|17|103.147.87.84|8080|Pakistan|Fatehjang|ALPINES INTERNET (PRIVATE) LIMITED|
+|18|154.88.129.12|999|Dominican Republic|Santiago de los Caballeros|DOMINICAN CABLE GROUP DCG, S.R.L.|
+|19|42.62.177.65|8080|Indonesia|Mataram|PT Andira IT Solutions|
+|20|2.139.41.14|3128|Spain|Madrid|RIMA (Red IP Multi Acceso)|
 
 
 
