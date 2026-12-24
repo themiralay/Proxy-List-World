@@ -13,9 +13,9 @@ Click the file format that you want and copy the URL.
 
 |File|Content|Count|
 |----|-------|-----|
-|[data.txt](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.txt)|`ip_address:port` combined (seperated new line)|743|
-|[data.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.json)|`ip, port`|743|
-|[data-with-geolocation.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data-with-geolocation.json)|`ip, port, geolocation`|743|
+|[data.txt](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.txt)|`ip_address:port` combined (seperated new line)|784|
+|[data.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.json)|`ip, port`|784|
+|[data-with-geolocation.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data-with-geolocation.json)|`ip, port, geolocation`|784|
 
 ## Sources
 
@@ -41,24 +41,24 @@ Click the file format that you want and copy the URL.
 |-|--|----|-------|----|-------------------------|
 |1|159.203.61.169|3128|Canada|Toronto|DigitalOcean, LLC|
 |2|198.199.86.11|8080|United States|North Bergen|DigitalOcean, LLC|
-|3|20.98.234.24|8080|United States|Boydton|Microsoft Corporation|
-|4|101.53.9.226|3128|Vietnam|Ho Chi Minh City|NetNam Corporation|
-|5|170.244.91.1|999|Venezuela|San Francisco de Yare|WELLCOMM TECNOLOGÍA, C.A.|
-|6|38.156.23.169|999|Dominican Republic|Santo Domingo Este|Visnetwork SRL|
-|7|45.174.241.224|999|Mexico|Carlos A. Madrazo|Sistemas Y Soluciones De Campeche SAS De CV|
+|3|124.107.121.65|8082|Philippines|Makati City|Philippine Long Distance Telephone Co.|
+|4|47.83.130.74|3128|Hong Kong|Hong Kong|Alibaba.com LLC|
+|5|36.93.92.250|8080|Indonesia|West Jakarta|Telekomunikasi Indonesia|
+|6|38.183.184.249|999|Venezuela|Santa Teresa del Tuy|TECNOCABLE IP TELECOM DEL CARIBE, C.A|
+|7|134.209.92.170|2244|The Netherlands|Amsterdam|DigitalOcean, LLC|
 |8|206.135.47.109|999|Mexico|Los Ramírez|GTT Americas|
-|9|36.93.92.250|8080|Indonesia|West Jakarta|Telekomunikasi Indonesia|
-|10|162.35.58.85|8080|United States|Westchester|Interserver, Inc|
-|11|66.253.75.128|999|Mexico|Degollado|GTT Americas|
-|12|216.49.115.7|8080|United States|Huntingburg|Perry-Spencer Communications, Inc.|
-|13|124.217.0.170|8081|Philippines|Cebu City|Philippine Long Distance Telephone Co.|
-|14|187.188.133.47|999|Mexico|Benito Juarez|TOTAL PLAY TELECOMUNICACIONES, S.A.P.I. DE C.V.|
-|15|102.244.78.61|8085|Cameroon|Garoua|Orange CAM INTERNET|
-|16|38.58.66.234|999|Mexico|La Estanzuela|Velocom SA De CV|
-|17|180.191.229.218|8080|Philippines|Talisay City|Globe Telecom|
-|18|82.41.42.140|8181|Singapore|Singapore|PT Perwira Media Solusi|
-|19|173.205.202.241|8181|United States|Frankton|Swayzee Telephone Company, Inc.|
-|20|103.51.204.190|8080|Indonesia|Gatak|Lintas Data Prima, PT|
+|9|173.205.202.33|8181|United States|Frankton|Swayzee Telephone Company, Inc.|
+|10|95.211.153.77|2346|The Netherlands|Haarlem|LeaseWeb Netherlands B.V.|
+|11|41.139.144.185|8090|Kenya|Nairobi|Safaricom Limited|
+|12|182.52.136.39|80|Thailand|Bangkok|TOT Public Company Limited|
+|13|102.244.78.61|8085|Cameroon|Garoua|Orange CAM INTERNET|
+|14|81.23.179.135|3128|Russia|Tolyatti|Infoline networks|
+|15|206.135.47.107|999|Mexico|Los Ramírez|GTT Americas|
+|16|103.226.26.225|8080|Myanmar|Hmaw Bi|FIND SOLUTION AND SERVICES CO., LTD.|
+|17|121.101.129.131|8080|Indonesia|Muntilan|PT SELARAS CITRA TERABIT|
+|18|216.49.115.7|8080|United States|Huntingburg|Perry-Spencer Communications, Inc.|
+|19|182.52.113.71|80|Thailand|Bangkok|TOT Public Company Limited|
+|20|110.232.92.49|8080|Indonesia|Bandung|PT. Media Antar Nusa|
 
 
 
