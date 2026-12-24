@@ -13,9 +13,9 @@ Click the file format that you want and copy the URL.
 
 |File|Content|Count|
 |----|-------|-----|
-|[data.txt](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.txt)|`ip_address:port` combined (seperated new line)|522|
-|[data.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.json)|`ip, port`|522|
-|[data-with-geolocation.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data-with-geolocation.json)|`ip, port, geolocation`|522|
+|[data.txt](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.txt)|`ip_address:port` combined (seperated new line)|430|
+|[data.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.json)|`ip, port`|430|
+|[data-with-geolocation.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data-with-geolocation.json)|`ip, port, geolocation`|430|
 
 ## Sources
 
@@ -41,24 +41,24 @@ Click the file format that you want and copy the URL.
 |-|--|----|-------|----|-------------------------|
 |1|159.203.61.169|3128|Canada|Toronto|DigitalOcean, LLC|
 |2|198.199.86.11|3128|United States|North Bergen|DigitalOcean, LLC|
-|3|163.128.212.34|8080|Indonesia|Jakarta|PT INFOMATICS OASE|
-|4|112.211.134.23|3128|Philippines|Taguig|Philippine Long Distance Telephone Co.|
-|5|187.245.214.245|999|Mexico|Las Margaritas|Mega Cable, S.A. de C.V.|
-|6|36.64.241.218|8080|Indonesia|Jakarta|PT. Telekomunikasi Indonesia|
-|7|182.52.149.42|80|Thailand|Bangkok|TOT Public Company Limited|
-|8|36.93.92.250|8080|Indonesia|West Jakarta|Telekomunikasi Indonesia|
-|9|210.61.216.63|60808|Taiwan|Taipei|Chunghwa Telecom Co., Ltd.|
+|3|36.91.5.58|3128|Indonesia|Bekasi|PT. Telekomunikasi Indonesia|
+|4|163.128.212.34|8080|Indonesia|Jakarta|PT INFOMATICS OASE|
+|5|124.105.39.244|8081|Philippines|Mandaluyong|Philippine Long Distance Telephone Co.|
+|6|195.158.8.123|3128|Uzbekistan|Tashkent|"Uzbektelekom" Joint Stock Company|
+|7|206.135.47.110|999|Mexico|Los Ramírez|GTT Americas|
+|8|180.190.24.163|9999|Philippines|Marikina City|Globe Telecom|
+|9|98.153.152.141|7070|United States|Palm Desert|Charter Communications Inc|
 |10|103.46.186.57|8080|Indonesia|Tangerang|PT Air Lintas Komunikasi|
-|11|138.121.91.70|999|Argentina|Villa Gesell|VILLA GESELL TELEVISIÒN COMUNITARIA S.A.|
-|12|177.229.193.6|999|Mexico|José María Morelos|Mega Cable, S.A. de C.V.|
-|13|163.223.150.78|8090|Indonesia|Sragen|PT Microcyber Data Indonesia|
-|14|38.58.117.185|8080|Indonesia|Batam|PT Lintas Jaringan Nusantara|
-|15|206.135.47.110|999|Mexico|Los Ramírez|GTT Americas|
-|16|103.82.20.76|8080|Vietnam|Dich Vong|INETACADEMY|
-|17|103.28.120.82|8080|Bangladesh|Hāthazāri|Bangladesh Research and Education Network (BdREN)|
-|18|103.153.62.155|8080|Indonesia|Bekasi|PT Ikhlas Cipta Teknologi|
-|19|65.109.189.103|443|Finland|Helsinki|Hetzner Online GmbH|
-|20|180.125.216.109|8118|China|Nanjing|China Telecom|
+|11|45.179.200.65|999|Colombia|Bogotá|NET&COM LTDA.|
+|12|121.101.129.103|8080|Indonesia|Muntilan|PT SELARAS CITRA TERABIT|
+|13|187.245.214.245|999|Mexico|Las Margaritas|Mega Cable, S.A. de C.V.|
+|14|126.209.105.227|5050|Philippines|Manila|Infinivan Incorporated|
+|15|103.82.20.76|8080|Vietnam|Dich Vong|INETACADEMY|
+|16|165.154.162.73|8888|United States|Los Angeles|UCLOUD INFORMATION TECHNOLOGY (HK) LIMITED|
+|17|157.15.145.254|1111|Indonesia|Cilacap|IONET|
+|18|65.109.189.103|443|Finland|Helsinki|Hetzner Online GmbH|
+|19|170.81.131.70|3128|Brazil|São José do Rio Preto|IFTNET Telecomunicacoes Ltda|
+|20|181.174.225.67|999|Peru|Lima|CHARACKWAVES CUSYPATA EXPORT/IMPORT S.A.C.|
 
 
 
