@@ -13,9 +13,9 @@ Click the file format that you want and copy the URL.
 
 |File|Content|Count|
 |----|-------|-----|
-|[data.txt](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.txt)|`ip_address:port` combined (seperated new line)|446|
-|[data.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.json)|`ip, port`|446|
-|[data-with-geolocation.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data-with-geolocation.json)|`ip, port, geolocation`|446|
+|[data.txt](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.txt)|`ip_address:port` combined (seperated new line)|416|
+|[data.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.json)|`ip, port`|416|
+|[data-with-geolocation.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data-with-geolocation.json)|`ip, port, geolocation`|416|
 
 ## Sources
 
@@ -39,26 +39,26 @@ Click the file format that you want and copy the URL.
 
 |#|Ip|Port|Country|City|Internet Service Provider|
 |-|--|----|-------|----|-------------------------|
-|1|198.199.86.11|8080|United States|North Bergen|DigitalOcean, LLC|
-|2|159.203.61.169|3128|Canada|Toronto|DigitalOcean, LLC|
+|1|159.203.61.169|3128|Canada|Toronto|DigitalOcean, LLC|
+|2|198.199.86.11|8080|United States|North Bergen|DigitalOcean, LLC|
 |3|122.160.175.87|8080|India|Karnāl|BHARTI|
-|4|102.244.78.61|8082|Cameroon|Garoua|Orange CAM INTERNET|
+|4|34.96.238.40|8080|Hong Kong|Hong Kong|Google LLC|
 |5|102.244.78.61|8082|Cameroon|Garoua|Orange CAM INTERNET|
-|6|113.11.179.89|8080|Indonesia|Kudus|BIZNET|
-|7|131.221.65.109|8090|Argentina|San Miguel de Tucumán|Level Seven SRL|
-|8|38.49.148.14|3128|Mexico|Huamantla|IENTC S de RL de CV|
-|9|38.226.243.219|8080|Indonesia|Cikampek|PT Putra Garsel Interkoneksi|
-|10|102.244.78.61|8082|Cameroon|Garoua|Orange CAM INTERNET|
-|11|165.101.231.92|8090|Indonesia|Arjawinangun|PT Anugerah Cimanuk Raya|
-|12|189.175.93.114|999|Mexico|Monterrey|Uninet S.A. de C.V|
-|13|61.245.30.166|5050|Philippines|Manila|Infinivan Incorporated|
-|14|134.249.185.223|41890|Ukraine|Kyiv|Kyivstar UA|
-|15|181.119.177.229|999|Guatemala|Santa Eulalia|Ufinet Panama S.A.|
-|16|103.20.108.65|8080|Indonesia|Penengahan|PT Fiber Akses Nusantara|
-|17|103.4.94.124|8080|Pakistan|Lahore|HEC|
-|18|31.132.151.158|3128|Russia|Bryansk|JSC "ER-Telecom Holding"|
-|19|43.160.246.6|8888|Singapore|Singapore|Shenzhen Tencent Computer Systems Company Limited|
-|20|20.98.234.24|8080|United States|Boydton|Microsoft Corporation|
+|6|102.244.78.61|8082|Cameroon|Garoua|Orange CAM INTERNET|
+|7|102.244.78.61|8082|Cameroon|Garoua|Orange CAM INTERNET|
+|8|121.101.129.103|8080|Indonesia|Muntilan|PT SELARAS CITRA TERABIT|
+|9|103.188.173.149|7777|Indonesia|Jakarta|PT Satria Digital Media|
+|10|103.226.26.225|8080|Myanmar|Hmaw Bi|FIND SOLUTION AND SERVICES CO., LTD.|
+|11|113.11.179.89|8080|Indonesia|Kudus|BIZNET|
+|12|124.217.0.170|8081|Philippines|Cebu City|Philippine Long Distance Telephone Co.|
+|13|86.125.19.21|8080|Romania|Craiova|RCS & RDS|
+|14|151.243.153.157|8118|United States|Seattle|Black Apple|
+|15|37.230.57.239|999|Paraguay|Capiatá|Startelecom S.A.|
+|16|43.160.246.6|8888|Singapore|Singapore|Shenzhen Tencent Computer Systems Company Limited|
+|17|20.98.234.24|8080|United States|Boydton|Microsoft Corporation|
+|18|121.241.64.115|8080|India|Budhāna|Tata Communications Limited|
+|19|45.43.60.220|8080|Japan|Tokyo|Zenlayer Inc|
+|20|38.49.148.14|3128|Mexico|Huamantla|IENTC S de RL de CV|
 
 
 
