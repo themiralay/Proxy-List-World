@@ -13,9 +13,9 @@ Click the file format that you want and copy the URL.
 
 |File|Content|Count|
 |----|-------|-----|
-|[data.txt](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.txt)|`ip_address:port` combined (seperated new line)|939|
-|[data.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.json)|`ip, port`|939|
-|[data-with-geolocation.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data-with-geolocation.json)|`ip, port, geolocation`|939|
+|[data.txt](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.txt)|`ip_address:port` combined (seperated new line)|827|
+|[data.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.json)|`ip, port`|827|
+|[data-with-geolocation.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data-with-geolocation.json)|`ip, port, geolocation`|827|
 
 ## Sources
 
@@ -43,22 +43,22 @@ Click the file format that you want and copy the URL.
 |2|43.160.246.6|8888|Singapore|Singapore|Shenzhen Tencent Computer Systems Company Limited|
 |3|159.203.61.169|3128|Canada|Toronto|DigitalOcean, LLC|
 |4|198.199.86.11|3128|United States|North Bergen|DigitalOcean, LLC|
-|5|45.194.90.225|8080|India|Noida|Shanxi Liyun Breeding Co|
-|6|165.154.162.73|8888|United States|Los Angeles|UCLOUD INFORMATION TECHNOLOGY (HK) LIMITED|
-|7|180.180.156.111|80|Thailand|Khwaeng Thung Song Hong|TOT Public Company Limited|
-|8|103.82.20.76|8080|Vietnam|Dich Vong|INETACADEMY|
-|9|173.212.234.174|3128|France|Lauterbourg|Contabo GmbH|
-|10|160.22.200.58|8080|Indonesia|Karawang|PT Karangmukti Global Netmedia|
-|11|165.101.43.125|8080|Indonesia|Surulangun Rawas|PT Lintas Jaringan Nusantara|
-|12|39.109.76.241|8080|Hong Kong|Hong Kong|Union FU WAH Digital Technology Limited|
-|13|121.241.64.115|8080|India|Budhāna|Tata Communications Limited|
-|14|14.248.84.131|8080|Vietnam|Hanoi|VNPT|
-|15|119.159.251.90|8080|Pakistan|Kotla Arab Ali Khan|Pakistan Telecommuication company limited|
-|16|119.73.109.210|8080|Pakistan|Lahore|LDNPK|
-|17|161.22.33.185|999|Venezuela|Caracas|THUNDERNET, C.A|
-|18|180.191.121.151|8080|Philippines|Quezon City|Globe Telecom|
-|19|114.131.74.26|8080|Thailand|Bangkok|National Telecom Public Company Limited|
-|20|103.76.46.131|8080|Bangladesh|Dhaka|MD MONIR UZ ZAMAN UL MULK|
+|5|103.82.20.76|8080|Vietnam|Dich Vong|INETACADEMY|
+|6|148.224.7.82|999|Mexico|Uruapan|Jorge Luis Torres Fernandez|
+|7|38.51.206.73|999|Venezuela|Maracaibo|Tecnoven Services C.A|
+|8|49.48.88.132|8080|Thailand|Nakhon Ratchasima|Advanced Wireless Network Company Limited|
+|9|37.187.109.70|10111|France|Roubaix|OVH SAS|
+|10|201.4.69.134|8080|Turkey|Kilis|High Speed For Internet Services L.L.C|
+|11|182.52.136.44|80|Thailand|Bangkok|TOT Public Company Limited|
+|12|181.119.238.58|999|Paraguay|Yuty|Ufinet Paraguay S.A|
+|13|201.219.218.4|8080|Colombia|Cartagena|ITELKOM|
+|14|101.53.9.226|3128|Vietnam|Ho Chi Minh City|NetNam Corporation|
+|15|103.220.23.79|8088|Indonesia|Surabaya|CV. LINTAS MEDIA|
+|16|103.4.76.237|1111|Indonesia|Bogor|PT Khazanah Net Indonesia|
+|17|38.103.250.204|8080|Indonesia|Kudus|PT Erajaya Telco Indonesia / Eratel /Eratelindo|
+|18|180.191.124.206|8081|Philippines|Cagayan de Oro|Globe Telecom|
+|19|119.159.251.90|8080|Pakistan|Kotla Arab Ali Khan|Pakistan Telecommuication company limited|
+|20|113.11.179.46|8080|Indonesia|Kudus|BIZNET|
 
 
 
