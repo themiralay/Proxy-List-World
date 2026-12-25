@@ -13,9 +13,9 @@ Click the file format that you want and copy the URL.
 
 |File|Content|Count|
 |----|-------|-----|
-|[data.txt](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.txt)|`ip_address:port` combined (seperated new line)|442|
-|[data.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.json)|`ip, port`|442|
-|[data-with-geolocation.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data-with-geolocation.json)|`ip, port, geolocation`|442|
+|[data.txt](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.txt)|`ip_address:port` combined (seperated new line)|440|
+|[data.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.json)|`ip, port`|440|
+|[data-with-geolocation.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data-with-geolocation.json)|`ip, port, geolocation`|440|
 
 ## Sources
 
@@ -40,25 +40,25 @@ Click the file format that you want and copy the URL.
 |#|Ip|Port|Country|City|Internet Service Provider|
 |-|--|----|-------|----|-------------------------|
 |1|116.80.49.78|6000|Japan|Shinjuku|InfoSphere|
-|2|34.96.238.40|8080|Hong Kong|Hong Kong|Google LLC|
+|2|198.199.86.11|8080|United States|North Bergen|DigitalOcean, LLC|
 |3|159.203.61.169|3128|Canada|Toronto|DigitalOcean, LLC|
-|4|198.199.86.11|8080|United States|North Bergen|DigitalOcean, LLC|
-|5|61.29.96.146|80|Australia|Melbourne|AAPT Limited|
-|6|121.241.64.115|8080|India|Budhāna|Tata Communications Limited|
-|7|51.225.149.132|80|Germany|Berlin|Amazon Data Services European Sovereign Cloud GmbH|
-|8|36.66.130.147|8080|Indonesia|Jakarta|PT. Telekomunikasi Indonesia|
-|9|103.196.156.38|8080|Indonesia|Paledang|PT Data Cyber Nusantara|
-|10|157.10.97.185|8080|Indonesia|Palembang|PT Lintas Jaringan Nusantara|
-|11|182.160.100.142|12331|Bangladesh|Dhaka|Aamra Networks Limited|
-|12|67.206.213.202|3120|Puerto Rico|San Juan|Liberty Mobile Puerto Rico Inc.|
-|13|148.224.87.68|999|Mexico|Mexico City|TOTAL PLAY TELECOMUNICACIONES, S.A.P.I. DE C.V.|
-|14|110.39.156.195|8080|Pakistan|Renala Khurd|Wateen Telecom Limited|
-|15|38.51.206.73|999|Venezuela|Maracaibo|Tecnoven Services C.A|
-|16|38.7.20.204|3128|Mexico|Ciudad Hidalgo|Internet Telefonia Y TV De Michoacan SA De CV|
-|17|51.79.177.155|1081|Singapore|Singapore|OVH SAS|
-|18|58.65.202.159|808|Pakistan|Karachi|Cyber Internet Services Pakistan|
-|19|122.160.175.87|8080|India|Karnāl|BHARTI|
-|20|20.46.182.95|8080|Japan|Tokyo|Microsoft Corporation|
+|4|34.96.238.40|8080|Hong Kong|Hong Kong|Google LLC|
+|5|121.241.64.115|8080|India|Budhāna|Tata Communications Limited|
+|6|51.225.149.132|80|Germany|Berlin|Amazon Data Services European Sovereign Cloud GmbH|
+|7|179.124.219.113|8080|Brazil|Espinosa|Computec Telecom Ltda|
+|8|165.101.231.92|8090|Indonesia|Arjawinangun|PT Anugerah Cimanuk Raya|
+|9|113.53.29.48|80|Thailand|Khwaeng Thung Song Hong|TOT Public Company Limited|
+|10|170.244.91.1|999|Venezuela|San Francisco de Yare|WELLCOMM TECNOLOGÍA, C.A.|
+|11|38.252.110.183|999|Venezuela|Maracay|Cogent Communications|
+|12|38.7.20.204|3128|Mexico|Ciudad Hidalgo|Internet Telefonia Y TV De Michoacan SA De CV|
+|13|200.126.94.179|999|Chile|Quirihue|Telefonica del Sur S.A.|
+|14|116.97.182.153|8080|Vietnam|Hanoi|Viettel Group|
+|15|122.160.175.87|8080|India|Karnāl|BHARTI|
+|16|182.95.139.61|8080|India|Durg|Bharti Airtel Limited|
+|17|20.46.182.95|8080|Japan|Tokyo|Microsoft Corporation|
+|18|103.97.46.10|8080|India|New Delhi|Esto Media Private Limited|
+|19|45.174.108.41|999|Mexico|San Mateo Texcalyacac|Iptvtel Comunicaciones S De RL De CV|
+|20|43.251.205.146|8080|Thailand|Bangkok|United Information Highway Co., Ltd.|
 
 
 
