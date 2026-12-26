@@ -13,9 +13,9 @@ Click the file format that you want and copy the URL.
 
 |File|Content|Count|
 |----|-------|-----|
-|[data.txt](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.txt)|`ip_address:port` combined (seperated new line)|371|
-|[data.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.json)|`ip, port`|371|
-|[data-with-geolocation.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data-with-geolocation.json)|`ip, port, geolocation`|371|
+|[data.txt](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.txt)|`ip_address:port` combined (seperated new line)|370|
+|[data.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.json)|`ip, port`|370|
+|[data-with-geolocation.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data-with-geolocation.json)|`ip, port, geolocation`|370|
 
 ## Sources
 
@@ -39,26 +39,26 @@ Click the file format that you want and copy the URL.
 
 |#|Ip|Port|Country|City|Internet Service Provider|
 |-|--|----|-------|----|-------------------------|
-|1|116.80.45.139|6000|Japan|Shinjuku|InfoSphere|
-|2|159.203.61.169|3128|Canada|Toronto|DigitalOcean, LLC|
-|3|43.160.246.6|8888|Singapore|Singapore|Shenzhen Tencent Computer Systems Company Limited|
+|1|116.80.43.203|6000|Japan|Shinjuku|InfoSphere|
+|2|43.160.246.6|8888|Singapore|Singapore|Shenzhen Tencent Computer Systems Company Limited|
+|3|159.203.61.169|3128|Canada|Toronto|DigitalOcean, LLC|
 |4|198.199.86.11|3128|United States|North Bergen|DigitalOcean, LLC|
-|5|122.160.175.87|8080|India|Karnāl|BHARTI|
-|6|171.5.20.30|8080|Thailand|Phuket|Advanced Wireless Network Company Limited|
-|7|1.20.101.17|80|Thailand|Phibun Mangsahan|TOT Public Company Limited|
-|8|1.20.101.17|80|Thailand|Phibun Mangsahan|TOT Public Company Limited|
-|9|181.78.195.137|999|Ecuador|Naranjito|Ufinet Panama S.A.|
-|10|206.135.47.106|999|Mexico|Los Ramírez|GTT Americas|
-|11|181.37.240.89|999|Dominican Republic|Santo Domingo|Altice Dominicana S.A.|
-|12|111.125.242.34|1111|India|Mumbai|Microscan Internet Limited|
-|13|101.96.122.196|8080|Vietnam|Hanoi|NetNam Corporation|
-|14|116.80.43.197|6000|Japan|Shinjuku|InfoSphere|
-|15|116.80.43.203|6000|Japan|Shinjuku|InfoSphere|
-|16|116.80.49.77|6000|Japan|Shinjuku|InfoSphere|
-|17|8.243.126.136|8801|Peru|Lima|Corporacion Tarazona Catv Sociedad Anonima Cerrada - .A.C.|
-|18|180.190.76.153|8082|Philippines|Cagayan de Oro|Globe Telecom|
-|19|45.70.52.248|8080|Brazil|Rio de Janeiro|NC BRASIL TELECOM E SERVICOS LTDA- ME|
-|20|218.207.164.174|7890|China|Guangzhou|China Mobile communications corporation|
+|5|36.66.130.147|8080|Indonesia|Jakarta|PT. Telekomunikasi Indonesia|
+|6|206.135.47.106|999|Mexico|Los Ramírez|GTT Americas|
+|7|180.190.76.153|8082|Philippines|Cagayan de Oro|Globe Telecom|
+|8|102.244.78.61|8083|Cameroon|Garoua|Orange CAM INTERNET|
+|9|102.244.78.61|8083|Cameroon|Garoua|Orange CAM INTERNET|
+|10|113.53.29.176|80|Thailand|Khwaeng Thung Song Hong|TOT Public Company Limited|
+|11|180.180.156.95|80|Thailand|Khwaeng Thung Song Hong|TOT Public Company Limited|
+|12|69.75.140.157|8080|United States|Bellflower|Spectrum|
+|13|160.30.83.10|83|India|Chennai|Virtel Communications Private Limited|
+|14|206.42.12.58|3132|Brazil|Fortaleza|Brisanet Prestacao De Servicos De Internet Ltda|
+|15|1.20.101.17|80|Thailand|Phibun Mangsahan|TOT Public Company Limited|
+|16|190.61.44.91|999|Colombia|Pueblorrico|Ufinet Panama S.A.|
+|17|103.213.129.98|8080|Indonesia|Jakarta|PT. MNC Kabel Mediacom|
+|18|116.80.45.139|6000|Japan|Shinjuku|InfoSphere|
+|19|116.80.46.251|6000|Japan|Shinjuku|InfoSphere|
+|20|160.202.146.48|8080|Bangladesh|Paltan|Antaranga Dot Com Ltd|
 
 
 
