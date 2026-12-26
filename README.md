@@ -13,9 +13,9 @@ Click the file format that you want and copy the URL.
 
 |File|Content|Count|
 |----|-------|-----|
-|[data.txt](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.txt)|`ip_address:port` combined (seperated new line)|533|
-|[data.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.json)|`ip, port`|533|
-|[data-with-geolocation.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data-with-geolocation.json)|`ip, port, geolocation`|533|
+|[data.txt](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.txt)|`ip_address:port` combined (seperated new line)|575|
+|[data.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.json)|`ip, port`|575|
+|[data-with-geolocation.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data-with-geolocation.json)|`ip, port, geolocation`|575|
 
 ## Sources
 
@@ -43,22 +43,22 @@ Click the file format that you want and copy the URL.
 |2|34.96.238.40|8080|Hong Kong|Hong Kong|Google LLC|
 |3|198.199.86.11|3128|United States|North Bergen|DigitalOcean, LLC|
 |4|159.203.61.169|3128|Canada|Toronto|DigitalOcean, LLC|
-|5|171.5.20.30|8080|Thailand|Phuket|Advanced Wireless Network Company Limited|
-|6|45.195.91.59|8080|India|Noida|Real Time Data Services Private Limited|
+|5|103.120.40.114|8080|Indonesia|Karangbaru|PT Aceh Digital Fenam|
+|6|112.202.47.34|3128|Philippines|Santa Barbara|Philippine Long Distance Telephone Co.|
 |7|107.189.11.28|7443|Luxembourg|Luxembourg|FranTech Solutions|
-|8|65.109.189.103|443|Finland|Helsinki|Hetzner Online GmbH|
+|8|36.93.92.250|8080|Indonesia|West Jakarta|Telekomunikasi Indonesia|
 |9|102.244.78.61|8082|Cameroon|Garoua|Orange CAM INTERNET|
-|10|102.244.78.61|8082|Cameroon|Garoua|Orange CAM INTERNET|
-|11|9.154.46.219|8080|Indonesia|Jakarta|PT Mora Telematika Indonesia TBK|
-|12|116.80.43.203|6000|Japan|Shinjuku|InfoSphere|
-|13|36.66.54.26|3128|Indonesia|Jakarta|PT. Telekomunikasi Indonesia|
-|14|193.33.157.101|8080|Syria|Aleppo|High Speed For Internet Services L.L.C|
-|15|201.4.69.21|8080|Turkey|Kilis|High Speed For Internet Services L.L.C|
-|16|175.106.15.189|8989|Indonesia|Jakarta|Quantum Dist Cyber|
-|17|171.253.94.71|2053|Vietnam|Hanoi|Viettel Corporation|
-|18|160.202.146.48|8080|Bangladesh|Paltan|Antaranga Dot Com Ltd|
-|19|45.198.10.82|8080|Indonesia|Colomadu|PT Jaringan Lintas Artha|
-|20|212.175.50.85|8085|Turkey|Sanliurfa|Turk Telekomunikasyon Anonim Sirketi|
+|10|20.98.234.24|8080|United States|Boydton|Microsoft Corporation|
+|11|116.80.43.203|6000|Japan|Shinjuku|InfoSphere|
+|12|163.227.146.38|8080|Indonesia|Cianjur|PT EXA TELEKOMUNIKASI NUSANTARA|
+|13|102.244.78.61|8082|Cameroon|Garoua|Orange CAM INTERNET|
+|14|102.244.78.61|8082|Cameroon|Garoua|Orange CAM INTERNET|
+|15|62.220.129.81|8080|Switzerland|Lausanne|Saitis Network, N.Desir|
+|16|45.198.20.246|8080|Indonesia|Bekasi|PT IKHLAS CIPTA TEKNOLOGI|
+|17|65.109.189.103|443|Finland|Helsinki|Hetzner Online GmbH|
+|18|181.119.111.53|999|Guatemala|Flores Costa Cuca|Ufinet Panama S.A.|
+|19|200.36.152.6|999|Venezuela|Maracaibo|NAVEGANTE NETWORK, C.A.|
+|20|36.253.25.10|8181|Nepal|Kathmandu|Ncell Pty. Ltd.|
 
 
 
