@@ -13,9 +13,9 @@ Click the file format that you want and copy the URL.
 
 |File|Content|Count|
 |----|-------|-----|
-|[data.txt](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.txt)|`ip_address:port` combined (seperated new line)|824|
-|[data.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.json)|`ip, port`|824|
-|[data-with-geolocation.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data-with-geolocation.json)|`ip, port, geolocation`|824|
+|[data.txt](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.txt)|`ip_address:port` combined (seperated new line)|686|
+|[data.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.json)|`ip, port`|686|
+|[data-with-geolocation.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data-with-geolocation.json)|`ip, port, geolocation`|686|
 
 ## Sources
 
@@ -39,26 +39,26 @@ Click the file format that you want and copy the URL.
 
 |#|Ip|Port|Country|City|Internet Service Provider|
 |-|--|----|-------|----|-------------------------|
-|1|198.199.86.11|3128|United States|North Bergen|DigitalOcean, LLC|
-|2|159.203.61.169|3128|Canada|Toronto|DigitalOcean, LLC|
-|3|187.188.133.47|999|Mexico|Benito Juarez|TOTAL PLAY TELECOMUNICACIONES, S.A.P.I. DE C.V.|
-|4|122.160.175.87|8080|India|Karnāl|BHARTI|
-|5|116.80.43.203|6000|Japan|Shinjuku|InfoSphere|
-|6|116.80.49.152|6000|Japan|Shinjuku|InfoSphere|
-|7|113.53.29.74|80|Thailand|Khwaeng Thung Song Hong|TOT Public Company Limited|
-|8|122.160.175.87|8080|India|Karnāl|BHARTI|
-|9|20.46.182.95|8080|Japan|Tokyo|Microsoft Corporation|
-|10|38.156.235.85|999|Dominican Republic|Santo Domingo Este|BITNET DOMINICANA, S.R.L|
-|11|116.80.46.251|6000|Japan|Shinjuku|InfoSphere|
-|12|1.20.101.16|80|Thailand|Phibun Mangsahan|TOT Public Company Limited|
-|13|113.53.29.48|80|Thailand|Khwaeng Thung Song Hong|TOT Public Company Limited|
-|14|185.196.182.22|8080|Albania|Krume|shqiponjaisp.al LLC|
-|15|103.103.42.89|8080|Pakistan|Gujranwala|TELECOMMUNICATION AND TECHNOLOGY MASTERS (PVT.) LIMITED|
-|16|98.153.152.141|7070|United States|Palm Desert|Charter Communications Inc|
-|17|49.48.105.117|8080|Thailand|Nakhon Ratchasima|Advanced Wireless Network Company Limited|
+|1|116.80.43.203|6000|Japan|Shinjuku|InfoSphere|
+|2|116.80.49.152|6000|Japan|Shinjuku|InfoSphere|
+|3|34.96.238.40|8080|Hong Kong|Hong Kong|Google LLC|
+|4|198.199.86.11|3128|United States|North Bergen|DigitalOcean, LLC|
+|5|159.203.61.169|3128|Canada|Toronto|DigitalOcean, LLC|
+|6|116.97.182.153|8080|Vietnam|Hanoi|Viettel Group|
+|7|154.201.127.46|8080|India|Noida|Real Time Data Services Private Limited|
+|8|116.80.46.251|6000|Japan|Shinjuku|InfoSphere|
+|9|122.160.175.87|8080|India|Karnāl|BHARTI|
+|10|122.160.175.87|8080|India|Karnāl|BHARTI|
+|11|34.105.252.3|3128|United Kingdom|London|Google LLC|
+|12|107.189.11.28|7443|Luxembourg|Luxembourg|FranTech Solutions|
+|13|122.144.4.226|8080|Indonesia|Bekasi|Maxindo|
+|14|180.232.127.250|3128|Philippines|Manila|Eastern Telecommunications Philippines, Inc.|
+|15|177.66.42.70|999|Brazil|Santo Cristo|Magnos A. Both e Cia Ltda|
+|16|103.233.207.34|8080|Myanmar|Yangon|Global technology|
+|17|187.190.58.152|8081|Mexico|Culiacán|TOTAL PLAY TELECOMUNICACIONES, S.A.P.I. DE C.V.|
 |18|103.84.231.155|8080|Indonesia|Bandung|STARNET|
-|19|38.41.0.116|999|Venezuela|Mérida|MDS TELECOM C.A.|
-|20|94.130.195.125|8080|Germany|Nuremberg|Hetzner Online GmbH|
+|19|37.187.109.70|10111|France|Roubaix|OVH SAS|
+|20|156.239.52.219|3128|United States|Abbeville|Ansheng Network Technology Co., Limited|
 
 
 
