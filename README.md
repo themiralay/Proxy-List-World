@@ -13,9 +13,9 @@ Click the file format that you want and copy the URL.
 
 |File|Content|Count|
 |----|-------|-----|
-|[data.txt](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.txt)|`ip_address:port` combined (seperated new line)|827|
-|[data.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.json)|`ip, port`|827|
-|[data-with-geolocation.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data-with-geolocation.json)|`ip, port, geolocation`|827|
+|[data.txt](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.txt)|`ip_address:port` combined (seperated new line)|937|
+|[data.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.json)|`ip, port`|937|
+|[data-with-geolocation.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data-with-geolocation.json)|`ip, port, geolocation`|937|
 
 ## Sources
 
@@ -39,26 +39,26 @@ Click the file format that you want and copy the URL.
 
 |#|Ip|Port|Country|City|Internet Service Provider|
 |-|--|----|-------|----|-------------------------|
-|1|198.199.86.11|3128|United States|North Bergen|DigitalOcean, LLC|
-|2|159.203.61.169|3128|Canada|Toronto|DigitalOcean, LLC|
-|3|8.219.97.248|80|Singapore|Singapore|Alibaba Cloud (Singapore) Private Limited|
-|4|103.196.156.38|8080|Indonesia|Paledang|PT Data Cyber Nusantara|
-|5|38.7.20.204|3128|Mexico|Ciudad Hidalgo|Internet Telefonia Y TV De Michoacan SA De CV|
-|6|182.52.113.101|80|Thailand|Bangkok|TOT Public Company Limited|
-|7|45.198.11.164|9191|Indonesia|Colomadu|PT Jaringan Lintas Artha|
-|8|187.251.224.167|80|Mexico|San José de Durán|TOTAL PLAY TELECOMUNICACIONES, S.A.P.I. DE C.V.|
-|9|37.187.109.70|10111|France|Roubaix|OVH SAS|
-|10|223.205.177.16|8080|Thailand|Pak Kret|TRIPLETNET|
-|11|194.224.186.253|8000|Spain|Terrassa|TDENET (Red de servicios IP)|
-|12|200.236.76.219|999|Mexico|Carichí|Alestra, S. de R.L. de C.V.|
-|13|187.188.133.47|999|Mexico|Benito Juarez|TOTAL PLAY TELECOMUNICACIONES, S.A.P.I. DE C.V.|
-|14|1.10.248.249|80|Thailand|Bangkok|TOT Public Company Limited|
-|15|102.244.78.61|8082|Cameroon|Garoua|Orange CAM INTERNET|
-|16|202.51.121.59|80|Indonesia|South Tangerang|PT iForte Global Internet|
-|17|36.64.193.226|8080|Indonesia|West Bandung Regency|PT. Telekomunikasi Indonesia|
-|18|180.194.19.96|8080|Philippines|Dipolog City|Philippine Long Distance Telephone Co.|
-|19|187.245.214.246|999|Mexico|Las Margaritas|Mega Cable, S.A. de C.V.|
-|20|1.20.101.33|80|Thailand|Phibun Mangsahan|TOT Public Company Limited|
+|1|107.6.73.190|3128|United States|Santa Clara|Internap Holding LLC|
+|2|107.6.73.194|3128|United States|Santa Clara|Internap Holding LLC|
+|3|107.6.73.191|3128|United States|Santa Clara|Internap Holding LLC|
+|4|198.199.86.11|3128|United States|North Bergen|DigitalOcean, LLC|
+|5|159.203.61.169|3128|Canada|Toronto|DigitalOcean, LLC|
+|6|180.190.24.163|9999|Philippines|Marikina City|Globe Telecom|
+|7|49.149.119.191|8081|Philippines|Malaybalay|Philippine Long Distance Telephone Co.|
+|8|103.112.163.131|8080|Indonesia|Jakarta|24AS|
+|9|112.211.134.23|3128|Philippines|Taguig|Philippine Long Distance Telephone Co.|
+|10|36.91.220.132|8080|Indonesia|Bandung|PT. Telekomunikasi Indonesia|
+|11|112.203.209.179|8082|Philippines|Quezon City|Philippine Long Distance Telephone Co.|
+|12|49.147.64.68|8082|Philippines|Santa Rosa|Philippine Long Distance Telephone Co.|
+|13|102.244.78.61|8082|Cameroon|Garoua|Orange CAM INTERNET|
+|14|217.154.195.87|8888|Germany|Berlin|IONOS SE|
+|15|118.179.179.110|8080|Bangladesh|Dhaka|AmberIT Limited|
+|16|45.198.8.118|8080|Indonesia|Siwa|PT Citra Celebas Multimedia|
+|17|41.90.103.85|8080|Kenya|Nairobi|Safaricom Limited|
+|18|46.221.37.159|8080|Turkey|Beyoğlu|Borusan Telekom|
+|19|38.19.42.177|999|Colombia|Bucaramanga|Super Redes S.A.S|
+|20|191.44.71.208|8080|The Netherlands|Amsterdam|High Speed For Internet Services L.L.C|
 
 
 
