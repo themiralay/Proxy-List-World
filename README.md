@@ -13,9 +13,9 @@ Click the file format that you want and copy the URL.
 
 |File|Content|Count|
 |----|-------|-----|
-|[data.txt](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.txt)|`ip_address:port` combined (seperated new line)|364|
-|[data.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.json)|`ip, port`|364|
-|[data-with-geolocation.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data-with-geolocation.json)|`ip, port, geolocation`|364|
+|[data.txt](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.txt)|`ip_address:port` combined (seperated new line)|416|
+|[data.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.json)|`ip, port`|416|
+|[data-with-geolocation.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data-with-geolocation.json)|`ip, port, geolocation`|416|
 
 ## Sources
 
@@ -41,24 +41,24 @@ Click the file format that you want and copy the URL.
 |-|--|----|-------|----|-------------------------|
 |1|198.199.86.11|3128|United States|North Bergen|DigitalOcean, LLC|
 |2|159.203.61.169|3128|Canada|Toronto|DigitalOcean, LLC|
-|3|20.98.234.24|8080|United States|Boydton|Microsoft Corporation|
-|4|116.80.49.152|6000|Japan|Shinjuku|InfoSphere|
-|5|121.241.64.115|8080|India|Budhāna|Tata Communications Limited|
+|3|116.80.49.152|6000|Japan|Shinjuku|InfoSphere|
+|4|160.25.35.204|8181|Indonesia|Pandeglang|PT AURORA SENTRAL INFORMATIKA|
+|5|20.98.234.24|8080|United States|Boydton|Microsoft Corporation|
 |6|65.109.189.103|443|Finland|Helsinki|Hetzner Online GmbH|
-|7|101.96.96.241|8080|Vietnam|Hanoi|NetNam Corporation|
-|8|68.183.60.51|3129|United States|Clifton|DigitalOcean, LLC|
-|9|180.180.156.53|80|Thailand|Khwaeng Thung Song Hong|TOT Public Company Limited|
-|10|103.234.19.238|8080|Indonesia|Bandung|PT Widjaja Piranti Teknologi|
-|11|45.198.10.194|9191|Indonesia|Karawang|PT Jaringan Lintas Artha|
-|12|43.251.215.2|8080|India|New Delhi|World Phone Infrastructure services private ltd|
-|13|213.169.33.12|8001|Bulgaria|Sofia|A1 Bulgaria EAD|
-|14|187.249.112.147|999|Mexico|Oaxaca City|Transtelco Inc|
-|15|38.156.23.225|999|Dominican Republic|Santo Domingo Este|Visnetwork SRL|
-|16|151.242.116.35|8080|Singapore|Singapore|PT Perwira Media Solusi|
-|17|180.191.136.92|8082|Philippines|Cebu City|Globe Telecom|
-|18|111.95.160.233|8080|Indonesia|South Tangerang|Linknet-Fastnet ASN|
-|19|206.135.47.106|999|Mexico|Los Ramírez|GTT Americas|
-|20|175.100.37.92|8080|Cambodia|Phnom Penh|VIETTEL (CAMBODIA) PTE., LTD|
+|7|102.244.78.61|8083|Cameroon|Garoua|Orange CAM INTERNET|
+|8|102.244.78.61|8083|Cameroon|Garoua|Orange CAM INTERNET|
+|9|203.201.190.41|8080|Indonesia|Tulang Bawang Regency|PT WIRA HASTA JITU|
+|10|113.53.29.142|80|Thailand|Khwaeng Thung Song Hong|TOT Public Company Limited|
+|11|180.180.156.111|80|Thailand|Khwaeng Thung Song Hong|TOT Public Company Limited|
+|12|154.18.255.118|1111|Indonesia|Karawang|PT Media Solusi Sukses|
+|13|179.1.182.22|999|Colombia|Aipe|Internexa S.a. E.S.P|
+|14|193.33.157.195|8080|Syria|Aleppo|High Speed For Internet Services L.L.C|
+|15|121.241.64.115|8080|India|Budhāna|Tata Communications Limited|
+|16|103.226.26.225|8080|Myanmar|Hmaw Bi|FIND SOLUTION AND SERVICES CO., LTD.|
+|17|116.80.43.197|6000|Japan|Shinjuku|InfoSphere|
+|18|206.135.47.106|999|Mexico|Los Ramírez|GTT Americas|
+|19|116.80.45.139|6000|Japan|Shinjuku|InfoSphere|
+|20|116.80.49.185|6000|Japan|Shinjuku|InfoSphere|
 
 
 
