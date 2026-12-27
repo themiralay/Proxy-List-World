@@ -13,9 +13,9 @@ Click the file format that you want and copy the URL.
 
 |File|Content|Count|
 |----|-------|-----|
-|[data.txt](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.txt)|`ip_address:port` combined (seperated new line)|436|
-|[data.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.json)|`ip, port`|436|
-|[data-with-geolocation.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data-with-geolocation.json)|`ip, port, geolocation`|436|
+|[data.txt](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.txt)|`ip_address:port` combined (seperated new line)|300|
+|[data.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.json)|`ip, port`|300|
+|[data-with-geolocation.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data-with-geolocation.json)|`ip, port, geolocation`|300|
 
 ## Sources
 
@@ -39,26 +39,26 @@ Click the file format that you want and copy the URL.
 
 |#|Ip|Port|Country|City|Internet Service Provider|
 |-|--|----|-------|----|-------------------------|
-|1|198.199.86.11|3128|United States|North Bergen|DigitalOcean, LLC|
-|2|159.203.61.169|3128|Canada|Toronto|DigitalOcean, LLC|
-|3|103.193.144.41|8080|Indonesia|Batam|PT Lintas Jaringan Nusantara|
-|4|110.92.72.204|8081|Indonesia|Bojonegoro|NEXIS|
-|5|103.82.20.76|8080|Vietnam|Dich Vong|INETACADEMY|
-|6|134.209.92.170|2244|The Netherlands|Amsterdam|DigitalOcean, LLC|
-|7|77.240.102.149|800|Czechia|Prague|Druzstvo EUROSIGNAL|
-|8|122.160.175.87|8080|India|Karnāl|BHARTI|
-|9|110.227.211.253|8080|India|Mumbai|Bharti Airtel Limited|
-|10|206.135.47.108|999|Mexico|Los Ramírez|GTT Americas|
-|11|190.239.205.220|999|Peru|Trujillo|Telefonica del Peru|
-|12|89.251.21.165|8080|Turkey|Kilis|High Speed For Internet Services L.L.C|
-|13|177.234.217.85|999|Ecuador|Quito|Ufinet Panama S.A.|
-|14|182.95.139.58|8080|India|Durg|Bharti Airtel Limited|
-|15|182.95.139.59|8080|India|Durg|Bharti Airtel Limited|
-|16|103.251.153.75|8282|Indonesia|Ponorogo|APEXNET|
-|17|77.240.102.149|800|Czechia|Prague|Druzstvo EUROSIGNAL|
-|18|1.10.185.111|443|Thailand|Bangkok|TOT Public Company Limited|
-|19|179.1.203.98|999|Colombia|Bogotá|Internexa S.a. E.S.P|
-|20|193.43.140.146|8080|Syria|Zākīyah|Syrian Telecom|
+|1|116.80.49.185|6000|Japan|Shinjuku|InfoSphere|
+|2|198.199.86.11|3128|United States|North Bergen|DigitalOcean, LLC|
+|3|159.203.61.169|3128|Canada|Toronto|DigitalOcean, LLC|
+|4|122.160.175.87|8080|India|Karnāl|BHARTI|
+|5|110.227.211.253|8080|India|Mumbai|Bharti Airtel Limited|
+|6|182.95.139.58|8080|India|Durg|Bharti Airtel Limited|
+|7|90.38.232.85|8118|France|Saint-Etienne|Orange|
+|8|38.210.160.159|8080|Costa Rica|San José|Comunicaciones Metropolitanas METROCOM, S.A.|
+|9|102.244.78.61|8082|Cameroon|Garoua|Orange CAM INTERNET|
+|10|103.55.252.43|8080|Indonesia|Surabaya|PT Arjuna Lancar Teknologi|
+|11|102.244.78.61|8082|Cameroon|Garoua|Orange CAM INTERNET|
+|12|38.49.142.174|999|Mexico|Rincón de Centeno|IENTC S de RL de CV|
+|13|121.241.64.115|8080|India|Budhāna|Tata Communications Limited|
+|14|38.226.243.61|8080|Indonesia|Cikampek|PT Putra Garsel Interkoneksi|
+|15|103.175.202.165|8090|Indonesia|Batulicin|PT Ameera Mega Buana|
+|16|103.227.187.19|6090|Indonesia|Wirodayan|PT Master Star Network|
+|17|95.214.123.107|8080|Hungary|Kecskemét|Deltakon Kft.|
+|18|103.193.144.81|8080|Indonesia|Batam|PT Lintas Jaringan Nusantara|
+|19|61.19.30.194|8188|Thailand|Khlong San|Data Comm. Dept. National Telecom Public Company Limited|
+|20|115.178.55.221|8080|Indonesia|Lembang|NOC SIMAYA|
 
 
 
