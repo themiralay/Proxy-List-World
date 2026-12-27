@@ -13,9 +13,9 @@ Click the file format that you want and copy the URL.
 
 |File|Content|Count|
 |----|-------|-----|
-|[data.txt](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.txt)|`ip_address:port` combined (seperated new line)|359|
-|[data.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.json)|`ip, port`|359|
-|[data-with-geolocation.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data-with-geolocation.json)|`ip, port, geolocation`|359|
+|[data.txt](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.txt)|`ip_address:port` combined (seperated new line)|344|
+|[data.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.json)|`ip, port`|344|
+|[data-with-geolocation.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data-with-geolocation.json)|`ip, port, geolocation`|344|
 
 ## Sources
 
@@ -41,24 +41,24 @@ Click the file format that you want and copy the URL.
 |-|--|----|-------|----|-------------------------|
 |1|198.199.86.11|3128|United States|North Bergen|DigitalOcean, LLC|
 |2|159.203.61.169|3128|Canada|Toronto|DigitalOcean, LLC|
-|3|36.64.54.98|8080|Indonesia|Tangerang|PT. Telekomunikasi Indonesia|
-|4|138.252.253.3|8080|Indonesia|Kandangan|PT Adhifa Nasha Saqeena|
-|5|20.98.234.24|8080|United States|Boydton|Microsoft Corporation|
-|6|103.82.20.76|8080|Vietnam|Dich Vong|INETACADEMY|
-|7|36.93.92.250|8080|Indonesia|West Jakarta|Telekomunikasi Indonesia|
-|8|209.97.204.2|8080|Canada|Kelowna|Hut 8 Mining Corp.|
-|9|110.227.211.253|8080|India|Mumbai|Bharti Airtel Limited|
-|10|49.145.48.165|8080|Philippines|Mandaue City|Philippine Long Distance Telephone Co.|
-|11|102.244.78.61|8082|Cameroon|Garoua|Orange CAM INTERNET|
+|3|20.98.234.24|8080|United States|Boydton|Microsoft Corporation|
+|4|103.172.70.153|9191|Indonesia|Surakarta|AZNET|
+|5|121.241.64.115|8080|India|Budhāna|Tata Communications Limited|
+|6|38.41.0.60|11201|Venezuela|Caracas|MDS TELECOM C.A.|
+|7|110.227.211.253|8080|India|Mumbai|Bharti Airtel Limited|
+|8|111.119.162.248|10906|Pakistan|Tando Adam|Connect Communication|
+|9|190.60.62.149|999|Colombia|Galeras|Ufinet Panama S.A.|
+|10|180.148.25.46|8181|Indonesia|Ngamprah|PT GIGA NETWORK INDONESIA|
+|11|115.178.55.221|8080|Indonesia|Lembang|NOC SIMAYA|
 |12|102.244.78.61|8082|Cameroon|Garoua|Orange CAM INTERNET|
-|13|206.135.47.109|999|Mexico|Los Ramírez|GTT Americas|
-|14|23.185.192.66|8181|United States|Frankfort|Swayzee Telephone Company, Inc.|
-|15|103.106.112.166|1234|Indonesia|Labuhanmaringgai|SMSNET|
-|16|190.60.62.149|999|Colombia|Galeras|Ufinet Panama S.A.|
-|17|113.46.227.104|2388|China|Guangzhou|Huawei Cloud Service data center|
-|18|180.191.101.69|5050|Philippines|Makati City|Globe Telecom|
-|19|38.103.250.107|8080|Indonesia|Kudus|PT Erajaya Telco Indonesia / Eratel /Eratelindo|
-|20|38.19.106.44|999|Mexico|Progreso de Obregón|Hulux Telecomunicaciones|
+|13|103.106.112.166|1234|Indonesia|Labuhanmaringgai|SMSNET|
+|14|38.19.106.44|999|Mexico|Progreso de Obregón|Hulux Telecomunicaciones|
+|15|89.251.21.35|8080|Turkey|Kilis|High Speed For Internet Services L.L.C|
+|16|122.160.175.87|8080|India|Karnāl|BHARTI|
+|17|38.58.126.25|8080|Indonesia|Denpasar|PT Lintas Jaringan Nusantara|
+|18|103.186.168.162|8080|Indonesia|Jakarta|PT Solnet Indonesia|
+|19|157.15.139.55|8090|Indonesia|Purworejo|PT Ring Media Nusantara|
+|20|154.27.196.4|999|Mexico|Ciudad de Villa de Álvarez|Cogent Communications|
 
 
 
