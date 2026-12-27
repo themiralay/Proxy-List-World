@@ -13,9 +13,9 @@ Click the file format that you want and copy the URL.
 
 |File|Content|Count|
 |----|-------|-----|
-|[data.txt](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.txt)|`ip_address:port` combined (seperated new line)|427|
-|[data.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.json)|`ip, port`|427|
-|[data-with-geolocation.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data-with-geolocation.json)|`ip, port, geolocation`|427|
+|[data.txt](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.txt)|`ip_address:port` combined (seperated new line)|384|
+|[data.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.json)|`ip, port`|384|
+|[data-with-geolocation.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data-with-geolocation.json)|`ip, port, geolocation`|384|
 
 ## Sources
 
@@ -45,20 +45,20 @@ Click the file format that you want and copy the URL.
 |4|43.163.120.207|8888|Singapore|Singapore|Shenzhen Tencent Computer Systems Company Limited|
 |5|116.80.49.185|6000|Japan|Shinjuku|InfoSphere|
 |6|20.98.234.24|8080|United States|Boydton|Microsoft Corporation|
-|7|121.241.64.115|8080|India|Budhāna|Tata Communications Limited|
-|8|116.80.49.152|6000|Japan|Shinjuku|InfoSphere|
-|9|134.209.92.170|2244|The Netherlands|Amsterdam|DigitalOcean, LLC|
-|10|165.22.99.36|8005|Singapore|Singapore|DigitalOcean, LLC|
-|11|38.196.221.146|999|Dominican Republic|Boca Chica|Cogent Communications|
-|12|102.244.78.61|8083|Cameroon|Garoua|Orange CAM INTERNET|
-|13|74.50.211.62|8080|Myanmar|Kalemyo|Nine Communications Company Limited|
-|14|45.15.10.174|3128|Hong Kong|Ha Kwai Chung|HK Kwaifong Group Limited|
-|15|113.53.29.212|80|Thailand|Khwaeng Thung Song Hong|TOT Public Company Limited|
-|16|27.75.193.247|3128|Vietnam|Ho Chi Minh City|Newass2011xDSLHN|
-|17|124.106.107.229|3128|Philippines|Mandaluyong|Philippine Long Distance Telephone Co.|
-|18|45.79.92.14|8080|United States|Fremont|Akamai Technologies, Inc.|
-|19|165.101.222.42|8080|Bangladesh|Rajshahi|S.S.R.B Internet Service|
-|20|210.8.69.106|808|Australia|Forest Lodge|AAPT Limited|
+|7|41.139.202.195|8090|Kenya|Nairobi|Safaricom Limited|
+|8|134.209.92.170|2244|The Netherlands|Amsterdam|DigitalOcean, LLC|
+|9|116.80.49.152|6000|Japan|Shinjuku|InfoSphere|
+|10|27.75.193.247|3128|Vietnam|Ho Chi Minh City|Newass2011xDSLHN|
+|11|38.58.117.201|8080|Indonesia|Batam|PT Lintas Jaringan Nusantara|
+|12|38.19.106.44|999|Mexico|Progreso de Obregón|Hulux Telecomunicaciones|
+|13|121.241.64.115|8080|India|Budhāna|Tata Communications Limited|
+|14|102.0.44.32|8080|Kenya|Nairobi|Airtel KE Mobile & Fixed Internet|
+|15|103.132.187.30|8080|Bangladesh|Naogaon|Skyinfo Online|
+|16|210.8.69.106|808|Australia|Forest Lodge|AAPT Limited|
+|17|116.80.49.77|6000|Japan|Shinjuku|InfoSphere|
+|18|206.135.80.78|999|Mexico|Santa Catarina Villanueva|GTT Americas|
+|19|122.160.175.87|8080|India|Karnāl|BHARTI|
+|20|182.16.171.42|43188|Indonesia|Jakarta|PT iForte Global Internet|
 
 
 
