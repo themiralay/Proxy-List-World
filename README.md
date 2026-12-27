@@ -13,9 +13,9 @@ Click the file format that you want and copy the URL.
 
 |File|Content|Count|
 |----|-------|-----|
-|[data.txt](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.txt)|`ip_address:port` combined (seperated new line)|440|
-|[data.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.json)|`ip, port`|440|
-|[data-with-geolocation.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data-with-geolocation.json)|`ip, port, geolocation`|440|
+|[data.txt](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.txt)|`ip_address:port` combined (seperated new line)|353|
+|[data.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.json)|`ip, port`|353|
+|[data-with-geolocation.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data-with-geolocation.json)|`ip, port, geolocation`|353|
 
 ## Sources
 
@@ -41,24 +41,24 @@ Click the file format that you want and copy the URL.
 |-|--|----|-------|----|-------------------------|
 |1|159.203.61.169|3128|Canada|Toronto|DigitalOcean, LLC|
 |2|198.199.86.11|3128|United States|North Bergen|DigitalOcean, LLC|
-|3|43.160.246.6|8888|Singapore|Singapore|Shenzhen Tencent Computer Systems Company Limited|
-|4|20.98.234.24|8080|United States|Boydton|Microsoft Corporation|
-|5|110.227.211.253|8080|India|Mumbai|Bharti Airtel Limited|
-|6|116.80.49.185|6000|Japan|Shinjuku|InfoSphere|
+|3|116.80.49.185|6000|Japan|Shinjuku|InfoSphere|
+|4|110.227.211.253|8080|India|Mumbai|Bharti Airtel Limited|
+|5|20.98.234.24|8080|United States|Boydton|Microsoft Corporation|
+|6|43.160.246.6|8888|Singapore|Singapore|Shenzhen Tencent Computer Systems Company Limited|
 |7|20.98.234.24|8080|United States|Boydton|Microsoft Corporation|
-|8|38.58.117.201|8080|Indonesia|Batam|PT Lintas Jaringan Nusantara|
-|9|110.227.211.253|8080|India|Mumbai|Bharti Airtel Limited|
-|10|216.49.115.7|8080|United States|Huntingburg|Perry-Spencer Communications, Inc.|
-|11|49.48.105.117|8080|Thailand|Nakhon Ratchasima|Advanced Wireless Network Company Limited|
-|12|94.130.195.125|8080|Germany|Nuremberg|Hetzner Online GmbH|
-|13|103.112.163.131|8080|Indonesia|Jakarta|24AS|
+|8|110.227.211.253|8080|India|Mumbai|Bharti Airtel Limited|
+|9|154.26.238.45|80|United States|Rancho Cucamonga|Starcloud Global Pte. LTD|
+|10|94.130.195.125|8080|Germany|Nuremberg|Hetzner Online GmbH|
+|11|102.244.78.61|8082|Cameroon|Garoua|Orange CAM INTERNET|
+|12|206.135.47.110|999|Mexico|Los Ramírez|GTT Americas|
+|13|102.244.78.61|8082|Cameroon|Garoua|Orange CAM INTERNET|
 |14|102.244.78.61|8082|Cameroon|Garoua|Orange CAM INTERNET|
-|15|119.17.211.204|8080|Vietnam|Hanoi|Netnam Corporation|
-|16|102.244.78.61|8082|Cameroon|Garoua|Orange CAM INTERNET|
-|17|36.64.241.218|8080|Indonesia|Jakarta|PT. Telekomunikasi Indonesia|
-|18|180.190.24.163|9999|Philippines|Marikina City|Globe Telecom|
-|19|102.244.78.61|8082|Cameroon|Garoua|Orange CAM INTERNET|
-|20|175.106.15.186|8989|Indonesia|Jakarta|Quantum Dist Cyber|
+|15|103.112.163.131|8080|Indonesia|Jakarta|24AS|
+|16|38.226.243.109|8080|Indonesia|Cikampek|PT Putra Garsel Interkoneksi|
+|17|85.237.39.139|8080|Russia|Kuznetsk|PJSC Rostelecom|
+|18|171.5.20.30|8080|Thailand|Phuket|Advanced Wireless Network Company Limited|
+|19|65.109.189.103|443|Finland|Helsinki|Hetzner Online GmbH|
+|20|122.3.87.41|8080|Philippines|Tarlac City|Philippine Long Distance Telephone Co.|
 
 
 
