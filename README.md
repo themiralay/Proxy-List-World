@@ -13,9 +13,9 @@ Click the file format that you want and copy the URL.
 
 |File|Content|Count|
 |----|-------|-----|
-|[data.txt](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.txt)|`ip_address:port` combined (seperated new line)|120|
-|[data.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.json)|`ip, port`|120|
-|[data-with-geolocation.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data-with-geolocation.json)|`ip, port, geolocation`|120|
+|[data.txt](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.txt)|`ip_address:port` combined (seperated new line)|134|
+|[data.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.json)|`ip, port`|134|
+|[data-with-geolocation.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data-with-geolocation.json)|`ip, port, geolocation`|134|
 
 ## Sources
 
@@ -39,26 +39,26 @@ Click the file format that you want and copy the URL.
 
 |#|Ip|Port|Country|City|Internet Service Provider|
 |-|--|----|-------|----|-------------------------|
-|1|198.199.86.11|3128|United States|North Bergen|DigitalOcean, LLC|
-|2|159.203.61.169|3128|Canada|Toronto|DigitalOcean, LLC|
-|3|20.98.234.24|8080|United States|Boydton|Microsoft Corporation|
-|4|110.227.211.253|8080|India|Mumbai|Bharti Airtel Limited|
-|5|121.241.64.115|8080|India|Budhāna|Tata Communications Limited|
-|6|102.244.78.61|8082|Cameroon|Garoua|Orange CAM INTERNET|
-|7|102.244.78.61|8082|Cameroon|Garoua|Orange CAM INTERNET|
-|8|102.244.78.61|8082|Cameroon|Garoua|Orange CAM INTERNET|
-|9|103.165.126.65|8080|Indonesia|East Jakarta|PT iForte Global Internet|
-|10|116.80.49.76|6000|Japan|Shinjuku|InfoSphere|
-|11|116.80.48.76|6000|Japan|Shinjuku|InfoSphere|
-|12|116.80.49.152|6000|Japan|Shinjuku|InfoSphere|
-|13|143.255.87.206|999|Venezuela|Mérida|Viginet C.A|
-|14|210.8.69.106|808|Australia|Forest Lodge|AAPT Limited|
-|15|122.160.175.87|8080|India|Karnāl|BHARTI|
-|16|38.76.251.115|999|Dominican Republic|Santo Domingo Oeste|Cogent Communications|
-|17|103.82.20.76|8080|Vietnam|Dich Vong|INETACADEMY|
-|18|124.107.143.118|8082|Philippines|Manila|Philippine Long Distance Telephone Co.|
-|19|102.244.78.61|8082|Cameroon|Garoua|Orange CAM INTERNET|
-|20|38.226.243.219|8080|Indonesia|Cikampek|PT Putra Garsel Interkoneksi|
+|1|159.203.61.169|3128|Canada|Toronto|DigitalOcean, LLC|
+|2|198.199.86.11|3128|United States|North Bergen|DigitalOcean, LLC|
+|3|165.154.162.73|8888|United States|Los Angeles|UCLOUD INFORMATION TECHNOLOGY (HK) LIMITED|
+|4|20.98.234.24|8080|United States|Boydton|Microsoft Corporation|
+|5|110.227.211.253|8080|India|Mumbai|Bharti Airtel Limited|
+|6|8.219.97.248|80|Singapore|Singapore|Alibaba Cloud (Singapore) Private Limited|
+|7|1.20.178.200|80|Thailand|Pattaya|TOT Public Company Limited|
+|8|65.109.189.103|443|Finland|Helsinki|Hetzner Online GmbH|
+|9|102.244.78.61|8082|Cameroon|Garoua|Orange CAM INTERNET|
+|10|102.244.78.61|8082|Cameroon|Garoua|Orange CAM INTERNET|
+|11|102.244.78.61|8082|Cameroon|Garoua|Orange CAM INTERNET|
+|12|121.241.64.115|8080|India|Budhāna|Tata Communications Limited|
+|13|103.102.13.93|1111|Indonesia|Legok|FISNET|
+|14|177.234.217.45|999|Ecuador|Quito|Ufinet Panama S.A.|
+|15|202.137.117.211|8080|Philippines|Cagayan de Oro|DC Tech Micro Services Inc.|
+|16|116.80.49.76|6000|Japan|Shinjuku|InfoSphere|
+|17|116.80.48.76|6000|Japan|Shinjuku|InfoSphere|
+|18|116.80.49.152|6000|Japan|Shinjuku|InfoSphere|
+|19|122.160.175.87|8080|India|Karnāl|BHARTI|
+|20|186.97.192.59|999|Colombia|Medellín|EPM Telecomunicaciones S.A. E.S.P.|
 
 
 
