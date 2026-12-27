@@ -4,7 +4,7 @@
 It is a lightweight project that, every 10 minutes, scrapes lots of free-proxy sites, validates if it works, and serves a clean proxy list.
 
 
-> Scraper found **4569** proxies at the latest update. Usable proxies are below.
+> Scraper found **4563** proxies at the latest update. Usable proxies are below.
 
 ## Usage
 
@@ -13,9 +13,9 @@ Click the file format that you want and copy the URL.
 
 |File|Content|Count|
 |----|-------|-----|
-|[data.txt](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.txt)|`ip_address:port` combined (seperated new line)|384|
-|[data.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.json)|`ip, port`|384|
-|[data-with-geolocation.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data-with-geolocation.json)|`ip, port, geolocation`|384|
+|[data.txt](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.txt)|`ip_address:port` combined (seperated new line)|354|
+|[data.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.json)|`ip, port`|354|
+|[data-with-geolocation.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data-with-geolocation.json)|`ip, port, geolocation`|354|
 
 ## Sources
 
@@ -29,7 +29,7 @@ Click the file format that you want and copy the URL.
 |[vpnoverview.com](https://vpnoverview.com/privacy/anonymous-browsing/free-proxy-servers)|0|🚫|
 |[proxyscan.io](https://www.proxyscan.io)|0|🚫|
 |[proxylist.geonode.com](https://proxylist.geonode.com/api/proxy-list?limit=300&page=1&sort_by=lastChecked&sort_type=desc&protocols=http,https)|300|✅|
-|[proxyscrape.com](https://api.proxyscrape.com/v2/?request=displayproxies&protocol=http&timeout=10000&country=all&ssl=all&anonymity=all)|788|✅|
+|[proxyscrape.com](https://api.proxyscrape.com/v2/?request=displayproxies&protocol=http&timeout=10000&country=all&ssl=all&anonymity=all)|782|✅|
 |[github.com/clarketm/proxy-list](https://raw.githubusercontent.com/clarketm/proxy-list/master/proxy-list-raw.txt)|400|✅|
 |[github.com/monosans/proxy-list](https://raw.githubusercontent.com/monosans/proxy-list/main/proxies/http.txt)|1360|✅|
 |[github.com/TheSpeedX/PROXY-List](https://raw.githubusercontent.com/TheSpeedX/PROXY-List/master/http.txt)|1695|✅|
@@ -39,26 +39,26 @@ Click the file format that you want and copy the URL.
 
 |#|Ip|Port|Country|City|Internet Service Provider|
 |-|--|----|-------|----|-------------------------|
-|1|116.80.45.139|6000|Japan|Shinjuku|InfoSphere|
+|1|116.80.48.76|6000|Japan|Shinjuku|InfoSphere|
 |2|198.199.86.11|3128|United States|North Bergen|DigitalOcean, LLC|
 |3|159.203.61.169|3128|Canada|Toronto|DigitalOcean, LLC|
-|4|43.163.120.207|8888|Singapore|Singapore|Shenzhen Tencent Computer Systems Company Limited|
-|5|116.80.49.185|6000|Japan|Shinjuku|InfoSphere|
-|6|20.98.234.24|8080|United States|Boydton|Microsoft Corporation|
-|7|41.139.202.195|8090|Kenya|Nairobi|Safaricom Limited|
-|8|134.209.92.170|2244|The Netherlands|Amsterdam|DigitalOcean, LLC|
-|9|116.80.49.152|6000|Japan|Shinjuku|InfoSphere|
-|10|27.75.193.247|3128|Vietnam|Ho Chi Minh City|Newass2011xDSLHN|
-|11|38.58.117.201|8080|Indonesia|Batam|PT Lintas Jaringan Nusantara|
-|12|38.19.106.44|999|Mexico|Progreso de Obregón|Hulux Telecomunicaciones|
-|13|121.241.64.115|8080|India|Budhāna|Tata Communications Limited|
-|14|102.0.44.32|8080|Kenya|Nairobi|Airtel KE Mobile & Fixed Internet|
-|15|103.132.187.30|8080|Bangladesh|Naogaon|Skyinfo Online|
-|16|210.8.69.106|808|Australia|Forest Lodge|AAPT Limited|
-|17|116.80.49.77|6000|Japan|Shinjuku|InfoSphere|
-|18|206.135.80.78|999|Mexico|Santa Catarina Villanueva|GTT Americas|
-|19|122.160.175.87|8080|India|Karnāl|BHARTI|
-|20|182.16.171.42|43188|Indonesia|Jakarta|PT iForte Global Internet|
+|4|103.172.71.165|9191|Indonesia|Colomadu|AZNET|
+|5|122.160.175.87|8080|India|Karnāl|BHARTI|
+|6|58.254.153.146|17981|China|Guangzhou|CNC Group CHINA169 Guangdong Province Network|
+|7|102.244.78.61|8083|Cameroon|Garoua|Orange CAM INTERNET|
+|8|103.213.129.96|8080|Indonesia|Jakarta|PT. MNC Kabel Mediacom|
+|9|186.101.49.211|8080|Ecuador|Guayaquil|Telconet S.A|
+|10|157.10.19.31|8080|Indonesia|Ponorogo|SKYNETASIA|
+|11|186.125.218.150|999|Argentina|Seclantás|CARDOZO JAVIER ALEJANDRO (KILLA INTERNET)|
+|12|144.48.84.92|8082|Bangladesh|Bājitpur|Jhongkar IT|
+|13|116.80.43.197|6000|Japan|Shinjuku|InfoSphere|
+|14|103.134.222.189|8080|Indonesia|Boyolali|PT GLOBAL MEDIA PRATAMA SOLUSINDO|
+|15|74.50.211.62|8080|Myanmar|Kalemyo|Nine Communications Company Limited|
+|16|45.230.170.30|999|Venezuela|Caracas|Soluciones DCN Network C.A|
+|17|116.80.45.139|6000|Japan|Shinjuku|InfoSphere|
+|18|116.80.46.251|6000|Japan|Shinjuku|InfoSphere|
+|19|38.211.24.89|7777|Indonesia|Bandung|Cogent Communications|
+|20|116.80.49.77|6000|Japan|Shinjuku|InfoSphere|
 
 
 
