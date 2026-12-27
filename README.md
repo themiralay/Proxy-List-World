@@ -13,9 +13,9 @@ Click the file format that you want and copy the URL.
 
 |File|Content|Count|
 |----|-------|-----|
-|[data.txt](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.txt)|`ip_address:port` combined (seperated new line)|348|
-|[data.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.json)|`ip, port`|348|
-|[data-with-geolocation.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data-with-geolocation.json)|`ip, port, geolocation`|348|
+|[data.txt](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.txt)|`ip_address:port` combined (seperated new line)|403|
+|[data.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.json)|`ip, port`|403|
+|[data-with-geolocation.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data-with-geolocation.json)|`ip, port, geolocation`|403|
 
 ## Sources
 
@@ -42,23 +42,23 @@ Click the file format that you want and copy the URL.
 |1|159.203.61.169|3128|Canada|Toronto|DigitalOcean, LLC|
 |2|198.199.86.11|3128|United States|North Bergen|DigitalOcean, LLC|
 |3|110.227.211.253|8080|India|Mumbai|Bharti Airtel Limited|
-|4|103.227.186.254|6080|Indonesia|Banyuwangi|PT Master Star Network|
-|5|74.50.211.62|8080|Myanmar|Kalemyo|Nine Communications Company Limited|
-|6|51.210.247.160|3128|France|Strasbourg|OVH SAS|
-|7|144.79.94.50|8080|Indonesia|Selong|PT Nusa Data Koneksi|
-|8|171.5.20.30|8080|Thailand|Phuket|Advanced Wireless Network Company Limited|
-|9|203.9.195.102|9000|Philippines|Zamboanga City|Go Wiser Corporation|
-|10|102.244.78.61|8082|Cameroon|Garoua|Orange CAM INTERNET|
-|11|102.244.78.61|8082|Cameroon|Garoua|Orange CAM INTERNET|
-|12|103.196.156.38|8080|Indonesia|Paledang|PT Data Cyber Nusantara|
-|13|103.138.223.233|8080|Pakistan|Lahore|WellNetworks (Private) Limited|
-|14|103.191.165.171|8181|Indonesia|Subang|PT Sakti Wijaya Network|
-|15|122.3.87.41|8080|Philippines|Tarlac City|Philippine Long Distance Telephone Co.|
-|16|154.57.220.241|8080|Pakistan|Karachi|Trans World Enterprise Services (Private) Limited|
-|17|49.147.106.64|5050|Philippines|Bacolod City|Philippine Long Distance Telephone Co.|
-|18|101.255.120.77|8085|Indonesia|Central Jakarta|PT Remala Abadi|
-|19|38.103.250.115|8080|Indonesia|Kudus|PT Erajaya Telco Indonesia / Eratel /Eratelindo|
-|20|109.172.80.158|443|The Netherlands|Rotterdam|RACKTECH CO., LTD.|
+|4|171.5.20.30|8080|Thailand|Phuket|Advanced Wireless Network Company Limited|
+|5|175.100.103.170|1256|Cambodia|Phnom Penh|VIETTEL (CAMBODIA) PTE., LTD|
+|6|183.178.50.58|8080|Hong Kong|Kwun Tong|Hong Kong Broadband Network Limited|
+|7|181.78.195.136|999|Ecuador|Naranjito|Ufinet Panama S.A.|
+|8|109.122.240.157|8118|Iran|Tehran|Avini cultural and Art Institute|
+|9|91.203.242.66|222|Russia|Moscow|JSC Advanced Business Network|
+|10|49.149.119.191|8081|Philippines|Malaybalay|Philippine Long Distance Telephone Co.|
+|11|180.191.124.206|8081|Philippines|Cagayan de Oro|Globe Telecom|
+|12|190.119.81.43|999|Peru|Chao|America Movil Peru S.A.C.|
+|13|210.8.69.106|808|Australia|Forest Lodge|AAPT Limited|
+|14|116.80.49.77|6000|Japan|Shinjuku|InfoSphere|
+|15|116.80.49.185|6000|Japan|Shinjuku|InfoSphere|
+|16|38.76.251.115|999|Dominican Republic|Santo Domingo Oeste|Cogent Communications|
+|17|116.80.49.76|6000|Japan|Shinjuku|InfoSphere|
+|18|38.252.145.15|999|Mexico|Actopan|Cogent Communications|
+|19|20.98.234.24|8080|United States|Boydton|Microsoft Corporation|
+|20|131.222.213.80|8080|Türkiye|Istanbul|E Sim international LLC|
 
 
 
