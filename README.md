@@ -13,9 +13,9 @@ Click the file format that you want and copy the URL.
 
 |File|Content|Count|
 |----|-------|-----|
-|[data.txt](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.txt)|`ip_address:port` combined (seperated new line)|434|
-|[data.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.json)|`ip, port`|434|
-|[data-with-geolocation.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data-with-geolocation.json)|`ip, port, geolocation`|434|
+|[data.txt](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.txt)|`ip_address:port` combined (seperated new line)|474|
+|[data.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.json)|`ip, port`|474|
+|[data-with-geolocation.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data-with-geolocation.json)|`ip, port, geolocation`|474|
 
 ## Sources
 
@@ -40,25 +40,25 @@ Click the file format that you want and copy the URL.
 |#|Ip|Port|Country|City|Internet Service Provider|
 |-|--|----|-------|----|-------------------------|
 |1|116.80.49.77|6000|Japan|Shinjuku|InfoSphere|
-|2|138.84.65.187|9090|Philippines|Marilao|Globe Telecom|
-|3|116.80.49.152|6000|Japan|Shinjuku|InfoSphere|
+|2|116.80.49.152|6000|Japan|Shinjuku|InfoSphere|
+|3|116.80.49.146|6000|Japan|Shinjuku|InfoSphere|
 |4|159.203.61.169|3128|Canada|Toronto|DigitalOcean, LLC|
-|5|198.199.86.11|3128|United States|North Bergen|DigitalOcean, LLC|
+|5|116.80.46.251|6000|Japan|Shinjuku|InfoSphere|
 |6|110.227.211.253|8080|India|Mumbai|Bharti Airtel Limited|
-|7|43.163.120.207|8888|Singapore|Singapore|Shenzhen Tencent Computer Systems Company Limited|
-|8|157.15.139.13|8080|Indonesia|Purworejo|PT Ring Media Nusantara|
-|9|20.98.234.24|8080|United States|Boydton|Microsoft Corporation|
-|10|38.226.243.185|8080|Indonesia|Cikampek|PT Putra Garsel Interkoneksi|
-|11|34.105.252.3|3128|United Kingdom|London|Google LLC|
-|12|69.171.214.160|999|Mexico|Cortazar|Ipxo LLC|
-|13|116.80.46.251|6000|Japan|Shinjuku|InfoSphere|
-|14|124.243.150.41|3128|Singapore|Singapore|Huawei International Pte. LTD|
-|15|79.98.32.94|8080|Turkey|Adana|High Speed For Internet Services L.L.C|
-|16|124.158.186.254|8080|Indonesia|Jakarta|PT Jala Lintas Media|
-|17|182.53.202.218|80|Thailand|Songkhla|TOT Public Company Limited|
-|18|103.18.145.50|8080|Indonesia|Jakarta|PT. Usaha Mediantara Intranet|
-|19|121.101.133.96|8080|Indonesia|Wonosobo|PT SELARAS CITRA TERABIT|
-|20|110.34.1.178|7777|Nepal|Kathmandu|Subisu Cablenet|
+|7|198.199.86.11|3128|United States|North Bergen|DigitalOcean, LLC|
+|8|165.154.162.73|8888|United States|Los Angeles|UCLOUD INFORMATION TECHNOLOGY (HK) LIMITED|
+|9|110.227.211.253|8080|India|Mumbai|Bharti Airtel Limited|
+|10|139.255.74.124|8080|Indonesia|Jakarta|PT. LINKNET|
+|11|180.190.24.163|9999|Philippines|Marikina City|Globe Telecom|
+|12|103.139.212.87|7890|China|Beijing|China Networks Inter-Exchange|
+|13|111.119.162.248|10996|Pakistan|Tando Adam|Connect Communication|
+|14|180.191.16.9|8085|Philippines|Cabanatuan City|Globe Telecom|
+|15|2.139.41.14|3128|Spain|Madrid|RIMA (Red IP Multi Acceso)|
+|16|38.9.213.86|999|Colombia|Soledad|Cogent Communications|
+|17|46.148.234.53|8120|Russia|St Petersburg|JSC Selectel|
+|18|157.15.139.13|8080|Indonesia|Purworejo|PT Ring Media Nusantara|
+|19|103.156.114.46|8080|Indonesia|Tangerang|MYREPUBLIC|
+|20|163.227.149.137|3128|Indonesia|Palembang|PT Andalas Solusi Network|
 
 
 
