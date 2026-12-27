@@ -13,9 +13,9 @@ Click the file format that you want and copy the URL.
 
 |File|Content|Count|
 |----|-------|-----|
-|[data.txt](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.txt)|`ip_address:port` combined (seperated new line)|441|
-|[data.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.json)|`ip, port`|441|
-|[data-with-geolocation.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data-with-geolocation.json)|`ip, port, geolocation`|441|
+|[data.txt](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.txt)|`ip_address:port` combined (seperated new line)|422|
+|[data.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.json)|`ip, port`|422|
+|[data-with-geolocation.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data-with-geolocation.json)|`ip, port, geolocation`|422|
 
 ## Sources
 
@@ -41,24 +41,24 @@ Click the file format that you want and copy the URL.
 |-|--|----|-------|----|-------------------------|
 |1|116.80.46.251|6000|Japan|Shinjuku|InfoSphere|
 |2|116.80.45.139|6000|Japan|Shinjuku|InfoSphere|
-|3|198.199.86.11|3128|United States|North Bergen|DigitalOcean, LLC|
-|4|159.203.61.169|3128|Canada|Toronto|DigitalOcean, LLC|
-|5|36.67.114.94|8187|Indonesia|Bekasi|PT. Telekomunikasi Indonesia|
-|6|177.234.217.84|999|Ecuador|Quito|Ufinet Panama S.A.|
-|7|38.226.243.161|8080|Indonesia|Cikampek|PT Putra Garsel Interkoneksi|
-|8|102.244.78.61|8083|Cameroon|Garoua|Orange CAM INTERNET|
-|9|116.80.49.76|6000|Japan|Shinjuku|InfoSphere|
-|10|62.105.221.81|8080|The Netherlands|Amsterdam|Matteo Martelloni trading as DELUXHOST|
-|11|200.94.24.47|999|Mexico|Nacajuca|Alestra, S. de R.L. de C.V.|
-|12|222.127.54.16|8080|Philippines|Lahug|INNOVE|
-|13|38.51.206.73|999|Venezuela|Maracaibo|Tecnoven Services C.A|
-|14|116.80.49.77|6000|Japan|Shinjuku|InfoSphere|
-|15|179.43.96.178|8080|Peru|Arequipa|Misticom Fibra Optica S.A.C.|
-|16|163.52.149.213|8080|Indonesia|Bandung|PT Sinergi Jaringan Telekomunikasi|
-|17|110.227.211.253|8080|India|Mumbai|Bharti Airtel Limited|
-|18|148.224.12.147|999|Mexico|Uruapan|Jorge Luis Torres Fernandez|
-|19|122.160.175.87|8080|India|Karnāl|BHARTI|
-|20|171.253.94.71|2053|Vietnam|Hanoi|Viettel Corporation|
+|3|159.203.61.169|3128|Canada|Toronto|DigitalOcean, LLC|
+|4|198.199.86.11|3128|United States|North Bergen|DigitalOcean, LLC|
+|5|38.188.63.195|8080|Indonesia|Margasari|PT Nesta Indo Media|
+|6|124.107.121.65|8082|Philippines|Makati City|Philippine Long Distance Telephone Co.|
+|7|116.80.49.76|6000|Japan|Shinjuku|InfoSphere|
+|8|38.191.149.221|999|Mexico|Santa Cruz de Rosales|GRIDNED|
+|9|206.135.47.107|999|Mexico|Los Ramírez|GTT Americas|
+|10|36.85.231.211|8080|Indonesia|Bandung|PT. Telekomunikasi Indonesia|
+|11|102.244.78.61|8083|Cameroon|Garoua|Orange CAM INTERNET|
+|12|200.36.152.6|999|Venezuela|Maracaibo|NAVEGANTE NETWORK, C.A.|
+|13|77.163.47.213|3128|The Netherlands|Krimpen aan den IJssel|KPN B.V.|
+|14|212.175.50.71|8085|Turkey|Sanliurfa|Turk Telekomunikasyon Anonim Sirketi|
+|15|200.94.24.47|999|Mexico|Nacajuca|Alestra, S. de R.L. de C.V.|
+|16|206.135.47.106|999|Mexico|Los Ramírez|GTT Americas|
+|17|179.124.219.113|8080|Brazil|Espinosa|Computec Telecom Ltda|
+|18|201.4.68.243|8080|Turkey|Adana|High Speed For Internet Services L.L.C|
+|19|116.80.49.77|6000|Japan|Shinjuku|InfoSphere|
+|20|148.224.12.147|999|Mexico|Uruapan|Jorge Luis Torres Fernandez|
 
 
 
