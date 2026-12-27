@@ -13,9 +13,9 @@ Click the file format that you want and copy the URL.
 
 |File|Content|Count|
 |----|-------|-----|
-|[data.txt](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.txt)|`ip_address:port` combined (seperated new line)|173|
-|[data.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.json)|`ip, port`|173|
-|[data-with-geolocation.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data-with-geolocation.json)|`ip, port, geolocation`|173|
+|[data.txt](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.txt)|`ip_address:port` combined (seperated new line)|138|
+|[data.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.json)|`ip, port`|138|
+|[data-with-geolocation.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data-with-geolocation.json)|`ip, port, geolocation`|138|
 
 ## Sources
 
@@ -39,26 +39,26 @@ Click the file format that you want and copy the URL.
 
 |#|Ip|Port|Country|City|Internet Service Provider|
 |-|--|----|-------|----|-------------------------|
-|1|34.96.238.40|8080|Hong Kong|Hong Kong|Google LLC|
-|2|116.80.49.76|6000|Japan|Shinjuku|InfoSphere|
-|3|116.80.43.197|6000|Japan|Shinjuku|InfoSphere|
-|4|198.199.86.11|3128|United States|North Bergen|DigitalOcean, LLC|
-|5|159.203.61.169|3128|Canada|Toronto|DigitalOcean, LLC|
-|6|116.80.45.139|6000|Japan|Shinjuku|InfoSphere|
-|7|20.98.234.24|8080|United States|Boydton|Microsoft Corporation|
-|8|122.160.175.87|8080|India|Karnāl|BHARTI|
-|9|110.227.211.253|8080|India|Mumbai|Bharti Airtel Limited|
-|10|51.79.177.155|1082|Singapore|Singapore|OVH SAS|
-|11|103.88.90.30|8080|Indonesia|Malang|PT Paket Switch Bersama|
-|12|102.244.78.61|8086|Cameroon|Garoua|Orange CAM INTERNET|
-|13|102.244.78.61|8086|Cameroon|Garoua|Orange CAM INTERNET|
-|14|102.244.78.61|8086|Cameroon|Garoua|Orange CAM INTERNET|
-|15|74.50.211.62|8080|Myanmar|Kalemyo|Nine Communications Company Limited|
-|16|175.100.103.170|1256|Cambodia|Phnom Penh|VIETTEL (CAMBODIA) PTE., LTD|
-|17|210.8.69.106|808|Australia|Forest Lodge|AAPT Limited|
-|18|8.219.97.248|80|Singapore|Singapore|Alibaba Cloud (Singapore) Private Limited|
-|19|1.20.178.221|80|Thailand|Pattaya|TOT Public Company Limited|
-|20|116.80.49.77|6000|Japan|Shinjuku|InfoSphere|
+|1|116.80.49.77|6000|Japan|Shinjuku|InfoSphere|
+|2|198.199.86.11|3128|United States|North Bergen|DigitalOcean, LLC|
+|3|159.203.61.169|3128|Canada|Toronto|DigitalOcean, LLC|
+|4|20.98.234.24|8080|United States|Boydton|Microsoft Corporation|
+|5|122.160.175.87|8080|India|Karnāl|BHARTI|
+|6|121.241.64.115|8080|India|Budhāna|Tata Communications Limited|
+|7|102.244.78.61|8082|Cameroon|Garoua|Orange CAM INTERNET|
+|8|102.244.78.61|8082|Cameroon|Garoua|Orange CAM INTERNET|
+|9|177.234.217.235|999|Ecuador|Quito|Ufinet Panama S.A.|
+|10|157.100.63.247|999|Ecuador|Quito|Ufinet Panama S.A.|
+|11|8.219.97.248|80|Singapore|Singapore|Alibaba Cloud (Singapore) Private Limited|
+|12|116.80.46.251|6000|Japan|Shinjuku|InfoSphere|
+|13|203.9.195.102|9000|Philippines|Zamboanga City|Go Wiser Corporation|
+|14|116.80.43.203|6000|Japan|Shinjuku|InfoSphere|
+|15|116.80.49.146|6000|Japan|Shinjuku|InfoSphere|
+|16|116.80.48.76|6000|Japan|Shinjuku|InfoSphere|
+|17|116.80.49.152|6000|Japan|Shinjuku|InfoSphere|
+|18|103.163.13.14|1111|Indonesia|Bojonegoro|PT Solusi Media Telekomunikasi|
+|19|110.227.211.253|8080|India|Mumbai|Bharti Airtel Limited|
+|20|102.244.78.61|8082|Cameroon|Garoua|Orange CAM INTERNET|
 
 
 
