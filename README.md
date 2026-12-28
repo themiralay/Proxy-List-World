@@ -13,9 +13,9 @@ Click the file format that you want and copy the URL.
 
 |File|Content|Count|
 |----|-------|-----|
-|[data.txt](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.txt)|`ip_address:port` combined (seperated new line)|331|
-|[data.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.json)|`ip, port`|331|
-|[data-with-geolocation.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data-with-geolocation.json)|`ip, port, geolocation`|331|
+|[data.txt](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.txt)|`ip_address:port` combined (seperated new line)|312|
+|[data.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.json)|`ip, port`|312|
+|[data-with-geolocation.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data-with-geolocation.json)|`ip, port, geolocation`|312|
 
 ## Sources
 
@@ -39,26 +39,26 @@ Click the file format that you want and copy the URL.
 
 |#|Ip|Port|Country|City|Internet Service Provider|
 |-|--|----|-------|----|-------------------------|
-|1|116.80.49.152|6000|Japan|Shinjuku|InfoSphere|
+|1|159.203.61.169|3128|Canada|Toronto|DigitalOcean, LLC|
 |2|198.199.86.11|3128|United States|North Bergen|DigitalOcean, LLC|
-|3|159.203.61.169|3128|Canada|Toronto|DigitalOcean, LLC|
-|4|116.80.43.203|6000|Japan|Shinjuku|InfoSphere|
-|5|122.160.175.87|8080|India|Karnāl|BHARTI|
-|6|165.154.162.73|8888|United States|Los Angeles|UCLOUD INFORMATION TECHNOLOGY (HK) LIMITED|
-|7|161.118.152.153|8118|South Korea|Seoul|Oracle Corporation|
-|8|116.80.45.139|6000|Japan|Shinjuku|InfoSphere|
-|9|195.62.50.208|8080|Turkey|Istanbul|High Speed For Internet Services L.L.C|
-|10|102.244.78.61|8083|Cameroon|Garoua|Orange CAM INTERNET|
-|11|201.230.121.244|999|Peru|Sauce|Telefonica Del Peru|
-|12|110.227.211.253|8080|India|Mumbai|Bharti Airtel Limited|
-|13|102.244.78.61|8083|Cameroon|Garoua|Orange CAM INTERNET|
-|14|186.97.192.59|999|Colombia|Medellín|EPM Telecomunicaciones S.A. E.S.P.|
-|15|9.154.240.246|8080|Indonesia|Surabaya|PT Mora Telematika Indonesia TBK|
-|16|110.93.236.171|8080|Pakistan|Karachi|TW RO|
-|17|20.98.234.24|8080|United States|Boydton|Microsoft Corporation|
-|18|210.8.69.106|808|Australia|Forest Lodge|AAPT Limited|
-|19|157.10.226.93|8080|Pakistan|Lahore|ROUTE 1 DIGITAL (PVT.) LIMITED|
-|20|116.80.49.185|6000|Japan|Shinjuku|InfoSphere|
+|3|9.154.240.122|8085|Indonesia|Surabaya|PT Mora Telematika Indonesia TBK|
+|4|122.160.175.87|8080|India|Karnāl|BHARTI|
+|5|185.196.182.22|8080|Albania|Krume|shqiponjaisp.al LLC|
+|6|114.131.74.26|8080|Thailand|Bangkok|National Telecom Public Company Limited|
+|7|126.209.105.227|5050|Philippines|Manila|Infinivan Incorporated|
+|8|102.244.78.61|8083|Cameroon|Garoua|Orange CAM INTERNET|
+|9|210.8.69.106|808|Australia|Forest Lodge|AAPT Limited|
+|10|188.132.249.148|8080|Turkey|Kilis|High Speed For Internet Services L.L.C|
+|11|41.180.70.2|8080|South Africa|Kempton Park|X-DSL Networking Solutions|
+|12|45.198.11.162|9191|Indonesia|Colomadu|PT Jaringan Lintas Artha|
+|13|180.191.125.28|8081|Philippines|San Jose del Monte|Globe Telecom|
+|14|20.33.10.132|443|South Africa|Johannesburg|Microsoft Corporation|
+|15|165.154.162.73|8888|United States|Los Angeles|UCLOUD INFORMATION TECHNOLOGY (HK) LIMITED|
+|16|180.190.24.163|9999|Philippines|Marikina City|Globe Telecom|
+|17|110.227.211.253|8080|India|Mumbai|Bharti Airtel Limited|
+|18|103.177.177.251|8080|Indonesia|Bogor|PT Milenial Inti Telekomunikasi|
+|19|89.43.133.131|8080|Syria|Ḩīsh|High Speed For Internet Services L.L.C|
+|20|20.33.10.79|9443|South Africa|Johannesburg|Microsoft Corporation|
 
 
 
