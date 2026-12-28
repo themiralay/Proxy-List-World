@@ -13,9 +13,9 @@ Click the file format that you want and copy the URL.
 
 |File|Content|Count|
 |----|-------|-----|
-|[data.txt](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.txt)|`ip_address:port` combined (seperated new line)|359|
-|[data.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.json)|`ip, port`|359|
-|[data-with-geolocation.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data-with-geolocation.json)|`ip, port, geolocation`|359|
+|[data.txt](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.txt)|`ip_address:port` combined (seperated new line)|433|
+|[data.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.json)|`ip, port`|433|
+|[data-with-geolocation.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data-with-geolocation.json)|`ip, port, geolocation`|433|
 
 ## Sources
 
@@ -39,26 +39,26 @@ Click the file format that you want and copy the URL.
 
 |#|Ip|Port|Country|City|Internet Service Provider|
 |-|--|----|-------|----|-------------------------|
-|1|116.80.43.197|6000|Japan|Shinjuku|InfoSphere|
-|2|198.199.86.11|3128|United States|North Bergen|DigitalOcean, LLC|
-|3|159.203.61.169|3128|Canada|Toronto|DigitalOcean, LLC|
-|4|38.58.126.25|8080|Indonesia|Denpasar|PT Lintas Jaringan Nusantara|
-|5|124.217.109.153|8082|Philippines|Manila|Philippine Long Distance Telephone Co.|
-|6|139.84.135.33|80|India|Bengaluru|The Constant Company|
-|7|122.160.175.87|8080|India|Karnāl|BHARTI|
-|8|103.157.194.196|8080|India|Lucknow|Squaretel|
-|9|157.66.236.209|1111|Indonesia|Kediri|PT DHAHA PRIMA NET|
-|10|38.226.243.95|8080|Indonesia|Soreang|PT Putra Garsel Interkoneksi|
-|11|183.88.218.225|8080|Thailand|Kanchanaburi|Triple T Broadband Public Company Limited|
-|12|20.98.234.24|8080|United States|Boydton|Microsoft Corporation|
-|13|38.63.117.66|999|Venezuela|Cabimas|Colnetwork C.A|
-|14|102.244.78.61|8090|Cameroon|Garoua|Orange CAM INTERNET|
-|15|102.244.78.61|8090|Cameroon|Garoua|Orange CAM INTERNET|
-|16|161.22.33.25|999|Venezuela|Caracas|THUNDERNET, C.A|
-|17|202.146.230.102|8080|Indonesia|Surabaya|PT Centrin Utama|
-|18|139.5.75.83|8080|Nepal|Patan|WLINK|
-|19|210.213.119.28|3128|Philippines|Makati City|Philippine Long Distance Telephone Co.|
-|20|187.110.232.118|8080|Brazil|Fortaleza|DB3 SERVICOS DE TELECOMUNICACOES S.A|
+|1|20.98.234.24|8080|United States|Boydton|Microsoft Corporation|
+|2|159.203.61.169|3128|Canada|Toronto|DigitalOcean, LLC|
+|3|198.199.86.11|3128|United States|North Bergen|DigitalOcean, LLC|
+|4|122.160.175.87|8080|India|Karnāl|BHARTI|
+|5|103.157.194.196|8080|India|Lucknow|Squaretel|
+|6|74.50.211.190|8080|Myanmar|Kalemyo|Nine Communications Company Limited|
+|7|34.105.252.3|3128|United Kingdom|London|Google LLC|
+|8|20.98.234.24|8080|United States|Boydton|Microsoft Corporation|
+|9|139.84.135.33|80|India|Bengaluru|The Constant Company|
+|10|102.244.78.61|8090|Cameroon|Garoua|Orange CAM INTERNET|
+|11|102.244.78.61|8090|Cameroon|Garoua|Orange CAM INTERNET|
+|12|38.63.117.66|999|Venezuela|Cabimas|Colnetwork C.A|
+|13|113.53.29.245|8080|Thailand|Khwaeng Thung Song Hong|TOT Public Company Limited|
+|14|202.5.47.46|1080|Bangladesh|Chittagong|BBTS-NEW|
+|15|38.58.126.25|8080|Indonesia|Denpasar|PT Lintas Jaringan Nusantara|
+|16|210.8.69.106|808|Australia|Forest Lodge|AAPT Limited|
+|17|110.227.211.253|8080|India|Mumbai|Bharti Airtel Limited|
+|18|103.66.62.125|8080|Indonesia|Bangko|PT Buana Visualnet Sentra|
+|19|180.211.93.91|8080|Indonesia|Bekasi|KINGS|
+|20|160.25.135.206|26021|Japan|Tokyo|DDPS Networks, LLC|
 
 
 
