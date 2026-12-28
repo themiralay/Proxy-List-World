@@ -13,9 +13,9 @@ Click the file format that you want and copy the URL.
 
 |File|Content|Count|
 |----|-------|-----|
-|[data.txt](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.txt)|`ip_address:port` combined (seperated new line)|323|
-|[data.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.json)|`ip, port`|323|
-|[data-with-geolocation.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data-with-geolocation.json)|`ip, port, geolocation`|323|
+|[data.txt](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.txt)|`ip_address:port` combined (seperated new line)|394|
+|[data.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.json)|`ip, port`|394|
+|[data-with-geolocation.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data-with-geolocation.json)|`ip, port, geolocation`|394|
 
 ## Sources
 
@@ -42,23 +42,23 @@ Click the file format that you want and copy the URL.
 |1|116.80.49.185|6000|Japan|Shinjuku|InfoSphere|
 |2|159.203.61.169|3128|Canada|Toronto|DigitalOcean, LLC|
 |3|198.199.86.11|3128|United States|North Bergen|DigitalOcean, LLC|
-|4|20.98.234.24|8080|United States|Boydton|Microsoft Corporation|
+|4|202.169.229.139|53281|Indonesia|Sleman|IP JMN Soho|
 |5|122.160.175.87|8080|India|Karnāl|BHARTI|
-|6|103.157.194.196|8080|India|Lucknow|Squaretel|
-|7|119.2.45.55|8080|Indonesia|Bogor|PT. Laxo Global Akses|
+|6|36.66.130.147|8080|Indonesia|Jakarta|PT. Telekomunikasi Indonesia|
+|7|103.157.194.196|8080|India|Lucknow|Squaretel|
 |8|110.227.211.253|8080|India|Mumbai|Bharti Airtel Limited|
-|9|119.82.242.8|8080|Indonesia|Surabaya|Indonesia Network Information Center|
-|10|102.244.78.61|8090|Cameroon|Garoua|Orange CAM INTERNET|
-|11|200.121.48.195|999|Peru|Pocollay|Telefonica del Peru|
-|12|38.58.66.167|999|Mexico|La Estanzuela|Velocom SA De CV|
-|13|103.147.246.124|8080|Indonesia|Curug|PLBNET|
-|14|36.66.130.147|8080|Indonesia|Jakarta|PT. Telekomunikasi Indonesia|
-|15|103.179.126.149|8080|Bangladesh|Narayanganj|Winer Communication|
-|16|116.80.49.76|6000|Japan|Shinjuku|InfoSphere|
-|17|116.80.48.76|6000|Japan|Shinjuku|InfoSphere|
-|18|116.80.43.203|6000|Japan|Shinjuku|InfoSphere|
-|19|163.128.212.34|8080|Indonesia|Jakarta|PT INFOMATICS OASE|
-|20|163.227.149.137|3128|Indonesia|Palembang|PT Andalas Solusi Network|
+|9|126.209.105.227|5050|Philippines|Manila|Infinivan Incorporated|
+|10|103.130.182.85|8080|Indonesia|Jakarta|PT SUPRA BOGA INDONESIA|
+|11|103.213.131.185|8080|Indonesia|Jakarta|PT. MNC Kabel Mediacom|
+|12|122.3.127.68|8080|Philippines|Pasig|Philippine Long Distance Telephone Co.|
+|13|102.244.78.61|8090|Cameroon|Garoua|Orange CAM INTERNET|
+|14|200.236.76.219|999|Mexico|Carichí|Alestra, S. de R.L. de C.V.|
+|15|210.8.69.106|808|Australia|Forest Lodge|AAPT Limited|
+|16|180.191.98.117|8080|Philippines|Cebu City|Globe Telecom|
+|17|111.118.149.40|8080|Cambodia|Phnom Penh|VIETTEL (CAMBODIA) PTE., LTD|
+|18|181.78.1.230|999|Colombia|Bogotá|Ufinet Panama S.A.|
+|19|1.20.101.21|80|Thailand|Phibun Mangsahan|TOT Public Company Limited|
+|20|151.242.173.45|3128|Indonesia|Jakarta|PT Mahawira Nusantara Grup|
 
 
 
