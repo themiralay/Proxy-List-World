@@ -13,9 +13,9 @@ Click the file format that you want and copy the URL.
 
 |File|Content|Count|
 |----|-------|-----|
-|[data.txt](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.txt)|`ip_address:port` combined (seperated new line)|506|
-|[data.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.json)|`ip, port`|506|
-|[data-with-geolocation.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data-with-geolocation.json)|`ip, port, geolocation`|506|
+|[data.txt](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.txt)|`ip_address:port` combined (seperated new line)|464|
+|[data.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.json)|`ip, port`|464|
+|[data-with-geolocation.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data-with-geolocation.json)|`ip, port, geolocation`|464|
 
 ## Sources
 
@@ -39,26 +39,26 @@ Click the file format that you want and copy the URL.
 
 |#|Ip|Port|Country|City|Internet Service Provider|
 |-|--|----|-------|----|-------------------------|
-|1|159.203.61.169|3128|Canada|Toronto|DigitalOcean, LLC|
+|1|20.98.234.24|8080|United States|Boydton|Microsoft Corporation|
 |2|198.199.86.11|3128|United States|North Bergen|DigitalOcean, LLC|
-|3|160.25.69.235|1088|Indonesia|Pandaan|PT Bening Artha Lintas Data|
+|3|159.203.61.169|3128|Canada|Toronto|DigitalOcean, LLC|
 |4|20.98.234.24|8080|United States|Boydton|Microsoft Corporation|
-|5|20.98.234.24|8080|United States|Boydton|Microsoft Corporation|
-|6|180.180.217.52|80|Thailand|Bang Khun Thian|TOT Public Company Limited|
-|7|110.227.211.253|8080|India|Mumbai|Bharti Airtel Limited|
-|8|103.157.194.196|8080|India|Lucknow|Squaretel|
-|9|154.18.255.146|1111|Indonesia|Karawang|PT Media Solusi Sukses|
-|10|103.102.13.93|1111|Indonesia|Legok|FISNET|
-|11|180.194.19.96|8080|Philippines|Dipolog City|Philippine Long Distance Telephone Co.|
-|12|165.154.162.73|8888|United States|Los Angeles|UCLOUD INFORMATION TECHNOLOGY (HK) LIMITED|
-|13|161.22.33.94|999|Venezuela|Caracas|THUNDERNET, C.A|
-|14|180.190.76.153|8082|Philippines|Cagayan de Oro|Globe Telecom|
-|15|192.141.165.131|999|Honduras|Catacamas|Denis Javier Rodríguez Guzmán|
-|16|42.62.177.65|8080|Indonesia|Mataram|PT Andira IT Solutions|
-|17|45.149.24.61|8080|Turkey|Kilis|High Speed For Internet Services L.L.C|
-|18|102.244.78.61|8082|Cameroon|Garoua|Orange CAM INTERNET|
-|19|102.244.78.61|8082|Cameroon|Garoua|Orange CAM INTERNET|
-|20|190.96.1.172|999|Chile|Santiago|Manquehuenet|
+|5|34.105.252.3|3128|United Kingdom|London|Google LLC|
+|6|110.227.211.253|8080|India|Mumbai|Bharti Airtel Limited|
+|7|103.157.194.196|8080|India|Lucknow|Squaretel|
+|8|103.204.178.120|8080|Myanmar|Mandalay|The Next Success Company Limited|
+|9|38.58.117.72|8080|Indonesia|Batam|PT Lintas Jaringan Nusantara|
+|10|165.154.162.73|8888|United States|Los Angeles|UCLOUD INFORMATION TECHNOLOGY (HK) LIMITED|
+|11|117.18.16.106|3125|Indonesia|Pandayan Dua|PT ALUCIO|
+|12|109.172.80.158|443|The Netherlands|Rotterdam|RACKTECH CO., LTD.|
+|13|180.194.19.96|8080|Philippines|Dipolog City|Philippine Long Distance Telephone Co.|
+|14|102.244.78.61|8082|Cameroon|Garoua|Orange CAM INTERNET|
+|15|102.244.78.61|8082|Cameroon|Garoua|Orange CAM INTERNET|
+|16|180.191.229.218|8080|Philippines|Talisay City|Globe Telecom|
+|17|202.146.230.102|8080|Indonesia|Surabaya|PT Centrin Utama|
+|18|177.234.217.43|999|Ecuador|Quito|Ufinet Panama S.A.|
+|19|103.227.187.73|6080|Indonesia|Wirodayan|PT Master Star Network|
+|20|187.188.133.47|999|Mexico|Benito Juarez|TOTAL PLAY TELECOMUNICACIONES, S.A.P.I. DE C.V.|
 
 
 
