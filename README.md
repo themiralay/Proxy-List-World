@@ -13,9 +13,9 @@ Click the file format that you want and copy the URL.
 
 |File|Content|Count|
 |----|-------|-----|
-|[data.txt](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.txt)|`ip_address:port` combined (seperated new line)|372|
-|[data.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.json)|`ip, port`|372|
-|[data-with-geolocation.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data-with-geolocation.json)|`ip, port, geolocation`|372|
+|[data.txt](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.txt)|`ip_address:port` combined (seperated new line)|422|
+|[data.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.json)|`ip, port`|422|
+|[data-with-geolocation.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data-with-geolocation.json)|`ip, port, geolocation`|422|
 
 ## Sources
 
@@ -43,22 +43,22 @@ Click the file format that you want and copy the URL.
 |2|20.46.182.95|8080|Japan|Tokyo|Microsoft Corporation|
 |3|198.199.86.11|3128|United States|North Bergen|DigitalOcean, LLC|
 |4|159.203.61.169|3128|Canada|Toronto|DigitalOcean, LLC|
-|5|20.98.234.24|8080|United States|Boydton|Microsoft Corporation|
-|6|110.227.211.253|8080|India|Mumbai|Bharti Airtel Limited|
-|7|154.26.238.45|80|United States|Rancho Cucamonga|Starcloud Global Pte. LTD|
-|8|124.105.196.148|8081|Philippines|Malabon|Philippine Long Distance Telephone Co.|
-|9|112.203.219.11|8082|Philippines|Quezon City|Philippine Long Distance Telephone Co.|
-|10|103.68.233.94|8080|Indonesia|Sedinginan|PT OREN ABADI SAKTI|
-|11|38.7.22.165|999|Mexico|Ciudad Hidalgo|Internet Telefonia Y TV De Michoacan SA De CV|
+|5|110.227.211.253|8080|India|Mumbai|Bharti Airtel Limited|
+|6|20.98.234.24|8080|United States|Boydton|Microsoft Corporation|
+|7|103.208.103.41|80|Indonesia|Bandung|PT Tidar Lintas Nusa|
+|8|182.52.113.101|80|Thailand|Bangkok|TOT Public Company Limited|
+|9|181.119.185.194|999|Ecuador|Guayaquil|Ufinet Panama S.A.|
+|10|113.53.29.68|80|Thailand|Khwaeng Thung Song Hong|TOT Public Company Limited|
+|11|102.244.78.61|8082|Cameroon|Garoua|Orange CAM INTERNET|
 |12|102.244.78.61|8082|Cameroon|Garoua|Orange CAM INTERNET|
-|13|210.8.69.106|808|Australia|Forest Lodge|AAPT Limited|
-|14|121.241.64.115|8080|India|Budhāna|Tata Communications Limited|
-|15|101.96.122.196|8080|Vietnam|Hanoi|NetNam Corporation|
-|16|116.80.45.139|6000|Japan|Shinjuku|InfoSphere|
-|17|45.198.8.118|8080|Indonesia|Siwa|PT Citra Celebas Multimedia|
-|18|38.103.250.107|8080|Indonesia|Kudus|PT Erajaya Telco Indonesia / Eratel /Eratelindo|
-|19|102.244.78.61|8082|Cameroon|Garoua|Orange CAM INTERNET|
-|20|102.244.78.61|8082|Cameroon|Garoua|Orange CAM INTERNET|
+|13|102.244.78.61|8082|Cameroon|Garoua|Orange CAM INTERNET|
+|14|116.80.45.139|6000|Japan|Shinjuku|InfoSphere|
+|15|160.19.18.173|3125|Indonesia|Kresek|PT Indo Telemedia Solusi|
+|16|1.20.101.32|443|Thailand|Phibun Mangsahan|TOT Public Company Limited|
+|17|180.191.124.206|8081|Philippines|Cagayan de Oro|Globe Telecom|
+|18|147.45.72.17|3128|Sweden|Stockholm|Aeza Group LLC|
+|19|38.121.212.134|999|Venezuela|Caracas|Cogent Communications|
+|20|103.68.233.94|8080|Indonesia|Sedinginan|PT OREN ABADI SAKTI|
 
 
 
