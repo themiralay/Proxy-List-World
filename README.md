@@ -13,9 +13,9 @@ Click the file format that you want and copy the URL.
 
 |File|Content|Count|
 |----|-------|-----|
-|[data.txt](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.txt)|`ip_address:port` combined (seperated new line)|236|
-|[data.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.json)|`ip, port`|236|
-|[data-with-geolocation.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data-with-geolocation.json)|`ip, port, geolocation`|236|
+|[data.txt](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.txt)|`ip_address:port` combined (seperated new line)|198|
+|[data.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.json)|`ip, port`|198|
+|[data-with-geolocation.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data-with-geolocation.json)|`ip, port, geolocation`|198|
 
 ## Sources
 
@@ -39,26 +39,26 @@ Click the file format that you want and copy the URL.
 
 |#|Ip|Port|Country|City|Internet Service Provider|
 |-|--|----|-------|----|-------------------------|
-|1|116.80.49.152|6000|Japan|Shinjuku|InfoSphere|
-|2|159.203.61.169|3128|Canada|Toronto|DigitalOcean, LLC|
+|1|160.25.35.206|8181|Indonesia|Pandeglang|PT AURORA SENTRAL INFORMATIKA|
+|2|116.80.49.152|6000|Japan|Shinjuku|InfoSphere|
 |3|198.199.86.11|3128|United States|North Bergen|DigitalOcean, LLC|
-|4|1.20.101.23|8080|Thailand|Phibun Mangsahan|TOT Public Company Limited|
+|4|159.203.61.169|3128|Canada|Toronto|DigitalOcean, LLC|
 |5|20.98.234.24|8080|United States|Boydton|Microsoft Corporation|
-|6|1.20.101.23|8080|Thailand|Phibun Mangsahan|TOT Public Company Limited|
-|7|110.227.211.253|8080|India|Mumbai|Bharti Airtel Limited|
-|8|122.160.175.87|8080|India|Karnāl|BHARTI|
-|9|51.89.42.14|3129|United Kingdom|London|OVH SAS|
-|10|27.74.247.173|8080|Vietnam|Ho Chi Minh City|Newass2011xDSLHN|
-|11|154.58.138.231|8088|Indonesia|Baturaden|Cogent Communications|
-|12|103.4.76.237|1111|Indonesia|Bogor|PT Khazanah Net Indonesia|
-|13|38.19.43.76|999|Colombia|Bogotá|Super Redes S.A.S|
-|14|182.52.113.85|8080|Thailand|Bangkok|TOT Public Company Limited|
-|15|210.8.69.106|808|Australia|Forest Lodge|AAPT Limited|
-|16|38.194.224.26|999|Mexico|Molino los Arcos|Cogent Communications|
-|17|116.80.49.76|6000|Japan|Shinjuku|InfoSphere|
-|18|202.47.185.162|8080|Indonesia|South Jakarta|PT Putra Garsel Interkoneksi|
-|19|202.47.185.158|3125|Indonesia|South Jakarta|PT Putra Garsel Interkoneksi|
-|20|1.10.248.235|8080|Thailand|Bangkok|TOT Public Company Limited|
+|6|110.227.211.253|8080|India|Mumbai|Bharti Airtel Limited|
+|7|122.160.175.87|8080|India|Karnāl|BHARTI|
+|8|160.22.200.58|8080|Indonesia|Karawang|PT Karangmukti Global Netmedia|
+|9|180.190.76.153|8082|Philippines|Cagayan de Oro|Globe Telecom|
+|10|113.53.29.135|8080|Thailand|Khwaeng Thung Song Hong|TOT Public Company Limited|
+|11|161.22.37.17|999|Venezuela|Los Dos Caminos|THUNDERNET, C.A.|
+|12|149.2.83.158|999|Dominican Republic|Santo Domingo|TELECABLE DOMINICANO, S.A.|
+|13|173.212.234.174|3128|France|Lauterbourg|Contabo GmbH|
+|14|103.138.223.233|8080|Pakistan|Lahore|WellNetworks (Private) Limited|
+|15|116.80.49.76|6000|Japan|Shinjuku|InfoSphere|
+|16|160.22.200.74|8080|Indonesia|Karawang|PT Karangmukti Global Netmedia|
+|17|45.43.60.220|8080|Japan|Tokyo|Zenlayer Inc|
+|18|62.76.233.195|3128|Russia|St Petersburg|JSC "TIMEWEB"|
+|19|37.187.109.70|10111|France|Roubaix|OVH SAS|
+|20|103.177.176.62|8080|Indonesia|Bogor|PT Milenial Inti Telekomunikasi|
 
 
 
