@@ -13,9 +13,9 @@ Click the file format that you want and copy the URL.
 
 |File|Content|Count|
 |----|-------|-----|
-|[data.txt](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.txt)|`ip_address:port` combined (seperated new line)|163|
-|[data.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.json)|`ip, port`|163|
-|[data-with-geolocation.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data-with-geolocation.json)|`ip, port, geolocation`|163|
+|[data.txt](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.txt)|`ip_address:port` combined (seperated new line)|191|
+|[data.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.json)|`ip, port`|191|
+|[data-with-geolocation.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data-with-geolocation.json)|`ip, port, geolocation`|191|
 
 ## Sources
 
@@ -39,26 +39,26 @@ Click the file format that you want and copy the URL.
 
 |#|Ip|Port|Country|City|Internet Service Provider|
 |-|--|----|-------|----|-------------------------|
-|1|198.199.86.11|3128|United States|North Bergen|DigitalOcean, LLC|
+|1|103.124.136.70|8080|Indonesia|Subang|Global Media Data Prima|
 |2|159.203.61.169|3128|Canada|Toronto|DigitalOcean, LLC|
-|3|110.227.211.253|8080|India|Mumbai|Bharti Airtel Limited|
-|4|154.26.238.45|80|United States|Rancho Cucamonga|Starcloud Global Pte. LTD|
-|5|223.207.98.54|8080|Thailand|Udon Thani|Triple T Broadband Public Company Limited|
-|6|101.255.211.46|8181|Indonesia|West Jakarta|PT Remala Abadi|
-|7|103.80.215.77|8080|Indonesia|Sidoarjo|PT Redi Revolusi Digital Solusi|
-|8|116.80.45.139|6000|Japan|Shinjuku|InfoSphere|
-|9|1.20.101.25|80|Thailand|Phibun Mangsahan|TOT Public Company Limited|
-|10|116.80.49.76|6000|Japan|Shinjuku|InfoSphere|
-|11|117.240.151.205|8080|India|New Delhi|Bharat Sanchar Nigam Ltd|
-|12|116.80.43.203|6000|Japan|Shinjuku|InfoSphere|
-|13|116.80.49.77|6000|Japan|Shinjuku|InfoSphere|
-|14|116.80.48.76|6000|Japan|Shinjuku|InfoSphere|
-|15|122.160.175.87|8080|India|Karnāl|BHARTI|
-|16|181.78.195.136|999|Ecuador|Naranjito|Ufinet Panama S.A.|
-|17|176.119.246.23|81|Russia|Krasnokamensk|NPF KTS Ltd.|
+|3|198.199.86.11|3128|United States|North Bergen|DigitalOcean, LLC|
+|4|110.227.211.253|8080|India|Mumbai|Bharti Airtel Limited|
+|5|20.98.234.24|8080|United States|Boydton|Microsoft Corporation|
+|6|34.105.252.3|3128|United Kingdom|London|Google LLC|
+|7|116.80.45.139|6000|Japan|Shinjuku|InfoSphere|
+|8|154.26.238.45|80|United States|Rancho Cucamonga|Starcloud Global Pte. LTD|
+|9|89.251.21.175|8080|Turkey|Kilis|High Speed For Internet Services L.L.C|
+|10|122.160.175.87|8080|India|Karnāl|BHARTI|
+|11|173.212.234.174|3128|France|Lauterbourg|Contabo GmbH|
+|12|77.240.102.149|800|Czechia|Prague|Druzstvo EUROSIGNAL|
+|13|116.80.49.76|6000|Japan|Shinjuku|InfoSphere|
+|14|110.49.53.69|8081|Thailand|Bangkok|Advanced Wireless Network Company Limited|
+|15|116.80.43.203|6000|Japan|Shinjuku|InfoSphere|
+|16|116.80.49.77|6000|Japan|Shinjuku|InfoSphere|
+|17|116.80.48.76|6000|Japan|Shinjuku|InfoSphere|
 |18|103.140.167.232|8080|Bangladesh|Sonargaon|Access Communication|
-|19|1.20.178.251|80|Thailand|Pattaya|TOT Public Company Limited|
-|20|103.177.176.62|8080|Indonesia|Bogor|PT Milenial Inti Telekomunikasi|
+|19|91.210.117.184|8080|Ukraine|Odesa|Miratel Ltd|
+|20|45.43.60.220|8080|Japan|Tokyo|Zenlayer Inc|
 
 
 
