@@ -13,9 +13,9 @@ Click the file format that you want and copy the URL.
 
 |File|Content|Count|
 |----|-------|-----|
-|[data.txt](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.txt)|`ip_address:port` combined (seperated new line)|392|
-|[data.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.json)|`ip, port`|392|
-|[data-with-geolocation.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data-with-geolocation.json)|`ip, port, geolocation`|392|
+|[data.txt](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.txt)|`ip_address:port` combined (seperated new line)|360|
+|[data.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.json)|`ip, port`|360|
+|[data-with-geolocation.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data-with-geolocation.json)|`ip, port, geolocation`|360|
 
 ## Sources
 
@@ -39,25 +39,25 @@ Click the file format that you want and copy the URL.
 
 |#|Ip|Port|Country|City|Internet Service Provider|
 |-|--|----|-------|----|-------------------------|
-|1|116.80.49.146|6000|Japan|Shinjuku|InfoSphere|
+|1|116.80.49.185|6000|Japan|Shinjuku|InfoSphere|
 |2|159.203.61.169|3128|Canada|Toronto|DigitalOcean, LLC|
 |3|198.199.86.11|3128|United States|North Bergen|DigitalOcean, LLC|
-|4|116.80.43.203|6000|Japan|Shinjuku|InfoSphere|
-|5|138.252.253.3|8080|Indonesia|Kandangan|PT Adhifa Nasha Saqeena|
-|6|49.149.119.191|8081|Philippines|Malaybalay|Philippine Long Distance Telephone Co.|
-|7|102.244.78.61|8085|Cameroon|Garoua|Orange CAM INTERNET|
-|8|102.244.78.61|8085|Cameroon|Garoua|Orange CAM INTERNET|
-|9|102.244.78.61|8085|Cameroon|Garoua|Orange CAM INTERNET|
-|10|102.244.78.61|8085|Cameroon|Garoua|Orange CAM INTERNET|
-|11|186.208.81.214|3129|Brazil|Passo Fundo|RazaoInfo Internet Ltda|
-|12|181.78.195.137|999|Ecuador|Naranjito|Ufinet Panama S.A.|
-|13|93.185.68.82|8080|Kazakhstan|Atyrau|JSC "KazTransCom"|
-|14|210.8.69.106|808|Australia|Forest Lodge|AAPT Limited|
-|15|134.209.92.170|2244|The Netherlands|Amsterdam|DigitalOcean, LLC|
-|16|103.213.131.185|8080|Indonesia|Jakarta|PT. MNC Kabel Mediacom|
-|17|154.27.196.4|999|Mexico|Ciudad de Villa de Álvarez|Cogent Communications|
-|18|38.191.204.110|999|Colombia|Villavicencio|Hola Telecomunicacines Colombia S.A.S|
-|19|84.8.216.34|80|Morocco|Casablanca|Oracle Corporation|
+|4|116.80.49.146|6000|Japan|Shinjuku|InfoSphere|
+|5|165.154.162.73|8888|United States|Los Angeles|UCLOUD INFORMATION TECHNOLOGY (HK) LIMITED|
+|6|116.80.43.203|6000|Japan|Shinjuku|InfoSphere|
+|7|138.252.253.3|8080|Indonesia|Kandangan|PT Adhifa Nasha Saqeena|
+|8|102.244.78.61|8083|Cameroon|Garoua|Orange CAM INTERNET|
+|9|102.244.78.61|8083|Cameroon|Garoua|Orange CAM INTERNET|
+|10|102.244.78.61|8083|Cameroon|Garoua|Orange CAM INTERNET|
+|11|223.207.102.130|8080|Thailand|Udon Thani|Triple T Broadband Public Company Limited|
+|12|102.244.78.61|8083|Cameroon|Garoua|Orange CAM INTERNET|
+|13|38.226.243.95|8080|Indonesia|Soreang|PT Putra Garsel Interkoneksi|
+|14|157.10.19.31|8080|Indonesia|Ponorogo|SKYNETASIA|
+|15|8.219.97.248|80|Singapore|Singapore|Alibaba Cloud (Singapore) Private Limited|
+|16|201.4.69.40|8080|Turkey|Kilis|High Speed For Internet Services L.L.C|
+|17|103.97.141.142|8080|Indonesia|Cianjur|PT Jembatan Data Pangrango|
+|18|118.97.164.19|8080|Indonesia|Karawang|Telekomunikasi Indonesia|
+|19|103.158.237.90|8080|Pakistan|Lahore|Gerrys Information Technology (PVT) Ltd|
 |20|20.98.234.24|8080|United States|Boydton|Microsoft Corporation|
 
 
