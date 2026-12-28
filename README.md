@@ -13,9 +13,9 @@ Click the file format that you want and copy the URL.
 
 |File|Content|Count|
 |----|-------|-----|
-|[data.txt](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.txt)|`ip_address:port` combined (seperated new line)|542|
-|[data.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.json)|`ip, port`|542|
-|[data-with-geolocation.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data-with-geolocation.json)|`ip, port, geolocation`|542|
+|[data.txt](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.txt)|`ip_address:port` combined (seperated new line)|581|
+|[data.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.json)|`ip, port`|581|
+|[data-with-geolocation.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data-with-geolocation.json)|`ip, port, geolocation`|581|
 
 ## Sources
 
@@ -39,26 +39,26 @@ Click the file format that you want and copy the URL.
 
 |#|Ip|Port|Country|City|Internet Service Provider|
 |-|--|----|-------|----|-------------------------|
-|1|154.26.238.196|80|United States|Rancho Cucamonga|Starcloud Global Pte. LTD|
+|1|198.199.86.11|3128|United States|North Bergen|DigitalOcean, LLC|
 |2|159.203.61.169|3128|Canada|Toronto|DigitalOcean, LLC|
 |3|20.98.234.24|8080|United States|Boydton|Microsoft Corporation|
-|4|198.199.86.11|3128|United States|North Bergen|DigitalOcean, LLC|
-|5|110.227.211.253|8080|India|Mumbai|Bharti Airtel Limited|
-|6|116.80.46.251|6000|Japan|Shinjuku|InfoSphere|
-|7|34.105.252.3|3128|United Kingdom|London|Google LLC|
-|8|203.9.195.102|9000|Philippines|Zamboanga City|Go Wiser Corporation|
-|9|202.160.174.83|8080|India|Greater Noida|D2V-RIL|
-|10|43.251.205.146|8080|Thailand|Bangkok|United Information Highway Co., Ltd.|
-|11|206.135.47.106|999|Mexico|Los Ramírez|GTT Americas|
+|4|110.227.211.253|8080|India|Mumbai|Bharti Airtel Limited|
+|5|116.80.46.251|6000|Japan|Shinjuku|InfoSphere|
+|6|154.26.238.196|80|United States|Rancho Cucamonga|Starcloud Global Pte. LTD|
+|7|81.34.115.5|3128|Spain|Tarancón|Telefonica de Espana SAU|
+|8|103.193.144.41|8080|Indonesia|Batam|PT Lintas Jaringan Nusantara|
+|9|102.244.78.61|8082|Cameroon|Garoua|Orange CAM INTERNET|
+|10|27.75.193.247|3128|Vietnam|Ho Chi Minh City|Newass2011xDSLHN|
+|11|103.131.18.198|8080|Indonesia|Weleri|PT Global Media Data Prima|
 |12|102.244.78.61|8082|Cameroon|Garoua|Orange CAM INTERNET|
-|13|58.254.153.146|17981|China|Guangzhou|CNC Group CHINA169 Guangdong Province Network|
-|14|102.244.78.61|8082|Cameroon|Garoua|Orange CAM INTERNET|
-|15|37.187.109.70|10111|France|Roubaix|OVH SAS|
-|16|124.106.83.244|8083|Philippines|Quezon City|Philippine Long Distance Telephone Co.|
-|17|103.97.141.85|8080|Indonesia|Cianjur|PT Jembatan Data Pangrango|
-|18|92.86.207.198|8080|Romania|Giroc|Romtelecom|
-|19|1.10.248.240|80|Thailand|Bangkok|TOT Public Company Limited|
-|20|116.80.45.139|6000|Japan|Shinjuku|InfoSphere|
+|13|38.226.243.185|8080|Indonesia|Cikampek|PT Putra Garsel Interkoneksi|
+|14|202.160.174.83|8080|India|Greater Noida|D2V-RIL|
+|15|191.5.126.28|8080|Brazil|Olímpia|Via Fibra Internet Banda Larga EIRELI|
+|16|185.167.120.182|8080|Russia|Moscow|Maloe Innovacionnoe Predpriyatie Bonch IT LLC|
+|17|175.184.236.50|1111|Indonesia|Cikarang|Indonesia Network Information Center|
+|18|103.193.144.91|8080|Indonesia|Batam|PT Lintas Jaringan Nusantara|
+|19|202.169.50.245|8080|Indonesia|Jakarta|Biznet - PSN-NAP|
+|20|38.80.12.142|999|Dominican Republic|San Cristobal|Cogent Communications|
 
 
 
