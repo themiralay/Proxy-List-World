@@ -13,9 +13,9 @@ Click the file format that you want and copy the URL.
 
 |File|Content|Count|
 |----|-------|-----|
-|[data.txt](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.txt)|`ip_address:port` combined (seperated new line)|307|
-|[data.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.json)|`ip, port`|307|
-|[data-with-geolocation.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data-with-geolocation.json)|`ip, port, geolocation`|307|
+|[data.txt](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.txt)|`ip_address:port` combined (seperated new line)|262|
+|[data.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.json)|`ip, port`|262|
+|[data-with-geolocation.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data-with-geolocation.json)|`ip, port, geolocation`|262|
 
 ## Sources
 
@@ -39,26 +39,26 @@ Click the file format that you want and copy the URL.
 
 |#|Ip|Port|Country|City|Internet Service Provider|
 |-|--|----|-------|----|-------------------------|
-|1|116.80.49.185|6000|Japan|Shinjuku|InfoSphere|
-|2|159.203.61.169|3128|Canada|Toronto|DigitalOcean, LLC|
-|3|198.199.86.11|3128|United States|North Bergen|DigitalOcean, LLC|
+|1|159.203.61.169|3128|Canada|Toronto|DigitalOcean, LLC|
+|2|198.199.86.11|3128|United States|North Bergen|DigitalOcean, LLC|
+|3|116.80.49.185|6000|Japan|Shinjuku|InfoSphere|
 |4|116.80.49.152|6000|Japan|Shinjuku|InfoSphere|
 |5|122.160.175.87|8080|India|Karnāl|BHARTI|
-|6|45.43.60.220|8080|Japan|Tokyo|Zenlayer Inc|
-|7|180.191.125.28|8081|Philippines|San Jose del Monte|Globe Telecom|
-|8|5.17.10.172|8080|Russia|St Petersburg|Z-Telecom|
-|9|175.184.236.50|1111|Indonesia|Cikarang|Indonesia Network Information Center|
-|10|213.135.6.13|8080|Germany|Saarbrücken|intersaar GmbH|
-|11|177.240.243.4|999|Mexico|León|Mega Cable, S.A. de C.V.|
-|12|196.22.253.99|8080|South Africa|Cape Town|Cybersmart|
-|13|210.8.69.106|808|Australia|Forest Lodge|AAPT Limited|
-|14|116.80.49.76|6000|Japan|Shinjuku|InfoSphere|
-|15|116.80.49.146|6000|Japan|Shinjuku|InfoSphere|
-|16|212.112.106.79|3128|Kyrgyzstan|Bishkek|AKNET Ltd.|
-|17|20.98.234.24|8080|United States|Boydton|Microsoft Corporation|
-|18|103.82.20.76|8080|Vietnam|Dich Vong|INETACADEMY|
-|19|110.227.211.253|8080|India|Mumbai|Bharti Airtel Limited|
-|20|176.105.220.74|3129|Ukraine|Shtompelivka|RPC HomeNet Ltd.|
+|6|38.156.23.250|999|Dominican Republic|Santo Domingo Este|Visnetwork SRL|
+|7|210.8.69.106|808|Australia|Forest Lodge|AAPT Limited|
+|8|27.147.28.73|8080|Taiwan|Xindian District|Extra-Lan Technologies Co., LTD|
+|9|116.80.49.76|6000|Japan|Shinjuku|InfoSphere|
+|10|116.80.49.146|6000|Japan|Shinjuku|InfoSphere|
+|11|152.67.221.233|8008|South Korea|Chuncheon|Oracle Corporation|
+|12|20.98.234.24|8080|United States|Boydton|Microsoft Corporation|
+|13|110.227.211.253|8080|India|Mumbai|Bharti Airtel Limited|
+|14|185.196.182.22|8080|Albania|Krume|shqiponjaisp.al LLC|
+|15|177.234.217.83|999|Ecuador|Quito|Ufinet Panama S.A.|
+|16|102.244.78.61|8083|Cameroon|Garoua|Orange CAM INTERNET|
+|17|124.158.186.254|8080|Indonesia|Jakarta|PT Jala Lintas Media|
+|18|58.33.109.114|2021|China|Shanghai|China Telecom (Group)|
+|19|20.33.10.79|9443|South Africa|Johannesburg|Microsoft Corporation|
+|20|113.53.29.135|80|Thailand|Khwaeng Thung Song Hong|TOT Public Company Limited|
 
 
 
