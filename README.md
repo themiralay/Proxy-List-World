@@ -13,9 +13,9 @@ Click the file format that you want and copy the URL.
 
 |File|Content|Count|
 |----|-------|-----|
-|[data.txt](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.txt)|`ip_address:port` combined (seperated new line)|439|
-|[data.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.json)|`ip, port`|439|
-|[data-with-geolocation.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data-with-geolocation.json)|`ip, port, geolocation`|439|
+|[data.txt](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.txt)|`ip_address:port` combined (seperated new line)|396|
+|[data.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.json)|`ip, port`|396|
+|[data-with-geolocation.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data-with-geolocation.json)|`ip, port, geolocation`|396|
 
 ## Sources
 
@@ -39,26 +39,26 @@ Click the file format that you want and copy the URL.
 
 |#|Ip|Port|Country|City|Internet Service Provider|
 |-|--|----|-------|----|-------------------------|
-|1|20.46.182.95|8080|Japan|Tokyo|Microsoft Corporation|
+|1|116.80.48.76|6000|Japan|Shinjuku|InfoSphere|
 |2|159.203.61.169|3128|Canada|Toronto|DigitalOcean, LLC|
 |3|198.199.86.11|3128|United States|North Bergen|DigitalOcean, LLC|
-|4|154.26.238.45|80|United States|Rancho Cucamonga|Starcloud Global Pte. LTD|
-|5|122.160.175.87|8080|India|Karnāl|BHARTI|
-|6|181.37.240.89|999|Dominican Republic|Santo Domingo|Altice Dominicana S.A.|
-|7|202.160.174.83|8080|India|Greater Noida|D2V-RIL|
-|8|160.22.200.74|8080|Indonesia|Karawang|PT Karangmukti Global Netmedia|
-|9|38.194.250.66|999|Mexico|Comonfort|Cogent Communications|
-|10|102.244.78.61|8090|Cameroon|Garoua|Orange CAM INTERNET|
-|11|103.97.141.116|8085|Indonesia|Cianjur|PT Jembatan Data Pangrango|
-|12|154.27.196.249|999|Mexico|Ciudad de Villa de Álvarez|Cogent Communications|
-|13|180.211.161.26|8080|Bangladesh|Dhaka|Bangladesh Telegraph & Telephone Board|
-|14|210.79.140.156|8181|Indonesia|Gianyar|PT Era Zia Sakti|
-|15|179.1.244.50|999|Colombia|Quibdó|Internexa S.a. E.S.P|
-|16|103.229.255.237|8080|Bangladesh|Bhulta|Cloud Online|
-|17|181.119.177.229|999|Guatemala|Santa Eulalia|Ufinet Panama S.A.|
-|18|212.175.50.80|8085|Turkey|Sanliurfa|Turk Telekomunikasyon Anonim Sirketi|
-|19|126.209.105.226|5050|Philippines|Manila|Infinivan Incorporated|
-|20|203.9.195.102|9000|Philippines|Zamboanga City|Go Wiser Corporation|
+|4|1.10.248.240|80|Thailand|Bangkok|TOT Public Company Limited|
+|5|1.10.248.238|80|Thailand|Bangkok|TOT Public Company Limited|
+|6|103.157.194.196|8080|India|Lucknow|Squaretel|
+|7|51.79.177.155|1082|Singapore|Singapore|OVH SAS|
+|8|1.10.248.240|80|Thailand|Bangkok|TOT Public Company Limited|
+|9|160.25.222.205|8181|Indonesia|Kurungannyawa|PT Telemedia Prima Nusantara|
+|10|103.11.218.223|8787|Cambodia|Phnom Penh|M.A.T Co., Ltd.|
+|11|38.49.142.174|999|Mexico|Rincón de Centeno|IENTC S de RL de CV|
+|12|118.137.63.115|8080|Indonesia|Surabaya|Linknet-Fastnet ASN|
+|13|102.244.78.61|8090|Cameroon|Garoua|Orange CAM INTERNET|
+|14|183.89.238.199|3128|Thailand|Lampang|Triple T Broadband Public Company Limited|
+|15|206.135.47.109|999|Mexico|Los Ramírez|GTT Americas|
+|16|45.169.98.252|999|Colombia|Mocoa|NET ISP|
+|17|212.252.73.83|8080|Türkiye|Istanbul|Superonline Iletisim Hizmetleri A.S.|
+|18|210.8.69.106|808|Australia|Forest Lodge|AAPT Limited|
+|19|93.55.126.190|8080|Italy|Porto Empedocle|Fastweb Networks|
+|20|110.92.72.204|8081|Indonesia|Bojonegoro|NEXIS|
 
 
 
