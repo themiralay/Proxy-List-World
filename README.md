@@ -13,9 +13,9 @@ Click the file format that you want and copy the URL.
 
 |File|Content|Count|
 |----|-------|-----|
-|[data.txt](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.txt)|`ip_address:port` combined (seperated new line)|606|
-|[data.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.json)|`ip, port`|606|
-|[data-with-geolocation.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data-with-geolocation.json)|`ip, port, geolocation`|606|
+|[data.txt](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.txt)|`ip_address:port` combined (seperated new line)|474|
+|[data.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.json)|`ip, port`|474|
+|[data-with-geolocation.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data-with-geolocation.json)|`ip, port, geolocation`|474|
 
 ## Sources
 
@@ -39,26 +39,26 @@ Click the file format that you want and copy the URL.
 
 |#|Ip|Port|Country|City|Internet Service Provider|
 |-|--|----|-------|----|-------------------------|
-|1|34.96.238.40|8080|Hong Kong|Hong Kong|Google LLC|
-|2|198.199.86.11|3128|United States|North Bergen|DigitalOcean, LLC|
-|3|159.203.61.169|3128|Canada|Toronto|DigitalOcean, LLC|
+|1|159.203.61.169|3128|Canada|Toronto|DigitalOcean, LLC|
+|2|198.199.86.11|8080|United States|North Bergen|DigitalOcean, LLC|
+|3|34.96.238.40|8080|Hong Kong|Hong Kong|Google LLC|
 |4|122.160.175.87|8080|India|Karnāl|BHARTI|
-|5|187.245.214.182|999|Mexico|Las Margaritas|Mega Cable, S.A. de C.V.|
-|6|134.209.92.170|2244|The Netherlands|Amsterdam|DigitalOcean, LLC|
-|7|45.168.239.170|999|Mexico|Cárdenas|Wantelco SAS de CV|
-|8|182.191.73.9|8080|Pakistan|Sialkot|Pakistan Telecommuication company limited|
-|9|110.93.244.217|8080|Pakistan|Karachi|Trans World Enterprise Services (Private) Limited|
-|10|45.229.16.34|999|Ecuador|San Juan|Turbonet S.A.|
-|11|102.244.78.61|8083|Cameroon|Garoua|Orange CAM INTERNET|
-|12|36.64.241.218|8080|Indonesia|Jakarta|PT. Telekomunikasi Indonesia|
-|13|122.54.119.79|8080|Philippines|Makati City|Philippine Long Distance Telephone Co.|
-|14|126.209.105.226|5050|Philippines|Manila|Infinivan Incorporated|
-|15|180.191.124.188|5555|Philippines|Cagayan de Oro|Globe Telecom|
-|16|38.7.22.165|999|Mexico|Ciudad Hidalgo|Internet Telefonia Y TV De Michoacan SA De CV|
-|17|102.244.78.61|8083|Cameroon|Garoua|Orange CAM INTERNET|
-|18|154.12.231.32|80|United States|St Louis|Contabo Inc|
-|19|45.198.10.159|9191|Indonesia|Colomadu|PT Jaringan Lintas Artha|
-|20|188.132.249.145|8080|Turkey|Kilis|High Speed For Internet Services L.L.C|
+|5|102.244.78.61|8083|Cameroon|Garoua|Orange CAM INTERNET|
+|6|124.121.177.26|8080|Thailand|Bangkok|TRUE|
+|7|187.245.214.182|999|Mexico|Las Margaritas|Mega Cable, S.A. de C.V.|
+|8|102.244.78.61|8083|Cameroon|Garoua|Orange CAM INTERNET|
+|9|103.174.23.81|8092|Bangladesh|Mātuail|DIGITALBD.NET|
+|10|201.7.31.122|8080|Turkey|Adana|High Speed For Internet Services L.L.C|
+|11|78.155.65.204|8080|Syria|Qadsayyā|ISP-TARASSUL|
+|12|138.121.91.70|999|Argentina|Villa Gesell|VILLA GESELL TELEVISIÒN COMUNITARIA S.A.|
+|13|103.82.20.76|8080|Vietnam|Dich Vong|INETACADEMY|
+|14|181.78.1.230|999|Colombia|Bogotá|Ufinet Panama S.A.|
+|15|183.82.97.2|8080|India|Hyderabad|Atria Convergence Technologies Pvt. Ltd.|
+|16|103.124.181.136|8080|Bangladesh|Hossainpur Upazila|Md. Zakir Hossain|
+|17|181.78.195.137|999|Ecuador|Naranjito|Ufinet Panama S.A.|
+|18|41.220.135.11|8080|Tanzania|Arusha|Habari Node Ltd|
+|19|202.160.174.83|8080|India|Greater Noida|D2V-RIL|
+|20|38.10.107.117|999|Peru|Arequipa|MISTICOM|
 
 
 
