@@ -13,9 +13,9 @@ Click the file format that you want and copy the URL.
 
 |File|Content|Count|
 |----|-------|-----|
-|[data.txt](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.txt)|`ip_address:port` combined (seperated new line)|370|
-|[data.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.json)|`ip, port`|370|
-|[data-with-geolocation.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data-with-geolocation.json)|`ip, port, geolocation`|370|
+|[data.txt](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.txt)|`ip_address:port` combined (seperated new line)|327|
+|[data.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.json)|`ip, port`|327|
+|[data-with-geolocation.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data-with-geolocation.json)|`ip, port, geolocation`|327|
 
 ## Sources
 
@@ -41,24 +41,24 @@ Click the file format that you want and copy the URL.
 |-|--|----|-------|----|-------------------------|
 |1|116.80.43.203|6000|Japan|Shinjuku|InfoSphere|
 |2|116.80.45.139|6000|Japan|Shinjuku|InfoSphere|
-|3|159.203.61.169|3128|Canada|Toronto|DigitalOcean, LLC|
-|4|198.199.86.11|3128|United States|North Bergen|DigitalOcean, LLC|
+|3|198.199.86.11|3128|United States|North Bergen|DigitalOcean, LLC|
+|4|159.203.61.169|3128|Canada|Toronto|DigitalOcean, LLC|
 |5|116.80.43.197|6000|Japan|Shinjuku|InfoSphere|
-|6|20.98.234.24|8080|United States|Boydton|Microsoft Corporation|
-|7|154.26.238.45|80|United States|Rancho Cucamonga|Starcloud Global Pte. LTD|
-|8|103.140.167.232|8080|Bangladesh|Sonargaon|Access Communication|
+|6|59.153.82.236|8080|Indonesia|North Jakarta|ATSINDO|
+|7|102.244.78.61|8083|Cameroon|Garoua|Orange CAM INTERNET|
+|8|38.103.250.107|8080|Indonesia|Kudus|PT Erajaya Telco Indonesia / Eratel /Eratelindo|
 |9|102.244.78.61|8083|Cameroon|Garoua|Orange CAM INTERNET|
-|10|222.252.97.26|8008|Vietnam|Phú Thương|VietNam Post and Telecom Corporation|
-|11|102.244.78.61|8083|Cameroon|Garoua|Orange CAM INTERNET|
+|10|180.180.217.53|80|Thailand|Bang Khun Thian|TOT Public Company Limited|
+|11|187.188.133.47|999|Mexico|Benito Juarez|TOTAL PLAY TELECOMUNICACIONES, S.A.P.I. DE C.V.|
 |12|102.244.78.61|8083|Cameroon|Garoua|Orange CAM INTERNET|
-|13|210.8.69.106|808|Australia|Forest Lodge|AAPT Limited|
-|14|102.244.78.61|8083|Cameroon|Garoua|Orange CAM INTERNET|
-|15|183.89.238.199|3128|Thailand|Lampang|Triple T Broadband Public Company Limited|
-|16|110.38.233.122|8080|Pakistan|Lahore|Wateen Telecom Limited|
-|17|1.20.101.25|80|Thailand|Phibun Mangsahan|TOT Public Company Limited|
-|18|201.4.69.164|8080|Turkey|Kilis|High Speed For Internet Services L.L.C|
-|19|20.98.234.24|8080|United States|Boydton|Microsoft Corporation|
-|20|116.80.46.251|6000|Japan|Shinjuku|InfoSphere|
+|13|125.25.167.124|80|Thailand|Bangkok|TOT Public Company Limited|
+|14|147.45.72.17|3128|Sweden|Stockholm|Aeza Group LLC|
+|15|210.8.69.106|808|Australia|Forest Lodge|AAPT Limited|
+|16|38.226.243.129|8080|Indonesia|Kubang|PT Putra Garsel Interkoneksi|
+|17|102.244.78.61|8083|Cameroon|Garoua|Orange CAM INTERNET|
+|18|202.21.101.37|8088|Mongolia|Ulan Bator|Mobinet LLC|
+|19|14.225.240.23|8562|Vietnam|Ho Chi Minh City|Vietnam Posts and Telecommunications Group|
+|20|124.217.0.75|8082|Philippines|Cebu City|Philippine Long Distance Telephone Co.|
 
 
 
