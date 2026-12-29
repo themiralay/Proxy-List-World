@@ -4,7 +4,7 @@
 It is a lightweight project that, every 10 minutes, scrapes lots of free-proxy sites, validates if it works, and serves a clean proxy list.
 
 
-> Scraper found **4753** proxies at the latest update. Usable proxies are below.
+> Scraper found **4751** proxies at the latest update. Usable proxies are below.
 
 ## Usage
 
@@ -13,9 +13,9 @@ Click the file format that you want and copy the URL.
 
 |File|Content|Count|
 |----|-------|-----|
-|[data.txt](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.txt)|`ip_address:port` combined (seperated new line)|230|
-|[data.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.json)|`ip, port`|230|
-|[data-with-geolocation.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data-with-geolocation.json)|`ip, port, geolocation`|230|
+|[data.txt](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.txt)|`ip_address:port` combined (seperated new line)|247|
+|[data.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.json)|`ip, port`|247|
+|[data-with-geolocation.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data-with-geolocation.json)|`ip, port, geolocation`|247|
 
 ## Sources
 
@@ -29,7 +29,7 @@ Click the file format that you want and copy the URL.
 |[vpnoverview.com](https://vpnoverview.com/privacy/anonymous-browsing/free-proxy-servers)|0|🚫|
 |[proxyscan.io](https://www.proxyscan.io)|0|🚫|
 |[proxylist.geonode.com](https://proxylist.geonode.com/api/proxy-list?limit=300&page=1&sort_by=lastChecked&sort_type=desc&protocols=http,https)|300|✅|
-|[proxyscrape.com](https://api.proxyscrape.com/v2/?request=displayproxies&protocol=http&timeout=10000&country=all&ssl=all&anonymity=all)|330|✅|
+|[proxyscrape.com](https://api.proxyscrape.com/v2/?request=displayproxies&protocol=http&timeout=10000&country=all&ssl=all&anonymity=all)|328|✅|
 |[github.com/clarketm/proxy-list](https://raw.githubusercontent.com/clarketm/proxy-list/master/proxy-list-raw.txt)|400|✅|
 |[github.com/monosans/proxy-list](https://raw.githubusercontent.com/monosans/proxy-list/main/proxies/http.txt)|800|✅|
 |[github.com/TheSpeedX/PROXY-List](https://raw.githubusercontent.com/TheSpeedX/PROXY-List/master/http.txt)|2897|✅|
@@ -39,26 +39,26 @@ Click the file format that you want and copy the URL.
 
 |#|Ip|Port|Country|City|Internet Service Provider|
 |-|--|----|-------|----|-------------------------|
-|1|116.80.49.76|6000|Japan|Shinjuku|InfoSphere|
+|1|116.80.43.203|6000|Japan|Shinjuku|InfoSphere|
 |2|198.199.86.11|3128|United States|North Bergen|DigitalOcean, LLC|
 |3|159.203.61.169|3128|Canada|Toronto|DigitalOcean, LLC|
-|4|160.202.146.48|8080|Bangladesh|Paltan|Antaranga Dot Com Ltd|
-|5|102.244.78.61|8083|Cameroon|Garoua|Orange CAM INTERNET|
-|6|102.244.78.61|8083|Cameroon|Garoua|Orange CAM INTERNET|
-|7|175.107.30.126|8080|Pakistan|Lahore|National Telecommunication Corporation|
-|8|178.251.111.24|8080|Ukraine|Konotop|Dataline LLC|
-|9|103.69.107.70|8181|Indonesia|Ciruas|PT. Berkat Dunia Digital Cikande|
+|4|116.80.45.139|6000|Japan|Shinjuku|InfoSphere|
+|5|37.187.109.70|10111|France|Roubaix|OVH SAS|
+|6|103.224.65.82|8080|Indonesia|Jember|BLAMBANGAN|
+|7|116.80.46.251|6000|Japan|Shinjuku|InfoSphere|
+|8|36.67.114.94|8187|Indonesia|Bekasi|PT. Telekomunikasi Indonesia|
+|9|37.187.109.70|10111|France|Roubaix|OVH SAS|
 |10|116.80.43.197|6000|Japan|Shinjuku|InfoSphere|
-|11|103.18.205.162|8080|Bangladesh|Dhaka|Circle Network|
-|12|96.3.60.222|80|United States|Bismarck|Midcontinent Communications|
-|13|103.4.94.124|8080|Pakistan|Lahore|HEC|
-|14|102.244.78.61|8083|Cameroon|Garoua|Orange CAM INTERNET|
-|15|180.180.217.52|80|Thailand|Bang Khun Thian|TOT Public Company Limited|
-|16|102.244.78.61|8083|Cameroon|Garoua|Orange CAM INTERNET|
-|17|210.8.69.106|808|Australia|Forest Lodge|AAPT Limited|
-|18|219.94.75.2|8080|Malaysia|Seremban|TMnet|
-|19|58.69.248.180|8080|Philippines|Makati City|Philippine Long Distance Telephone Co.|
-|20|38.58.126.25|8080|Indonesia|Denpasar|PT Lintas Jaringan Nusantara|
+|11|116.80.49.146|6000|Japan|Shinjuku|InfoSphere|
+|12|116.80.48.76|6000|Japan|Shinjuku|InfoSphere|
+|13|88.87.6.135|3030|Bulgaria|Dryanovo|Telnet Limited|
+|14|165.22.99.36|8017|Singapore|Singapore|DigitalOcean, LLC|
+|15|160.19.203.241|999|Chile|Santiago|Makronet Consulting Tecnologia E Informatica Limitada|
+|16|175.107.30.126|8080|Pakistan|Lahore|National Telecommunication Corporation|
+|17|102.244.78.61|8083|Cameroon|Garoua|Orange CAM INTERNET|
+|18|121.101.130.135|8181|Indonesia|Temanggung|PT SELARAS CITRA TERABIT|
+|19|36.88.150.66|8080|Indonesia|Jakarta|PT. Telekomunikasi Indonesia|
+|20|204.157.171.42|8080|Myanmar|Yangon|Global Technology Co., Ltd.|
 
 
 
