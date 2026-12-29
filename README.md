@@ -4,7 +4,7 @@
 It is a lightweight project that, every 10 minutes, scrapes lots of free-proxy sites, validates if it works, and serves a clean proxy list.
 
 
-> Scraper found **4629** proxies at the latest update. Usable proxies are below.
+> Scraper found **4546** proxies at the latest update. Usable proxies are below.
 
 ## Usage
 
@@ -29,7 +29,7 @@ Click the file format that you want and copy the URL.
 |[vpnoverview.com](https://vpnoverview.com/privacy/anonymous-browsing/free-proxy-servers)|0|🚫|
 |[proxyscan.io](https://www.proxyscan.io)|0|🚫|
 |[proxylist.geonode.com](https://proxylist.geonode.com/api/proxy-list?limit=300&page=1&sort_by=lastChecked&sort_type=desc&protocols=http,https)|300|✅|
-|[proxyscrape.com](https://api.proxyscrape.com/v2/?request=displayproxies&protocol=http&timeout=10000&country=all&ssl=all&anonymity=all)|644|✅|
+|[proxyscrape.com](https://api.proxyscrape.com/v2/?request=displayproxies&protocol=http&timeout=10000&country=all&ssl=all&anonymity=all)|561|✅|
 |[github.com/clarketm/proxy-list](https://raw.githubusercontent.com/clarketm/proxy-list/master/proxy-list-raw.txt)|400|✅|
 |[github.com/monosans/proxy-list](https://raw.githubusercontent.com/monosans/proxy-list/main/proxies/http.txt)|912|✅|
 |[github.com/TheSpeedX/PROXY-List](https://raw.githubusercontent.com/TheSpeedX/PROXY-List/master/http.txt)|2347|✅|
@@ -39,26 +39,26 @@ Click the file format that you want and copy the URL.
 
 |#|Ip|Port|Country|City|Internet Service Provider|
 |-|--|----|-------|----|-------------------------|
-|1|198.199.86.11|3128|United States|North Bergen|DigitalOcean, LLC|
-|2|159.203.61.169|3128|Canada|Toronto|DigitalOcean, LLC|
-|3|182.52.136.62|8080|Thailand|Bangkok|TOT Public Company Limited|
-|4|200.94.24.47|999|Mexico|Nacajuca|Alestra, S. de R.L. de C.V.|
-|5|102.244.78.61|8085|Cameroon|Garoua|Orange CAM INTERNET|
+|1|116.80.48.76|6000|Japan|Shinjuku|InfoSphere|
+|2|198.199.86.11|3128|United States|North Bergen|DigitalOcean, LLC|
+|3|159.203.61.169|3128|Canada|Toronto|DigitalOcean, LLC|
+|4|118.172.43.253|80|Thailand|Khwaeng Thung Song Hong|TOT Public Company Limited|
+|5|103.155.196.178|8080|Indonesia|Sukabumi|JEMBATANDATA|
 |6|102.244.78.61|8085|Cameroon|Garoua|Orange CAM INTERNET|
-|7|154.26.238.45|80|United States|Rancho Cucamonga|Starcloud Global Pte. LTD|
-|8|148.224.12.147|999|Mexico|Uruapan|Jorge Luis Torres Fernandez|
-|9|103.18.78.229|8080|Indonesia|Bogor|PT Usaha Adi Sanggoro|
-|10|201.7.31.122|8080|Turkey|Adana|High Speed For Internet Services L.L.C|
-|11|116.80.43.203|6000|Japan|Shinjuku|InfoSphere|
-|12|116.80.46.251|6000|Japan|Shinjuku|InfoSphere|
-|13|116.80.49.152|6000|Japan|Shinjuku|InfoSphere|
-|14|116.80.49.77|6000|Japan|Shinjuku|InfoSphere|
-|15|179.43.96.178|8080|Peru|Arequipa|Misticom Fibra Optica S.A.C.|
-|16|36.67.194.162|8042|Indonesia|North Jakarta|PT. Telekomunikasi Indonesia|
-|17|116.80.49.185|6000|Japan|Shinjuku|InfoSphere|
-|18|202.137.117.211|8080|Philippines|Cagayan de Oro|DC Tech Micro Services Inc.|
-|19|160.25.174.3|8080|Indonesia|Rejoagung|PT KANAL TELU MULTITEKNOLOGI|
-|20|103.172.24.218|8080|Indonesia|East Jakarta|PT Integrasi Jaringan Ekosistem|
+|7|80.75.10.26|443|Iran|Tehran|AFRANET Co.|
+|8|201.87.250.16|5050|Brazil|Brasília|Allrede Telecom Ltda|
+|9|38.156.23.250|999|Dominican Republic|Santo Domingo Este|Visnetwork SRL|
+|10|38.44.17.142|999|Dominican Republic|Yamasá|REYNOSO, S.R.L.|
+|11|177.234.217.83|999|Ecuador|Quito|Ufinet Panama S.A.|
+|12|116.80.49.185|6000|Japan|Shinjuku|InfoSphere|
+|13|116.80.45.139|6000|Japan|Shinjuku|InfoSphere|
+|14|116.80.49.76|6000|Japan|Shinjuku|InfoSphere|
+|15|170.78.208.28|999|Mexico|San Juan del Río|Wantelco SAS de CV|
+|16|116.80.49.77|6000|Japan|Shinjuku|InfoSphere|
+|17|165.22.99.36|8011|Singapore|Singapore|DigitalOcean, LLC|
+|18|177.234.217.46|999|Ecuador|Quito|Ufinet Panama S.A.|
+|19|1.10.248.239|80|Thailand|Bangkok|TOT Public Company Limited|
+|20|190.7.19.110|8080|Argentina|Paraná|Gigared S.A|
 
 
 
