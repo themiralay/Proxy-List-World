@@ -13,9 +13,9 @@ Click the file format that you want and copy the URL.
 
 |File|Content|Count|
 |----|-------|-----|
-|[data.txt](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.txt)|`ip_address:port` combined (seperated new line)|271|
-|[data.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.json)|`ip, port`|271|
-|[data-with-geolocation.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data-with-geolocation.json)|`ip, port, geolocation`|271|
+|[data.txt](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.txt)|`ip_address:port` combined (seperated new line)|269|
+|[data.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.json)|`ip, port`|269|
+|[data-with-geolocation.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data-with-geolocation.json)|`ip, port, geolocation`|269|
 
 ## Sources
 
@@ -40,23 +40,23 @@ Click the file format that you want and copy the URL.
 |#|Ip|Port|Country|City|Internet Service Provider|
 |-|--|----|-------|----|-------------------------|
 |1|116.80.49.152|6000|Japan|Shinjuku|InfoSphere|
-|2|198.199.86.11|3128|United States|North Bergen|DigitalOcean, LLC|
-|3|159.203.61.169|3128|Canada|Toronto|DigitalOcean, LLC|
-|4|103.106.112.166|1234|Indonesia|Labuhanmaringgai|SMSNET|
-|5|154.27.196.249|999|Mexico|Ciudad de Villa de Álvarez|Cogent Communications|
-|6|15.235.94.234|10810|Canada|Beauharnois|OVH SAS|
-|7|116.80.46.251|6000|Japan|Shinjuku|InfoSphere|
-|8|183.82.97.2|8080|India|Hyderabad|Atria Convergence Technologies Pvt. Ltd.|
-|9|194.224.186.252|8000|Spain|Terrassa|TDENET (Red de servicios IP)|
-|10|116.80.43.197|6000|Japan|Shinjuku|InfoSphere|
-|11|201.77.108.25|999|Mexico|Ciudad Jimenez|Raul Duarte Urita|
-|12|38.156.238.96|999|Dominican Republic|Santo Domingo Este|BITNET DOMINICANA, S.R.L|
-|13|177.234.217.85|999|Ecuador|Quito|Ufinet Panama S.A.|
-|14|201.165.164.22|999|Mexico|Othón P. Blanco|Mega Cable, S.A. de C.V.|
-|15|160.25.174.3|8080|Indonesia|Rejoagung|PT KANAL TELU MULTITEKNOLOGI|
-|16|41.139.179.149|8090|Kenya|Nairobi|Converged services Eastern|
-|17|122.54.119.79|8080|Philippines|Makati City|Philippine Long Distance Telephone Co.|
-|18|45.230.170.30|999|Venezuela|Caracas|Soluciones DCN Network C.A|
+|2|159.203.61.169|3128|Canada|Toronto|DigitalOcean, LLC|
+|3|198.199.86.11|3128|United States|North Bergen|DigitalOcean, LLC|
+|4|175.100.35.103|8080|Cambodia|Phnom Penh|VIETTEL (CAMBODIA) PTE., LTD|
+|5|9.154.240.246|8080|Indonesia|Surabaya|PT Mora Telematika Indonesia TBK|
+|6|183.82.97.2|8080|India|Hyderabad|Atria Convergence Technologies Pvt. Ltd.|
+|7|210.8.69.106|808|Australia|Forest Lodge|AAPT Limited|
+|8|46.10.209.230|8080|Bulgaria|Sofia|BTC-BROADBAND|
+|9|177.234.217.235|999|Ecuador|Quito|Ufinet Panama S.A.|
+|10|45.230.170.30|999|Venezuela|Caracas|Soluciones DCN Network C.A|
+|11|116.80.46.251|6000|Japan|Shinjuku|InfoSphere|
+|12|181.78.195.137|999|Ecuador|Naranjito|Ufinet Panama S.A.|
+|13|180.180.156.69|8080|Thailand|Khwaeng Thung Song Hong|TOT Public Company Limited|
+|14|116.80.43.197|6000|Japan|Shinjuku|InfoSphere|
+|15|190.61.37.142|999|Honduras|La Entrada|Ufinet Panama S.A.|
+|16|126.209.105.226|5050|Philippines|Manila|Infinivan Incorporated|
+|17|201.77.108.25|999|Mexico|Ciudad Jimenez|Raul Duarte Urita|
+|18|89.43.133.122|8080|Syria|Ḩīsh|High Speed For Internet Services L.L.C|
 |19|116.80.49.78|6000|Japan|Shinjuku|InfoSphere|
 |20|116.80.49.152|6000|Japan|Shinjuku|InfoSphere|
 
