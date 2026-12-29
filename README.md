@@ -13,9 +13,9 @@ Click the file format that you want and copy the URL.
 
 |File|Content|Count|
 |----|-------|-----|
-|[data.txt](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.txt)|`ip_address:port` combined (seperated new line)|284|
-|[data.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.json)|`ip, port`|284|
-|[data-with-geolocation.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data-with-geolocation.json)|`ip, port, geolocation`|284|
+|[data.txt](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.txt)|`ip_address:port` combined (seperated new line)|324|
+|[data.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.json)|`ip, port`|324|
+|[data-with-geolocation.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data-with-geolocation.json)|`ip, port, geolocation`|324|
 
 ## Sources
 
@@ -40,25 +40,25 @@ Click the file format that you want and copy the URL.
 |#|Ip|Port|Country|City|Internet Service Provider|
 |-|--|----|-------|----|-------------------------|
 |1|116.80.46.251|6000|Japan|Shinjuku|InfoSphere|
-|2|198.199.86.11|3128|United States|North Bergen|DigitalOcean, LLC|
-|3|159.203.61.169|3128|Canada|Toronto|DigitalOcean, LLC|
-|4|108.186.84.111|8080|United States|Edison|Ipxo LLC|
-|5|36.67.114.94|8187|Indonesia|Bekasi|PT. Telekomunikasi Indonesia|
-|6|113.53.29.68|8080|Thailand|Khwaeng Thung Song Hong|TOT Public Company Limited|
-|7|165.154.162.73|8888|United States|Los Angeles|UCLOUD INFORMATION TECHNOLOGY (HK) LIMITED|
-|8|92.86.207.198|8080|Romania|Giroc|Romtelecom|
-|9|138.84.65.187|9090|Philippines|Marilao|Globe Telecom|
-|10|122.160.175.87|8080|India|Karnāl|BHARTI|
-|11|38.58.66.167|999|Mexico|La Estanzuela|Velocom SA De CV|
-|12|38.199.250.2|999|Mexico|Pueblo Hidalgo|MAYSNET S.A. de C.V|
-|13|180.180.156.96|443|Thailand|Khwaeng Thung Song Hong|TOT Public Company Limited|
-|14|180.180.156.53|80|Thailand|Khwaeng Thung Song Hong|TOT Public Company Limited|
-|15|123.0.24.118|9108|Bangladesh|Dhaka|Icon Infotech Limited|
-|16|195.226.213.254|8888|Ukraine|Fontanka|Private Enterprise KTV AIDA|
-|17|116.80.49.146|6000|Japan|Shinjuku|InfoSphere|
-|18|179.48.8.25|8088|Brazil|Campo Maior|Carnaubanet Ltda|
-|19|116.80.49.185|6000|Japan|Shinjuku|InfoSphere|
-|20|181.78.27.39|999|Paraguay|Villa Oliva|Ufinet Paraguay S.A|
+|2|34.96.238.40|8080|Hong Kong|Hong Kong|Google LLC|
+|3|198.199.86.11|3128|United States|North Bergen|DigitalOcean, LLC|
+|4|159.203.61.169|3128|Canada|Toronto|DigitalOcean, LLC|
+|5|49.48.88.132|8080|Thailand|Nakhon Ratchasima|Advanced Wireless Network Company Limited|
+|6|170.78.208.28|999|Mexico|San Juan del Río|Wantelco SAS de CV|
+|7|34.105.252.3|3128|United Kingdom|London|Google LLC|
+|8|208.67.28.29|58090|United States|Eagle River|SonicNet Inc.|
+|9|45.198.20.246|8080|Indonesia|Bekasi|PT IKHLAS CIPTA TEKNOLOGI|
+|10|38.199.250.2|999|Mexico|Pueblo Hidalgo|MAYSNET S.A. de C.V|
+|11|122.160.175.87|8080|India|Karnāl|BHARTI|
+|12|182.252.89.134|8080|Bangladesh|Dhaka|Agni Systems Limited|
+|13|1.20.101.26|443|Thailand|Phibun Mangsahan|TOT Public Company Limited|
+|14|103.86.135.98|8080|Pakistan|Multan|Mian Internet Services (Pvt) Ltd|
+|15|27.67.54.178|8080|Vietnam|Hanoi|Viettel Group|
+|16|103.66.12.225|8080|India|Gopālasamudram|Alacriy Net System Service Private Limited|
+|17|195.226.213.254|8888|Ukraine|Fontanka|Private Enterprise KTV AIDA|
+|18|196.22.253.99|8080|South Africa|Cape Town|Cybersmart|
+|19|38.76.138.46|999|Venezuela|Caracas|CORPORACIÓN GALA IT C.A|
+|20|38.19.106.44|999|Mexico|Progreso de Obregón|Hulux Telecomunicaciones|
 
 
 
