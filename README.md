@@ -13,9 +13,9 @@ Click the file format that you want and copy the URL.
 
 |File|Content|Count|
 |----|-------|-----|
-|[data.txt](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.txt)|`ip_address:port` combined (seperated new line)|599|
-|[data.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.json)|`ip, port`|599|
-|[data-with-geolocation.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data-with-geolocation.json)|`ip, port, geolocation`|599|
+|[data.txt](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.txt)|`ip_address:port` combined (seperated new line)|644|
+|[data.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.json)|`ip, port`|644|
+|[data-with-geolocation.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data-with-geolocation.json)|`ip, port, geolocation`|644|
 
 ## Sources
 
@@ -41,24 +41,24 @@ Click the file format that you want and copy the URL.
 |-|--|----|-------|----|-------------------------|
 |1|116.80.43.197|6000|Japan|Shinjuku|InfoSphere|
 |2|159.203.61.169|3128|Canada|Toronto|DigitalOcean, LLC|
-|3|124.106.107.229|3128|Philippines|Mandaluyong|Philippine Long Distance Telephone Co.|
-|4|198.199.86.11|3128|United States|North Bergen|DigitalOcean, LLC|
-|5|165.154.162.73|8888|United States|Los Angeles|UCLOUD INFORMATION TECHNOLOGY (HK) LIMITED|
-|6|1.10.248.238|8080|Thailand|Bangkok|TOT Public Company Limited|
-|7|103.82.20.76|8080|Vietnam|Dich Vong|INETACADEMY|
-|8|62.146.235.9|8080|Singapore|Singapore|Contabo Asia Private Limited|
-|9|180.190.25.55|8082|Philippines|Marikina City|Globe Telecom|
-|10|103.77.196.173|8080|India|Silvassa|Cirrostratus Networks Private Limited|
-|11|41.90.103.85|8080|Kenya|Nairobi|Safaricom Limited|
-|12|103.134.56.148|8081|Bangladesh|Mānikganj|Pallab Miatra|
-|13|38.210.160.159|8080|Costa Rica|San José|Comunicaciones Metropolitanas METROCOM, S.A.|
-|14|113.160.241.196|19132|Vietnam|Hanoi|VietNam Post and Telecom Corporation|
-|15|134.209.92.170|2244|The Netherlands|Amsterdam|DigitalOcean, LLC|
-|16|110.227.211.253|8080|India|Mumbai|Bharti Airtel Limited|
-|17|38.76.251.115|999|Dominican Republic|Santo Domingo Oeste|Cogent Communications|
-|18|206.135.47.110|999|Mexico|Los Ramírez|GTT Americas|
-|19|201.4.68.94|8080|Turkey|Adana|High Speed For Internet Services L.L.C|
-|20|110.92.72.204|8081|Indonesia|Bojonegoro|NEXIS|
+|3|198.199.86.11|3128|United States|North Bergen|DigitalOcean, LLC|
+|4|38.226.243.145|8080|Indonesia|Santosa|PT Putra Garsel Interkoneksi|
+|5|38.226.242.61|8080|Indonesia|Jakarta|PT Putra Garsel Interkoneksi|
+|6|49.149.28.3|8082|Philippines|Cagayan de Oro|Philippine Long Distance Telephone Co.|
+|7|134.209.92.170|2244|The Netherlands|Amsterdam|DigitalOcean, LLC|
+|8|161.49.87.222|8095|Philippines|Pasig|Converge ICT Solution Inc|
+|9|61.19.30.194|8188|Thailand|Khlong San|Data Comm. Dept. National Telecom Public Company Limited|
+|10|157.15.139.13|8080|Indonesia|Purworejo|PT Ring Media Nusantara|
+|11|160.25.69.14|8080|Indonesia|Pandaan|PT Bening Artha Lintas Data|
+|12|45.175.39.115|999|Venezuela|Caracas|TCA SERVICES C.A.|
+|13|202.146.230.102|8080|Indonesia|Surabaya|PT Centrin Utama|
+|14|41.90.103.85|8080|Kenya|Nairobi|Safaricom Limited|
+|15|27.147.28.73|8080|Taiwan|Xindian District|Extra-Lan Technologies Co., LTD|
+|16|179.124.219.113|8080|Brazil|Espinosa|Computec Telecom Ltda|
+|17|122.54.223.187|5050|Philippines|Mandaluyong|Philippine Long Distance Telephone Co.|
+|18|131.221.65.109|8090|Argentina|San Miguel de Tucumán|Level Seven SRL|
+|19|103.134.56.148|8081|Bangladesh|Mānikganj|Pallab Miatra|
+|20|38.76.251.115|999|Dominican Republic|Santo Domingo Oeste|Cogent Communications|
 
 
 
