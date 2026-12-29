@@ -13,9 +13,9 @@ Click the file format that you want and copy the URL.
 
 |File|Content|Count|
 |----|-------|-----|
-|[data.txt](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.txt)|`ip_address:port` combined (seperated new line)|287|
-|[data.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.json)|`ip, port`|287|
-|[data-with-geolocation.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data-with-geolocation.json)|`ip, port, geolocation`|287|
+|[data.txt](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.txt)|`ip_address:port` combined (seperated new line)|231|
+|[data.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.json)|`ip, port`|231|
+|[data-with-geolocation.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data-with-geolocation.json)|`ip, port, geolocation`|231|
 
 ## Sources
 
@@ -41,24 +41,24 @@ Click the file format that you want and copy the URL.
 |-|--|----|-------|----|-------------------------|
 |1|159.203.61.169|3128|Canada|Toronto|DigitalOcean, LLC|
 |2|198.199.86.11|3128|United States|North Bergen|DigitalOcean, LLC|
-|3|103.82.20.76|8080|Vietnam|Dich Vong|INETACADEMY|
-|4|180.180.156.69|8080|Thailand|Khwaeng Thung Song Hong|TOT Public Company Limited|
-|5|121.241.64.115|8080|India|Budhāna|Tata Communications Limited|
-|6|38.44.17.142|999|Dominican Republic|Yamasá|REYNOSO, S.R.L.|
-|7|113.53.29.204|8080|Thailand|Khwaeng Thung Song Hong|TOT Public Company Limited|
-|8|102.244.78.61|8085|Cameroon|Garoua|Orange CAM INTERNET|
-|9|102.244.78.61|8085|Cameroon|Garoua|Orange CAM INTERNET|
-|10|1.20.101.25|80|Thailand|Phibun Mangsahan|TOT Public Company Limited|
-|11|165.99.86.255|8181|Indonesia|Palu|PT Sandeq Media Teknologi|
-|12|116.80.48.76|6000|Japan|Shinjuku|InfoSphere|
-|13|116.80.49.146|6000|Japan|Shinjuku|InfoSphere|
-|14|220.81.123.23|48678|South Korea|Nam-gu|Korea Telecom|
-|15|113.53.29.222|80|Thailand|Khwaeng Thung Song Hong|TOT Public Company Limited|
-|16|161.22.33.25|999|Venezuela|Caracas|THUNDERNET, C.A|
-|17|103.96.107.73|8080|Bangladesh|Dhaka|Xplore Net BD|
-|18|154.26.238.45|80|United States|Rancho Cucamonga|Starcloud Global Pte. LTD|
-|19|202.160.174.83|8080|India|Greater Noida|D2V-RIL|
-|20|119.82.242.8|8080|Indonesia|Surabaya|Indonesia Network Information Center|
+|3|121.241.64.115|8080|India|Budhāna|Tata Communications Limited|
+|4|202.138.242.31|9090|Indonesia|Bandung|PT Melvar Lintasnusa|
+|5|36.88.29.58|8080|Indonesia|North Jakarta|PT. Telekomunikasi Indonesia|
+|6|102.244.78.61|8085|Cameroon|Garoua|Orange CAM INTERNET|
+|7|102.244.78.61|8085|Cameroon|Garoua|Orange CAM INTERNET|
+|8|1.4.141.68|80|Thailand|Khwaeng Thung Song Hong|TOT Public Company Limited|
+|9|177.234.217.83|999|Ecuador|Quito|Ufinet Panama S.A.|
+|10|113.53.29.204|8080|Thailand|Khwaeng Thung Song Hong|TOT Public Company Limited|
+|11|187.245.220.100|999|Mexico|Monterrey|Mega Cable, S.A. de C.V.|
+|12|138.118.107.29|999|Guatemala|Santa María de Jesús|ONNO NETWORKS, SOCIEDAD ANÓNIMA|
+|13|222.127.54.16|8080|Philippines|Lahug|INNOVE|
+|14|116.80.48.76|6000|Japan|Shinjuku|InfoSphere|
+|15|116.80.49.146|6000|Japan|Shinjuku|InfoSphere|
+|16|190.239.205.220|999|Peru|Trujillo|Telefonica del Peru|
+|17|101.255.210.11|3125|Indonesia|West Jakarta|PT Remala Abadi|
+|18|202.160.174.83|8080|India|Greater Noida|D2V-RIL|
+|19|157.15.1.188|8080|Indonesia|Ngawi|Gopalnet|
+|20|1.20.101.34|8080|Thailand|Phibun Mangsahan|TOT Public Company Limited|
 
 
 
