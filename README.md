@@ -13,9 +13,9 @@ Click the file format that you want and copy the URL.
 
 |File|Content|Count|
 |----|-------|-----|
-|[data.txt](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.txt)|`ip_address:port` combined (seperated new line)|220|
-|[data.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.json)|`ip, port`|220|
-|[data-with-geolocation.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data-with-geolocation.json)|`ip, port, geolocation`|220|
+|[data.txt](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.txt)|`ip_address:port` combined (seperated new line)|229|
+|[data.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.json)|`ip, port`|229|
+|[data-with-geolocation.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data-with-geolocation.json)|`ip, port, geolocation`|229|
 
 ## Sources
 
@@ -41,24 +41,24 @@ Click the file format that you want and copy the URL.
 |-|--|----|-------|----|-------------------------|
 |1|198.199.86.11|3128|United States|North Bergen|DigitalOcean, LLC|
 |2|159.203.61.169|3128|Canada|Toronto|DigitalOcean, LLC|
-|3|69.75.140.157|8080|United States|Bellflower|Spectrum|
-|4|206.135.80.78|999|Mexico|Santa Catarina Villanueva|GTT Americas|
-|5|182.52.136.76|443|Thailand|Bangkok|TOT Public Company Limited|
-|6|8.219.97.248|80|Singapore|Singapore|Alibaba Cloud (Singapore) Private Limited|
-|7|181.119.111.53|999|Guatemala|Flores Costa Cuca|Ufinet Panama S.A.|
-|8|209.97.204.2|8080|Canada|Kelowna|Hut 8 Mining Corp.|
-|9|103.120.70.252|8080|Pakistan|Gujranwala|TELECOMMUNICATION AND TECHNOLOGY MASTERS (PVT.) LIMITED|
-|10|183.82.97.2|8080|India|Hyderabad|Atria Convergence Technologies Pvt. Ltd.|
-|11|1.20.101.22|80|Thailand|Phibun Mangsahan|TOT Public Company Limited|
-|12|102.244.78.61|8085|Cameroon|Garoua|Orange CAM INTERNET|
-|13|102.244.78.61|8085|Cameroon|Garoua|Orange CAM INTERNET|
-|14|102.244.78.61|8085|Cameroon|Garoua|Orange CAM INTERNET|
-|15|192.203.193.249|8080|Indonesia|Wirodayan|PT Josu Global Teknologi|
-|16|149.40.26.243|8080|Brazil|Serra|Cogent Communications|
-|17|36.92.104.123|8080|Indonesia|Bekasi|Telekomunikasi Indonesia|
-|18|103.176.96.180|8090|Indonesia|Jakarta|PT Global Sarana Elektronika|
-|19|152.0.42.77|8080|Dominican Republic|Santiago de los Caballeros|Compañía Dominicana de Teléfonos S. A.|
-|20|103.82.20.76|8080|Vietnam|Dich Vong|INETACADEMY|
+|3|182.52.113.57|443|Thailand|Bangkok|TOT Public Company Limited|
+|4|38.211.35.235|999|Peru|Satipo|Wimaxperu E.I.R.L.|
+|5|120.28.200.84|5050|Philippines|Davao City|Globe Telecom|
+|6|103.66.12.225|8080|India|Gopālasamudram|Alacriy Net System Service Private Limited|
+|7|93.185.68.82|8080|Kazakhstan|Atyrau|JSC "KazTransCom"|
+|8|102.244.78.61|8085|Cameroon|Garoua|Orange CAM INTERNET|
+|9|102.244.78.61|8085|Cameroon|Garoua|Orange CAM INTERNET|
+|10|102.244.78.61|8085|Cameroon|Garoua|Orange CAM INTERNET|
+|11|125.25.167.164|80|Thailand|Bangkok|TOT Public Company Limited|
+|12|38.44.17.142|999|Dominican Republic|Yamasá|REYNOSO, S.R.L.|
+|13|182.52.136.76|443|Thailand|Bangkok|TOT Public Company Limited|
+|14|187.245.214.242|999|Mexico|Las Margaritas|Mega Cable, S.A. de C.V.|
+|15|202.160.174.83|8080|India|Greater Noida|D2V-RIL|
+|16|182.52.113.109|80|Thailand|Bangkok|TOT Public Company Limited|
+|17|102.38.21.2|18000|Libya|Tripoli|Giga for Telecommunication and Technology Limited|
+|18|206.135.47.108|999|Mexico|Los Ramírez|GTT Americas|
+|19|183.82.97.2|8080|India|Hyderabad|Atria Convergence Technologies Pvt. Ltd.|
+|20|1.2.248.34|80|Thailand|Khwaeng Thung Song Hong|TOT Public Company Limited|
 
 
 
