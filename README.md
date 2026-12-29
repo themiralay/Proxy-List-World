@@ -13,9 +13,9 @@ Click the file format that you want and copy the URL.
 
 |File|Content|Count|
 |----|-------|-----|
-|[data.txt](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.txt)|`ip_address:port` combined (seperated new line)|455|
-|[data.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.json)|`ip, port`|455|
-|[data-with-geolocation.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data-with-geolocation.json)|`ip, port, geolocation`|455|
+|[data.txt](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.txt)|`ip_address:port` combined (seperated new line)|396|
+|[data.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.json)|`ip, port`|396|
+|[data-with-geolocation.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data-with-geolocation.json)|`ip, port, geolocation`|396|
 
 ## Sources
 
@@ -40,25 +40,25 @@ Click the file format that you want and copy the URL.
 |#|Ip|Port|Country|City|Internet Service Provider|
 |-|--|----|-------|----|-------------------------|
 |1|198.199.86.11|3128|United States|North Bergen|DigitalOcean, LLC|
-|2|183.82.97.2|8080|India|Hyderabad|Atria Convergence Technologies Pvt. Ltd.|
+|2|159.203.61.169|3128|Canada|Toronto|DigitalOcean, LLC|
 |3|110.227.211.253|8080|India|Mumbai|Bharti Airtel Limited|
-|4|159.203.61.169|3128|Canada|Toronto|DigitalOcean, LLC|
-|5|202.160.174.83|8080|India|Greater Noida|D2V-RIL|
-|6|134.209.92.170|2244|The Netherlands|Amsterdam|DigitalOcean, LLC|
-|7|182.253.21.26|46977|Indonesia|Jakarta|Biznet Networks|
-|8|1.10.248.238|80|Thailand|Bangkok|TOT Public Company Limited|
-|9|102.244.78.61|8083|Cameroon|Garoua|Orange CAM INTERNET|
-|10|210.8.69.106|808|Australia|Forest Lodge|AAPT Limited|
-|11|102.244.78.61|8083|Cameroon|Garoua|Orange CAM INTERNET|
-|12|102.244.78.61|8083|Cameroon|Garoua|Orange CAM INTERNET|
-|13|149.2.82.195|999|Dominican Republic|Santo Domingo|TELECABLE DOMINICANO, S.A.|
-|14|102.244.78.61|8083|Cameroon|Garoua|Orange CAM INTERNET|
-|15|110.34.2.40|3128|Nepal|Kathmandu|Subisu Cablenet|
-|16|126.209.3.199|5050|Philippines|Marawi City|Infinivan Incorporated|
-|17|138.121.91.70|999|Argentina|Villa Gesell|VILLA GESELL TELEVISIÒN COMUNITARIA S.A.|
-|18|102.0.32.118|8080|Kenya|Nairobi|Airtel KE Mobile & Fixed Internet|
-|19|177.234.194.173|999|Ecuador|Guayaquil|Ufinet Panama S.A.|
-|20|203.190.46.158|1111|Indonesia|Sewon|PT Jaring Lintas Utara|
+|4|180.148.25.42|8181|Indonesia|Ngamprah|PT GIGA NETWORK INDONESIA|
+|5|110.74.199.212|8080|Cambodia|Phnom Penh|EZECOM CO., LTD.|
+|6|181.119.111.59|999|Guatemala|El Quetzal|Ufinet Panama S.A.|
+|7|149.2.82.195|999|Dominican Republic|Santo Domingo|TELECABLE DOMINICANO, S.A.|
+|8|36.92.199.158|8080|Indonesia|Bekasi|PT. Telekomunikasi Indonesia|
+|9|38.226.243.61|8080|Indonesia|Cikampek|PT Putra Garsel Interkoneksi|
+|10|110.74.206.40|8181|Cambodia|Phnom Penh|EZECOM CO., LTD.|
+|11|103.172.71.203|8080|Indonesia|Tangerang|AZNET|
+|12|103.178.194.95|8181|Indonesia|Sepatan|PT Jaringan Keluarga Bersama|
+|13|102.244.78.61|8083|Cameroon|Garoua|Orange CAM INTERNET|
+|14|187.190.58.152|8081|Mexico|Culiacán|TOTAL PLAY TELECOMUNICACIONES, S.A.P.I. DE C.V.|
+|15|38.7.18.119|999|Mexico|Poturo|Internet Telefonia Y TV De Michoacan SA De CV|
+|16|206.135.38.38|999|Mexico|San Cristóbal de las Casas|GTT Americas|
+|17|134.249.86.47|8080|Ukraine|Kyiv|Kyivstar UA|
+|18|203.9.195.102|9000|Philippines|Zamboanga City|Go Wiser Corporation|
+|19|38.224.32.186|999|Venezuela|Valera|SPEEDNET, C.A|
+|20|102.244.78.61|8083|Cameroon|Garoua|Orange CAM INTERNET|
 
 
 
