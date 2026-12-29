@@ -13,9 +13,9 @@ Click the file format that you want and copy the URL.
 
 |File|Content|Count|
 |----|-------|-----|
-|[data.txt](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.txt)|`ip_address:port` combined (seperated new line)|891|
-|[data.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.json)|`ip, port`|891|
-|[data-with-geolocation.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data-with-geolocation.json)|`ip, port, geolocation`|891|
+|[data.txt](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.txt)|`ip_address:port` combined (seperated new line)|622|
+|[data.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.json)|`ip, port`|622|
+|[data-with-geolocation.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data-with-geolocation.json)|`ip, port, geolocation`|622|
 
 ## Sources
 
@@ -39,26 +39,26 @@ Click the file format that you want and copy the URL.
 
 |#|Ip|Port|Country|City|Internet Service Provider|
 |-|--|----|-------|----|-------------------------|
-|1|116.80.49.146|6000|Japan|Shinjuku|InfoSphere|
-|2|34.96.238.40|8080|Hong Kong|Hong Kong|Google LLC|
-|3|103.120.40.122|8080|Indonesia|Karangbaru|PT Aceh Digital Fenam|
-|4|159.203.61.169|3128|Canada|Toronto|DigitalOcean, LLC|
-|5|198.199.86.11|3128|United States|North Bergen|DigitalOcean, LLC|
-|6|124.217.0.170|8081|Philippines|Cebu City|Philippine Long Distance Telephone Co.|
-|7|103.161.17.223|23480|Vietnam|Phúc Lai|BKSI|
-|8|38.7.23.109|999|Mexico|Ciudad Hidalgo|Internet Telefonia Y TV De Michoacan SA De CV|
-|9|165.154.162.73|8888|United States|Los Angeles|UCLOUD INFORMATION TECHNOLOGY (HK) LIMITED|
-|10|121.241.64.115|8080|India|Budhāna|Tata Communications Limited|
-|11|151.242.173.45|3128|Indonesia|Jakarta|PT Mahawira Nusantara Grup|
-|12|124.106.107.229|3128|Philippines|Mandaluyong|Philippine Long Distance Telephone Co.|
-|13|27.67.54.178|8080|Vietnam|Hanoi|Viettel Group|
-|14|5.83.158.235|8443|Germany|Kirchberg|Tom Gewiese|
-|15|185.225.43.28|8085|Syria|Shaykh Miskīn|sy-samaweb|
-|16|195.158.8.123|3128|Uzbekistan|Tashkent|"Uzbektelekom" Joint Stock Company|
-|17|190.239.205.220|999|Peru|Trujillo|Telefonica del Peru|
-|18|102.244.78.61|8086|Cameroon|Garoua|Orange CAM INTERNET|
-|19|89.251.21.35|8080|Turkey|Kilis|High Speed For Internet Services L.L.C|
-|20|103.179.181.253|8080|Bangladesh|Rajshahi|Unique Online|
+|1|138.84.65.187|9090|Philippines|Marilao|Globe Telecom|
+|2|43.129.31.69|9055|Hong Kong|Hong Kong|Aceville Pte.ltd|
+|3|34.96.238.40|8080|Hong Kong|Hong Kong|Google LLC|
+|4|198.199.86.11|8080|United States|North Bergen|DigitalOcean, LLC|
+|5|159.203.61.169|3128|Canada|Toronto|DigitalOcean, LLC|
+|6|180.180.156.126|8080|Thailand|Khwaeng Thung Song Hong|TOT Public Company Limited|
+|7|103.229.255.237|8080|Bangladesh|Bhulta|Cloud Online|
+|8|103.11.218.223|8787|Cambodia|Phnom Penh|M.A.T Co., Ltd.|
+|9|82.22.54.135|5050|Philippines|Ormoc City|Code Asset LTD|
+|10|161.22.33.160|999|Venezuela|Caracas|THUNDERNET, C.A|
+|11|180.190.84.78|8082|Philippines|Makati City|Globe Telecom|
+|12|121.241.64.115|8080|India|Budhāna|Tata Communications Limited|
+|13|203.142.71.53|8080|Indonesia|South Tangerang|BIZNET|
+|14|103.120.40.122|8080|Indonesia|Karangbaru|PT Aceh Digital Fenam|
+|15|165.154.162.73|8888|United States|Los Angeles|UCLOUD INFORMATION TECHNOLOGY (HK) LIMITED|
+|16|177.234.217.85|999|Ecuador|Quito|Ufinet Panama S.A.|
+|17|157.15.40.222|8080|Indonesia|Madiun|PT Trisari Data Indonusa|
+|18|64.76.204.9|999|Peru|Lima|CTL Peru|
+|19|191.44.71.200|8080|The Netherlands|Amsterdam|High Speed For Internet Services L.L.C|
+|20|213.217.34.2|8080|Syria|Ālbū Kamāl|ISP-TARASSUL|
 
 
 
