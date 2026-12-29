@@ -13,9 +13,9 @@ Click the file format that you want and copy the URL.
 
 |File|Content|Count|
 |----|-------|-----|
-|[data.txt](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.txt)|`ip_address:port` combined (seperated new line)|704|
-|[data.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.json)|`ip, port`|704|
-|[data-with-geolocation.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data-with-geolocation.json)|`ip, port, geolocation`|704|
+|[data.txt](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.txt)|`ip_address:port` combined (seperated new line)|755|
+|[data.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.json)|`ip, port`|755|
+|[data-with-geolocation.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data-with-geolocation.json)|`ip, port, geolocation`|755|
 
 ## Sources
 
@@ -39,26 +39,26 @@ Click the file format that you want and copy the URL.
 
 |#|Ip|Port|Country|City|Internet Service Provider|
 |-|--|----|-------|----|-------------------------|
-|1|20.46.182.95|8080|Japan|Tokyo|Microsoft Corporation|
-|2|159.203.61.169|3128|Canada|Toronto|DigitalOcean, LLC|
+|1|159.203.61.169|3128|Canada|Toronto|DigitalOcean, LLC|
+|2|49.145.48.147|8080|Philippines|Mandaue City|Philippine Long Distance Telephone Co.|
 |3|198.199.86.11|3128|United States|North Bergen|DigitalOcean, LLC|
-|4|112.207.171.185|8082|Philippines|Paranaque City|Philippine Long Distance Telephone Co.|
-|5|202.160.174.83|8080|India|Greater Noida|D2V-RIL|
-|6|122.160.175.87|8080|India|Karnāl|BHARTI|
-|7|49.145.48.147|8080|Philippines|Mandaue City|Philippine Long Distance Telephone Co.|
-|8|112.203.219.11|8082|Philippines|Quezon City|Philippine Long Distance Telephone Co.|
-|9|130.250.199.73|999|Mexico|Hermosillo|NGX Networks|
-|10|189.240.205.130|8080|Mexico|El Viejón Nuevo|Uninet S.A. de C.V.|
-|11|160.25.69.14|8080|Indonesia|Pandaan|PT Bening Artha Lintas Data|
-|12|116.172.234.154|1181|China|Jinrongjie|China Unicom CHINA169 Network|
-|13|126.209.3.199|5050|Philippines|Marawi City|Infinivan Incorporated|
-|14|195.158.8.123|3128|Uzbekistan|Tashkent|"Uzbektelekom" Joint Stock Company|
+|4|202.5.47.46|1080|Bangladesh|Chittagong|BBTS-NEW|
+|5|113.53.29.133|80|Thailand|Khwaeng Thung Song Hong|TOT Public Company Limited|
+|6|202.160.174.83|8080|India|Greater Noida|D2V-RIL|
+|7|122.160.175.87|8080|India|Karnāl|BHARTI|
+|8|38.58.116.17|3125|Indonesia|South Jakarta|PT Lintas Jaringan Nusantara|
+|9|113.176.46.96|8080|Vietnam|Bac Ninh|VNPT|
+|10|202.47.185.136|8080|Indonesia|South Jakarta|PT Putra Garsel Interkoneksi|
+|11|5.83.158.235|8443|Germany|Kirchberg|Tom Gewiese|
+|12|157.100.63.247|999|Ecuador|Quito|Ufinet Panama S.A.|
+|13|102.244.78.61|8083|Cameroon|Garoua|Orange CAM INTERNET|
+|14|102.244.78.61|8083|Cameroon|Garoua|Orange CAM INTERNET|
 |15|102.244.78.61|8083|Cameroon|Garoua|Orange CAM INTERNET|
-|16|103.229.255.237|8080|Bangladesh|Bhulta|Cloud Online|
-|17|102.244.78.61|8083|Cameroon|Garoua|Orange CAM INTERNET|
-|18|102.244.78.61|8083|Cameroon|Garoua|Orange CAM INTERNET|
-|19|103.69.107.70|8181|Indonesia|Ciruas|PT. Berkat Dunia Digital Cikande|
-|20|78.155.65.204|8080|Syria|Qadsayyā|ISP-TARASSUL|
+|16|161.49.87.222|8095|Philippines|Pasig|Converge ICT Solution Inc|
+|17|103.133.71.154|8484|Indonesia|Depok|PT Maxindo Mitra Solusi|
+|18|103.167.15.231|8080|Bangladesh|Narayanganj|NETX|
+|19|138.118.107.29|999|Guatemala|Santa María de Jesús|ONNO NETWORKS, SOCIEDAD ANÓNIMA|
+|20|103.193.144.41|8080|Indonesia|Batam|PT Lintas Jaringan Nusantara|
 
 
 
