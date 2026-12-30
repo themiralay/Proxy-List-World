@@ -4,7 +4,7 @@
 It is a lightweight project that, every 10 minutes, scrapes lots of free-proxy sites, validates if it works, and serves a clean proxy list.
 
 
-> Scraper found **6522** proxies at the latest update. Usable proxies are below.
+> Scraper found **6256** proxies at the latest update. Usable proxies are below.
 
 ## Usage
 
@@ -13,9 +13,9 @@ Click the file format that you want and copy the URL.
 
 |File|Content|Count|
 |----|-------|-----|
-|[data.txt](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.txt)|`ip_address:port` combined (seperated new line)|759|
-|[data.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.json)|`ip, port`|759|
-|[data-with-geolocation.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data-with-geolocation.json)|`ip, port, geolocation`|759|
+|[data.txt](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.txt)|`ip_address:port` combined (seperated new line)|642|
+|[data.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.json)|`ip, port`|642|
+|[data-with-geolocation.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data-with-geolocation.json)|`ip, port, geolocation`|642|
 
 ## Sources
 
@@ -29,7 +29,7 @@ Click the file format that you want and copy the URL.
 |[vpnoverview.com](https://vpnoverview.com/privacy/anonymous-browsing/free-proxy-servers)|0|🚫|
 |[proxyscan.io](https://www.proxyscan.io)|0|🚫|
 |[proxylist.geonode.com](https://proxylist.geonode.com/api/proxy-list?limit=300&page=1&sort_by=lastChecked&sort_type=desc&protocols=http,https)|300|✅|
-|[proxyscrape.com](https://api.proxyscrape.com/v2/?request=displayproxies&protocol=http&timeout=10000&country=all&ssl=all&anonymity=all)|1109|✅|
+|[proxyscrape.com](https://api.proxyscrape.com/v2/?request=displayproxies&protocol=http&timeout=10000&country=all&ssl=all&anonymity=all)|843|✅|
 |[github.com/clarketm/proxy-list](https://raw.githubusercontent.com/clarketm/proxy-list/master/proxy-list-raw.txt)|400|✅|
 |[github.com/monosans/proxy-list](https://raw.githubusercontent.com/monosans/proxy-list/main/proxies/http.txt)|1883|✅|
 |[github.com/TheSpeedX/PROXY-List](https://raw.githubusercontent.com/TheSpeedX/PROXY-List/master/http.txt)|2804|✅|
@@ -39,26 +39,26 @@ Click the file format that you want and copy the URL.
 
 |#|Ip|Port|Country|City|Internet Service Provider|
 |-|--|----|-------|----|-------------------------|
-|1|116.80.49.185|6000|Japan|Shinjuku|InfoSphere|
+|1|45.43.60.220|8080|Japan|Tokyo|Zenlayer Inc|
 |2|159.203.61.169|3128|Canada|Toronto|DigitalOcean, LLC|
 |3|198.199.86.11|3128|United States|North Bergen|DigitalOcean, LLC|
-|4|1.20.101.21|80|Thailand|Phibun Mangsahan|TOT Public Company Limited|
-|5|38.252.145.15|999|Mexico|Actopan|Cogent Communications|
-|6|1.20.101.21|80|Thailand|Phibun Mangsahan|TOT Public Company Limited|
-|7|116.80.49.146|6000|Japan|Shinjuku|InfoSphere|
-|8|49.145.48.165|8080|Philippines|Mandaue City|Philippine Long Distance Telephone Co.|
-|9|103.188.168.225|8080|Indonesia|Karawang|PT Lintas Jaringan Nusantara|
-|10|193.43.140.146|8080|Syria|Zākīyah|Syrian Telecom|
-|11|194.224.186.252|8000|Spain|Terrassa|TDENET (Red de servicios IP)|
-|12|185.196.182.22|8080|Albania|Krume|shqiponjaisp.al LLC|
-|13|103.11.218.223|8787|Cambodia|Phnom Penh|M.A.T Co., Ltd.|
-|14|87.76.138.237|8080|Turkey|Kilis|High Speed For Internet Services L.L.C|
-|15|103.97.141.85|8080|Indonesia|Cianjur|PT Jembatan Data Pangrango|
-|16|102.244.78.61|8082|Cameroon|Garoua|Orange CAM INTERNET|
-|17|177.52.221.101|999|Dominican Republic|Santiago de los Caballeros|TELERY NETWORKS, S.R.L|
-|18|102.244.78.61|8082|Cameroon|Garoua|Orange CAM INTERNET|
-|19|190.97.253.235|999|Venezuela|Mérida|Viginet C.A|
-|20|1.20.178.221|80|Thailand|Pattaya|TOT Public Company Limited|
+|4|38.252.145.15|999|Mexico|Actopan|Cogent Communications|
+|5|187.245.214.245|999|Mexico|Las Margaritas|Mega Cable, S.A. de C.V.|
+|6|91.210.117.184|8080|Ukraine|Odesa|Miratel Ltd|
+|7|194.224.186.252|8000|Spain|Terrassa|TDENET (Red de servicios IP)|
+|8|113.160.115.254|8080|Vietnam|Hanoi|VietNam Post and Telecom Corporation|
+|9|102.244.78.61|8082|Cameroon|Garoua|Orange CAM INTERNET|
+|10|102.244.78.61|8082|Cameroon|Garoua|Orange CAM INTERNET|
+|11|179.1.244.51|999|Colombia|Quibdó|Internexa S.a. E.S.P|
+|12|177.234.194.173|999|Ecuador|Guayaquil|Ufinet Panama S.A.|
+|13|193.33.157.195|8080|Syria|Aleppo|High Speed For Internet Services L.L.C|
+|14|102.244.78.61|8082|Cameroon|Garoua|Orange CAM INTERNET|
+|15|102.244.78.61|8082|Cameroon|Garoua|Orange CAM INTERNET|
+|16|193.43.140.146|8080|Syria|Zākīyah|Syrian Telecom|
+|17|181.48.39.89|8080|Colombia|Bogotá|Telmex Colombia S.A.|
+|18|113.53.29.143|80|Thailand|Khwaeng Thung Song Hong|TOT Public Company Limited|
+|19|201.165.187.252|999|Mexico|Las Margaritas|Mega Cable, S.A. de C.V.|
+|20|182.252.89.130|8080|Bangladesh|Dhaka|Agni Systems Limited|
 
 
 
