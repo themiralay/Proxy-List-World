@@ -13,9 +13,9 @@ Click the file format that you want and copy the URL.
 
 |File|Content|Count|
 |----|-------|-----|
-|[data.txt](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.txt)|`ip_address:port` combined (seperated new line)|768|
-|[data.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.json)|`ip, port`|768|
-|[data-with-geolocation.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data-with-geolocation.json)|`ip, port, geolocation`|768|
+|[data.txt](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.txt)|`ip_address:port` combined (seperated new line)|705|
+|[data.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.json)|`ip, port`|705|
+|[data-with-geolocation.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data-with-geolocation.json)|`ip, port, geolocation`|705|
 
 ## Sources
 
@@ -39,26 +39,26 @@ Click the file format that you want and copy the URL.
 
 |#|Ip|Port|Country|City|Internet Service Provider|
 |-|--|----|-------|----|-------------------------|
-|1|159.203.61.169|3128|Canada|Toronto|DigitalOcean, LLC|
-|2|198.199.86.11|3128|United States|North Bergen|DigitalOcean, LLC|
-|3|38.58.116.107|8080|Indonesia|South Jakarta|PT Lintas Jaringan Nusantara|
+|1|198.199.86.11|3128|United States|North Bergen|DigitalOcean, LLC|
+|2|159.203.61.169|3128|Canada|Toronto|DigitalOcean, LLC|
+|3|157.10.97.185|8080|Indonesia|Palembang|PT Lintas Jaringan Nusantara|
 |4|183.82.108.122|8080|India|Hyderabad|Atria Convergence Technologies Pvt. Ltd.|
-|5|49.145.48.165|8080|Philippines|Mandaue City|Philippine Long Distance Telephone Co.|
-|6|45.230.170.30|999|Venezuela|Caracas|Soluciones DCN Network C.A|
-|7|222.127.76.123|8082|Philippines|Lahug|INNOVE|
-|8|202.160.174.83|8080|India|Greater Noida|D2V-RIL|
-|9|202.166.220.40|8080|Nepal|Kathmandu|WorldLink Communications|
-|10|200.52.148.212|999|Honduras|San Pedro Sula|Redes y Telecomunicaciones|
-|11|87.76.138.196|8080|Turkey|Kilis|High Speed For Internet Services L.L.C|
-|12|102.244.78.61|8082|Cameroon|Garoua|Orange CAM INTERNET|
-|13|103.86.135.98|8080|Pakistan|Multan|Mian Internet Services (Pvt) Ltd|
-|14|131.222.213.80|8080|Türkiye|Istanbul|E Sim international LLC|
+|5|202.160.174.83|8080|India|Greater Noida|D2V-RIL|
+|6|200.52.148.212|999|Honduras|San Pedro Sula|Redes y Telecomunicaciones|
+|7|36.88.163.36|8080|Indonesia|Jakarta|PT. Telekomunikasi Indonesia|
+|8|222.127.76.123|8082|Philippines|Lahug|INNOVE|
+|9|181.233.89.119|999|Venezuela|Cabimas|Colnetwork C.A.|
+|10|38.252.145.15|999|Mexico|Actopan|Cogent Communications|
+|11|49.145.48.165|8080|Philippines|Mandaue City|Philippine Long Distance Telephone Co.|
+|12|185.196.182.22|8080|Albania|Krume|shqiponjaisp.al LLC|
+|13|103.139.98.118|8080|Indonesia|Bandar Lampung|Digital Network Setiawan|
+|14|191.102.109.113|999|Colombia|Quibdó|TV AZTECA SUCURSAL COLOMBIA|
 |15|102.244.78.61|8082|Cameroon|Garoua|Orange CAM INTERNET|
-|16|45.143.108.115|8080|Georgia|Tbilisi|Airmax LLC|
-|17|103.11.218.223|8787|Cambodia|Phnom Penh|M.A.T Co., Ltd.|
-|18|103.31.103.71|8080|Pakistan|Karachi|Cyber Internet Services Pakistan|
-|19|200.110.173.240|999|Colombia|Suárez|Media Commerce Partners S.A|
-|20|201.4.65.189|8080|Turkey|Adana|High Speed For Internet Services L.L.C|
+|16|202.58.77.239|8080|Indonesia|Blitar|PT Data Buana Nusantara|
+|17|102.244.78.61|8082|Cameroon|Garoua|Orange CAM INTERNET|
+|18|148.224.12.147|999|Mexico|Uruapan|Jorge Luis Torres Fernandez|
+|19|187.245.220.100|999|Mexico|Monterrey|Mega Cable, S.A. de C.V.|
+|20|217.154.195.87|8888|Germany|Berlin|IONOS SE|
 
 
 
