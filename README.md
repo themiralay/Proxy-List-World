@@ -4,7 +4,7 @@
 It is a lightweight project that, every 10 minutes, scrapes lots of free-proxy sites, validates if it works, and serves a clean proxy list.
 
 
-> Scraper found **4245** proxies at the latest update. Usable proxies are below.
+> Scraper found **4270** proxies at the latest update. Usable proxies are below.
 
 ## Usage
 
@@ -13,9 +13,9 @@ Click the file format that you want and copy the URL.
 
 |File|Content|Count|
 |----|-------|-----|
-|[data.txt](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.txt)|`ip_address:port` combined (seperated new line)|195|
-|[data.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.json)|`ip, port`|195|
-|[data-with-geolocation.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data-with-geolocation.json)|`ip, port, geolocation`|195|
+|[data.txt](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.txt)|`ip_address:port` combined (seperated new line)|189|
+|[data.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.json)|`ip, port`|189|
+|[data-with-geolocation.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data-with-geolocation.json)|`ip, port, geolocation`|189|
 
 ## Sources
 
@@ -29,7 +29,7 @@ Click the file format that you want and copy the URL.
 |[vpnoverview.com](https://vpnoverview.com/privacy/anonymous-browsing/free-proxy-servers)|0|🚫|
 |[proxyscan.io](https://www.proxyscan.io)|0|🚫|
 |[proxylist.geonode.com](https://proxylist.geonode.com/api/proxy-list?limit=300&page=1&sort_by=lastChecked&sort_type=desc&protocols=http,https)|300|✅|
-|[proxyscrape.com](https://api.proxyscrape.com/v2/?request=displayproxies&protocol=http&timeout=10000&country=all&ssl=all&anonymity=all)|369|✅|
+|[proxyscrape.com](https://api.proxyscrape.com/v2/?request=displayproxies&protocol=http&timeout=10000&country=all&ssl=all&anonymity=all)|394|✅|
 |[github.com/clarketm/proxy-list](https://raw.githubusercontent.com/clarketm/proxy-list/master/proxy-list-raw.txt)|400|✅|
 |[github.com/monosans/proxy-list](https://raw.githubusercontent.com/monosans/proxy-list/main/proxies/http.txt)|906|✅|
 |[github.com/TheSpeedX/PROXY-List](https://raw.githubusercontent.com/TheSpeedX/PROXY-List/master/http.txt)|2244|✅|
@@ -42,23 +42,23 @@ Click the file format that you want and copy the URL.
 |1|198.199.86.11|3128|United States|North Bergen|DigitalOcean, LLC|
 |2|159.203.61.169|3128|Canada|Toronto|DigitalOcean, LLC|
 |3|110.227.211.253|8080|India|Mumbai|Bharti Airtel Limited|
-|4|110.227.211.253|8080|India|Mumbai|Bharti Airtel Limited|
-|5|120.28.169.31|5050|Philippines|Iloilo City|Globe Telecom|
-|6|34.105.252.3|3128|United Kingdom|London|Google LLC|
-|7|161.49.87.222|8095|Philippines|Pasig|Converge ICT Solution Inc|
-|8|103.153.134.89|8080|Indonesia|Cikupa|WMINET|
-|9|202.160.174.83|8080|India|Greater Noida|D2V-RIL|
-|10|183.82.97.2|8080|India|Hyderabad|Atria Convergence Technologies Pvt. Ltd.|
-|11|206.135.47.106|999|Mexico|Los Ramírez|GTT Americas|
-|12|38.58.116.17|3125|Indonesia|South Jakarta|PT Lintas Jaringan Nusantara|
-|13|12.218.209.130|53281|United States|San Jose|AT&T Enterprises, LLC|
-|14|36.66.54.26|3128|Indonesia|Jakarta|PT. Telekomunikasi Indonesia|
-|15|195.62.50.208|8080|Turkey|Istanbul|High Speed For Internet Services L.L.C|
-|16|200.70.35.2|8080|Argentina|Buenos Aires|Telefonica de Argentina|
-|17|201.4.69.21|8080|Turkey|Kilis|High Speed For Internet Services L.L.C|
-|18|212.175.50.76|8085|Turkey|Sanliurfa|Turk Telekomunikasyon Anonim Sirketi|
-|19|163.227.248.81|8818|Indonesia|Sukabumi|PT Rajasa Sinergi Komunikasi|
-|20|91.224.77.229|8090|Russia|Moscow|LLC Telecom MPK|
+|4|183.82.97.2|8080|India|Hyderabad|Atria Convergence Technologies Pvt. Ltd.|
+|5|190.97.250.230|999|Venezuela|Valle de La Pascua|Viginet C.A|
+|6|125.26.23.50|3128|Thailand|Khao Lak|TOT Public Company Limited|
+|7|121.241.64.115|8080|India|Budhāna|Tata Communications Limited|
+|8|202.160.174.83|8080|India|Greater Noida|D2V-RIL|
+|9|102.244.78.61|8085|Cameroon|Garoua|Orange CAM INTERNET|
+|10|102.244.78.61|8085|Cameroon|Garoua|Orange CAM INTERNET|
+|11|119.73.109.210|8080|Pakistan|Lahore|LDNPK|
+|12|180.180.156.117|80|Thailand|Khwaeng Thung Song Hong|TOT Public Company Limited|
+|13|102.244.78.61|8085|Cameroon|Garoua|Orange CAM INTERNET|
+|14|177.234.217.83|999|Ecuador|Quito|Ufinet Panama S.A.|
+|15|175.100.35.103|8080|Cambodia|Phnom Penh|VIETTEL (CAMBODIA) PTE., LTD|
+|16|217.119.19.170|8080|Russia|St Petersburg|Smart Telecom Limited|
+|17|177.234.217.85|999|Ecuador|Quito|Ufinet Panama S.A.|
+|18|115.79.70.69|8470|Vietnam|Ho Chi Minh City|VIETELftth|
+|19|103.177.8.129|8080|Indonesia|Cikarang|PT Helium Sinergi Telekomunikasi|
+|20|110.227.211.253|8080|India|Mumbai|Bharti Airtel Limited|
 
 
 
