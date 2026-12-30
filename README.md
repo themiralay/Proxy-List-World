@@ -13,9 +13,9 @@ Click the file format that you want and copy the URL.
 
 |File|Content|Count|
 |----|-------|-----|
-|[data.txt](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.txt)|`ip_address:port` combined (seperated new line)|535|
-|[data.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.json)|`ip, port`|535|
-|[data-with-geolocation.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data-with-geolocation.json)|`ip, port, geolocation`|535|
+|[data.txt](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.txt)|`ip_address:port` combined (seperated new line)|583|
+|[data.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.json)|`ip, port`|583|
+|[data-with-geolocation.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data-with-geolocation.json)|`ip, port, geolocation`|583|
 
 ## Sources
 
@@ -41,24 +41,24 @@ Click the file format that you want and copy the URL.
 |-|--|----|-------|----|-------------------------|
 |1|116.80.49.185|6000|Japan|Shinjuku|InfoSphere|
 |2|116.80.48.76|6000|Japan|Shinjuku|InfoSphere|
-|3|159.203.61.169|3128|Canada|Toronto|DigitalOcean, LLC|
-|4|198.199.86.11|3128|United States|North Bergen|DigitalOcean, LLC|
-|5|47.83.130.74|3128|Hong Kong|Hong Kong|Alibaba.com LLC|
-|6|114.131.74.26|8080|Thailand|Bangkok|National Telecom Public Company Limited|
-|7|27.147.215.42|8080|Bangladesh|Dhaka|Link3 Technologies Limited|
-|8|154.18.255.118|1111|Indonesia|Karawang|PT Media Solusi Sukses|
-|9|102.244.78.61|8082|Cameroon|Garoua|Orange CAM INTERNET|
-|10|180.191.231.19|8082|Philippines|Talisay City|Globe Telecom|
-|11|109.224.242.211|8080|Türkiye|Reyhanlı|High Speed For Internet Services L.L.C|
-|12|202.62.67.209|53281|India|Rasapūdipalem|CityOnline Services|
-|13|181.37.240.89|999|Dominican Republic|Santo Domingo|Altice Dominicana S.A.|
-|14|102.244.78.61|8082|Cameroon|Garoua|Orange CAM INTERNET|
-|15|47.76.189.189|8899|Hong Kong|Hong Kong|Alibaba Cloud LLC|
-|16|84.241.3.63|8080|Iran|Tehran|SHATEL Network|
-|17|116.80.46.251|6000|Japan|Shinjuku|InfoSphere|
-|18|206.135.38.38|999|Mexico|San Cristóbal de las Casas|GTT Americas|
-|19|78.131.59.191|8080|Hungary|Budapest|DIGI|
-|20|116.80.49.152|6000|Japan|Shinjuku|InfoSphere|
+|3|198.199.86.11|3128|United States|North Bergen|DigitalOcean, LLC|
+|4|159.203.61.169|3128|Canada|Toronto|DigitalOcean, LLC|
+|5|34.96.238.40|8080|Hong Kong|Hong Kong|Google LLC|
+|6|38.224.32.188|999|Venezuela|Valera|SPEEDNET, C.A|
+|7|81.34.115.5|3128|Spain|Tarancón|Telefonica de Espana SAU|
+|8|166.1.24.249|999|Peru|Tacna|Grupo Powertel SAC|
+|9|103.66.12.225|8080|India|Gopālasamudram|Alacriy Net System Service Private Limited|
+|10|101.51.55.153|8080|Thailand|Bangkok|TOT Public Company Limited|
+|11|49.48.88.132|8080|Thailand|Nakhon Ratchasima|Advanced Wireless Network Company Limited|
+|12|102.244.78.61|8082|Cameroon|Garoua|Orange CAM INTERNET|
+|13|154.18.255.118|1111|Indonesia|Karawang|PT Media Solusi Sukses|
+|14|179.1.244.51|999|Colombia|Quibdó|Internexa S.a. E.S.P|
+|15|87.76.138.220|8080|Turkey|Kilis|High Speed For Internet Services L.L.C|
+|16|38.9.213.86|999|Colombia|Soledad|Cogent Communications|
+|17|159.196.182.72|8080|Australia|St Helena|Aussie Fibre Pty Ltd|
+|18|102.0.42.136|8080|Kenya|Ukunda|Airtel KE Mobile & Fixed Internet|
+|19|102.244.78.61|8082|Cameroon|Garoua|Orange CAM INTERNET|
+|20|103.53.184.186|8080|Indonesia|Makassar|BOSOWA|
 
 
 
