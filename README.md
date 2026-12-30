@@ -13,9 +13,9 @@ Click the file format that you want and copy the URL.
 
 |File|Content|Count|
 |----|-------|-----|
-|[data.txt](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.txt)|`ip_address:port` combined (seperated new line)|243|
-|[data.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.json)|`ip, port`|243|
-|[data-with-geolocation.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data-with-geolocation.json)|`ip, port, geolocation`|243|
+|[data.txt](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.txt)|`ip_address:port` combined (seperated new line)|195|
+|[data.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.json)|`ip, port`|195|
+|[data-with-geolocation.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data-with-geolocation.json)|`ip, port, geolocation`|195|
 
 ## Sources
 
@@ -39,26 +39,26 @@ Click the file format that you want and copy the URL.
 
 |#|Ip|Port|Country|City|Internet Service Provider|
 |-|--|----|-------|----|-------------------------|
-|1|159.203.61.169|3128|Canada|Toronto|DigitalOcean, LLC|
-|2|198.199.86.11|3128|United States|North Bergen|DigitalOcean, LLC|
+|1|198.199.86.11|3128|United States|North Bergen|DigitalOcean, LLC|
+|2|159.203.61.169|3128|Canada|Toronto|DigitalOcean, LLC|
 |3|110.227.211.253|8080|India|Mumbai|Bharti Airtel Limited|
-|4|103.129.214.52|8080|Bangladesh|Jirāba|Speed|
-|5|110.227.211.253|8080|India|Mumbai|Bharti Airtel Limited|
+|4|110.227.211.253|8080|India|Mumbai|Bharti Airtel Limited|
+|5|120.28.169.31|5050|Philippines|Iloilo City|Globe Telecom|
 |6|34.105.252.3|3128|United Kingdom|London|Google LLC|
-|7|103.27.177.186|808|Hong Kong|Mong Kok|HONG KONG KOWLOON TELECOMMUNICATIONS CO., LIMITED|
-|8|165.101.43.241|8080|Indonesia|Panaragan|PT Lintas Jaringan Nusantara|
+|7|161.49.87.222|8095|Philippines|Pasig|Converge ICT Solution Inc|
+|8|103.153.134.89|8080|Indonesia|Cikupa|WMINET|
 |9|202.160.174.83|8080|India|Greater Noida|D2V-RIL|
-|10|206.135.80.94|999|Mexico|Santa Catarina Villanueva|GTT Americas|
-|11|103.27.177.186|808|Hong Kong|Mong Kok|HONG KONG KOWLOON TELECOMMUNICATIONS CO., LIMITED|
-|12|1.20.101.19|8080|Thailand|Phibun Mangsahan|TOT Public Company Limited|
-|13|102.244.78.61|8085|Cameroon|Garoua|Orange CAM INTERNET|
-|14|82.86.112.52|999|Venezuela|Maracay|360net C.A.|
-|15|206.135.47.107|999|Mexico|Los Ramírez|GTT Americas|
-|16|101.96.122.196|8080|Vietnam|Hanoi|NetNam Corporation|
-|17|201.7.31.230|8080|Turkey|Adana|High Speed For Internet Services L.L.C|
-|18|102.244.78.61|8085|Cameroon|Garoua|Orange CAM INTERNET|
-|19|183.82.97.2|8080|India|Hyderabad|Atria Convergence Technologies Pvt. Ltd.|
-|20|103.153.134.89|8080|Indonesia|Cikupa|WMINET|
+|10|183.82.97.2|8080|India|Hyderabad|Atria Convergence Technologies Pvt. Ltd.|
+|11|206.135.47.106|999|Mexico|Los Ramírez|GTT Americas|
+|12|38.58.116.17|3125|Indonesia|South Jakarta|PT Lintas Jaringan Nusantara|
+|13|12.218.209.130|53281|United States|San Jose|AT&T Enterprises, LLC|
+|14|36.66.54.26|3128|Indonesia|Jakarta|PT. Telekomunikasi Indonesia|
+|15|195.62.50.208|8080|Turkey|Istanbul|High Speed For Internet Services L.L.C|
+|16|200.70.35.2|8080|Argentina|Buenos Aires|Telefonica de Argentina|
+|17|201.4.69.21|8080|Turkey|Kilis|High Speed For Internet Services L.L.C|
+|18|212.175.50.76|8085|Turkey|Sanliurfa|Turk Telekomunikasyon Anonim Sirketi|
+|19|163.227.248.81|8818|Indonesia|Sukabumi|PT Rajasa Sinergi Komunikasi|
+|20|91.224.77.229|8090|Russia|Moscow|LLC Telecom MPK|
 
 
 
