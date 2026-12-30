@@ -13,9 +13,9 @@ Click the file format that you want and copy the URL.
 
 |File|Content|Count|
 |----|-------|-----|
-|[data.txt](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.txt)|`ip_address:port` combined (seperated new line)|257|
-|[data.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.json)|`ip, port`|257|
-|[data-with-geolocation.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data-with-geolocation.json)|`ip, port, geolocation`|257|
+|[data.txt](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.txt)|`ip_address:port` combined (seperated new line)|222|
+|[data.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.json)|`ip, port`|222|
+|[data-with-geolocation.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data-with-geolocation.json)|`ip, port, geolocation`|222|
 
 ## Sources
 
@@ -39,26 +39,26 @@ Click the file format that you want and copy the URL.
 
 |#|Ip|Port|Country|City|Internet Service Provider|
 |-|--|----|-------|----|-------------------------|
-|1|159.203.61.169|3128|Canada|Toronto|DigitalOcean, LLC|
-|2|198.199.86.11|3128|United States|North Bergen|DigitalOcean, LLC|
+|1|198.199.86.11|3128|United States|North Bergen|DigitalOcean, LLC|
+|2|159.203.61.169|3128|Canada|Toronto|DigitalOcean, LLC|
 |3|103.77.196.173|8080|India|Silvassa|Cirrostratus Networks Private Limited|
-|4|122.160.175.87|8080|India|Karnāl|BHARTI|
-|5|102.244.78.61|8082|Cameroon|Garoua|Orange CAM INTERNET|
-|6|183.82.97.2|8080|India|Hyderabad|Atria Convergence Technologies Pvt. Ltd.|
-|7|109.172.80.158|443|The Netherlands|Rotterdam|RACKTECH CO., LTD.|
-|8|182.52.113.61|443|Thailand|Bangkok|TOT Public Company Limited|
+|4|183.82.97.2|8080|India|Hyderabad|Atria Convergence Technologies Pvt. Ltd.|
+|5|66.175.235.158|8118|United States|Sulphur Springs|IONOS SE|
+|6|122.160.175.87|8080|India|Karnāl|BHARTI|
+|7|202.160.174.83|8080|India|Greater Noida|D2V-RIL|
+|8|102.244.78.61|8082|Cameroon|Garoua|Orange CAM INTERNET|
 |9|102.244.78.61|8082|Cameroon|Garoua|Orange CAM INTERNET|
-|10|102.244.78.61|8082|Cameroon|Garoua|Orange CAM INTERNET|
+|10|200.236.76.219|999|Mexico|Carichí|Alestra, S. de R.L. de C.V.|
 |11|102.244.78.61|8082|Cameroon|Garoua|Orange CAM INTERNET|
-|12|102.244.78.61|8082|Cameroon|Garoua|Orange CAM INTERNET|
-|13|210.8.69.106|808|Australia|Forest Lodge|AAPT Limited|
-|14|190.121.4.157|999|Chile|Rauco|Telefonica del Sur S.A.|
-|15|180.180.156.70|80|Thailand|Khwaeng Thung Song Hong|TOT Public Company Limited|
-|16|113.53.29.142|8080|Thailand|Khwaeng Thung Song Hong|TOT Public Company Limited|
-|17|103.176.96.180|8090|Indonesia|Jakarta|PT Global Sarana Elektronika|
-|18|110.34.1.178|7777|Nepal|Kathmandu|Subisu Cablenet|
-|19|180.180.217.53|80|Thailand|Bang Khun Thian|TOT Public Company Limited|
-|20|157.15.40.222|8080|Indonesia|Madiun|PT Trisari Data Indonusa|
+|12|103.224.65.82|8080|Indonesia|Jember|BLAMBANGAN|
+|13|102.244.78.61|8082|Cameroon|Garoua|Orange CAM INTERNET|
+|14|102.244.78.61|8082|Cameroon|Garoua|Orange CAM INTERNET|
+|15|121.241.64.115|8080|India|Budhāna|Tata Communications Limited|
+|16|195.158.8.123|3128|Uzbekistan|Tashkent|"Uzbektelekom" Joint Stock Company|
+|17|38.253.240.153|8080|Indonesia|Klaten|Cogent Communications|
+|18|9.154.231.197|8080|Indonesia|Tangerang|PT Mora Telematika Indonesia TBK|
+|19|78.189.185.136|3310|Turkey|Ümraniye|Turk Telekomunikasyon Anonim Sirketi|
+|20|89.43.133.131|8080|Syria|Ḩīsh|High Speed For Internet Services L.L.C|
 
 
 
