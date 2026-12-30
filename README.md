@@ -4,7 +4,7 @@
 It is a lightweight project that, every 10 minutes, scrapes lots of free-proxy sites, validates if it works, and serves a clean proxy list.
 
 
-> Scraper found **4103** proxies at the latest update. Usable proxies are below.
+> Scraper found **4074** proxies at the latest update. Usable proxies are below.
 
 ## Usage
 
@@ -13,9 +13,9 @@ Click the file format that you want and copy the URL.
 
 |File|Content|Count|
 |----|-------|-----|
-|[data.txt](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.txt)|`ip_address:port` combined (seperated new line)|187|
-|[data.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.json)|`ip, port`|187|
-|[data-with-geolocation.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data-with-geolocation.json)|`ip, port, geolocation`|187|
+|[data.txt](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.txt)|`ip_address:port` combined (seperated new line)|200|
+|[data.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.json)|`ip, port`|200|
+|[data-with-geolocation.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data-with-geolocation.json)|`ip, port, geolocation`|200|
 
 ## Sources
 
@@ -29,7 +29,7 @@ Click the file format that you want and copy the URL.
 |[vpnoverview.com](https://vpnoverview.com/privacy/anonymous-browsing/free-proxy-servers)|0|🚫|
 |[proxyscan.io](https://www.proxyscan.io)|0|🚫|
 |[proxylist.geonode.com](https://proxylist.geonode.com/api/proxy-list?limit=300&page=1&sort_by=lastChecked&sort_type=desc&protocols=http,https)|300|✅|
-|[proxyscrape.com](https://api.proxyscrape.com/v2/?request=displayproxies&protocol=http&timeout=10000&country=all&ssl=all&anonymity=all)|338|✅|
+|[proxyscrape.com](https://api.proxyscrape.com/v2/?request=displayproxies&protocol=http&timeout=10000&country=all&ssl=all&anonymity=all)|309|✅|
 |[github.com/clarketm/proxy-list](https://raw.githubusercontent.com/clarketm/proxy-list/master/proxy-list-raw.txt)|400|✅|
 |[github.com/monosans/proxy-list](https://raw.githubusercontent.com/monosans/proxy-list/main/proxies/http.txt)|795|✅|
 |[github.com/TheSpeedX/PROXY-List](https://raw.githubusercontent.com/TheSpeedX/PROXY-List/master/http.txt)|2244|✅|
@@ -41,24 +41,24 @@ Click the file format that you want and copy the URL.
 |-|--|----|-------|----|-------------------------|
 |1|198.199.86.11|3128|United States|North Bergen|DigitalOcean, LLC|
 |2|159.203.61.169|3128|Canada|Toronto|DigitalOcean, LLC|
-|3|38.226.243.145|8080|Indonesia|Santosa|PT Putra Garsel Interkoneksi|
-|4|102.244.78.61|8085|Cameroon|Garoua|Orange CAM INTERNET|
+|3|110.227.211.253|8080|India|Mumbai|Bharti Airtel Limited|
+|4|183.82.97.2|8080|India|Hyderabad|Atria Convergence Technologies Pvt. Ltd.|
 |5|102.244.78.61|8085|Cameroon|Garoua|Orange CAM INTERNET|
-|6|210.8.69.106|808|Australia|Forest Lodge|AAPT Limited|
-|7|102.244.78.61|8085|Cameroon|Garoua|Orange CAM INTERNET|
-|8|217.154.195.87|8888|Germany|Berlin|IONOS SE|
-|9|217.154.195.87|8888|Germany|Berlin|IONOS SE|
-|10|102.244.78.61|8085|Cameroon|Garoua|Orange CAM INTERNET|
-|11|103.27.177.187|808|Hong Kong|Mong Kok|HONG KONG KOWLOON TELECOMMUNICATIONS CO., LIMITED|
-|12|163.52.149.213|8080|Indonesia|Bandung|PT Sinergi Jaringan Telekomunikasi|
-|13|183.82.97.2|8080|India|Hyderabad|Atria Convergence Technologies Pvt. Ltd.|
-|14|110.227.211.253|8080|India|Mumbai|Bharti Airtel Limited|
-|15|103.172.24.218|8080|Indonesia|East Jakarta|PT Integrasi Jaringan Ekosistem|
-|16|177.234.217.83|999|Ecuador|Quito|Ufinet Panama S.A.|
-|17|85.117.56.29|8080|Georgia|Tbilisi|Caucasus Online Ltd.|
-|18|125.20.128.196|3129|India|Howrah|BHARTI|
-|19|189.150.158.232|999|Mexico|Tapachula|Uninet S.A. de C.V|
-|20|78.189.185.136|3310|Turkey|Ümraniye|Turk Telekomunikasyon Anonim Sirketi|
+|6|102.244.78.61|8085|Cameroon|Garoua|Orange CAM INTERNET|
+|7|206.135.47.109|999|Mexico|Los Ramírez|GTT Americas|
+|8|102.244.78.61|8085|Cameroon|Garoua|Orange CAM INTERNET|
+|9|103.39.51.161|8181|Indonesia|Kuningan|PT. Mega Mentari Mandiri|
+|10|210.8.69.106|808|Australia|Forest Lodge|AAPT Limited|
+|11|103.172.71.140|8989|Indonesia|Tangerang|AZNET|
+|12|36.88.163.36|8080|Indonesia|Jakarta|PT. Telekomunikasi Indonesia|
+|13|177.234.217.84|999|Ecuador|Quito|Ufinet Panama S.A.|
+|14|182.253.69.95|8080|Indonesia|Ciputat|BIZNET|
+|15|103.41.88.182|84|India|Hyderabad|Iqtera Communication Pvt Ltd|
+|16|123.231.252.218|8080|Indonesia|South Tangerang|PT Aplikanusa Lintasarta|
+|17|113.46.227.104|2388|China|Guangzhou|Huawei Cloud Service data center|
+|18|102.244.78.61|8085|Cameroon|Garoua|Orange CAM INTERNET|
+|19|167.250.222.233|999|Guatemala|San Marcos|Ufinet Panama S.A.|
+|20|38.76.251.245|999|Dominican Republic|Santo Domingo Oeste|Cogent Communications|
 
 
 
