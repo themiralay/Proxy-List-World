@@ -13,9 +13,9 @@ Click the file format that you want and copy the URL.
 
 |File|Content|Count|
 |----|-------|-----|
-|[data.txt](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.txt)|`ip_address:port` combined (seperated new line)|431|
-|[data.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.json)|`ip, port`|431|
-|[data-with-geolocation.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data-with-geolocation.json)|`ip, port, geolocation`|431|
+|[data.txt](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.txt)|`ip_address:port` combined (seperated new line)|355|
+|[data.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.json)|`ip, port`|355|
+|[data-with-geolocation.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data-with-geolocation.json)|`ip, port, geolocation`|355|
 
 ## Sources
 
@@ -41,24 +41,24 @@ Click the file format that you want and copy the URL.
 |-|--|----|-------|----|-------------------------|
 |1|159.203.61.169|3128|Canada|Toronto|DigitalOcean, LLC|
 |2|198.199.86.11|3128|United States|North Bergen|DigitalOcean, LLC|
-|3|1.20.101.16|8080|Thailand|Phibun Mangsahan|TOT Public Company Limited|
-|4|182.52.113.61|443|Thailand|Bangkok|TOT Public Company Limited|
-|5|119.93.178.99|8081|Philippines|San Luis|Philippine Long Distance Telephone Co.|
+|3|160.191.173.53|8080|Indonesia|Salatiga|PT Citra Angkasa Lintas Media|
+|4|165.99.86.236|8181|Indonesia|Palu|PT Sandeq Media Teknologi|
+|5|102.244.78.61|8082|Cameroon|Garoua|Orange CAM INTERNET|
 |6|102.244.78.61|8082|Cameroon|Garoua|Orange CAM INTERNET|
-|7|102.244.78.61|8082|Cameroon|Garoua|Orange CAM INTERNET|
-|8|210.8.69.106|808|Australia|Forest Lodge|AAPT Limited|
-|9|203.172.225.227|8080|Thailand|Pom Prap Sattru Phai|Ministry of Education - EMISC|
-|10|185.174.208.195|8080|Kosovo|Vushtrri|Podujeve-Broadband|
-|11|160.191.173.53|8080|Indonesia|Salatiga|PT Citra Angkasa Lintas Media|
-|12|180.191.142.188|8080|Philippines|Santa Rita|Globe Telecom|
-|13|176.105.109.134|3128|Ukraine|Kyiv|Bilink LLC|
-|14|165.154.162.73|8888|United States|Los Angeles|UCLOUD INFORMATION TECHNOLOGY (HK) LIMITED|
-|15|38.194.246.34|999|Mexico|Los Ramírez|Cogent Communications|
-|16|160.22.134.77|1111|Indonesia|Pasarkemis|PT GALAXY SINERGI NETWORK|
-|17|45.236.44.94|8080|Peru|Lima|ON EMPRESAS S.A.C.|
-|18|202.160.174.83|8080|India|Greater Noida|D2V-RIL|
-|19|116.80.49.146|6000|Japan|Shinjuku|InfoSphere|
-|20|116.80.43.197|6000|Japan|Shinjuku|InfoSphere|
+|7|38.58.126.25|8080|Indonesia|Denpasar|PT Lintas Jaringan Nusantara|
+|8|129.213.162.27|17777|United States|Ashburn|Oracle Corporation|
+|9|180.191.136.92|8082|Philippines|Cebu City|Globe Telecom|
+|10|210.8.69.106|808|Australia|Forest Lodge|AAPT Limited|
+|11|202.160.174.83|8080|India|Greater Noida|D2V-RIL|
+|12|181.204.81.179|999|Colombia|Pereira|EPM Telecomunicaciones S.A. E.S.P.|
+|13|116.80.43.197|6000|Japan|Shinjuku|InfoSphere|
+|14|116.80.49.146|6000|Japan|Shinjuku|InfoSphere|
+|15|110.227.211.253|8080|India|Mumbai|Bharti Airtel Limited|
+|16|134.209.92.170|2244|The Netherlands|Amsterdam|DigitalOcean, LLC|
+|17|78.189.185.136|3310|Turkey|Ümraniye|Turk Telekomunikasyon Anonim Sirketi|
+|18|201.4.68.243|8080|Turkey|Adana|High Speed For Internet Services L.L.C|
+|19|36.64.241.218|8080|Indonesia|Jakarta|PT. Telekomunikasi Indonesia|
+|20|203.172.225.227|8080|Thailand|Pom Prap Sattru Phai|Ministry of Education - EMISC|
 
 
 
