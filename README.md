@@ -13,9 +13,9 @@ Click the file format that you want and copy the URL.
 
 |File|Content|Count|
 |----|-------|-----|
-|[data.txt](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.txt)|`ip_address:port` combined (seperated new line)|285|
-|[data.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.json)|`ip, port`|285|
-|[data-with-geolocation.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data-with-geolocation.json)|`ip, port, geolocation`|285|
+|[data.txt](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.txt)|`ip_address:port` combined (seperated new line)|329|
+|[data.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.json)|`ip, port`|329|
+|[data-with-geolocation.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data-with-geolocation.json)|`ip, port, geolocation`|329|
 
 ## Sources
 
@@ -43,22 +43,22 @@ Click the file format that you want and copy the URL.
 |2|116.80.49.185|6000|Japan|Shinjuku|InfoSphere|
 |3|159.203.61.169|3128|Canada|Toronto|DigitalOcean, LLC|
 |4|198.199.86.11|3128|United States|North Bergen|DigitalOcean, LLC|
-|5|122.179.153.215|8080|India|Mumbai|Bharti Airtel|
-|6|139.135.170.12|8082|Philippines|Tarlac City|Converge Information and Communications Technology Solutions|
-|7|121.241.64.115|8080|India|Budhāna|Tata Communications Limited|
-|8|116.80.49.76|6000|Japan|Shinjuku|InfoSphere|
-|9|164.77.99.83|808|Chile|Las Condes|Entel Chile S.A.|
-|10|49.149.28.3|8082|Philippines|Cagayan de Oro|Philippine Long Distance Telephone Co.|
-|11|210.77.27.162|7890|China|Beijing|Chinese Science & Technology Network|
-|12|51.79.177.155|1082|Singapore|Singapore|OVH SAS|
-|13|183.82.97.2|8080|India|Hyderabad|Atria Convergence Technologies Pvt. Ltd.|
-|14|201.7.31.44|8080|Turkey|Adana|High Speed For Internet Services L.L.C|
-|15|38.76.138.46|999|Venezuela|Caracas|CORPORACIÓN GALA IT C.A|
-|16|110.227.211.253|8080|India|Mumbai|Bharti Airtel Limited|
-|17|78.189.185.136|3310|Turkey|Ümraniye|Turk Telekomunikasyon Anonim Sirketi|
-|18|202.160.174.83|8080|India|Greater Noida|D2V-RIL|
-|19|1.0.171.213|8080|Thailand|Khwaeng Thung Song Hong|TOT Public Company Limited|
-|20|122.160.175.87|8080|India|Karnāl|BHARTI|
+|5|103.82.20.76|8080|Vietnam|Dich Vong|INETACADEMY|
+|6|164.77.99.83|808|Chile|Las Condes|Entel Chile S.A.|
+|7|116.80.49.76|6000|Japan|Shinjuku|InfoSphere|
+|8|121.241.64.115|8080|India|Budhāna|Tata Communications Limited|
+|9|201.165.164.22|999|Mexico|Othón P. Blanco|Mega Cable, S.A. de C.V.|
+|10|154.59.56.79|999|Venezuela|Santa Cruz de Mora|Cogent Communications|
+|11|119.93.172.191|8081|Philippines|Makati City|Philippine Long Distance Telephone Co.|
+|12|113.53.29.204|80|Thailand|Khwaeng Thung Song Hong|TOT Public Company Limited|
+|13|38.7.17.83|999|Mexico|Zacapu|Internet Telefonia Y TV De Michoacan SA De CV|
+|14|1.0.171.213|8080|Thailand|Khwaeng Thung Song Hong|TOT Public Company Limited|
+|15|183.82.97.2|8080|India|Hyderabad|Atria Convergence Technologies Pvt. Ltd.|
+|16|202.152.134.202|8071|Indonesia|Yogyakarta|PT Jembatan Citra Nusantara|
+|17|45.198.20.223|8080|Indonesia|Bekasi|PT IKHLAS CIPTA TEKNOLOGI|
+|18|36.92.199.158|8080|Indonesia|Bekasi|PT. Telekomunikasi Indonesia|
+|19|110.227.211.253|8080|India|Mumbai|Bharti Airtel Limited|
+|20|180.190.76.153|8082|Philippines|Cagayan de Oro|Globe Telecom|
 
 
 
