@@ -13,9 +13,9 @@ Click the file format that you want and copy the URL.
 
 |File|Content|Count|
 |----|-------|-----|
-|[data.txt](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.txt)|`ip_address:port` combined (seperated new line)|322|
-|[data.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.json)|`ip, port`|322|
-|[data-with-geolocation.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data-with-geolocation.json)|`ip, port, geolocation`|322|
+|[data.txt](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.txt)|`ip_address:port` combined (seperated new line)|332|
+|[data.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.json)|`ip, port`|332|
+|[data-with-geolocation.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data-with-geolocation.json)|`ip, port, geolocation`|332|
 
 ## Sources
 
@@ -41,24 +41,24 @@ Click the file format that you want and copy the URL.
 |-|--|----|-------|----|-------------------------|
 |1|198.199.86.11|3128|United States|North Bergen|DigitalOcean, LLC|
 |2|159.203.61.169|3128|Canada|Toronto|DigitalOcean, LLC|
-|3|110.227.211.253|8080|India|Mumbai|Bharti Airtel Limited|
-|4|160.25.174.3|8080|Indonesia|Rejoagung|PT KANAL TELU MULTITEKNOLOGI|
-|5|38.156.235.36|999|Dominican Republic|Santo Domingo Este|BITNET DOMINICANA, S.R.L|
-|6|180.191.233.16|8085|Philippines|Davao City|Globe Telecom|
-|7|103.161.130.168|8080|Indonesia|Kresek|PT Jaringan Internet Nusantara|
-|8|103.208.103.41|80|Indonesia|Bandung|PT Tidar Lintas Nusa|
-|9|120.28.169.31|5050|Philippines|Iloilo City|Globe Telecom|
-|10|113.53.29.133|80|Thailand|Khwaeng Thung Song Hong|TOT Public Company Limited|
-|11|202.136.82.228|8080|Indonesia|Driyorejo|PT GIRI DATA SOLUSINDO|
+|3|202.138.242.31|9090|Indonesia|Bandung|PT Melvar Lintasnusa|
+|4|1.10.185.111|8080|Thailand|Bangkok|TOT Public Company Limited|
+|5|38.226.242.61|8080|Indonesia|Jakarta|PT Putra Garsel Interkoneksi|
+|6|124.158.186.254|8080|Indonesia|Jakarta|PT Jala Lintas Media|
+|7|1.20.178.251|80|Thailand|Pattaya|TOT Public Company Limited|
+|8|110.227.211.253|8080|India|Mumbai|Bharti Airtel Limited|
+|9|45.198.10.194|9191|Indonesia|Karawang|PT Jaringan Lintas Artha|
+|10|158.220.93.104|3128|United Kingdom|Portsmouth|Contabo GmbH|
+|11|75.102.134.206|8080|United States|Boca Raton|Single Digits, Inc.|
 |12|202.57.2.19|443|Indonesia|Medan|Primanet - ISP|
-|13|103.97.141.40|8080|Indonesia|Soreang|PT Jembatan Data Pangrango|
-|14|158.220.93.104|3128|United Kingdom|Portsmouth|Contabo GmbH|
-|15|110.93.244.217|8080|Pakistan|Karachi|Trans World Enterprise Services (Private) Limited|
-|16|103.169.188.34|8080|Indonesia|Magetan|Sarana Media Cemerlang|
-|17|189.150.158.232|999|Mexico|Tapachula|Uninet S.A. de C.V|
-|18|197.248.75.221|8105|Kenya|Nairobi|Safaricom Limited|
-|19|103.102.13.119|8080|Indonesia|Legok|FISNET|
-|20|190.153.22.112|8080|Venezuela|Caracas|Net Uno, C.A.|
+|13|103.213.131.185|8080|Indonesia|Jakarta|PT. MNC Kabel Mediacom|
+|14|64.146.129.143|8080|United States|Kennewick|Northwest Open Access Network|
+|15|49.48.105.117|8080|Thailand|Nakhon Ratchasima|Advanced Wireless Network Company Limited|
+|16|201.139.183.210|999|Mexico|Puebla City|Computadoras y Servicios Especiales SA de CV|
+|17|79.98.32.72|8080|Turkey|Adana|High Speed For Internet Services L.L.C|
+|18|78.189.185.136|3310|Turkey|Ümraniye|Turk Telekomunikasyon Anonim Sirketi|
+|19|190.153.22.112|8080|Venezuela|Caracas|Net Uno, C.A.|
+|20|175.100.103.170|1256|Cambodia|Phnom Penh|VIETTEL (CAMBODIA) PTE., LTD|
 
 
 
