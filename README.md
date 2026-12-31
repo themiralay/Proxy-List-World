@@ -13,9 +13,9 @@ Click the file format that you want and copy the URL.
 
 |File|Content|Count|
 |----|-------|-----|
-|[data.txt](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.txt)|`ip_address:port` combined (seperated new line)|301|
-|[data.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.json)|`ip, port`|301|
-|[data-with-geolocation.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data-with-geolocation.json)|`ip, port, geolocation`|301|
+|[data.txt](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.txt)|`ip_address:port` combined (seperated new line)|403|
+|[data.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.json)|`ip, port`|403|
+|[data-with-geolocation.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data-with-geolocation.json)|`ip, port, geolocation`|403|
 
 ## Sources
 
@@ -39,26 +39,26 @@ Click the file format that you want and copy the URL.
 
 |#|Ip|Port|Country|City|Internet Service Provider|
 |-|--|----|-------|----|-------------------------|
-|1|159.203.61.169|3128|Canada|Toronto|DigitalOcean, LLC|
-|2|198.199.86.11|3128|United States|North Bergen|DigitalOcean, LLC|
-|3|157.15.67.57|8080|Indonesia|Tulungagung|PT Trimitra Aditama Koneksindo|
-|4|110.74.206.40|8181|Cambodia|Phnom Penh|EZECOM CO., LTD.|
-|5|15.235.94.234|10833|Canada|Beauharnois|OVH SAS|
-|6|38.19.43.111|999|Colombia|Bogotá|Super Redes S.A.S|
-|7|163.223.79.65|7777|Indonesia|Mojoagung|PT Big Network Indonesia|
-|8|85.189.13.108|8080|Syria|Aleppo|High Speed For Internet Services L.L.C|
-|9|103.53.184.186|8080|Indonesia|Makassar|BOSOWA|
-|10|102.0.16.14|8080|Kenya|Nairobi|Airtel KE Mobile & Fixed Internet|
-|11|195.190.107.62|3389|Russia|Moscow|PJSC "Vimpelcom"|
+|1|198.199.86.11|3128|United States|North Bergen|DigitalOcean, LLC|
+|2|159.203.61.169|3128|Canada|Toronto|DigitalOcean, LLC|
+|3|51.195.17.233|10004|Spain|Madrid|OVH SAS|
+|4|45.198.10.169|9191|Indonesia|Colomadu|PT Jaringan Lintas Artha|
+|5|85.189.13.108|8080|Syria|Aleppo|High Speed For Internet Services L.L.C|
+|6|111.119.162.248|10922|Pakistan|Tando Adam|Connect Communication|
+|7|110.74.206.40|8181|Cambodia|Phnom Penh|EZECOM CO., LTD.|
+|8|185.196.182.22|8080|Albania|Krume|shqiponjaisp.al LLC|
+|9|45.198.8.222|8080|Indonesia|Siwa|PT Citra Celebas Multimedia|
+|10|181.209.118.250|999|Argentina|General Guemes|ARSAT - Empresa Argentina de Soluciones Satelitales S.A|
+|11|38.194.246.34|999|Mexico|Los Ramírez|Cogent Communications|
 |12|116.80.46.251|6000|Japan|Shinjuku|InfoSphere|
-|13|116.80.49.152|6000|Japan|Shinjuku|InfoSphere|
-|14|107.6.73.191|3128|United States|Santa Clara|Internap Holding LLC|
-|15|111.119.162.248|10987|Pakistan|Tando Adam|Connect Communication|
-|16|116.80.49.78|6000|Japan|Shinjuku|InfoSphere|
-|17|116.80.45.139|6000|Japan|Shinjuku|InfoSphere|
-|18|181.209.118.252|999|Argentina|General Guemes|ARSAT - Empresa Argentina de Soluciones Satelitales S.A|
-|19|116.80.49.77|6000|Japan|Shinjuku|InfoSphere|
-|20|116.80.48.76|6000|Japan|Shinjuku|InfoSphere|
+|13|157.20.121.93|1111|Indonesia|South Jakarta|PT Core Digital Network|
+|14|116.80.49.152|6000|Japan|Shinjuku|InfoSphere|
+|15|116.80.49.78|6000|Japan|Shinjuku|InfoSphere|
+|16|116.80.45.139|6000|Japan|Shinjuku|InfoSphere|
+|17|116.80.49.77|6000|Japan|Shinjuku|InfoSphere|
+|18|116.80.48.76|6000|Japan|Shinjuku|InfoSphere|
+|19|175.142.220.61|8080|Malaysia|Petaling Jaya|TM TECHNOLOGY SERVICES SDN BHD|
+|20|203.114.227.129|8080|Indonesia|Jakarta|Badan Koordinasi Penanaman Modal|
 
 
 
