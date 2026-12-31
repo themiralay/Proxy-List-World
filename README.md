@@ -13,9 +13,9 @@ Click the file format that you want and copy the URL.
 
 |File|Content|Count|
 |----|-------|-----|
-|[data.txt](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.txt)|`ip_address:port` combined (seperated new line)|395|
-|[data.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.json)|`ip, port`|395|
-|[data-with-geolocation.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data-with-geolocation.json)|`ip, port, geolocation`|395|
+|[data.txt](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.txt)|`ip_address:port` combined (seperated new line)|321|
+|[data.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.json)|`ip, port`|321|
+|[data-with-geolocation.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data-with-geolocation.json)|`ip, port, geolocation`|321|
 
 ## Sources
 
@@ -43,22 +43,22 @@ Click the file format that you want and copy the URL.
 |2|159.203.61.169|3128|Canada|Toronto|DigitalOcean, LLC|
 |3|198.199.86.11|8080|United States|North Bergen|DigitalOcean, LLC|
 |4|183.82.122.219|8080|India|Hyderabad|Atria Convergence Technologies Pvt. Ltd.|
-|5|180.191.120.247|5050|Philippines|Cagayan de Oro|Globe Telecom|
+|5|180.190.76.153|8082|Philippines|Cagayan de Oro|Globe Telecom|
 |6|102.244.78.61|8083|Cameroon|Garoua|Orange CAM INTERNET|
 |7|102.244.78.61|8083|Cameroon|Garoua|Orange CAM INTERNET|
 |8|102.244.78.61|8083|Cameroon|Garoua|Orange CAM INTERNET|
-|9|79.106.231.17|8080|Albania|Tirana|ONE ALBANIA SH.A.|
-|10|182.253.42.232|2026|Indonesia|Karangparwa|BIZNET|
-|11|45.71.113.34|999|Ecuador|Guayaquil|Ufinet Panama S.A.|
-|12|193.233.86.198|8080|Germany|Frankfurt am Main|Chsl ONE LTD|
-|13|203.190.46.187|1111|Indonesia|Buaran|PT Jaring Lintas Utara|
-|14|89.43.132.226|8080|Syria|Ad Dānā|High Speed For Internet Services L.L.C|
-|15|20.33.10.79|9480|South Africa|Johannesburg|Microsoft Corporation|
-|16|103.160.205.244|8181|Indonesia|Gerung|PRIME|
-|17|103.4.76.237|1111|Indonesia|Bogor|PT Khazanah Net Indonesia|
-|18|103.176.96.91|8081|Indonesia|Jakarta|PT Global Sarana Elektronika|
-|19|203.172.225.227|8080|Thailand|Pom Prap Sattru Phai|Ministry of Education - EMISC|
-|20|202.136.83.193|8081|Indonesia|Diwek|PT GIRI DATA SOLUSINDO|
+|9|180.180.156.111|80|Thailand|Khwaeng Thung Song Hong|TOT Public Company Limited|
+|10|45.198.8.110|8080|Indonesia|Siwa|PT Citra Celebas Multimedia|
+|11|103.146.17.148|8080|Bangladesh|Sonargaon|Md. Shohag Mia|
+|12|78.9.232.205|8080|Poland|Świnoujście|Netia SA|
+|13|103.124.139.197|8181|Indonesia|Mranggen|Global Media Data Prima|
+|14|103.18.205.162|8080|Bangladesh|Dhaka|Circle Network|
+|15|177.93.48.137|999|Colombia|Pore|TV AZTECA SUCURSAL COLOMBIA|
+|16|180.190.24.163|9999|Philippines|Marikina City|Globe Telecom|
+|17|206.135.47.108|999|Mexico|Los Ramírez|GTT Americas|
+|18|38.63.122.4|999|Venezuela|Cabimas|Colnetwork C.A|
+|19|113.53.29.159|80|Thailand|Khwaeng Thung Song Hong|TOT Public Company Limited|
+|20|180.180.123.40|8080|Thailand|Bangkok|TOT Public Company Limited|
 
 
 
