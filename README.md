@@ -13,9 +13,9 @@ Click the file format that you want and copy the URL.
 
 |File|Content|Count|
 |----|-------|-----|
-|[data.txt](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.txt)|`ip_address:port` combined (seperated new line)|207|
-|[data.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.json)|`ip, port`|207|
-|[data-with-geolocation.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data-with-geolocation.json)|`ip, port, geolocation`|207|
+|[data.txt](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.txt)|`ip_address:port` combined (seperated new line)|203|
+|[data.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.json)|`ip, port`|203|
+|[data-with-geolocation.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data-with-geolocation.json)|`ip, port, geolocation`|203|
 
 ## Sources
 
@@ -42,23 +42,23 @@ Click the file format that you want and copy the URL.
 |1|198.199.86.11|3128|United States|North Bergen|DigitalOcean, LLC|
 |2|159.203.61.169|3128|Canada|Toronto|DigitalOcean, LLC|
 |3|183.82.122.219|8080|India|Hyderabad|Atria Convergence Technologies Pvt. Ltd.|
-|4|194.224.186.253|8000|Spain|Terrassa|TDENET (Red de servicios IP)|
-|5|38.19.43.76|999|Colombia|Bogotá|Super Redes S.A.S|
+|4|180.232.127.250|3128|Philippines|Manila|Eastern Telecommunications Philippines, Inc.|
+|5|102.244.78.61|8086|Cameroon|Garoua|Orange CAM INTERNET|
 |6|102.244.78.61|8086|Cameroon|Garoua|Orange CAM INTERNET|
 |7|102.244.78.61|8086|Cameroon|Garoua|Orange CAM INTERNET|
-|8|102.244.78.61|8086|Cameroon|Garoua|Orange CAM INTERNET|
-|9|51.79.177.155|1081|Singapore|Singapore|OVH SAS|
-|10|185.196.182.29|8080|Albania|Krume|shqiponjaisp.al LLC|
-|11|201.219.218.4|8080|Colombia|Cartagena|ITELKOM|
-|12|64.31.49.174|3128|United States|Miami|Limestone Networks, Inc.|
+|8|38.58.116.229|8080|Indonesia|South Jakarta|PT Lintas Jaringan Nusantara|
+|9|157.100.63.247|999|Ecuador|Quito|Ufinet Panama S.A.|
+|10|182.52.113.71|80|Thailand|Bangkok|TOT Public Company Limited|
+|11|93.185.68.82|8080|Kazakhstan|Atyrau|JSC "KazTransCom"|
+|12|103.178.171.35|3125|Indonesia|Pacitan|PT Trisari Data Indonusa|
 |13|122.187.52.182|8080|India|New Delhi|BHARTI|
-|14|36.95.176.38|8080|Indonesia|Bekasi|PT. Telekomunikasi Indonesia|
-|15|102.244.78.61|8086|Cameroon|Garoua|Orange CAM INTERNET|
-|16|38.196.216.19|999|Dominican Republic|Boca Chica|Cogent Communications|
-|17|195.250.92.58|8080|Armenia|Yerevan|GNC-Alfa CJSC|
-|18|103.169.188.34|8080|Indonesia|Magetan|Sarana Media Cemerlang|
-|19|103.137.158.112|83|Bangladesh|Joypur Hāt|Chittagong Data Communication|
-|20|177.234.217.235|999|Ecuador|Quito|Ufinet Panama S.A.|
+|14|102.244.78.61|8086|Cameroon|Garoua|Orange CAM INTERNET|
+|15|38.210.160.159|8080|Costa Rica|San José|Comunicaciones Metropolitanas METROCOM, S.A.|
+|16|124.40.249.207|8080|Indonesia|Gombong|PT Lintas Data Prima|
+|17|38.19.43.111|999|Colombia|Bogotá|Super Redes S.A.S|
+|18|167.234.251.155|8880|Brazil|São Paulo|Oracle Corporation|
+|19|35.88.253.87|3128|United States|Boardman|Amazon.com, Inc.|
+|20|35.92.94.60|3128|United States|Boardman|Amazon.com, Inc.|
 
 
 
