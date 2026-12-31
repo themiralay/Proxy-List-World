@@ -13,9 +13,9 @@ Click the file format that you want and copy the URL.
 
 |File|Content|Count|
 |----|-------|-----|
-|[data.txt](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.txt)|`ip_address:port` combined (seperated new line)|504|
-|[data.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.json)|`ip, port`|504|
-|[data-with-geolocation.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data-with-geolocation.json)|`ip, port, geolocation`|504|
+|[data.txt](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.txt)|`ip_address:port` combined (seperated new line)|513|
+|[data.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.json)|`ip, port`|513|
+|[data-with-geolocation.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data-with-geolocation.json)|`ip, port, geolocation`|513|
 
 ## Sources
 
@@ -41,24 +41,24 @@ Click the file format that you want and copy the URL.
 |-|--|----|-------|----|-------------------------|
 |1|198.199.86.11|3128|United States|North Bergen|DigitalOcean, LLC|
 |2|159.203.61.169|3128|Canada|Toronto|DigitalOcean, LLC|
-|3|45.198.8.118|8080|Indonesia|Siwa|PT Citra Celebas Multimedia|
-|4|38.194.253.83|999|Mexico|Apaseo el Alto|Cogent Communications|
-|5|15.235.94.234|10833|Canada|Beauharnois|OVH SAS|
-|6|180.191.228.13|8080|Philippines|Talisay City|Globe Telecom|
-|7|180.194.19.96|8080|Philippines|Dipolog City|Philippine Long Distance Telephone Co.|
-|8|134.209.92.170|2244|The Netherlands|Amsterdam|DigitalOcean, LLC|
-|9|96.3.60.222|80|United States|Bismarck|Midcontinent Communications|
-|10|180.180.156.69|80|Thailand|Khwaeng Thung Song Hong|TOT Public Company Limited|
-|11|180.180.156.111|80|Thailand|Khwaeng Thung Song Hong|TOT Public Company Limited|
-|12|8.242.96.170|999|Peru|La Molina|Level 3 Communications, Inc.|
-|13|102.244.78.61|8083|Cameroon|Garoua|Orange CAM INTERNET|
-|14|182.52.113.85|8080|Thailand|Bangkok|TOT Public Company Limited|
-|15|103.180.123.49|8788|Indonesia|South Jakarta|PT Indo Telemedia Solusi|
-|16|113.192.30.175|8080|Indonesia|South Jakarta|PT Indo Telemedia Solusi|
-|17|49.145.48.147|8080|Philippines|Mandaue City|Philippine Long Distance Telephone Co.|
-|18|190.153.22.112|8080|Venezuela|Caracas|Net Uno, C.A.|
-|19|202.146.230.102|8080|Indonesia|Surabaya|PT Centrin Utama|
-|20|122.179.153.215|8080|India|Mumbai|Bharti Airtel|
+|3|103.251.153.75|8282|Indonesia|Ponorogo|APEXNET|
+|4|134.209.92.170|2244|The Netherlands|Amsterdam|DigitalOcean, LLC|
+|5|125.25.167.199|80|Thailand|Bangkok|TOT Public Company Limited|
+|6|102.244.78.61|8083|Cameroon|Garoua|Orange CAM INTERNET|
+|7|180.191.228.13|8080|Philippines|Talisay City|Globe Telecom|
+|8|103.129.214.52|8080|Bangladesh|Jirāba|Speed|
+|9|103.174.12.240|8082|Philippines|Cogon|TierOne Communications International Inc|
+|10|149.2.82.195|999|Dominican Republic|Santo Domingo|TELECABLE DOMINICANO, S.A.|
+|11|139.135.170.12|8082|Philippines|Tarlac City|Converge Information and Communications Technology Solutions|
+|12|160.25.35.206|8181|Indonesia|Pandeglang|PT AURORA SENTRAL INFORMATIKA|
+|13|201.4.64.248|8080|Turkey|Adana|High Speed For Internet Services L.L.C|
+|14|180.180.156.111|80|Thailand|Khwaeng Thung Song Hong|TOT Public Company Limited|
+|15|157.15.187.18|8080|Indonesia|Kertosari|HAPPYINET|
+|16|202.4.127.89|81|Bangladesh|Mymensingh|dhakaCom Limited|
+|17|103.86.117.27|8080|Indonesia|Lenteng|PT Link Data Sumber Barokah|
+|18|200.110.105.25|999|Mexico|Yahualica de González Gallo|Wistarip S De RL De CV|
+|19|122.160.175.87|8080|India|Karnāl|BHARTI|
+|20|165.99.86.235|8080|Indonesia|Palu|PT Sandeq Media Teknologi|
 
 
 
