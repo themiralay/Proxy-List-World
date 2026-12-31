@@ -4,7 +4,7 @@
 It is a lightweight project that, every 10 minutes, scrapes lots of free-proxy sites, validates if it works, and serves a clean proxy list.
 
 
-> Scraper found **4713** proxies at the latest update. Usable proxies are below.
+> Scraper found **4408** proxies at the latest update. Usable proxies are below.
 
 ## Usage
 
@@ -13,9 +13,9 @@ Click the file format that you want and copy the URL.
 
 |File|Content|Count|
 |----|-------|-----|
-|[data.txt](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.txt)|`ip_address:port` combined (seperated new line)|399|
-|[data.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.json)|`ip, port`|399|
-|[data-with-geolocation.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data-with-geolocation.json)|`ip, port, geolocation`|399|
+|[data.txt](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.txt)|`ip_address:port` combined (seperated new line)|304|
+|[data.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.json)|`ip, port`|304|
+|[data-with-geolocation.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data-with-geolocation.json)|`ip, port, geolocation`|304|
 
 ## Sources
 
@@ -29,7 +29,7 @@ Click the file format that you want and copy the URL.
 |[vpnoverview.com](https://vpnoverview.com/privacy/anonymous-browsing/free-proxy-servers)|0|🚫|
 |[proxyscan.io](https://www.proxyscan.io)|0|🚫|
 |[proxylist.geonode.com](https://proxylist.geonode.com/api/proxy-list?limit=300&page=1&sort_by=lastChecked&sort_type=desc&protocols=http,https)|300|✅|
-|[proxyscrape.com](https://api.proxyscrape.com/v2/?request=displayproxies&protocol=http&timeout=10000&country=all&ssl=all&anonymity=all)|997|✅|
+|[proxyscrape.com](https://api.proxyscrape.com/v2/?request=displayproxies&protocol=http&timeout=10000&country=all&ssl=all&anonymity=all)|692|✅|
 |[github.com/clarketm/proxy-list](https://raw.githubusercontent.com/clarketm/proxy-list/master/proxy-list-raw.txt)|400|✅|
 |[github.com/monosans/proxy-list](https://raw.githubusercontent.com/monosans/proxy-list/main/proxies/http.txt)|560|✅|
 |[github.com/TheSpeedX/PROXY-List](https://raw.githubusercontent.com/TheSpeedX/PROXY-List/master/http.txt)|2430|✅|
@@ -39,26 +39,26 @@ Click the file format that you want and copy the URL.
 
 |#|Ip|Port|Country|City|Internet Service Provider|
 |-|--|----|-------|----|-------------------------|
-|1|112.211.134.23|3128|Philippines|Taguig|Philippine Long Distance Telephone Co.|
+|1|34.96.238.40|8080|Hong Kong|Hong Kong|Google LLC|
 |2|198.199.86.11|3128|United States|North Bergen|DigitalOcean, LLC|
 |3|159.203.61.169|3128|Canada|Toronto|DigitalOcean, LLC|
-|4|165.154.162.73|8888|United States|Los Angeles|UCLOUD INFORMATION TECHNOLOGY (HK) LIMITED|
-|5|38.7.23.104|999|Mexico|Ciudad Hidalgo|Internet Telefonia Y TV De Michoacan SA De CV|
-|6|103.229.255.237|8080|Bangladesh|Bhulta|Cloud Online|
-|7|112.203.219.11|8082|Philippines|Quezon City|Philippine Long Distance Telephone Co.|
-|8|122.3.154.44|8080|Philippines|Makati City|Philippine Long Distance Telephone Co.|
-|9|103.118.224.19|5678|Indonesia|Jabajero|CBN|
-|10|38.224.32.186|999|Venezuela|Valera|SPEEDNET, C.A|
-|11|157.15.64.181|8080|Indonesia|Kendal|PT Cynet Indonesia Networks|
-|12|157.20.121.93|1111|Indonesia|South Jakarta|PT Core Digital Network|
-|13|38.211.35.235|999|Peru|Satipo|Wimaxperu E.I.R.L.|
-|14|210.8.69.106|808|Australia|Forest Lodge|AAPT Limited|
-|15|173.205.202.225|8181|United States|Frankton|Swayzee Telephone Company, Inc.|
-|16|124.107.121.65|8082|Philippines|Makati City|Philippine Long Distance Telephone Co.|
-|17|177.234.217.84|999|Ecuador|Quito|Ufinet Panama S.A.|
-|18|101.255.210.11|3125|Indonesia|West Jakarta|PT Remala Abadi|
-|19|102.211.147.161|8080|Kenya|Nairobi|Unwired Communications Ltd|
-|20|43.132.189.30|3128|Hong Kong|Hong Kong|Aceville Pte.ltd|
+|4|183.82.122.219|8080|India|Hyderabad|Atria Convergence Technologies Pvt. Ltd.|
+|5|1.10.248.195|8080|Thailand|Bangkok|TOT Public Company Limited|
+|6|206.135.47.107|999|Mexico|Los Ramírez|GTT Americas|
+|7|103.122.67.91|8080|Indonesia|Ponorogo|PT. Jinom Network Indonesia|
+|8|102.244.78.61|8083|Cameroon|Garoua|Orange CAM INTERNET|
+|9|153.56.246.99|8080|Turkey|Istanbul|High Speed For Internet Services L.L.C|
+|10|102.244.78.61|8083|Cameroon|Garoua|Orange CAM INTERNET|
+|11|103.97.198.2|8080|Indonesia|Temanggung|PT Borneo Global Persada|
+|12|103.190.62.137|3125|Indonesia|Jakarta|PT Retbizz Exabit Indonesia|
+|13|177.11.151.185|12323|Brazil|Goiânia|Apn - Processamento de Dados e Soluçoes em Interne|
+|14|157.66.2.101|1111|Indonesia|Cikarang|PT Ashyla Karya Abadi|
+|15|195.62.50.209|8080|Turkey|Istanbul|High Speed For Internet Services L.L.C|
+|16|149.50.228.91|8080|Türkiye|Istanbul|Veganet Teknolojileri VE Hizmetleri Limited Sirketi|
+|17|8.215.100.151|80|Indonesia|Jakarta|Alibaba (US) Technology Co., Ltd.|
+|18|103.48.71.2|83|India|Hyderabad|Country Online Services PVT LTD|
+|19|190.119.185.157|999|Peru|Chiclayo|America Movil Peru S.A.C.|
+|20|38.211.24.89|7777|Indonesia|Bandung|Cogent Communications|
 
 
 
