@@ -4,7 +4,7 @@
 It is a lightweight project that, every 10 minutes, scrapes lots of free-proxy sites, validates if it works, and serves a clean proxy list.
 
 
-> Scraper found **5635** proxies at the latest update. Usable proxies are below.
+> Scraper found **5585** proxies at the latest update. Usable proxies are below.
 
 ## Usage
 
@@ -13,9 +13,9 @@ Click the file format that you want and copy the URL.
 
 |File|Content|Count|
 |----|-------|-----|
-|[data.txt](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.txt)|`ip_address:port` combined (seperated new line)|325|
-|[data.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.json)|`ip, port`|325|
-|[data-with-geolocation.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data-with-geolocation.json)|`ip, port, geolocation`|325|
+|[data.txt](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.txt)|`ip_address:port` combined (seperated new line)|395|
+|[data.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.json)|`ip, port`|395|
+|[data-with-geolocation.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data-with-geolocation.json)|`ip, port, geolocation`|395|
 
 ## Sources
 
@@ -29,7 +29,7 @@ Click the file format that you want and copy the URL.
 |[vpnoverview.com](https://vpnoverview.com/privacy/anonymous-browsing/free-proxy-servers)|0|🚫|
 |[proxyscan.io](https://www.proxyscan.io)|0|🚫|
 |[proxylist.geonode.com](https://proxylist.geonode.com/api/proxy-list?limit=300&page=1&sort_by=lastChecked&sort_type=desc&protocols=http,https)|300|✅|
-|[proxyscrape.com](https://api.proxyscrape.com/v2/?request=displayproxies&protocol=http&timeout=10000&country=all&ssl=all&anonymity=all)|432|✅|
+|[proxyscrape.com](https://api.proxyscrape.com/v2/?request=displayproxies&protocol=http&timeout=10000&country=all&ssl=all&anonymity=all)|382|✅|
 |[github.com/clarketm/proxy-list](https://raw.githubusercontent.com/clarketm/proxy-list/master/proxy-list-raw.txt)|400|✅|
 |[github.com/monosans/proxy-list](https://raw.githubusercontent.com/monosans/proxy-list/main/proxies/http.txt)|2047|✅|
 |[github.com/TheSpeedX/PROXY-List](https://raw.githubusercontent.com/TheSpeedX/PROXY-List/master/http.txt)|2430|✅|
@@ -40,25 +40,25 @@ Click the file format that you want and copy the URL.
 |#|Ip|Port|Country|City|Internet Service Provider|
 |-|--|----|-------|----|-------------------------|
 |1|116.80.43.203|6000|Japan|Shinjuku|InfoSphere|
-|2|198.199.86.11|8080|United States|North Bergen|DigitalOcean, LLC|
-|3|159.203.61.169|3128|Canada|Toronto|DigitalOcean, LLC|
+|2|159.203.61.169|3128|Canada|Toronto|DigitalOcean, LLC|
+|3|198.199.86.11|8080|United States|North Bergen|DigitalOcean, LLC|
 |4|183.82.122.219|8080|India|Hyderabad|Atria Convergence Technologies Pvt. Ltd.|
-|5|38.226.243.95|8080|Indonesia|Soreang|PT Putra Garsel Interkoneksi|
-|6|213.169.33.10|8001|Bulgaria|Sofia|A1 Bulgaria EAD|
+|5|180.191.120.247|5050|Philippines|Cagayan de Oro|Globe Telecom|
+|6|102.244.78.61|8083|Cameroon|Garoua|Orange CAM INTERNET|
 |7|102.244.78.61|8083|Cameroon|Garoua|Orange CAM INTERNET|
 |8|102.244.78.61|8083|Cameroon|Garoua|Orange CAM INTERNET|
-|9|38.210.179.39|999|Mexico|Alfajayucan|Jair Lozano / Intercom Internet|
-|10|102.244.78.61|8083|Cameroon|Garoua|Orange CAM INTERNET|
-|11|89.251.21.179|8080|Turkey|Kilis|High Speed For Internet Services L.L.C|
-|12|154.18.255.146|1111|Indonesia|Karawang|PT Media Solusi Sukses|
-|13|103.161.1.114|1111|Indonesia|Depok|METRO-RB|
-|14|107.155.87.251|3128|United States|Los Angeles|HIVELOCITY|
-|15|45.7.65.207|999|Mexico|Zacualtipán|Maysnet SA De CV|
-|16|1.20.101.23|80|Thailand|Phibun Mangsahan|TOT Public Company Limited|
-|17|103.145.176.162|8080|Indonesia|South Tangerang|PT. Indonesia Comnets Plus|
-|18|36.64.241.218|8080|Indonesia|Jakarta|PT. Telekomunikasi Indonesia|
-|19|102.244.78.61|8083|Cameroon|Garoua|Orange CAM INTERNET|
-|20|103.74.146.1|83|India|New Delhi|Airmax Internet Private Limited|
+|9|79.106.231.17|8080|Albania|Tirana|ONE ALBANIA SH.A.|
+|10|182.253.42.232|2026|Indonesia|Karangparwa|BIZNET|
+|11|45.71.113.34|999|Ecuador|Guayaquil|Ufinet Panama S.A.|
+|12|193.233.86.198|8080|Germany|Frankfurt am Main|Chsl ONE LTD|
+|13|203.190.46.187|1111|Indonesia|Buaran|PT Jaring Lintas Utara|
+|14|89.43.132.226|8080|Syria|Ad Dānā|High Speed For Internet Services L.L.C|
+|15|20.33.10.79|9480|South Africa|Johannesburg|Microsoft Corporation|
+|16|103.160.205.244|8181|Indonesia|Gerung|PRIME|
+|17|103.4.76.237|1111|Indonesia|Bogor|PT Khazanah Net Indonesia|
+|18|103.176.96.91|8081|Indonesia|Jakarta|PT Global Sarana Elektronika|
+|19|203.172.225.227|8080|Thailand|Pom Prap Sattru Phai|Ministry of Education - EMISC|
+|20|202.136.83.193|8081|Indonesia|Diwek|PT GIRI DATA SOLUSINDO|
 
 
 
