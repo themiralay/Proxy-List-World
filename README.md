@@ -13,9 +13,9 @@ Click the file format that you want and copy the URL.
 
 |File|Content|Count|
 |----|-------|-----|
-|[data.txt](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.txt)|`ip_address:port` combined (seperated new line)|569|
-|[data.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.json)|`ip, port`|569|
-|[data-with-geolocation.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data-with-geolocation.json)|`ip, port, geolocation`|569|
+|[data.txt](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.txt)|`ip_address:port` combined (seperated new line)|653|
+|[data.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.json)|`ip, port`|653|
+|[data-with-geolocation.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data-with-geolocation.json)|`ip, port, geolocation`|653|
 
 ## Sources
 
@@ -39,26 +39,26 @@ Click the file format that you want and copy the URL.
 
 |#|Ip|Port|Country|City|Internet Service Provider|
 |-|--|----|-------|----|-------------------------|
-|1|159.203.61.169|3128|Canada|Toronto|DigitalOcean, LLC|
-|2|198.199.86.11|8080|United States|North Bergen|DigitalOcean, LLC|
-|3|38.7.23.104|999|Mexico|Ciudad Hidalgo|Internet Telefonia Y TV De Michoacan SA De CV|
+|1|180.232.127.250|3128|Philippines|Manila|Eastern Telecommunications Philippines, Inc.|
+|2|159.203.61.169|3128|Canada|Toronto|DigitalOcean, LLC|
+|3|198.199.86.11|8080|United States|North Bergen|DigitalOcean, LLC|
 |4|110.227.211.253|8080|India|Mumbai|Bharti Airtel Limited|
-|5|38.226.243.95|8080|Indonesia|Soreang|PT Putra Garsel Interkoneksi|
-|6|217.119.19.170|8080|Russia|St Petersburg|Smart Telecom Limited|
-|7|163.227.248.61|8818|Indonesia|Sukabumi|PT Rajasa Sinergi Komunikasi|
-|8|102.244.78.61|8085|Cameroon|Garoua|Orange CAM INTERNET|
-|9|201.7.31.179|8080|Turkey|Adana|High Speed For Internet Services L.L.C|
-|10|189.202.135.176|999|Mexico|Certeza|Operbes, S.A. de C.V.|
-|11|178.62.227.83|8080|The Netherlands|Amsterdam|DigitalOcean, LLC|
-|12|102.244.78.61|8085|Cameroon|Garoua|Orange CAM INTERNET|
-|13|102.244.78.61|8085|Cameroon|Garoua|Orange CAM INTERNET|
-|14|38.49.138.197|999|Mexico|Zacualpan|IENTC S de RL de CV|
-|15|1.10.248.226|80|Thailand|Bangkok|TOT Public Company Limited|
-|16|139.5.71.164|3128|Nepal|Madhyapur Thimi|WorldLink Communications|
-|17|103.172.71.125|9191|Indonesia|Tangerang|AZNET|
-|18|179.1.155.138|999|Peru|Ollantaytambo|Internexa Peru S.A|
-|19|103.165.157.107|8080|Indonesia|Taman|MEGADATA-ISP|
-|20|116.80.45.139|6000|Japan|Shinjuku|InfoSphere|
+|5|34.105.252.3|3128|United Kingdom|London|Google LLC|
+|6|31.135.214.17|8026|Uzbekistan|Tashkent|Inform-Service TV Ltd|
+|7|122.187.52.182|8080|India|New Delhi|BHARTI|
+|8|1.10.248.226|80|Thailand|Bangkok|TOT Public Company Limited|
+|9|102.244.78.61|8085|Cameroon|Garoua|Orange CAM INTERNET|
+|10|102.244.78.61|8085|Cameroon|Garoua|Orange CAM INTERNET|
+|11|102.244.78.61|8085|Cameroon|Garoua|Orange CAM INTERNET|
+|12|46.10.209.230|8080|Bulgaria|Sofia|BTC-BROADBAND|
+|13|38.7.23.104|999|Mexico|Ciudad Hidalgo|Internet Telefonia Y TV De Michoacan SA De CV|
+|14|36.67.114.94|8187|Indonesia|Bekasi|PT. Telekomunikasi Indonesia|
+|15|49.48.88.132|8080|Thailand|Nakhon Ratchasima|Advanced Wireless Network Company Limited|
+|16|194.224.186.253|8000|Spain|Terrassa|TDENET (Red de servicios IP)|
+|17|180.191.233.16|8085|Philippines|Davao City|Globe Telecom|
+|18|1.20.101.30|80|Thailand|Phibun Mangsahan|TOT Public Company Limited|
+|19|180.211.93.91|8080|Indonesia|Bekasi|KINGS|
+|20|78.134.20.48|8080|Italy|Campalto|NGI|
 
 
 
