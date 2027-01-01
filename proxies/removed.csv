@@ -252,8 +252,10 @@ socks5://8.212.165.164:10801,socks5,8.212.165.164,10801,removed,forged certifica
 http://8.212.165.164:41890,http,8.212.165.164,41890,removed,forged certificate,2027-01-01T21:41:45Z
 socks5://8.212.168.170:1081,socks5,8.212.168.170,1081,removed,forged certificate,2026-12-31T22:43:23Z
 http://8.212.168.170:2080,http,8.212.168.170,2080,removed,forged certificate,2026-12-29T22:02:49Z
+socks5://8.212.168.170:4431,socks5,8.212.168.170,4431,removed,forged certificate,2027-01-01T22:50:56Z
 http://8.212.168.170:6379,http,8.212.168.170,6379,removed,forged certificate,2026-12-29T22:01:06Z
 socks5://8.212.168.170:8080,socks5,8.212.168.170,8080,removed,forged certificate,2026-12-30T22:20:56Z
+socks5://8.212.168.170:8082,socks5,8.212.168.170,8082,removed,forged certificate,2027-01-01T22:51:43Z
 http://8.212.168.170:35561,http,8.212.168.170,35561,removed,forged certificate,2026-12-31T22:44:15Z
 http://8.213.128.6:19,http,8.213.128.6,19,removed,forged certificate,2027-01-01T21:53:12Z
 socks5://8.213.128.6:123,socks5,8.213.128.6,123,removed,forged certificate,2026-12-30T21:10:26Z
@@ -932,6 +934,7 @@ socks5://39.102.213.187:8080,socks5,39.102.213.187,8080,removed,forged certifica
 socks5://39.102.213.187:8081,socks5,39.102.213.187,8081,removed,forged certificate,2026-12-31T23:31:42Z
 socks5://39.102.213.187:10000,socks5,39.102.213.187,10000,removed,forged certificate,2026-12-30T23:22:05Z
 socks5://39.102.213.213:80,socks5,39.102.213.213,80,removed,forged certificate,2026-12-31T22:42:28Z
+socks5://39.102.213.213:3128,socks5,39.102.213.213,3128,removed,forged certificate,2027-01-01T22:52:56Z
 socks5://39.102.213.213:10002,socks5,39.102.213.213,10002,removed,forged certificate,2026-12-30T22:31:24Z
 http://39.102.213.213:57114,http,39.102.213.213,57114,removed,forged certificate,2026-12-29T22:01:19Z
 http://39.102.214.152:1088,http,39.102.214.152,1088,removed,forged certificate,2026-12-29T22:10:56Z
@@ -1295,6 +1298,7 @@ socks4://47.116.126.57:9098,socks4,47.116.126.57,9098,removed,forged certificate
 socks5://47.116.181.146:1337,socks5,47.116.181.146,1337,removed,forged certificate,2026-12-31T22:43:13Z
 socks5://47.116.181.146:8080,socks5,47.116.181.146,8080,removed,forged certificate,2026-12-30T22:31:29Z
 http://47.116.181.146:9098,http,47.116.181.146,9098,removed,forged certificate,2026-12-29T22:02:40Z
+socks5://47.116.181.146:12000,socks5,47.116.181.146,12000,removed,forged certificate,2027-01-01T22:53:11Z
 http://47.116.210.163:8081,http,47.116.210.163,8081,removed,forged certificate,2026-12-29T22:23:03Z
 socks4://47.116.210.163:9080,socks4,47.116.210.163,9080,removed,forged certificate,2026-12-31T23:01:29Z
 socks5://47.116.210.163:9098,socks5,47.116.210.163,9098,removed,forged certificate,2026-12-30T22:31:20Z
@@ -1511,6 +1515,9 @@ socks4://47.252.18.37:8834,socks4,47.252.18.37,8834,removed,forged certificate,2
 http://47.252.18.37:9098,http,47.252.18.37,9098,removed,forged certificate,2027-01-01T21:20:50Z
 socks4://47.252.18.37:9098,socks4,47.252.18.37,9098,removed,forged certificate,2026-12-31T21:10:37Z
 socks5://47.254.36.213:808,socks5,47.254.36.213,808,removed,forged certificate,2026-12-31T22:43:33Z
+http://47.254.36.213:3001,http,47.254.36.213,3001,removed,forged certificate,2027-01-01T22:53:39Z
+socks4://47.254.36.213:3001,socks4,47.254.36.213,3001,removed,forged certificate,2027-01-01T22:51:11Z
+socks4://47.254.36.213:6379,socks4,47.254.36.213,6379,removed,forged certificate,2027-01-01T22:52:28Z
 socks5://47.254.36.213:6379,socks5,47.254.36.213,6379,removed,forged certificate,2026-12-29T22:00:32Z
 socks5://47.254.36.213:8085,socks5,47.254.36.213,8085,removed,forged certificate,2026-12-29T22:00:41Z
 http://47.254.36.213:8888,http,47.254.36.213,8888,removed,forged certificate,2026-12-30T22:10:39Z
@@ -1771,7 +1778,7 @@ socks4://74.119.144.60:4145,socks4,74.119.144.60,4145,removed,forged certificate
 socks5://74.119.144.60:4145,socks5,74.119.144.60,4145,removed,forged certificate,2027-01-01T21:00:53Z
 socks4://74.119.147.209:4145,socks4,74.119.147.209,4145,removed,forged certificate,2027-01-01T21:03:22Z
 socks5://74.119.147.209:4145,socks5,74.119.147.209,4145,removed,forged certificate,2027-01-01T21:00:53Z
-http://78.12.20.171:888,http,78.12.20.171,888,removed,forged certificate,2026-12-31T22:44:24Z
+http://78.12.20.171:888,http,78.12.20.171,888,removed,forged certificate,2027-01-01T22:51:28Z
 socks4://78.12.20.171:888,socks4,78.12.20.171,888,removed,forged certificate,2026-12-31T22:42:12Z
 socks5://78.12.20.171:888,socks5,78.12.20.171,888,removed,forged certificate,2026-12-31T22:41:52Z
 http://78.12.136.220:21421,http,78.12.136.220,21421,removed,forged certificate,2026-12-30T20:41:57Z
@@ -1906,7 +1913,8 @@ http://106.15.58.163:6588,http,106.15.58.163,6588,removed,forged certificate,202
 http://106.15.58.163:8080,http,106.15.58.163,8080,removed,forged certificate,2026-12-29T23:40:01Z
 http://106.15.137.41:50,http,106.15.137.41,50,removed,forged certificate,2026-12-29T22:11:47Z
 socks5://106.15.137.41:1337,socks5,106.15.137.41,1337,removed,forged certificate,2026-12-31T22:31:38Z
-socks5://106.15.137.41:8085,socks5,106.15.137.41,8085,removed,forged certificate,2026-12-30T22:21:02Z
+socks5://106.15.137.41:8085,socks5,106.15.137.41,8085,removed,forged certificate,2027-01-01T22:52:24Z
+socks5://106.15.137.41:8333,socks5,106.15.137.41,8333,removed,forged certificate,2027-01-01T22:50:38Z
 http://106.249.44.10:3128,http,106.249.44.10,3128,removed,forged certificate,2027-01-01T21:23:23Z
 socks4://107.152.98.5:4145,socks4,107.152.98.5,4145,removed,forged certificate,2027-01-01T20:50:38Z
 socks5://107.152.98.5:4145,socks5,107.152.98.5,4145,removed,forged certificate,2027-01-01T20:51:02Z
@@ -1958,7 +1966,7 @@ http://114.215.127.92:2080,http,114.215.127.92,2080,removed,forged certificate,2
 http://114.215.127.92:8080,http,114.215.127.92,8080,removed,forged certificate,2026-12-29T22:02:20Z
 socks4://114.215.127.92:8080,socks4,114.215.127.92,8080,removed,forged certificate,2026-12-31T22:22:33Z
 socks5://114.215.127.92:8080,socks5,114.215.127.92,8080,removed,forged certificate,2027-01-01T22:30:36Z
-http://115.114.77.133:9090,http,115.114.77.133,9090,removed,forged certificate,2026-12-31T22:40:56Z
+http://115.114.77.133:9090,http,115.114.77.133,9090,removed,forged certificate,2027-01-01T22:52:38Z
 http://115.245.103.218:8080,http,115.245.103.218,8080,removed,forged certificate,2027-01-01T21:42:48Z
 http://116.203.139.209:999,http,116.203.139.209,999,removed,forged certificate,2027-01-01T22:21:30Z
 http://116.203.139.209:3128,http,116.203.139.209,3128,removed,forged certificate,2026-12-31T22:12:48Z
@@ -1968,10 +1976,11 @@ http://116.203.139.209:5678,http,116.203.139.209,5678,removed,forged certificate
 http://116.203.139.209:8080,http,116.203.139.209,8080,removed,forged certificate,2026-12-31T22:13:10Z
 http://120.25.189.254:100,http,120.25.189.254,100,removed,forged certificate,2026-12-29T22:01:36Z
 socks5://120.25.189.254:5060,socks5,120.25.189.254,5060,removed,forged certificate,2026-12-31T22:22:33Z
+socks5://120.25.189.254:8080,socks5,120.25.189.254,8080,removed,forged certificate,2027-01-01T22:52:58Z
 socks5://120.25.189.254:8800,socks5,120.25.189.254,8800,removed,forged certificate,2026-12-31T22:22:12Z
 socks5://120.26.52.35:3333,socks5,120.26.52.35,3333,removed,forged certificate,2026-12-30T22:32:17Z
 socks5://120.26.52.35:8080,socks5,120.26.52.35,8080,removed,forged certificate,2026-12-31T22:42:39Z
-http://120.26.52.35:8081,http,120.26.52.35,8081,removed,forged certificate,2026-12-29T22:22:46Z
+http://120.26.52.35:8081,http,120.26.52.35,8081,removed,forged certificate,2027-01-01T22:51:38Z
 socks5://120.26.104.146:4006,socks5,120.26.104.146,4006,removed,forged certificate,2026-12-30T23:21:11Z
 socks5://120.26.104.146:4369,socks5,120.26.104.146,4369,removed,forged certificate,2026-12-31T23:30:45Z
 http://120.26.104.146:8080,http,120.26.104.146,8080,removed,forged certificate,2026-12-29T23:11:35Z
@@ -2168,7 +2177,7 @@ http://165.225.120.27:11723,http,165.225.120.27,11723,removed,forged certificate
 http://165.225.192.19:10801,http,165.225.192.19,10801,removed,forged certificate,2026-12-31T22:52:40Z
 http://165.225.192.22:10801,http,165.225.192.22,10801,removed,forged certificate,2026-12-31T23:11:29Z
 http://165.225.192.23:10801,http,165.225.192.23,10801,removed,forged certificate,2026-12-31T23:01:26Z
-http://165.225.192.26:10801,http,165.225.192.26,10801,removed,forged certificate,2026-12-31T22:42:08Z
+http://165.225.192.26:10801,http,165.225.192.26,10801,removed,forged certificate,2027-01-01T22:51:59Z
 http://165.225.192.27:10801,http,165.225.192.27,10801,removed,forged certificate,2026-12-31T23:04:08Z
 http://165.225.208.24:11153,http,165.225.208.24,11153,removed,forged certificate,2027-01-01T00:33:35Z
 http://167.103.19.22:11194,http,167.103.19.22,11194,removed,forged certificate,2026-12-31T23:44:28Z
@@ -2272,16 +2281,16 @@ socks4://192.252.208.67:14287,socks4,192.252.208.67,14287,removed,forged certifi
 socks5://192.252.208.67:14287,socks5,192.252.208.67,14287,removed,forged certificate,2027-01-01T21:01:41Z
 socks4://192.252.208.70:14282,socks4,192.252.208.70,14282,removed,forged certificate,2027-01-01T21:03:40Z
 socks5://192.252.208.70:14282,socks5,192.252.208.70,14282,removed,forged certificate,2027-01-01T21:02:27Z
-socks4://192.252.209.155:14455,socks4,192.252.209.155,14455,removed,forged certificate,2026-12-31T22:40:54Z
-socks5://192.252.209.155:14455,socks5,192.252.209.155,14455,removed,forged certificate,2026-12-31T22:43:18Z
+socks4://192.252.209.155:14455,socks4,192.252.209.155,14455,removed,forged certificate,2027-01-01T22:52:40Z
+socks5://192.252.209.155:14455,socks5,192.252.209.155,14455,removed,forged certificate,2027-01-01T22:53:40Z
 socks4://192.252.209.158:4145,socks4,192.252.209.158,4145,removed,forged certificate,2027-01-01T21:10:44Z
 socks5://192.252.209.158:4145,socks5,192.252.209.158,4145,removed,forged certificate,2027-01-01T21:11:02Z
 socks4://192.252.210.233:4145,socks4,192.252.210.233,4145,removed,forged certificate,2027-01-01T21:43:25Z
 socks5://192.252.210.233:4145,socks5,192.252.210.233,4145,removed,forged certificate,2027-01-01T21:42:38Z
 socks4://192.252.211.193:4145,socks4,192.252.211.193,4145,removed,forged certificate,2027-01-01T21:01:50Z
 socks5://192.252.211.193:4145,socks5,192.252.211.193,4145,removed,forged certificate,2027-01-01T21:01:15Z
-socks4://192.252.211.197:14921,socks4,192.252.211.197,14921,removed,forged certificate,2026-12-31T22:41:16Z
-socks5://192.252.211.197:14921,socks5,192.252.211.197,14921,removed,forged certificate,2026-12-31T22:40:37Z
+socks4://192.252.211.197:14921,socks4,192.252.211.197,14921,removed,forged certificate,2027-01-01T22:51:32Z
+socks5://192.252.211.197:14921,socks5,192.252.211.197,14921,removed,forged certificate,2027-01-01T22:52:12Z
 socks4://192.252.214.17:4145,socks4,192.252.214.17,4145,removed,forged certificate,2027-01-01T21:04:17Z
 socks5://192.252.214.17:4145,socks5,192.252.214.17,4145,removed,forged certificate,2027-01-01T21:02:52Z
 socks4://192.252.214.20:15864,socks4,192.252.214.20,15864,removed,forged certificate,2027-01-01T21:02:43Z
