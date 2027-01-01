@@ -1,0 +1,12 @@
+name: Ask for a file or a field
+description: Another format, another way to split the list, another column
+title: "Format: "
+labels: [format]
+body:
+  - type: textarea
+    id: need
+    attributes:
+      label: What do you need, and what will read it?
+      placeholder: One file per port, for a script that...
+    validations:
+      required: true

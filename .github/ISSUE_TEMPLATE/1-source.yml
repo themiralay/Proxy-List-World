@@ -1,0 +1,23 @@
+name: Suggest a source
+description: A public list we should collect from
+title: "Source: "
+labels: [source]
+body:
+  - type: input
+    id: url
+    attributes:
+      label: Address of the list
+      placeholder: https://example.org/http.txt
+    validations:
+      required: true
+  - type: dropdown
+    id: protocol
+    attributes:
+      label: Protocol
+      options: [HTTP, SOCKS4, SOCKS5, mixed]
+    validations:
+      required: true
+  - type: input
+    id: often
+    attributes:
+      label: How often does it change?

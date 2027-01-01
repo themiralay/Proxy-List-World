@@ -1,69 +1,100 @@
+# PCHide Free Proxy List
 
-# Free HTTP Proxy List 🌍
+**535 free proxies that opened verified HTTPS tunnels to three different sites in the last 30 minutes.** On the block list: 1,900 addresses that showed a forged certificate.
 
-It is a lightweight project that, every 10 minutes, scrapes lots of free-proxy sites, validates if it works, and serves a clean proxy list.
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="card-dark.svg">
+  <img src="card-light.svg" alt="Last 24 hours: 75,513 addresses checked, 3,582 passed for three sites, 1,035 offered a forged certificate." width="880">
+</picture>
 
+Updated 2027-01-01 04:25 UTC. A new run every ten minutes.
 
-> Scraper found **3456** proxies at the latest update. Usable proxies are below.
+| Rack | Shelf | Now | Passed again ten minutes later | What it means | Get it |
+|---|---|--:|--:|---|---|
+| Elite | **Elite** | 19 | | Passed nine checks out of ten for a day or more, in 3 seconds or less; not repeated under Normal · checked 4 min ago | [txt](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/proxies/elite.txt) |
+| Normal | **Stable** | 104 | 68% | Passed at least twice, 30 minutes or more apart, and in 50% of checks or more · checked 4 min ago | [txt](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/proxies/stable.txt) |
+| Normal | **Fresh** | 412 | 23% | Passed in the last 30 minutes; not proven over time yet · checked 4 min ago | [txt](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/proxies/fresh.txt) |
+| Weak | Weak | 2,964 | | Passed in the last 24 hours, but slower than 5 seconds, or gone quiet after passing fewer than half of its checks · checked 4 min ago | [txt](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/proxies/weak.txt) · [JSON](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/proxies/weak.json) · [CSV](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/proxies/weak.csv) |
+| Removed | Removed | 1,900 | | Showed a forged certificate, on 513 machines. A list to block, not to use · kept for thirty days | [txt](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/rejected/forged-certificate.txt) · [when](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/proxies/removed.csv) · [machines](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/rejected/machines.txt) |
 
-## Usage
+By protocol: [HTTP 136](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/proxies/http.txt) · [SOCKS4 331](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/proxies/socks4.txt) · [SOCKS5 68](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/proxies/socks5.txt)<br>
+By exit country: [ID 55](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/proxies/countries/ID.txt) · [JP 47](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/proxies/countries/JP.txt) · [US 38](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/proxies/countries/US.txt) · [IN 28](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/proxies/countries/IN.txt) · [BR 26](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/proxies/countries/BR.txt) · [UA 20](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/proxies/countries/UA.txt) · [CO 19](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/proxies/countries/CO.txt) · [VN 18](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/proxies/countries/VN.txt) · [BD 17](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/proxies/countries/BD.txt) · [NL 16](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/proxies/countries/NL.txt) · [NP 13](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/proxies/countries/NP.txt) · [TH 12](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/proxies/countries/TH.txt) · [all](https://themiralay.github.io/Proxy-List-World/)<br>
+Everything with speed and history: [JSON](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/proxies/all.json) · [CSV](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/proxies/all.csv) · [JSON lines](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/proxies/all.jsonl) · [Clash](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/proxies/clash.yaml) · [proxychains](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/proxies/proxychains.conf) · [search and filter](https://themiralay.github.io/Proxy-List-World/)
 
-Click the file format that you want and copy the URL.
+## Use one
 
+```bash
+curl -s https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/proxies/stable.txt | shuf -n 9 | while read -r proxy; do
+  curl -sf -m 10 -x "$proxy" https://www.cloudflare.com/cdn-cgi/trace && break
+done
+```
 
-|File|Content|Count|
-|----|-------|-----|
-|[data.txt](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.txt)|`ip_address:port` combined (seperated new line)|143|
-|[data.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.json)|`ip, port`|143|
-|[data-with-geolocation.json](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data-with-geolocation.json)|`ip, port, geolocation`|143|
+It asks up to nine and stops at the first that answers, because no free proxy answers every time.
+
+Every line is `protocol://ip:port`; the three protocol files hold bare `ip:port`. No header lines, nothing to strip. There is no separate HTTPS file: every proxy here has passed an HTTPS test.
+
+## How an address gets here
+
+1. We ask it for tunnels to three sites that have nothing to do with each other: Cloudflare, then two of GitHub, Wikipedia, Apple, Microsoft and Python, picked at random. One that got that far is asked for the other three too: a forged certificate from any of them puts it on the block list.
+2. We check every certificate that comes back, as a browser does. A real proxy only passes bytes along, so each site's own certificate arrives. A trap answers in the site's place, and cannot have that certificate.
+3. Whatever passed is asked again in every run, and leaves the list 30 minutes after its last pass.
+4. One forged certificate keeps the whole machine off the list for a day, with every port it has. The address that showed it stays off for thirty days, listed as removed. On 28 December 2026, 122 of 219 forging machines forged on more than one port.
+
+Why three sites? Because traps play along with checkers. On 28 December 2026 we asked 48 of them for one site six times in a row: 33 let the first two visits through and forged the other four. Others let Cloudflare and Google through and forged GitHub.
+
+Every run first asks the sites without a proxy. One that does not verify from here is left out, so that trouble on our side does not make a good proxy look forged. If our own line is down, the run is thrown away and the list you see stays as it was.
+
+## The same test on other lists
+
+We asked the big lists the same three questions. "Connected" is easy; only the certificates show who is at the other end.
+
+| List | Tried | Passed | Forged | Forged, of those that connected |
+|---|--:|--:|--:|--:|
+| iplocate/free-proxy-list | 902 | 13 | 408 | 97% |
+| zloi-user/hideip.me | 400 | 7 | 47 | 87% |
+| TheSpeedX/PROXY-List | 1200 | 18 | 68 | 79% |
+| proxifly/free-proxy-list | 1200 | 28 | 52 | 65% |
+| This list, before the test was added | 400 | 15 | 26 | 63% |
+| ProxyScrape/free-proxy-list | 1200 | 53 | 71 | 57% |
+| roosterkid/openproxylist | 589 | 36 | 2 | 5% |
+| monosans/proxy-list | 1200 | 65 | 3 | 4% |
+
+Measured 28 December 2026, 02:58 and 05:40 UTC, from one home line, at most 200 random addresses per protocol file each time. Lists change by the hour; run the test yourself before you quote it.
+
+## What this list does not tell you
+
+- Free proxies lose connections all the time. "Passed again" is measured, not promised: of the addresses that stood on a shelf over the last 24 hours, that many opened three sites again in the next run.
+- A passed test means the proxy did not read or change those HTTPS requests. It still sees which site you visit, and a trap can wait: on 28 December 2026, one of 422 addresses that had passed showed a forged certificate minutes later. The run that caught it moved it to the rejected list. Keep certificate checks on, and send no passwords.
+- We test from one place. An address that works for us can be blocked for you.
 
 ## Sources
 
-|Source|Found Proxies|Succeed|
-|------|-------------|-------|
-|[free-proxy-list.net](https://free-proxy-list.net)|0|🚫|
-|[us-proxy.org](https://www.us-proxy.org)|0|🚫|
-|[proxydb.net](http://proxydb.net)|0|🚫|
-|[free-proxy-list.com](https://free-proxy-list.com/?page=&port=&type%5B%5D=http&type%5B%5D=https&up_time=0&search=Search)|0|🚫|
-|[proxy-list.download](https://www.proxy-list.download/HTTP)|26|✅|
-|[vpnoverview.com](https://vpnoverview.com/privacy/anonymous-browsing/free-proxy-servers)|0|🚫|
-|[proxyscan.io](https://www.proxyscan.io)|0|🚫|
-|[proxylist.geonode.com](https://proxylist.geonode.com/api/proxy-list?limit=300&page=1&sort_by=lastChecked&sort_type=desc&protocols=http,https)|300|✅|
-|[proxyscrape.com](https://api.proxyscrape.com/v2/?request=displayproxies&protocol=http&timeout=10000&country=all&ssl=all&anonymity=all)|224|✅|
-|[github.com/clarketm/proxy-list](https://raw.githubusercontent.com/clarketm/proxy-list/master/proxy-list-raw.txt)|400|✅|
-|[github.com/monosans/proxy-list](https://raw.githubusercontent.com/monosans/proxy-list/main/proxies/http.txt)|696|✅|
-|[github.com/TheSpeedX/PROXY-List](https://raw.githubusercontent.com/TheSpeedX/PROXY-List/master/http.txt)|1810|✅|
+Thank you to everyone who publishes a list that we read: [all of them by name](SOURCES.md).
 
+<details>
+<summary>412 of 415 sources answered. The 15 that gave the most working proxies in the last 24 hours</summary>
 
-## Sample Proxies With Geolocation Info
+| Source | Protocol | Listed | Checked | Passed | Forged |
+|---|---|--:|--:|--:|--:|
+| [github-proxy-list.shawty.club](https://github-proxy-list.shawty.club/http.txt) | http | 16,798 | 16,178 | 1,670 | 138 |
+| [nguyenduytan/NDT-Proxy-Scraper](https://raw.githubusercontent.com/nguyenduytan/NDT-Proxy-Scraper/main/http.txt) | http | 10,485 | 10,338 | 1,368 | 168 |
+| [Tianndev/free-proxy](https://raw.githubusercontent.com/Tianndev/free-proxy/main/proxy/http.txt) | http | 10,621 | 10,526 | 1,351 | 77 |
+| [Vann-Dev/proxy-list](https://raw.githubusercontent.com/Vann-Dev/proxy-list/main/proxies/http.txt) | http | 8,088 | 7,968 | 1,114 | 157 |
+| [github-proxy-list.shawty.club](https://github-proxy-list.shawty.club/https.txt) | http | 17,012 | 16,057 | 1,082 | 109 |
+| [elliottophellia/proxylist](https://raw.githubusercontent.com/elliottophellia/proxylist/master/results/pmix_checked.txt) | http | 2,590 | 2,548 | 1,039 | 31 |
+| [github-proxy-list.shawty.club](https://github-proxy-list.shawty.club/socks4.txt) | socks4 | 7,231 | 6,914 | 1,038 | 249 |
+| [TuanMinPay/live-proxy](https://raw.githubusercontent.com/TuanMinPay/live-proxy/master/socks4.txt) | socks4 | 6,603 | 6,352 | 1,024 | 246 |
+| [nguyenduytan/NDT-Proxy-Scraper](https://raw.githubusercontent.com/nguyenduytan/NDT-Proxy-Scraper/main/socks4.txt) | socks4 | 5,515 | 5,267 | 1,017 | 224 |
+| [Mohammedcha/ProxRipper](https://raw.githubusercontent.com/Mohammedcha/ProxRipper/main/full_proxies/http.txt) | http | 6,459 | 6,374 | 993 | 140 |
+| [proxyspace.pro](https://proxyspace.pro/socks4.txt) | socks4 | 5,580 | 5,384 | 974 | 223 |
+| [proxifly/free-proxy-list](https://raw.githubusercontent.com/proxifly/free-proxy-list/main/proxies/protocols/http/data.txt) | http | 6,033 | 5,972 | 964 | 93 |
+| [api.openproxylist.xyz](https://api.openproxylist.xyz/socks4.txt) | socks4 | 5,649 | 5,449 | 960 | 223 |
+| [Vann-Dev/proxy-list](https://raw.githubusercontent.com/Vann-Dev/proxy-list/main/proxies/socks4.txt) | socks4 | 3,955 | 3,766 | 942 | 223 |
+| [Cheagjihvg/simple-proxylist](https://raw.githubusercontent.com/Cheagjihvg/simple-proxylist/main/socks4.txt) | socks4 | 8,473 | 8,193 | 915 | 25 |
 
-|#|Ip|Port|Country|City|Internet Service Provider|
-|-|--|----|-------|----|-------------------------|
-|1|198.199.86.11|3128|United States|North Bergen|DigitalOcean, LLC|
-|2|159.203.61.169|3128|Canada|Toronto|DigitalOcean, LLC|
-|3|183.82.122.219|8080|India|Hyderabad|Atria Convergence Technologies Pvt. Ltd.|
-|4|134.209.92.170|2244|The Netherlands|Amsterdam|DigitalOcean, LLC|
-|5|67.180.11.208|80|United States|Vallejo|Comcast Cable Communications, LLC|
-|6|102.244.78.61|8086|Cameroon|Garoua|Orange CAM INTERNET|
-|7|14.98.96.250|8080|India|Kolkata|Ttsl KOL ILL|
-|8|102.244.78.61|8086|Cameroon|Garoua|Orange CAM INTERNET|
-|9|102.244.78.61|8086|Cameroon|Garoua|Orange CAM INTERNET|
-|10|102.244.78.61|8086|Cameroon|Garoua|Orange CAM INTERNET|
-|11|213.169.33.10|8001|Bulgaria|Sofia|A1 Bulgaria EAD|
-|12|116.80.64.95|6000|Japan|Shinjuku|InfoSphere|
-|13|122.179.153.215|8080|India|Mumbai|Bharti Airtel|
-|14|14.98.96.251|8080|India|Kolkata|Ttsl KOL ILL|
-|15|86.125.19.21|8080|Romania|Craiova|RCS & RDS|
-|16|109.172.80.158|443|The Netherlands|Rotterdam|RACKTECH CO., LTD.|
-|17|51.79.177.155|1081|Singapore|Singapore|OVH SAS|
-|18|195.226.213.254|8888|Ukraine|Fontanka|Private Enterprise KTV AIDA|
-|19|103.251.232.32|8090|Bangladesh|Dhaka|Virtual American Companies (BD) Limited|
-|20|182.52.113.57|80|Thailand|Bangkok|TOT Public Company Limited|
+All of them, with the ones that failed, are in [stats.json](stats.json).
+</details>
 
+## Something missing or wrong?
 
-
-## Contributing
-
-Contributions are welcome, and they are greatly appreciated! Every
-little bit helps, and credit will always be given.
-
+[Open an issue](https://github.com/themiralay/Proxy-List-World/issues/new/choose): a source to add, a format you need, an address that does not belong here.

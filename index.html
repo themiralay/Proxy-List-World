@@ -1,0 +1,489 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>PCHide Free Proxy List: search and filter</title>
+<meta name="description" content="Free HTTP, SOCKS4 and SOCKS5 proxies that opened verified HTTPS tunnels to three different sites in the last 30 minutes. Filter by country, protocol and speed, then copy or download.">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; connect-src 'self'; style-src 'unsafe-inline'; script-src 'unsafe-inline'; img-src data:; base-uri 'none'; form-action 'none'">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Ccircle cx='16' cy='16' r='13' fill='none' stroke='%230b6e69' stroke-width='5' stroke-dasharray='4 2.2'/%3E%3Cpath d='M10.5 16.5l4 4 7.5-9' fill='none' stroke='%230b6e69' stroke-width='3.4'/%3E%3C/svg%3E">
+<style>
+:root{color-scheme:light dark;
+  --paper:#f6f8f7;--field:#fff;--ink:#10242b;--soft:#51666b;--line:#c9d5d2;--pass:#0b6e69;--wash:#e2eeec;--fake:#b3261e;
+  --text:system-ui,-apple-system,"Segoe UI",Roboto,"Noto Sans",sans-serif;
+  --display:"Iowan Old Style","Palatino Linotype",Palatino,"Book Antiqua",Georgia,serif}
+@media (prefers-color-scheme:dark){:root{
+  --paper:#0e1a1f;--field:#14242a;--ink:#e6efee;--soft:#9db3b6;--line:#274048;--pass:#5cc8be;--wash:#17343a;--fake:#ff8a7e}}
+*{box-sizing:border-box}
+[hidden]{display:none!important}
+body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.5 var(--text);font-variant-numeric:tabular-nums}
+a{color:var(--pass);text-underline-offset:3px}
+:focus-visible{outline:3px solid var(--pass);outline-offset:2px;border-radius:3px}
+.skip{position:absolute;left:-999px}
+.skip:focus{left:16px;top:12px;background:var(--field);padding:8px 12px;z-index:2}
+
+.top{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:24px 56px;align-items:center;
+  padding:36px clamp(16px,3.2vw,64px) 32px;border-bottom:1px solid var(--line)}
+.name{margin:0 0 14px;font-weight:650}
+h1{margin:0;max-width:24ch;font:600 clamp(30px,3.6vw,54px)/1.12 var(--display);letter-spacing:-.012em;text-wrap:balance}
+#fresh{margin:16px 0 0;color:var(--soft);font-size:18px}
+#fresh b{color:var(--ink)}
+.stale{color:var(--fake)}
+.seal{display:grid;grid-template-columns:auto 21ch;gap:22px;align-items:center;margin:0}
+.seal svg{width:212px;height:212px}
+.seal path{fill:none;stroke-width:.7}
+.seal text{font:600 27px var(--display);fill:var(--ink);text-anchor:middle}
+.seal figcaption{color:var(--soft);font-size:14px;line-height:1.45}
+
+.desk{display:grid;grid-template-columns:300px minmax(0,1fr);gap:0 clamp(24px,3vw,56px);padding:0 clamp(16px,3.2vw,64px)}
+.sift{padding:28px 0 40px}
+.sift summary{display:none}
+fieldset{border:0;margin:0 0 26px;padding:0;min-width:0}
+legend,.sift label.head{display:block;padding:0;margin:0 0 8px;font-weight:650}
+.shelf{display:grid;grid-template-columns:1fr auto;gap:0 12px;padding:9px 12px;border-left:3px solid var(--line);cursor:pointer}
+.shelf input{position:absolute;opacity:0;pointer-events:none}
+.shelf small{grid-column:1/-1;color:var(--soft);font-size:14px;line-height:1.4}
+.shelf:hover{border-left-color:var(--soft)}
+.shelf:has(:checked){border-left-color:var(--pass);background:var(--wash)}
+.shelf:has(:focus-visible){outline:3px solid var(--pass);outline-offset:2px}
+.shelf.bad:has(:checked){border-left-color:var(--fake);background:none}
+.ticks{display:flex;gap:18px;flex-wrap:wrap}
+.ticks label{display:flex;gap:7px;align-items:center;min-height:32px;cursor:pointer}
+input[type=checkbox],input[type=range]{accent-color:var(--pass)}
+input[type=checkbox]{width:18px;height:18px;margin:0}
+select,input[type=search]{width:100%;height:42px;padding:0 10px;border:1px solid var(--line);border-radius:4px;background:var(--field);color:var(--ink);font:inherit}
+input[type=range]{width:100%;height:28px;margin:0}
+.block{margin:0 0 26px}
+.plain{padding:0;border:0;background:none;color:var(--pass);font:inherit;text-decoration:underline;text-underline-offset:3px;cursor:pointer;min-height:32px}
+
+.list{padding:28px 0 64px;min-width:0}
+.bar{display:flex;flex-wrap:wrap;gap:12px 20px;align-items:center;margin:0 0 6px}
+.bar h2{margin:0 auto 0 0;font:600 27px/1.2 var(--display)}
+.bar label{display:flex;gap:8px;align-items:center;color:var(--soft)}
+.bar select{width:auto;height:40px}
+.do{height:40px;padding:0 15px;border:1px solid var(--pass);border-radius:4px;background:none;color:var(--pass);font:600 15px var(--text);cursor:pointer}
+.do.main{background:var(--pass);color:var(--paper)}
+.do:hover{text-decoration:underline;text-underline-offset:3px}
+.do:disabled{opacity:.45;cursor:default;text-decoration:none}
+#file{margin:0 0 16px;color:var(--soft);font-size:15px;overflow-wrap:anywhere}
+table{width:100%;border-collapse:collapse}
+th{padding:0;text-align:left;border-bottom:2px solid var(--ink);position:sticky;top:0;background:var(--paper);z-index:1}
+th.why{padding:10px 0;font-size:15px}
+th button{display:block;width:100%;padding:10px 14px 10px 0;border:0;background:none;color:inherit;font:650 15px var(--text);text-align:left;cursor:pointer}
+th[aria-sort] button::after{content:"";display:inline-block;margin-left:7px;border:5px solid transparent;border-bottom-color:currentColor;transform:translateY(-2px)}
+th[aria-sort=descending] button::after{transform:translateY(3px) rotate(180deg)}
+td{padding:0 14px 0 0;height:42px;border-bottom:1px solid var(--line);white-space:nowrap}
+td.proxy button{padding:7px 0;border:0;background:none;color:inherit;font:inherit;cursor:copy}
+td.proxy button:hover{color:var(--pass);text-decoration:underline;text-underline-offset:3px}
+td.proxy i{font-style:normal;color:var(--soft)}
+td.proxy small{display:block;color:var(--soft);font-size:12px}
+td.quiet{color:var(--soft)}
+.meter{display:inline-block;width:72px;height:5px;margin-left:12px;background:var(--line);vertical-align:middle}
+.meter span{display:block;height:100%;background:var(--pass)}
+#more{margin-top:20px}
+.note{max-width:62ch;margin:20px 0;padding:0}
+.toast{position:fixed;left:50%;bottom:24px;transform:translateX(-50%);padding:10px 18px;border-radius:4px;background:var(--ink);color:var(--paper);opacity:0;transition:opacity .15s;pointer-events:none}
+.toast.on{opacity:1}
+
+.end{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:28px 56px;padding:36px clamp(16px,3.2vw,64px) 56px;border-top:1px solid var(--line)}
+.end h2{margin:0 0 8px;font:600 21px/1.25 var(--display)}
+.end p{margin:0;max-width:58ch;color:var(--soft)}
+
+@media (max-width:1360px){.meter,td.since,th:nth-child(6){display:none}td:nth-child(2){white-space:normal}}
+@media (max-width:1180px){.desk{grid-template-columns:250px minmax(0,1fr)}.seal{grid-template-columns:auto}.seal figcaption{display:none}.seal svg{width:168px;height:168px}}
+@media (max-width:1020px){
+  .desk{grid-template-columns:minmax(0,1fr)}
+  .sift{padding:0;border-bottom:1px solid var(--line)}
+  .sift summary{display:flex;align-items:center;min-height:52px;font-weight:650;cursor:pointer}
+  .sift[open]{padding-bottom:18px}
+  .list{padding-top:18px}
+  .bar h2{flex-basis:100%}
+  thead{position:absolute;left:-999px}
+  tr{display:grid;grid-template-columns:auto auto auto 1fr;gap:0 14px;padding:8px 0;border-bottom:1px solid var(--line)}
+  td{height:auto;padding:0;border:0;color:var(--soft);font-size:15px}
+  td.proxy{grid-column:1/-1;color:var(--ink);font-size:17px}
+}
+@media (max-width:860px){
+  .top{grid-template-columns:minmax(0,1fr) 104px;gap:16px;padding-top:22px;padding-bottom:20px;align-items:start}
+  .seal svg{width:104px;height:104px}.seal text{font-size:36px}.seal path{stroke-width:.9}
+  h1{font-size:27px}#fresh{font-size:16px}
+}
+@media (prefers-reduced-motion:reduce){.toast{transition:none}}
+</style>
+</head>
+<body>
+<a class="skip" href="#list">Skip to the list</a>
+
+<header class="top">
+  <div>
+    <p class="name">PCHide Free Proxy List</p>
+    <h1>These proxies opened three HTTPS sites, and each site's real certificate came through.</h1>
+    <p id="fresh" aria-live="polite">Loading the last run</p>
+  </div>
+  <figure class="seal" id="seal" hidden>
+    <svg viewBox="-100 -100 200 200" role="img" aria-labelledby="sealtext"></svg>
+    <figcaption id="sealtext"></figcaption>
+  </figure>
+</header>
+
+<main class="desk">
+  <details class="sift" open>
+    <summary>Filters</summary>
+    <form id="sift" autocomplete="off" inert>
+      <fieldset>
+        <legend>Shelf</legend>
+        <label class="shelf" id="elite" hidden><input type="radio" name="shelf" value="elite"><span>Elite</span><b data-count="elite"></b><small>Nine checks out of ten for a day or more, 3 seconds or less.</small></label>
+        <label class="shelf"><input type="radio" name="shelf" value="stable"><span>Normal: stable</span><b data-count="stable"></b><small>Passed at least twice, 30 minutes or more apart. <span data-again="stable"></span></small></label>
+        <label class="shelf"><input type="radio" name="shelf" value="fresh"><span>Normal: fresh</span><b data-count="fresh"></b><small>Passed in the last 30 minutes, not proven over time yet. <span data-again="fresh"></span></small></label>
+        <label class="shelf"><input type="radio" name="shelf" value="both"><span>Normal: both</span><b data-count="both"></b></label>
+        <label class="shelf"><input type="radio" name="shelf" value="weak"><span>Weak</span><b data-count="weak"></b><small>Passed within a day, but seldom, or slower than 5 seconds.</small></label>
+        <label class="shelf bad"><input type="radio" name="shelf" value="rejected"><span>Removed</span><b data-count="rejected"></b><small>Showed a forged certificate: a list to block, not to use</small></label>
+      </fieldset>
+      <fieldset>
+        <legend>Protocol</legend>
+        <div class="ticks">
+          <label><input type="checkbox" name="protocol" value="http">HTTP</label>
+          <label><input type="checkbox" name="protocol" value="socks4">SOCKS4</label>
+          <label><input type="checkbox" name="protocol" value="socks5">SOCKS5</label>
+        </div>
+      </fieldset>
+      <div class="block measured">
+        <label class="head" for="country">Exit country</label>
+        <select id="country" name="country"><option value="">Any country</option></select>
+      </div>
+      <div class="block measured">
+        <label class="head" for="ms">Slowest answer: <output id="mstext">any</output></label>
+        <input type="range" id="ms" name="ms" min="1" max="11" step="1" value="11">
+      </div>
+      <div class="block">
+        <label class="head" for="text">Address or port</label>
+        <input type="search" id="text" name="text" placeholder="for example :8080">
+      </div>
+      <button type="button" class="plain" id="clear">Clear filters</button>
+    </form>
+  </details>
+
+  <section class="list" id="list" aria-label="Matching proxies">
+    <div class="bar">
+      <h2 id="count" aria-live="polite">&nbsp;</h2>
+      <label>Lines as <select id="form"><option value="url">protocol://ip:port</option><option value="bare">ip:port</option></select></label>
+      <button type="button" class="do main" id="copy" disabled>Copy</button>
+      <button type="button" class="do" id="txt" disabled>Download txt</button>
+      <button type="button" class="do" id="json" disabled>Download JSON</button>
+      <button type="button" class="do" id="csv" disabled>Download CSV</button>
+    </div>
+    <p id="file"></p>
+    <div id="rows"></div>
+    <button type="button" class="do" id="more" hidden>Show more</button>
+  </section>
+</main>
+
+<footer class="end">
+  <div><h2>What a pass proves</h2><p>We ask for tunnels to three unrelated sites, then to the rest of our list, and check every certificate, as a browser does. A proxy that reads along cannot show the real ones. It still sees which site you visit, so send no passwords.</p></div>
+  <div><h2>Use it in a program</h2><p>Every file has a fixed address in the <a href="https://github.com/themiralay/Proxy-List-World">repository</a>: by protocol, by country, by rack, as txt, JSON and CSV; also JSON lines, a Clash list and a proxychains block.</p></div>
+</footer>
+<div class="toast" id="toast" role="status"></div>
+
+<script>
+"use strict";
+const RAW = "https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/";
+const PAGE = 100;
+const $ = (selector) => document.querySelector(selector);
+const form = $("#sift");
+const names = new Intl.DisplayNames(["en"], {type: "region"});
+const state = {rows: [], rejected: null, weak: null, stats: null, sort: "uptime", down: true, shown: PAGE, matches: [], dropped: new Set()};
+
+const escape = (value) => String(value).replace(/[&<>"]/g, (c) => ({"&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;"}[c]));
+const number = (value) => value.toLocaleString("en");
+const country = (code) => { try { return code === "T1" ? "Tor" : code && code !== "XX" ? names.of(code) : "Unknown"; } catch { return code; } };
+
+function age(iso) {
+  const minutes = Math.max(0, Math.round((Date.now() - Date.parse(iso)) / 60000));
+  if (minutes < 60) return minutes + " min";
+  return minutes < 2880 ? Math.round(minutes / 60) + " h" : Math.round(minutes / 1440) + " days";
+}
+
+function filters() {
+  const data = new FormData(form);
+  return {shelf: data.get("shelf") || "stable", protocols: data.getAll("protocol"), country: data.get("country") || "",
+          ms: Number(data.get("ms")) > 10 ? 0 : Number(data.get("ms")) * 1000, text: (data.get("text") || "").trim().toLowerCase()};
+}
+
+/* "3 min ago" that keeps counting while the page is open. */
+const since = (iso) => `<span data-at="${escape(iso)}">${age(iso)} ago</span>`;
+
+function tick() {
+  for (const box of document.querySelectorAll("[data-at]")) box.textContent = age(box.dataset.at) + " ago";
+  if (state.stats && stale(state.stats.updated_at) !== state.stale) headline();
+  state.dropped.clear();                                // only here is a file that failed asked for again
+  if (!state.stats || state.stale || unloaded(asked())) sync();
+}
+const stale = (iso) => Date.now() - Date.parse(iso) > 3600000;
+
+/* The line under the title. Its warning depends on the clock, so tick() comes back when that turns. */
+function headline() {
+  const {shelves, updated_at} = state.stats;
+  state.stale = stale(updated_at);
+  $("#fresh").innerHTML = `<b>${number(shelves.stable + shelves.fresh)}</b> listed. Last check <span class="${state.stale ? "stale" : ""}">${since(updated_at)}</span>.`
+    + (state.stale ? " The list is updated every ten minutes, so something is wrong on our side." : " No free proxy answers every time, so take several.");
+}
+
+function onShelf(shelf) {
+  if (shelf === "rejected") return state.rejected || [];
+  if (shelf === "weak") return (state.weak || []).slice();
+  if (shelf === "elite") return state.rows.filter((row) => row.rack === "elite");
+  const normal = state.rows.filter((row) => row.rack !== "elite");
+  return shelf === "both" ? normal : normal.filter((row) => row.shelf === shelf);
+}
+
+function select() {
+  const wanted = filters(), loose = wanted.shelf === "rejected";
+  const rows = onShelf(wanted.shelf).filter((row) =>
+    (!wanted.protocols.length || wanted.protocols.includes(row.protocol))
+    && (loose || !wanted.country || row.country === wanted.country)
+    && (loose || !wanted.ms || (row.ms && row.ms <= wanted.ms))
+    && (!wanted.text || row.proxy.includes(wanted.text)));
+  const way = state.down ? -1 : 1;
+  const order = (a, b, key) => typeof a[key] === "number" ? a[key] - b[key] : String(a[key]).localeCompare(String(b[key]));
+  if (state.sort !== "proxy" || state.down) rows.sort((a, b) => way * order(a, b, state.sort) || order(b, a, "last_pass"));
+  return rows;
+}
+
+const HEADS = [["proxy", "Address"], ["country", "Exit country"], ["ms", "Answers in"], ["uptime", "Checks passed"], ["last_pass", "Last pass"], ["since", "Known for"]];
+
+function line(row) {
+  const address = `<td class="proxy"><button type="button" data-copy="${escape(row.proxy)}"><i>${escape(row.protocol)}://</i>${escape(row.ip)}:${escape(row.port)}</button></td>`;
+  if (!row.shelf) return `<tr>${address}<td class="quiet">forged certificate, checked ${since(row.removed_at)}</td></tr>`;
+  return `<tr>${address.replace("</td>", `<small class="quiet checked">checked ${since(row.last_check)}</small></td>`)}<td>${escape(country(row.country))}</td>
+    <td>${(row.ms / 1000).toFixed(1)} s<span class="meter"><span style="width:${Math.min(100, row.ms / 100)}%"></span></span></td>
+    <td>${row.uptime}%</td><td>${since(row.last_pass)}</td><td class="since quiet">${age(row.since)}</td></tr>`;
+}
+
+function permanentFile(wanted) {
+  const {shelf, protocols, text, ms} = wanted;
+  if (text || ms) return "";
+  if (shelf === "rejected") return protocols.length ? "" : "rejected/forged-certificate.txt";
+  if (!protocols.length && !wanted.country) return `proxies/${shelf === "both" ? "normal" : shelf}.txt`;
+  if (shelf !== "both") return "";
+  // the protocol and country files hold every listed row: link one only when no elite row is in it
+  const elite = onShelf("elite");
+  if (elite.some((row) => protocols.length ? row.protocol === protocols[0] : row.country === wanted.country)) return "";
+  if (protocols.length === 1 && !wanted.country) return `proxies/${protocols[0]}.txt`;
+  return !protocols.length && wanted.country ? `proxies/countries/${wanted.country}.txt` : "";
+}
+
+function draw() {
+  const wanted = filters(), rows = state.matches = select(), rejected = wanted.shelf === "rejected";
+  document.querySelectorAll(".measured").forEach((part) => { part.hidden = rejected; });
+  $("#mstext").value = wanted.ms ? wanted.ms / 1000 + " seconds" : "any";
+  const missing = unloaded(wanted.shelf), lost = missing && state.dropped.has(wanted.shelf), here = {};
+  for (const row of onShelf(wanted.shelf)) here[row.country] = (here[row.country] || 0) + 1;
+  for (const option of [...$("#country").options].slice(1))
+    option.textContent = country(option.value) + (missing ? "" : ` (${number(here[option.value] || 0)})`);
+  $("#count").textContent = missing ? (lost ? "Not loaded" : "Loading that list…") : rows.length === 1 ? "1 match" : number(rows.length) + " matches";
+  $("#copy").textContent = rows.length ? `Copy ${number(rows.length)}` : "Copy";
+  for (const id of ["copy", "txt", "json", "csv"]) $("#" + id).disabled = !rows.length;
+  const file = permanentFile(wanted);
+  $("#file").innerHTML = file ? `Always at <a href="${RAW + escape(file)}">${RAW + escape(file)}</a>` : "";
+  $("#rows").innerHTML = rows.length ? `<table><thead><tr>${(rejected ? HEADS.slice(0, 1) : HEADS).map(([key, title]) =>
+      `<th scope="col"${key === state.sort ? ` aria-sort="${state.down ? "descending" : "ascending"}"` : ""}><button type="button" data-sort="${key}">${title}</button></th>`).join("")}
+      ${rejected ? '<th scope="col" class="why">Why</th>' : ""}</tr></thead>
+    <tbody>${rows.slice(0, state.shown).map(line).join("")}</tbody></table>`
+    : missing ? (lost ? `<p class="note">That list did not load. This page tries again by itself.</p>` : "")
+    : `<p class="note">Nothing on this shelf fits these filters. <button type="button" class="plain" data-wider>Show stable and fresh together, without filters</button></p>`;
+  $("#more").hidden = rows.length <= state.shown;
+  remember(wanted);
+}
+
+function remember(wanted) {
+  const parts = new URLSearchParams();
+  if (wanted.shelf !== "stable") parts.set("shelf", wanted.shelf);
+  wanted.protocols.forEach((protocol) => parts.append("protocol", protocol));
+  for (const key of ["country", "text"]) if (wanted[key]) parts.set(key, wanted[key]);
+  if (wanted.ms) parts.set("ms", wanted.ms / 1000);
+  history.replaceState(null, "", parts.size ? "#" + parts : location.pathname + location.search);
+}
+
+function recall() {
+  const parts = new URLSearchParams(location.hash.slice(1)), asked = parts.get("shelf");
+  const shelf = (asked === "elite" && $("#elite").hidden ? "" : asked) || state.first || "stable";
+  form.reset();
+  for (const input of form.elements.shelf) input.checked = input.value === shelf;
+  for (const input of form.elements.protocol) input.checked = parts.getAll("protocol").includes(input.value);
+  chooseCountry(parts.get("country") || "");
+  form.elements.ms.value = parts.get("ms") || 11;
+  form.elements.text.value = parts.get("text") || "";
+}
+
+/* The seal is engraved anew by every run: its lines are the run's own counts. */
+function ring(radius, swing, waves, lines, colour) {
+  let paths = "";
+  for (let i = 0; i < lines; i++) {
+    let path = "";
+    for (let step = 0; step <= 360; step++) {
+      const turn = step * Math.PI / 180, r = radius + swing * Math.cos(waves * turn + 2 * Math.PI * i / lines);
+      path += (step ? "L" : "M") + (r * Math.cos(turn)).toFixed(1) + " " + (r * Math.sin(turn)).toFixed(1);
+    }
+    paths += `<path d="${path}Z" stroke="var(--${colour})"/>`;
+  }
+  return paths;
+}
+
+function seal(stats) {
+  const {passed, forged} = stats.day;
+  const each = [1, 2, 5, 10, 20, 50, 100, 200, 500, 1000].find((step) => Math.max(passed, forged) / step <= 24);
+  $("#seal svg").innerHTML = ring(76, 19, 8, Math.ceil(passed / each), "pass") + ring(45, 10, 7, Math.ceil(forged / each), "fake")
+    + `<text y="9">${number(stats.shelves.stable + stats.shelves.fresh)}</text>`;
+  $("#sealtext").textContent = `Engraved by the last 24 hours, one line for every ${each} addresses. Green passed at least once. Red showed a forged certificate.`;
+  $("#seal").hidden = false;
+}
+
+function toast(message) {
+  const box = $("#toast");
+  box.textContent = message;
+  box.classList.add("on");
+  clearTimeout(toast.timer);
+  toast.timer = setTimeout(() => box.classList.remove("on"), 1800);
+}
+
+async function copy(text, message) {
+  try { await navigator.clipboard.writeText(text); toast(message); }
+  catch { toast("The browser did not allow copying. Use Download txt."); }
+}
+
+function save(name, text, type) {
+  const link = document.createElement("a");
+  link.href = URL.createObjectURL(new Blob([text], {type}));
+  link.download = name;
+  link.click();
+  setTimeout(() => URL.revokeObjectURL(link.href), 1000);
+}
+
+const text = () => state.matches.map((row) => $("#form").value === "bare" ? `${row.ip}:${row.port}` : row.proxy).join("\n") + "\n";
+
+async function read(path, kind) {
+  const reply = await fetch(path, {cache: "no-cache", signal: AbortSignal.timeout(60000)});     // the only loader waits for it
+  if (!reply.ok) throw new Error(path + " answered " + reply.status);
+  return reply[kind]();
+}
+
+/* The two racks outside the main list are fetched only when someone looks at them. */
+const RACK_FILES = {__proto__: null, rejected: "proxies/removed.json", weak: "proxies/weak.json"};
+const lacks = (run, shelf) => RACK_FILES[shelf] && !run[shelf];          // not the same thing as empty
+const unloaded = (shelf) => lacks(state, shelf);
+const asked = () => new URLSearchParams(location.hash.slice(1)).get("shelf");   // the reader's shelf, also before a run
+
+/* Reads one run, all of it from the same moment and not older than the screen. Writes nothing. */
+async function whole(shelf) {
+  const files = ["proxies/all.json", "stats.json", ...(RACK_FILES[shelf] ? [RACK_FILES[shelf]] : [])];
+  for (let turn = 1; ; turn++) {
+    const [list, stats, rack] = await Promise.all(files.map((name) => read(name, "json")));
+    if (!(list.updated_at < state.stats?.updated_at) && [stats, rack].every((file) => !file || file.updated_at === list.updated_at))
+      return {rows: list.proxies, stats, rejected: null, weak: null, ...rack && {[shelf]: rack.proxies}};
+    if (turn === 3) throw new Error("the files are from different runs");
+    await new Promise((done) => setTimeout(done, turn * 1000));     // a run is still being published
+  }
+}
+
+/* The only loader. While its chain runs, whoever asks gets the same promise. */
+let running;
+const sync = () => running ||= follow().finally(() => { running = null; });
+async function follow() {
+  let run = state.stats && state, shelf, failed = false;
+  if (!run || stale(run.stats.updated_at)) try {
+    const next = await whole();                 // no rack here: the loop below asks for it, once
+    if (!run) { install(next); run = state; }   // the first run goes up at once: a slow rack must not hold the page
+    else if (next.stats.updated_at !== run.stats.updated_at) run = next;
+  } catch (error) {
+    if (!run) { console.error(error); $("#fresh").textContent = "The list is being updated. This page fills by itself."; return; }
+  }
+  do {                                          // until the run holds what the reader is looking at
+    shelf = asked();
+    if (lacks(run, shelf) && !state.dropped.has(shelf)) try {
+      const file = await read(RACK_FILES[shelf], "json");
+      run = file.updated_at === run.stats.updated_at ? {...run, [shelf]: file.proxies} : await whole(shelf);
+    } catch { state.dropped.add(shelf); failed = true; }
+  } while (shelf !== asked());
+  const torn = lacks(run, shelf) && !unloaded(shelf);       // the rows on the screen stay until the newer run brings its own
+  if (run !== state && !torn) install(run); else if (failed) draw();
+}
+
+/* Headline, rows and exports change in one step: nothing is awaited here. */
+function install({rows, stats, rejected, weak}) {
+  Object.assign(state, {rows, stats, rejected, weak});
+  show();
+  if (form.inert || ($("#elite").hidden && filters().shelf === "elite")) recall();   // inert until the first run
+  form.inert = false;
+  draw();
+}
+
+/* What the page says about the run, apart from the rows. Called again for every run it loads. */
+function show() {
+  const {stats} = state, {shelves} = stats;
+  const stable = onShelf("stable").length, normal = onShelf("both").length;
+  state.first = stable ? "stable" : normal || !state.rows.length ? "both" : "elite";
+  headline();
+  const counts = {...shelves, elite: stats.racks.elite, weak: stats.racks.weak, stable, both: normal};
+  $("#elite").hidden = !state.rows.some((row) => row.rack === "elite");
+  for (const box of document.querySelectorAll("[data-count]")) box.textContent = number(counts[box.dataset.count]);
+  for (const box of document.querySelectorAll("[data-again]")) {
+    const {share} = stats.passed_again[box.dataset.again];
+    box.textContent = share === null ? "" : `${Math.round(100 * share)}% passed again ten minutes later.`;
+  }
+  if ($("#held")) $("#held").textContent = number(shelves.elite);
+  const select = $("#country"), chosen = select.value;
+  select.length = 1;                                                   // keeps "Any country"
+  select.insertAdjacentHTML("beforeend", Object.entries(stats.countries).map(([code, count]) =>
+    `<option value="${escape(code)}">${escape(country(code))} (${number(count)})</option>`).join(""));
+  chooseCountry(chosen);
+  seal(stats);
+}
+
+/* A country that no proxy leaves from in this run can still be the chosen one. */
+function chooseCountry(code) {
+  const select = $("#country");
+  if (code && ![...select.options].some((one) => one.value === code)) select.add(new Option(`${country(code)} (0)`, code));
+  select.value = code;
+}
+
+function csv(rows) {
+  const keys = Object.keys(rows[0]);
+  const cell = (given) => {
+    const value = typeof given === "string" && /^[=+\-@]/.test(given) ? "'" + given : String(given);
+    return /[",\n]/.test(value) ? `"${value.replace(/"/g, '""')}"` : value;
+  };
+  return [keys.join(","), ...rows.map((row) => keys.map((key) => cell(row[key])).join(","))].join("\n") + "\n";
+}
+
+/* The reader changed what to look at. */
+function choose() {
+  if (!state.stats) return;                                            // install() reads the address
+  state.shown = PAGE;
+  draw();                                                              // writes the choice into the address at once
+  const {shelf} = filters();
+  if (unloaded(shelf) && !state.dropped.has(shelf)) sync();
+}
+
+form.addEventListener("input", choose);
+form.addEventListener("submit", (event) => event.preventDefault());
+addEventListener("hashchange", () => { recall(); choose(); });
+$("#clear").addEventListener("click", () => { history.replaceState(null, "", location.pathname); recall(); choose(); });
+$("#more").addEventListener("click", () => { state.shown += PAGE * 4; draw(); });
+$("#copy").addEventListener("click", () => copy(text(), `Copied ${number(state.matches.length)}`));
+$("#txt").addEventListener("click", () => save("proxies.txt", text(), "text/plain"));
+$("#json").addEventListener("click", () => save("proxies.json", JSON.stringify(state.matches, null, 1) + "\n", "application/json"));
+$("#csv").addEventListener("click", () => save("proxies.csv", csv(state.matches), "text/csv"));
+setInterval(tick, 30000);
+$("#rows").addEventListener("click", (event) => {
+  const button = event.target.closest("button");
+  if (!button) return;
+  if (button.dataset.copy) copy($("#form").value === "bare" ? button.dataset.copy.split("//")[1] : button.dataset.copy, "Copied");
+  if ("wider" in button.dataset) { history.pushState(null, "", "#shelf=both"); recall(); choose(); }
+  if (button.dataset.sort) { state.down = state.sort === button.dataset.sort && !state.down; state.sort = button.dataset.sort; draw(); }
+});
+
+if (matchMedia("(max-width:1020px)").matches) $(".sift").open = false;
+sync();
+</script>
+</body>
+</html>

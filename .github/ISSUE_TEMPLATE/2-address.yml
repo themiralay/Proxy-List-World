@@ -1,0 +1,28 @@
+name: Report an address
+description: It does not belong here, or it is yours and you want it removed
+title: "Address: "
+labels: [address]
+body:
+  - type: input
+    id: address
+    attributes:
+      label: Address
+      placeholder: 203.0.113.7:8080
+    validations:
+      required: true
+  - type: dropdown
+    id: reason
+    attributes:
+      label: What is wrong?
+      options:
+        - It is my machine, please remove it
+        - It answers with a page of its own
+        - It is listed under the wrong country or protocol
+        - Something else
+    validations:
+      required: true
+  - type: textarea
+    id: seen
+    attributes:
+      label: What did you see?
+      description: The command you used and what came back.
