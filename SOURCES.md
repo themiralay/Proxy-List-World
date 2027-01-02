@@ -1,6 +1,6 @@
 # Sources
 
-The addresses here start in lists that other people publish. Thank you to all 205 of them.
+The addresses here start in lists that other people publish. Thank you to all 204 of them.
 We check every address ourselves; only those that pass are listed.
 
 - [0Pwny/proxy-checker](https://github.com/0Pwny/proxy-checker)
@@ -180,7 +180,6 @@ We check every address ourselves; only those that pass are listed.
 - [SteepSmit/my-proxy-list](https://github.com/SteepSmit/my-proxy-list)
 - [stormsia/proxy-list](https://github.com/stormsia/proxy-list)
 - [sunny9577/proxy-scraper](https://github.com/sunny9577/proxy-scraper)
-- [themiralay/Proxy-List-World](https://github.com/themiralay/Proxy-List-World)
 - [theriturajps/proxy-list](https://github.com/theriturajps/proxy-list)
 - [TheSpeedX/PROXY-List](https://github.com/TheSpeedX/PROXY-List)
 - [TheSpeedX/SOCKS-List](https://github.com/TheSpeedX/SOCKS-List)
