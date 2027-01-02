@@ -1,152 +1,157 @@
 {
- "updated_at": "2027-01-02T16:34:59Z",
+ "updated_at": "2027-01-02T16:45:20Z",
  "shelves": {
   "elite": 0,
-  "stable": 124,
-  "fresh": 520,
+  "stable": 120,
+  "fresh": 585,
   "rejected": 2463
  },
  "racks": {
   "elite": 41,
-  "normal": 603,
-  "weak": 2676,
+  "normal": 664,
+  "weak": 2609,
   "removed": 2463
  },
  "checked_minutes_ago": {
-  "elite": 4,
-  "normal": 4,
-  "weak": 4,
-  "removed": 5520
+  "elite": 5,
+  "normal": 5,
+  "weak": 5,
+  "removed": 5531
  },
  "forging_machines": 568,
  "protocols": {
-  "http": 191,
-  "socks4": 381,
-  "socks5": 72
+  "http": 198,
+  "socks4": 385,
+  "socks5": 122
  },
  "countries": {
-  "ID": 77,
-  "JP": 49,
-  "US": 48,
-  "IN": 36,
+  "ID": 84,
+  "IN": 46,
+  "JP": 46,
+  "US": 41,
   "BR": 30,
-  "BD": 26,
-  "UA": 23,
-  "NL": 18,
-  "TH": 18,
-  "RU": 17,
-  "VN": 17,
-  "CO": 14,
-  "KH": 14,
-  "MX": 14,
-  "NP": 13,
-  "BG": 12,
+  "BD": 29,
+  "UA": 28,
+  "TH": 24,
+  "VN": 21,
+  "NP": 18,
+  "RU": 18,
+  "MX": 16,
+  "NL": 16,
+  "CO": 15,
+  "KH": 13,
+  "TR": 12,
+  "FR": 11,
   "AR": 10,
+  "CN": 10,
   "PH": 10,
-  "SG": 10,
-  "TR": 10,
-  "FR": 9,
-  "PL": 9,
-  "GB": 8,
-  "DE": 7,
+  "PL": 10,
+  "KR": 9,
+  "DE": 8,
+  "HK": 8,
+  "PK": 8,
+  "SG": 8,
+  "GB": 7,
+  "VE": 7,
   "AL": 6,
-  "CN": 6,
-  "KR": 6,
-  "ZA": 6,
-  "HK": 5,
-  "VE": 5,
+  "BG": 6,
+  "ES": 6,
+  "KE": 5,
+  "SE": 5,
+  "ZA": 5,
   "BO": 4,
-  "CA": 4,
-  "ES": 4,
-  "PK": 4,
-  "AT": 3,
+  "CL": 4,
+  "GT": 4,
+  "HU": 4,
+  "RO": 4,
   "BI": 3,
   "BW": 3,
-  "CL": 3,
+  "CA": 3,
   "CZ": 3,
   "EC": 3,
   "FI": 3,
   "GE": 3,
-  "GT": 3,
-  "HU": 3,
-  "IT": 3,
-  "KE": 3,
-  "LT": 3,
+  "GR": 3,
   "PS": 3,
-  "RO": 3,
-  "SE": 3,
+  "AM": 2,
+  "AT": 2,
+  "AU": 2,
   "CH": 2,
-  "EE": 2,
-  "GR": 2,
   "HR": 2,
+  "IQ": 2,
+  "IT": 2,
   "KG": 2,
   "KZ": 2,
+  "LT": 2,
+  "LV": 2,
   "LY": 2,
   "MK": 2,
+  "NE": 2,
+  "RS": 2,
+  "SK": 2,
   "SY": 2,
-  "TZ": 2,
-  "AE": 1,
-  "AU": 1,
+  "UG": 2,
+  "AF": 1,
   "AZ": 1,
   "BA": 1,
-  "BY": 1,
+  "BF": 1,
   "CM": 1,
   "CR": 1,
   "CY": 1,
+  "DO": 1,
+  "EE": 1,
+  "HN": 1,
   "IE": 1,
   "IL": 1,
-  "IQ": 1,
   "LA": 1,
-  "LV": 1,
+  "LS": 1,
   "MD": 1,
   "ME": 1,
   "MT": 1,
   "MW": 1,
   "MY": 1,
   "MZ": 1,
+  "PA": 1,
   "PR": 1,
-  "PY": 1,
-  "RS": 1,
+  "QA": 1,
   "SA": 1,
-  "SK": 1,
-  "UG": 1,
   "UY": 1,
   "YE": 1
  },
  "day": {
-  "checked": 172500,
-  "passed": 3419,
-  "forged": 1189
+  "checked": 172498,
+  "passed": 3412,
+  "forged": 1190
  },
  "passed_again": {
   "elite": {
-   "asked": 5182,
-   "passed": 5074,
+   "asked": 5206,
+   "passed": 5099,
    "share": 0.98
   },
   "stable": {
-   "asked": 13838,
-   "passed": 9690,
+   "asked": 13824,
+   "passed": 9672,
    "share": 0.7
   },
   "fresh": {
-   "asked": 83792,
-   "passed": 18093,
+   "asked": 83661,
+   "passed": 18075,
    "share": 0.22
   }
  },
  "run": {
-  "checked": 8407,
+  "checked": 8401,
   "outcomes": {
-   "tunnel": 303,
-   "forged": 0,
-   "broken": 292,
-   "refused": 761,
-   "silent": 7051
+   "tunnel": 433,
+   "forged": 1,
+   "broken": 303,
+   "refused": 797,
+   "silent": 6867
   },
-  "passed_again": 0.2309,
-  "seconds": 298,
-  "pool": 240352
+  "passed_again": 0.2929,
+  "seconds": 319,
+  "pool": 240089
  },
  "sources": [
   {
@@ -155,9 +160,9 @@
    "listed": 300,
    "problem": "",
    "silent_days": 0,
-   "checked": 238,
-   "passed": 7,
-   "forged": 5
+   "checked": 270,
+   "passed": 16,
+   "forged": 18
   },
   {
    "url": "http://proxydb.net/",
@@ -176,28 +181,28 @@
    "problem": "",
    "silent_days": 0,
    "checked": 500,
-   "passed": 136,
+   "passed": 138,
    "forged": 56
   },
   {
    "url": "https://api.proxyscrape.com/v4/free-proxy-list/get?request=display_proxies&proxy_format=protocolipport&format=text",
    "protocol": "http",
-   "listed": 1797,
+   "listed": 1730,
    "problem": "",
    "silent_days": 0,
-   "checked": 1734,
-   "passed": 593,
-   "forged": 99
+   "checked": 1660,
+   "passed": 581,
+   "forged": 114
   },
   {
    "url": "https://raw.githubusercontent.com/monosans/proxy-list/main/proxies/http.txt",
    "protocol": "http",
-   "listed": 1642,
+   "listed": 1755,
    "problem": "",
    "silent_days": 0,
-   "checked": 1635,
-   "passed": 522,
-   "forged": 2
+   "checked": 1750,
+   "passed": 553,
+   "forged": 12
   },
   {
    "url": "https://raw.githubusercontent.com/TheSpeedX/PROXY-List/master/http.txt",
@@ -216,18 +221,18 @@
    "problem": "",
    "silent_days": 0,
    "checked": 530,
-   "passed": 134,
+   "passed": 138,
    "forged": 9
   },
   {
    "url": "https://raw.githubusercontent.com/ALIILAPRO/Proxy/main/http.txt",
    "protocol": "http",
-   "listed": 829,
+   "listed": 966,
    "problem": "",
    "silent_days": 0,
-   "checked": 817,
-   "passed": 188,
-   "forged": 15
+   "checked": 950,
+   "passed": 215,
+   "forged": 17
   },
   {
    "url": "https://raw.githubusercontent.com/hproxy-com/free-proxy-list/main/http.txt",
@@ -236,18 +241,18 @@
    "problem": "",
    "silent_days": 0,
    "checked": 2766,
-   "passed": 560,
+   "passed": 558,
    "forged": 46
   },
   {
    "url": "https://raw.githubusercontent.com/monosans/proxy-list/main/proxies/socks4.txt",
    "protocol": "socks4",
-   "listed": 661,
+   "listed": 712,
    "problem": "",
    "silent_days": 0,
-   "checked": 660,
-   "passed": 589,
-   "forged": 0
+   "checked": 701,
+   "passed": 615,
+   "forged": 2
   },
   {
    "url": "https://raw.githubusercontent.com/TheSpeedX/PROXY-List/master/socks4.txt",
@@ -272,12 +277,12 @@
   {
    "url": "https://raw.githubusercontent.com/ALIILAPRO/Proxy/main/socks4.txt",
    "protocol": "socks4",
-   "listed": 207,
+   "listed": 226,
    "problem": "",
    "silent_days": 0,
-   "checked": 195,
-   "passed": 49,
-   "forged": 29
+   "checked": 213,
+   "passed": 43,
+   "forged": 31
   },
   {
    "url": "https://raw.githubusercontent.com/hproxy-com/free-proxy-list/main/socks4.txt",
@@ -292,12 +297,12 @@
   {
    "url": "https://raw.githubusercontent.com/monosans/proxy-list/main/proxies/socks5.txt",
    "protocol": "socks5",
-   "listed": 272,
+   "listed": 329,
    "problem": "",
    "silent_days": 0,
-   "checked": 271,
-   "passed": 155,
-   "forged": 0
+   "checked": 325,
+   "passed": 180,
+   "forged": 1
   },
   {
    "url": "https://raw.githubusercontent.com/TheSpeedX/PROXY-List/master/socks5.txt",
@@ -306,7 +311,7 @@
    "problem": "",
    "silent_days": 0,
    "checked": 1952,
-   "passed": 298,
+   "passed": 299,
    "forged": 176
   },
   {
@@ -322,12 +327,12 @@
   {
    "url": "https://raw.githubusercontent.com/ALIILAPRO/Proxy/main/socks5.txt",
    "protocol": "socks5",
-   "listed": 314,
+   "listed": 360,
    "problem": "",
    "silent_days": 0,
-   "checked": 276,
-   "passed": 25,
-   "forged": 46
+   "checked": 325,
+   "passed": 38,
+   "forged": 53
   },
   {
    "url": "https://raw.githubusercontent.com/hproxy-com/free-proxy-list/main/socks5.txt",
@@ -346,7 +351,7 @@
    "problem": "",
    "silent_days": 0,
    "checked": 5577,
-   "passed": 824,
+   "passed": 823,
    "forged": 107
   },
   {
@@ -362,12 +367,12 @@
   {
    "url": "https://raw.githubusercontent.com/zloi-user/hideip.me/main/http.txt",
    "protocol": "http",
-   "listed": 93,
+   "listed": 106,
    "problem": "",
    "silent_days": 0,
-   "checked": 93,
-   "passed": 46,
-   "forged": 1
+   "checked": 106,
+   "passed": 60,
+   "forged": 4
   },
   {
    "url": "https://raw.githubusercontent.com/proxygenerator1/ProxyGenerator/main/Stable/http.txt",
@@ -412,12 +417,12 @@
   {
    "url": "https://raw.githubusercontent.com/zloi-user/hideip.me/main/https.txt",
    "protocol": "http",
-   "listed": 16894,
+   "listed": 17077,
    "problem": "",
    "silent_days": 0,
-   "checked": 1251,
+   "checked": 1238,
    "passed": 0,
-   "forged": 0
+   "forged": 1
   },
   {
    "url": "https://raw.githubusercontent.com/proxygenerator1/ProxyGenerator/main/Stable/https.txt",
@@ -462,11 +467,11 @@
   {
    "url": "https://raw.githubusercontent.com/zloi-user/hideip.me/main/socks4.txt",
    "protocol": "socks4",
-   "listed": 996,
+   "listed": 944,
    "problem": "",
    "silent_days": 0,
-   "checked": 996,
-   "passed": 713,
+   "checked": 944,
+   "passed": 671,
    "forged": 99
   },
   {
@@ -496,7 +501,7 @@
    "problem": "",
    "silent_days": 0,
    "checked": 8058,
-   "passed": 563,
+   "passed": 564,
    "forged": 231
   },
   {
@@ -512,11 +517,11 @@
   {
    "url": "https://raw.githubusercontent.com/zloi-user/hideip.me/main/socks5.txt",
    "protocol": "socks5",
-   "listed": 604,
+   "listed": 548,
    "problem": "",
    "silent_days": 0,
-   "checked": 604,
-   "passed": 318,
+   "checked": 548,
+   "passed": 291,
    "forged": 22
   },
   {
@@ -572,32 +577,32 @@
   {
    "url": "https://raw.githubusercontent.com/vmheaven/VMHeaven.io-Free-Proxy-List/main/verified/http.txt",
    "protocol": "http",
-   "listed": 1889,
+   "listed": 2148,
    "problem": "",
    "silent_days": 0,
-   "checked": 1885,
-   "passed": 573,
+   "checked": 2144,
+   "passed": 591,
    "forged": 55
   },
   {
    "url": "https://raw.githubusercontent.com/vmheaven/VMHeaven.io-Free-Proxy-List/main/verified/https.txt",
    "protocol": "http",
-   "listed": 1457,
+   "listed": 1989,
    "problem": "",
    "silent_days": 0,
-   "checked": 1457,
-   "passed": 535,
-   "forged": 45
+   "checked": 1989,
+   "passed": 612,
+   "forged": 51
   },
   {
    "url": "https://raw.githubusercontent.com/vmheaven/VMHeaven.io-Free-Proxy-List/main/verified/socks4.txt",
    "protocol": "socks4",
-   "listed": 659,
+   "listed": 737,
    "problem": "",
    "silent_days": 0,
-   "checked": 653,
-   "passed": 587,
-   "forged": 2
+   "checked": 728,
+   "passed": 664,
+   "forged": 5
   },
   {
    "url": "https://raw.githubusercontent.com/VPSLabCloud/VPSLab-Free-Proxy-List/main/http_all.txt",
@@ -625,8 +630,8 @@
    "listed": 379,
    "problem": "",
    "silent_days": 0,
-   "checked": 343,
-   "passed": 170,
+   "checked": 345,
+   "passed": 171,
    "forged": 56
   },
   {
@@ -636,27 +641,27 @@
    "problem": "",
    "silent_days": 0,
    "checked": 8058,
-   "passed": 563,
+   "passed": 564,
    "forged": 231
   },
   {
    "url": "https://raw.githubusercontent.com/stormsia/proxy-list/main/http.txt",
    "protocol": "http",
-   "listed": 584,
+   "listed": 565,
    "problem": "",
    "silent_days": 0,
-   "checked": 64,
+   "checked": 67,
    "passed": 12,
-   "forged": 8
+   "forged": 5
   },
   {
    "url": "https://raw.githubusercontent.com/stormsia/proxy-list/main/socks5.txt",
    "protocol": "socks5",
-   "listed": 104,
+   "listed": 79,
    "problem": "",
    "silent_days": 0,
-   "checked": 104,
-   "passed": 66,
+   "checked": 79,
+   "passed": 51,
    "forged": 0
   },
   {
@@ -666,7 +671,7 @@
    "problem": "",
    "silent_days": 0,
    "checked": 1574,
-   "passed": 511,
+   "passed": 512,
    "forged": 13
   },
   {
@@ -706,7 +711,7 @@
    "problem": "",
    "silent_days": 0,
    "checked": 4928,
-   "passed": 778,
+   "passed": 779,
    "forged": 180
   },
   {
@@ -716,7 +721,7 @@
    "problem": "",
    "silent_days": 0,
    "checked": 2565,
-   "passed": 260,
+   "passed": 258,
    "forged": 35
   },
   {
@@ -732,21 +737,21 @@
   {
    "url": "https://openproxylist.xyz/http.txt",
    "protocol": "http",
-   "listed": 7400,
+   "listed": 7415,
    "problem": "",
    "silent_days": 0,
-   "checked": 7207,
-   "passed": 843,
-   "forged": 184
+   "checked": 7228,
+   "passed": 845,
+   "forged": 183
   },
   {
    "url": "https://openproxylist.xyz/socks5.txt",
    "protocol": "socks5",
-   "listed": 10585,
+   "listed": 10633,
    "problem": "",
    "silent_days": 0,
-   "checked": 10092,
-   "passed": 602,
+   "checked": 10134,
+   "passed": 597,
    "forged": 256
   },
   {
@@ -756,8 +761,8 @@
    "problem": "",
    "silent_days": 0,
    "checked": 3042,
-   "passed": 51,
-   "forged": 30
+   "passed": 50,
+   "forged": 31
   },
   {
    "url": "https://raw.githubusercontent.com/nffluaefoanr/PROXY-List/master/socks5.txt",
@@ -776,7 +781,7 @@
    "problem": "",
    "silent_days": 0,
    "checked": 2224,
-   "passed": 22,
+   "passed": 21,
    "forged": 16
   },
   {
@@ -842,12 +847,12 @@
   {
    "url": "https://raw.githubusercontent.com/zloi-user/hideip.me/main/connect.txt",
    "protocol": "http",
-   "listed": 2132,
+   "listed": 1934,
    "problem": "",
    "silent_days": 0,
-   "checked": 1673,
-   "passed": 523,
-   "forged": 12
+   "checked": 1608,
+   "passed": 496,
+   "forged": 8
   },
   {
    "url": "https://raw.githubusercontent.com/EDT-Pages/Proxy-List/main/data/http.json",
@@ -856,7 +861,7 @@
    "problem": "",
    "silent_days": 0,
    "checked": 863,
-   "passed": 272,
+   "passed": 271,
    "forged": 78
   },
   {
@@ -875,9 +880,9 @@
    "listed": 9014,
    "problem": "",
    "silent_days": 0,
-   "checked": 8374,
-   "passed": 1043,
-   "forged": 225
+   "checked": 8373,
+   "passed": 1042,
+   "forged": 224
   },
   {
    "url": "https://raw.githubusercontent.com/Anonym0usWork1221/Free-Proxies/main/proxy_files/http_proxies.txt",
@@ -886,7 +891,7 @@
    "problem": "",
    "silent_days": 0,
    "checked": 6706,
-   "passed": 863,
+   "passed": 862,
    "forged": 129
   },
   {
@@ -906,7 +911,7 @@
    "problem": "",
    "silent_days": 0,
    "checked": 7729,
-   "passed": 413,
+   "passed": 414,
    "forged": 147
   },
   {
@@ -926,8 +931,8 @@
    "problem": "",
    "silent_days": 0,
    "checked": 3042,
-   "passed": 51,
-   "forged": 30
+   "passed": 50,
+   "forged": 31
   },
   {
    "url": "https://raw.githubusercontent.com/Tianndev/free-proxy/main/proxy/http.txt",
@@ -936,7 +941,7 @@
    "problem": "",
    "silent_days": 0,
    "checked": 10526,
-   "passed": 1117,
+   "passed": 1115,
    "forged": 70
   },
   {
@@ -946,7 +951,7 @@
    "problem": "",
    "silent_days": 0,
    "checked": 7477,
-   "passed": 632,
+   "passed": 629,
    "forged": 179
   },
   {
@@ -966,7 +971,7 @@
    "problem": "",
    "silent_days": 0,
    "checked": 11729,
-   "passed": 496,
+   "passed": 497,
    "forged": 257
   },
   {
@@ -976,8 +981,8 @@
    "problem": "",
    "silent_days": 0,
    "checked": 8136,
-   "passed": 1041,
-   "forged": 217
+   "passed": 1040,
+   "forged": 218
   },
   {
    "url": "https://raw.githubusercontent.com/Vann-Dev/proxy-list/main/proxies/https.txt",
@@ -986,7 +991,7 @@
    "problem": "",
    "silent_days": 0,
    "checked": 2428,
-   "passed": 255,
+   "passed": 253,
    "forged": 35
   },
   {
@@ -1006,7 +1011,7 @@
    "problem": "",
    "silent_days": 0,
    "checked": 9745,
-   "passed": 591,
+   "passed": 592,
    "forged": 256
   },
   {
@@ -1062,12 +1067,12 @@
   {
    "url": "https://raw.githubusercontent.com/hproxy-com/free-proxy-list/main/https.txt",
    "protocol": "http",
-   "listed": 2679,
+   "listed": 2563,
    "problem": "",
    "silent_days": 0,
-   "checked": 2577,
-   "passed": 589,
-   "forged": 12
+   "checked": 2423,
+   "passed": 588,
+   "forged": 13
   },
   {
    "url": "https://raw.githubusercontent.com/proxio-io/proxy-list/main/http.txt",
@@ -1076,28 +1081,28 @@
    "problem": "",
    "silent_days": 0,
    "checked": 5858,
-   "passed": 344,
-   "forged": 34
+   "passed": 343,
+   "forged": 35
   },
   {
    "url": "https://api.openproxylist.xyz/socks4.txt",
    "protocol": "socks4",
-   "listed": 5399,
+   "listed": 5436,
    "problem": "",
    "silent_days": 0,
-   "checked": 5029,
-   "passed": 964,
+   "checked": 5061,
+   "passed": 968,
    "forged": 205
   },
   {
    "url": "https://github-proxy-list.shawty.club/http.txt",
    "protocol": "http",
-   "listed": 16649,
+   "listed": 16753,
    "problem": "",
    "silent_days": 0,
-   "checked": 16045,
-   "passed": 1398,
-   "forged": 230
+   "checked": 16082,
+   "passed": 1413,
+   "forged": 238
   },
   {
    "url": "https://github-proxy-list.shawty.club/https.txt",
@@ -1105,19 +1110,19 @@
    "listed": 19222,
    "problem": "",
    "silent_days": 0,
-   "checked": 18185,
-   "passed": 1221,
-   "forged": 146
+   "checked": 18183,
+   "passed": 1222,
+   "forged": 153
   },
   {
    "url": "https://github-proxy-list.shawty.club/socks5.txt",
    "protocol": "socks5",
-   "listed": 14568,
+   "listed": 14372,
    "problem": "",
    "silent_days": 0,
    "checked": 12733,
-   "passed": 583,
-   "forged": 273
+   "passed": 586,
+   "forged": 274
   },
   {
    "url": "https://raw.githubusercontent.com/6yyn/free-proxy-list/main/http.txt",
@@ -1126,7 +1131,7 @@
    "problem": "",
    "silent_days": 0,
    "checked": 667,
-   "passed": 129,
+   "passed": 130,
    "forged": 25
   },
   {
@@ -1156,7 +1161,7 @@
    "problem": "",
    "silent_days": 0,
    "checked": 969,
-   "passed": 460,
+   "passed": 461,
    "forged": 102
   },
   {
@@ -1235,8 +1240,8 @@
    "listed": 19619,
    "problem": "",
    "silent_days": 0,
-   "checked": 17155,
-   "passed": 563,
+   "checked": 17160,
+   "passed": 564,
    "forged": 289
   },
   {
@@ -1326,7 +1331,7 @@
    "problem": "",
    "silent_days": 0,
    "checked": 2262,
-   "passed": 267,
+   "passed": 268,
    "forged": 149
   },
   {
@@ -1416,7 +1421,7 @@
    "problem": "",
    "silent_days": 0,
    "checked": 8090,
-   "passed": 1114,
+   "passed": 1111,
    "forged": 206
   },
   {
@@ -1456,7 +1461,7 @@
    "problem": "",
    "silent_days": 0,
    "checked": 5417,
-   "passed": 592,
+   "passed": 591,
    "forged": 200
   },
   {
@@ -1476,7 +1481,7 @@
    "problem": "",
    "silent_days": 0,
    "checked": 10870,
-   "passed": 561,
+   "passed": 562,
    "forged": 262
   },
   {
@@ -1486,7 +1491,7 @@
    "problem": "",
    "silent_days": 0,
    "checked": 804,
-   "passed": 219,
+   "passed": 220,
    "forged": 24
   },
   {
@@ -1496,7 +1501,7 @@
    "problem": "",
    "silent_days": 0,
    "checked": 5329,
-   "passed": 742,
+   "passed": 743,
    "forged": 220
   },
   {
@@ -1516,7 +1521,7 @@
    "problem": "",
    "silent_days": 0,
    "checked": 2216,
-   "passed": 394,
+   "passed": 395,
    "forged": 207
   },
   {
@@ -1526,8 +1531,8 @@
    "problem": "",
    "silent_days": 0,
    "checked": 4177,
-   "passed": 188,
-   "forged": 57
+   "passed": 187,
+   "forged": 58
   },
   {
    "url": "https://raw.githubusercontent.com/SevenworksDev/proxy-list/main/proxies/unknown.txt",
@@ -1536,7 +1541,7 @@
    "problem": "",
    "silent_days": 0,
    "checked": 606,
-   "passed": 180,
+   "passed": 179,
    "forged": 5
   },
   {
@@ -1566,7 +1571,7 @@
    "problem": "",
    "silent_days": 0,
    "checked": 69,
-   "passed": 15,
+   "passed": 16,
    "forged": 0
   },
   {
@@ -1606,7 +1611,7 @@
    "problem": "",
    "silent_days": 0,
    "checked": 304,
-   "passed": 91,
+   "passed": 92,
    "forged": 141
   },
   {
@@ -1666,7 +1671,7 @@
    "problem": "",
    "silent_days": 0,
    "checked": 46,
-   "passed": 26,
+   "passed": 27,
    "forged": 12
   },
   {
@@ -1675,7 +1680,7 @@
    "listed": 12982,
    "problem": "",
    "silent_days": 0,
-   "checked": 6694,
+   "checked": 6701,
    "passed": 769,
    "forged": 39
   },
@@ -1726,7 +1731,7 @@
    "problem": "",
    "silent_days": 0,
    "checked": 501,
-   "passed": 108,
+   "passed": 109,
    "forged": 3
   },
   {
@@ -1766,7 +1771,7 @@
    "problem": "",
    "silent_days": 0,
    "checked": 530,
-   "passed": 143,
+   "passed": 144,
    "forged": 0
   },
   {
@@ -1856,7 +1861,7 @@
    "problem": "",
    "silent_days": 0,
    "checked": 466,
-   "passed": 40,
+   "passed": 39,
    "forged": 3
   },
   {
@@ -1976,7 +1981,7 @@
    "problem": "",
    "silent_days": 0,
    "checked": 291,
-   "passed": 174,
+   "passed": 175,
    "forged": 20
   },
   {
@@ -1996,7 +2001,7 @@
    "problem": "",
    "silent_days": 0,
    "checked": 54,
-   "passed": 30,
+   "passed": 31,
    "forged": 11
   },
   {
@@ -2056,7 +2061,7 @@
    "problem": "",
    "silent_days": 0,
    "checked": 2633,
-   "passed": 1329,
+   "passed": 1330,
    "forged": 18
   },
   {
@@ -3636,7 +3641,7 @@
    "problem": "",
    "silent_days": 0,
    "checked": 366,
-   "passed": 155,
+   "passed": 156,
    "forged": 137
   },
   {
@@ -3716,7 +3721,7 @@
    "problem": "",
    "silent_days": 0,
    "checked": 2566,
-   "passed": 1266,
+   "passed": 1267,
    "forged": 2
   },
   {
@@ -3746,7 +3751,7 @@
    "problem": "",
    "silent_days": 0,
    "checked": 10182,
-   "passed": 1214,
+   "passed": 1213,
    "forged": 217
   },
   {
@@ -3766,7 +3771,7 @@
    "problem": "",
    "silent_days": 0,
    "checked": 10316,
-   "passed": 606,
+   "passed": 607,
    "forged": 256
   },
   {
@@ -3886,7 +3891,7 @@
    "problem": "",
    "silent_days": 0,
    "checked": 232,
-   "passed": 156,
+   "passed": 157,
    "forged": 0
   },
   {
@@ -3916,36 +3921,36 @@
    "problem": "",
    "silent_days": 0,
    "checked": 525,
-   "passed": 266,
+   "passed": 267,
    "forged": 126
   },
   {
    "url": "https://raw.githubusercontent.com/proxygenerator1/ProxyGenerator/main/Unstable/https.txt",
    "protocol": "http",
-   "listed": 10,
+   "listed": 3,
    "problem": "",
    "silent_days": 0,
-   "checked": 10,
+   "checked": 3,
    "passed": 0,
    "forged": 0
   },
   {
    "url": "https://raw.githubusercontent.com/proxygenerator1/ProxyGenerator/main/Unstable/socks4.txt",
    "protocol": "socks4",
-   "listed": 112,
+   "listed": 121,
    "problem": "",
    "silent_days": 0,
-   "checked": 38,
-   "passed": 33,
+   "checked": 47,
+   "passed": 37,
    "forged": 0
   },
   {
    "url": "https://raw.githubusercontent.com/proxygenerator1/ProxyGenerator/main/Unstable/socks5.txt",
    "protocol": "socks5",
-   "listed": 63,
+   "listed": 60,
    "problem": "",
    "silent_days": 0,
-   "checked": 15,
+   "checked": 16,
    "passed": 8,
    "forged": 1
   },
@@ -3956,7 +3961,7 @@
    "problem": "",
    "silent_days": 0,
    "checked": 4832,
-   "passed": 140,
+   "passed": 138,
    "forged": 41
   },
   {
@@ -4026,7 +4031,7 @@
    "problem": "",
    "silent_days": 0,
    "checked": 5202,
-   "passed": 482,
+   "passed": 480,
    "forged": 181
   },
   {
@@ -4042,152 +4047,152 @@
   {
    "url": "https://raw.githubusercontent.com/vmheaven/VMHeaven-Free-Proxy-Updated/main/http.txt",
    "protocol": "http",
-   "listed": 5504,
+   "listed": 5903,
    "problem": "",
    "silent_days": 0,
-   "checked": 5492,
-   "passed": 998,
-   "forged": 62
+   "checked": 5885,
+   "passed": 1062,
+   "forged": 61
   },
   {
    "url": "https://raw.githubusercontent.com/vmheaven/VMHeaven-Free-Proxy-Updated/main/https.txt",
    "protocol": "http",
-   "listed": 5115,
+   "listed": 5625,
    "problem": "",
    "silent_days": 0,
-   "checked": 5109,
-   "passed": 1062,
-   "forged": 49
+   "checked": 5609,
+   "passed": 1147,
+   "forged": 58
   },
   {
    "url": "https://raw.githubusercontent.com/vmheaven/VMHeaven-Free-Proxy-Updated/main/socks4.txt",
    "protocol": "socks4",
-   "listed": 1196,
+   "listed": 1319,
    "problem": "",
    "silent_days": 0,
-   "checked": 1174,
-   "passed": 857,
-   "forged": 29
+   "checked": 1269,
+   "passed": 912,
+   "forged": 42
   },
   {
    "url": "https://raw.githubusercontent.com/vmheaven/VMHeaven-Free-Proxy-Updated/main/socks5.txt",
    "protocol": "socks5",
-   "listed": 902,
+   "listed": 1027,
    "problem": "",
    "silent_days": 0,
-   "checked": 893,
-   "passed": 438,
-   "forged": 40
+   "checked": 984,
+   "passed": 467,
+   "forged": 42
   },
   {
    "url": "https://raw.githubusercontent.com/vmheaven/VMHeaven.io-Free-Proxy-List/main/Country/AE/http.txt",
    "protocol": "http",
-   "listed": 1,
+   "listed": 4,
    "problem": "",
    "silent_days": 0,
-   "checked": 1,
+   "checked": 4,
    "passed": 1,
    "forged": 0
   },
   {
    "url": "https://raw.githubusercontent.com/vmheaven/VMHeaven.io-Free-Proxy-List/main/http.txt",
    "protocol": "http",
-   "listed": 5504,
+   "listed": 5903,
    "problem": "",
    "silent_days": 0,
-   "checked": 5492,
-   "passed": 998,
-   "forged": 62
+   "checked": 5885,
+   "passed": 1062,
+   "forged": 61
   },
   {
    "url": "https://raw.githubusercontent.com/vmheaven/VMHeaven.io-Free-Proxy-List/main/https.txt",
    "protocol": "http",
-   "listed": 5115,
+   "listed": 5625,
    "problem": "",
    "silent_days": 0,
-   "checked": 5109,
-   "passed": 1062,
-   "forged": 49
+   "checked": 5609,
+   "passed": 1147,
+   "forged": 58
   },
   {
    "url": "https://raw.githubusercontent.com/vmheaven/VMHeaven.io-Free-Proxy-List/main/socks4.txt",
    "protocol": "socks4",
-   "listed": 1196,
+   "listed": 1319,
    "problem": "",
    "silent_days": 0,
-   "checked": 1174,
-   "passed": 857,
-   "forged": 29
+   "checked": 1269,
+   "passed": 912,
+   "forged": 42
   },
   {
    "url": "https://raw.githubusercontent.com/vmheaven/VMHeaven.io-Free-Proxy-List/main/socks5.txt",
    "protocol": "socks5",
-   "listed": 902,
+   "listed": 1027,
    "problem": "",
    "silent_days": 0,
-   "checked": 893,
-   "passed": 438,
-   "forged": 40
+   "checked": 984,
+   "passed": 467,
+   "forged": 42
   },
   {
    "url": "https://raw.githubusercontent.com/xyzs996/free-proxy-health-list/main/http.txt",
    "protocol": "http",
-   "listed": 2770,
+   "listed": 2936,
    "problem": "",
    "silent_days": 0,
-   "checked": 2374,
-   "passed": 541,
-   "forged": 30
+   "checked": 2502,
+   "passed": 558,
+   "forged": 27
   },
   {
    "url": "https://raw.githubusercontent.com/xyzs996/free-proxy-health-list/main/https.txt",
    "protocol": "http",
-   "listed": 2834,
+   "listed": 2915,
    "problem": "",
    "silent_days": 0,
-   "checked": 2693,
-   "passed": 679,
-   "forged": 6
+   "checked": 2768,
+   "passed": 658,
+   "forged": 5
   },
   {
    "url": "https://raw.githubusercontent.com/xyzs996/free-proxy-health-list/main/proxies/protocols/socks4/data.txt",
    "protocol": "socks4",
-   "listed": 1038,
+   "listed": 999,
    "problem": "",
    "silent_days": 0,
-   "checked": 1029,
-   "passed": 762,
-   "forged": 116
+   "checked": 991,
+   "passed": 742,
+   "forged": 115
   },
   {
    "url": "https://raw.githubusercontent.com/xyzs996/free-proxy-health-list/main/socks4.txt",
    "protocol": "socks4",
-   "listed": 1038,
+   "listed": 999,
    "problem": "",
    "silent_days": 0,
-   "checked": 1029,
-   "passed": 762,
-   "forged": 116
+   "checked": 991,
+   "passed": 742,
+   "forged": 115
   },
   {
    "url": "https://raw.githubusercontent.com/xyzs996/free-proxy-health-list/main/socks5.txt",
    "protocol": "socks5",
-   "listed": 697,
+   "listed": 670,
    "problem": "",
    "silent_days": 0,
-   "checked": 680,
-   "passed": 331,
-   "forged": 124
+   "checked": 651,
+   "passed": 315,
+   "forged": 125
   },
   {
    "url": "https://raw.githubusercontent.com/z3a4/free-proxy-list/main/proxies/checked/all/all-proxies.txt",
    "protocol": "http",
-   "listed": 801,
+   "listed": 824,
    "problem": "",
    "silent_days": 0,
-   "checked": 643,
-   "passed": 133,
-   "forged": 150
+   "checked": 665,
+   "passed": 160,
+   "forged": 135
   },
   {
    "url": "https://raw.githubusercontent.com/zionaube512-sudo/live-vps-proxies/HEAD/proxies.txt",
@@ -4212,52 +4217,52 @@
   {
    "url": "https://raw.githubusercontent.com/zloi-user/hideip.me/master/connect.txt",
    "protocol": "http",
-   "listed": 1833,
+   "listed": 1934,
    "problem": "",
    "silent_days": 0,
-   "checked": 1492,
-   "passed": 461,
-   "forged": 15
+   "checked": 1608,
+   "passed": 496,
+   "forged": 8
   },
   {
    "url": "https://raw.githubusercontent.com/zloi-user/hideip.me/master/http.txt",
    "protocol": "http",
-   "listed": 89,
+   "listed": 106,
    "problem": "",
    "silent_days": 0,
-   "checked": 89,
-   "passed": 56,
+   "checked": 106,
+   "passed": 60,
    "forged": 4
   },
   {
    "url": "https://raw.githubusercontent.com/zloi-user/hideip.me/master/https.txt",
    "protocol": "http",
-   "listed": 15884,
+   "listed": 17077,
    "problem": "",
    "silent_days": 0,
-   "checked": 1358,
+   "checked": 1238,
    "passed": 0,
-   "forged": 0
+   "forged": 1
   },
   {
    "url": "https://raw.githubusercontent.com/zloi-user/hideip.me/master/socks4.txt",
    "protocol": "socks4",
-   "listed": 713,
+   "listed": 944,
    "problem": "",
    "silent_days": 0,
-   "checked": 713,
-   "passed": 512,
-   "forged": 94
+   "checked": 944,
+   "passed": 671,
+   "forged": 99
   },
   {
    "url": "https://raw.githubusercontent.com/zloi-user/hideip.me/master/socks5.txt",
    "protocol": "socks5",
-   "listed": 408,
+   "listed": 548,
    "problem": "",
    "silent_days": 0,
-   "checked": 407,
-   "passed": 233,
-   "forged": 20
+   "checked": 548,
+   "passed": 291,
+   "forged": 22
   },
   {
    "url": "https://sunny9577.github.io/proxy-scraper/generated/socks4_proxies.txt",
@@ -4285,9 +4290,9 @@
    "listed": 300,
    "problem": "",
    "silent_days": 0,
-   "checked": 292,
-   "passed": 3,
-   "forged": 0
+   "checked": 270,
+   "passed": 14,
+   "forged": 18
   },
   {
    "url": "https://raw.githubusercontent.com/lalifeier/proxy-scraper/main/proxies/raw/socks5.txt",
@@ -4296,7 +4301,7 @@
    "problem": "",
    "silent_days": 0,
    "checked": 19826,
-   "passed": 396,
+   "passed": 397,
    "forged": 0
   },
   {
@@ -4305,8 +4310,8 @@
    "listed": 17230,
    "problem": "",
    "silent_days": 0,
-   "checked": 15828,
-   "passed": 157,
+   "checked": 15843,
+   "passed": 156,
    "forged": 62
   },
   {
@@ -4326,7 +4331,7 @@
    "problem": "",
    "silent_days": 0,
    "checked": 6214,
-   "passed": 632,
+   "passed": 631,
    "forged": 104
   },
   {
@@ -4336,7 +4341,7 @@
    "problem": "",
    "silent_days": 0,
    "checked": 16864,
-   "passed": 873,
+   "passed": 871,
    "forged": 151
   },
   {
@@ -4345,8 +4350,8 @@
    "listed": 13326,
    "problem": "",
    "silent_days": 0,
-   "checked": 12282,
-   "passed": 1341,
+   "checked": 12283,
+   "passed": 1342,
    "forged": 120
   },
   {
@@ -4356,7 +4361,7 @@
    "problem": "",
    "silent_days": 0,
    "checked": 11971,
-   "passed": 380,
+   "passed": 379,
    "forged": 33
   },
   {
@@ -4366,7 +4371,7 @@
    "problem": "",
    "silent_days": 0,
    "checked": 11440,
-   "passed": 539,
+   "passed": 538,
    "forged": 228
   },
   {
@@ -4385,7 +4390,7 @@
    "listed": 19583,
    "problem": "",
    "silent_days": 0,
-   "checked": 1915,
+   "checked": 1922,
    "passed": 0,
    "forged": 3
   },
@@ -4396,7 +4401,7 @@
    "problem": "",
    "silent_days": 0,
    "checked": 15922,
-   "passed": 1000,
+   "passed": 996,
    "forged": 38
   },
   {
@@ -4416,7 +4421,7 @@
    "problem": "",
    "silent_days": 0,
    "checked": 3501,
-   "passed": 1008,
+   "passed": 1009,
    "forged": 8
   },
   {
@@ -4425,8 +4430,8 @@
    "listed": 13942,
    "problem": "",
    "silent_days": 0,
-   "checked": 5638,
-   "passed": 790,
+   "checked": 5660,
+   "passed": 789,
    "forged": 68
   },
   {
@@ -4436,7 +4441,7 @@
    "problem": "",
    "silent_days": 0,
    "checked": 2437,
-   "passed": 908,
+   "passed": 907,
    "forged": 485
   },
   {
@@ -4446,7 +4451,7 @@
    "problem": "",
    "silent_days": 0,
    "checked": 10007,
-   "passed": 951,
+   "passed": 949,
    "forged": 108
   },
   {
@@ -4455,8 +4460,8 @@
    "listed": 0,
    "problem": "too large",
    "silent_days": 0,
-   "checked": 4147,
-   "passed": 517,
+   "checked": 4154,
+   "passed": 516,
    "forged": 18
   },
   {
@@ -4476,8 +4481,8 @@
    "problem": "",
    "silent_days": 0,
    "checked": 17849,
-   "passed": 1193,
-   "forged": 88
+   "passed": 1186,
+   "forged": 89
   },
   {
    "url": "https://raw.githubusercontent.com/meid1981101-ui/SOCKS5-OB/main/all.txt",
@@ -4486,7 +4491,7 @@
    "problem": "",
    "silent_days": 0,
    "checked": 10478,
-   "passed": 219,
+   "passed": 218,
    "forged": 208
   },
   {
@@ -4506,7 +4511,7 @@
    "problem": "",
    "silent_days": 0,
    "checked": 1001,
-   "passed": 2,
+   "passed": 1,
    "forged": 3
   },
   {
@@ -4525,8 +4530,8 @@
    "listed": 3692,
    "problem": "",
    "silent_days": 0,
-   "checked": 2823,
-   "passed": 536,
+   "checked": 2824,
+   "passed": 537,
    "forged": 184
   },
   {
@@ -4536,8 +4541,8 @@
    "problem": "",
    "silent_days": 0,
    "checked": 12304,
-   "passed": 505,
-   "forged": 338
+   "passed": 506,
+   "forged": 339
   },
   {
    "url": "https://raw.githubusercontent.com/Tianndev/free-proxy/main/proxy/socks4.txt",
@@ -4545,7 +4550,7 @@
    "listed": 3225,
    "problem": "",
    "silent_days": 0,
-   "checked": 3140,
+   "checked": 3141,
    "passed": 969,
    "forged": 144
   },
@@ -4556,7 +4561,7 @@
    "problem": "",
    "silent_days": 0,
    "checked": 1298,
-   "passed": 12,
+   "passed": 11,
    "forged": 36
   },
   {
@@ -4576,7 +4581,7 @@
    "problem": "",
    "silent_days": 0,
    "checked": 2733,
-   "passed": 498,
+   "passed": 499,
    "forged": 159
   },
   {
@@ -4606,7 +4611,7 @@
    "problem": "empty",
    "silent_days": 0,
    "checked": 538,
-   "passed": 22,
+   "passed": 23,
    "forged": 0
   },
   {
@@ -4616,7 +4621,7 @@
    "problem": "",
    "silent_days": 0,
    "checked": 12629,
-   "passed": 571,
+   "passed": 569,
    "forged": 218
   },
   {
@@ -4646,8 +4651,8 @@
    "problem": "",
    "silent_days": 0,
    "checked": 8664,
-   "passed": 535,
-   "forged": 215
+   "passed": 532,
+   "forged": 216
   },
   {
    "url": "https://raw.githubusercontent.com/BlacKSnowDot0/Proxy-Pulse/main/all.txt",
@@ -4675,8 +4680,8 @@
    "listed": 4587,
    "problem": "",
    "silent_days": 0,
-   "checked": 2305,
-   "passed": 447,
+   "checked": 2309,
+   "passed": 448,
    "forged": 271
   },
   {
@@ -4696,7 +4701,7 @@
    "problem": "",
    "silent_days": 0,
    "checked": 3164,
-   "passed": 956,
+   "passed": 958,
    "forged": 299
   },
   {
@@ -4756,7 +4761,7 @@
    "problem": "",
    "silent_days": 0,
    "checked": 1001,
-   "passed": 2,
+   "passed": 1,
    "forged": 3
   },
   {
@@ -4786,7 +4791,7 @@
    "problem": "",
    "silent_days": 0,
    "checked": 691,
-   "passed": 276,
+   "passed": 277,
    "forged": 207
   },
   {
@@ -4807,7 +4812,7 @@
    "silent_days": 0,
    "checked": 14686,
    "passed": 1927,
-   "forged": 492
+   "forged": 493
   },
   {
    "url": "https://raw.githubusercontent.com/TomRiddleJunior/ProxyMan-free-proxy-list/main/protocols/socks5.txt",
@@ -4825,7 +4830,7 @@
    "listed": 1191,
    "problem": "",
    "silent_days": 0,
-   "checked": 987,
+   "checked": 988,
    "passed": 16,
    "forged": 1
   },
@@ -4836,7 +4841,7 @@
    "problem": "",
    "silent_days": 0,
    "checked": 1535,
-   "passed": 1162,
+   "passed": 1164,
    "forged": 39
   },
   {
@@ -4856,7 +4861,7 @@
    "problem": "",
    "silent_days": 0,
    "checked": 10919,
-   "passed": 592,
+   "passed": 593,
    "forged": 262
   },
   {
@@ -4866,7 +4871,7 @@
    "problem": "",
    "silent_days": 0,
    "checked": 2677,
-   "passed": 910,
+   "passed": 912,
    "forged": 286
   },
   {
@@ -4886,7 +4891,7 @@
    "problem": "",
    "silent_days": 0,
    "checked": 2791,
-   "passed": 534,
+   "passed": 535,
    "forged": 182
   },
   {
@@ -4926,7 +4931,7 @@
    "problem": "",
    "silent_days": 0,
    "checked": 2859,
-   "passed": 1586,
+   "passed": 1588,
    "forged": 11
   },
   {
@@ -4936,7 +4941,7 @@
    "problem": "",
    "silent_days": 0,
    "checked": 533,
-   "passed": 137,
+   "passed": 136,
    "forged": 61
   },
   {
@@ -4945,8 +4950,8 @@
    "listed": 4990,
    "problem": "",
    "silent_days": 0,
-   "checked": 4827,
-   "passed": 807,
+   "checked": 4829,
+   "passed": 804,
    "forged": 48
   },
   {
@@ -4996,7 +5001,7 @@
    "problem": "",
    "silent_days": 0,
    "checked": 16250,
-   "passed": 2010,
+   "passed": 2008,
    "forged": 578
   },
   {
@@ -5026,7 +5031,7 @@
    "problem": "",
    "silent_days": 0,
    "checked": 330,
-   "passed": 139,
+   "passed": 138,
    "forged": 5
   },
   {
@@ -5056,7 +5061,7 @@
    "problem": "",
    "silent_days": 0,
    "checked": 1415,
-   "passed": 199,
+   "passed": 198,
    "forged": 146
   }
  ],
