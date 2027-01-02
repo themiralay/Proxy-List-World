@@ -1,24 +1,24 @@
 # PCHide Free Proxy List
 
-**572 free proxies that opened verified HTTPS tunnels to three different sites in the last 30 minutes.** On the block list: 2,463 addresses that showed a forged certificate.
+**566 free proxies that opened verified HTTPS tunnels to three different sites in the last 30 minutes.** On the block list: 2,463 addresses that showed a forged certificate.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="card-dark.svg">
-  <img src="card-light.svg" alt="Last 24 hours: 172,782 addresses checked, 3,412 passed for three sites, 1,189 offered a forged certificate." width="880">
+  <img src="card-light.svg" alt="Last 24 hours: 170,147 addresses checked, 3,406 passed for three sites, 1,189 offered a forged certificate." width="880">
 </picture>
 
-Updated 2027-01-02 17:44 UTC. A new run every ten minutes.
+Updated 2027-01-02 17:54 UTC. A new run every ten minutes.
 
 | Rack | Shelf | Now | Passed again ten minutes later | What it means | Get it |
 |---|---|--:|--:|---|---|
 | Elite | **Elite** | 41 | | Passed nine checks out of ten for a day or more, in 3 seconds or less; not repeated under Normal · checked 4 min ago | [txt](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/proxies/elite.txt) |
-| Normal | **Stable** | 71 | 70% | Passed at least twice, 30 minutes or more apart, and in 50% of checks or more · checked 4 min ago | [txt](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/proxies/stable.txt) |
-| Normal | **Fresh** | 460 | 21% | Passed in the last 30 minutes; not proven over time yet · checked 4 min ago | [txt](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/proxies/fresh.txt) |
-| Weak | Weak | 2,736 | | Passed in the last 24 hours, but slower than 5 seconds, or gone quiet after passing fewer than half of its checks · checked 4 min ago | [txt](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/proxies/weak.txt) · [JSON](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/proxies/weak.json) · [CSV](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/proxies/weak.csv) |
+| Normal | **Stable** | 75 | 70% | Passed at least twice, 30 minutes or more apart, and in 50% of checks or more · checked 4 min ago | [txt](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/proxies/stable.txt) |
+| Normal | **Fresh** | 450 | 21% | Passed in the last 30 minutes; not proven over time yet · checked 4 min ago | [txt](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/proxies/fresh.txt) |
+| Weak | Weak | 2,740 | | Passed in the last 24 hours, but slower than 5 seconds, or gone quiet after passing fewer than half of its checks · checked 4 min ago | [txt](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/proxies/weak.txt) · [JSON](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/proxies/weak.json) · [CSV](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/proxies/weak.csv) |
 | Removed | Removed | 2,463 | | Showed a forged certificate, on 568 machines. A list to block, not to use · kept for thirty days | [txt](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/rejected/forged-certificate.txt) · [when](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/proxies/removed.csv) · [machines](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/rejected/machines.txt) |
 
-By protocol: [HTTP 164](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/proxies/http.txt) · [SOCKS4 303](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/proxies/socks4.txt) · [SOCKS5 105](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/proxies/socks5.txt)<br>
-By exit country: [ID 69](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/proxies/countries/ID.txt) · [JP 45](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/proxies/countries/JP.txt) · [US 41](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/proxies/countries/US.txt) · [IN 39](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/proxies/countries/IN.txt) · [BR 30](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/proxies/countries/BR.txt) · [UA 30](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/proxies/countries/UA.txt) · [BD 22](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/proxies/countries/BD.txt) · [CO 17](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/proxies/countries/CO.txt) · [TH 16](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/proxies/countries/TH.txt) · [RU 14](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/proxies/countries/RU.txt) · [KH 13](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/proxies/countries/KH.txt) · [VN 13](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/proxies/countries/VN.txt) · [all](https://themiralay.github.io/Proxy-List-World/)<br>
+By protocol: [HTTP 154](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/proxies/http.txt) · [SOCKS4 311](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/proxies/socks4.txt) · [SOCKS5 101](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/proxies/socks5.txt)<br>
+By exit country: [ID 66](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/proxies/countries/ID.txt) · [IN 44](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/proxies/countries/IN.txt) · [JP 43](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/proxies/countries/JP.txt) · [US 39](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/proxies/countries/US.txt) · [UA 31](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/proxies/countries/UA.txt) · [BR 25](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/proxies/countries/BR.txt) · [BD 20](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/proxies/countries/BD.txt) · [TH 20](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/proxies/countries/TH.txt) · [CO 16](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/proxies/countries/CO.txt) · [RU 14](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/proxies/countries/RU.txt) · [VN 13](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/proxies/countries/VN.txt) · [MX 11](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/proxies/countries/MX.txt) · [all](https://themiralay.github.io/Proxy-List-World/)<br>
 Everything with speed and history: [JSON](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/proxies/all.json) · [CSV](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/proxies/all.csv) · [JSON lines](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/proxies/all.jsonl) · [Clash](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/proxies/clash.yaml) · [proxychains](https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/proxies/proxychains.conf) · [search and filter](https://themiralay.github.io/Proxy-List-World/)
 
 ## Use one
@@ -59,20 +59,20 @@ Thank you to everyone who publishes a list that we read: [all of them by name](S
 
 | Source | Protocol | Listed | Checked | Passed | Forged |
 |---|---|--:|--:|--:|--:|
-| [wuyingzhishang/proxy-checker](https://raw.githubusercontent.com/wuyingzhishang/proxy-checker/main/proxy.json) | http | 16,534 | 16,249 | 2,003 | 578 |
-| [CharlesPikachu/freeproxy](https://raw.githubusercontent.com/CharlesPikachu/freeproxy/master/proxies.json) | http | 15,099 | 14,686 | 1,933 | 493 |
-| [deproxy-io/free-proxy-list](https://raw.githubusercontent.com/deproxy-io/free-proxy-list/main/proxies/all.txt) | http | 3,455 | 3,116 | 1,699 | 12 |
-| [github-proxy-list.shawty.club](https://github-proxy-list.shawty.club/http.txt) | http | 16,864 | 16,237 | 1,416 | 234 |
-| [monosans/proxy-list](https://raw.githubusercontent.com/monosans/proxy-list/main/proxies/all.txt) | http | 2,829 | 2,793 | 1,364 | 31 |
-| [MADEVAL/free-proxy-list](https://raw.githubusercontent.com/MADEVAL/free-proxy-list/main/elite.txt) | http | 13,326 | 12,283 | 1,345 | 119 |
-| [elliottophellia/proxylist](https://raw.githubusercontent.com/elliottophellia/proxylist/master/results/pmix_checked.txt) | http | 2,663 | 2,633 | 1,331 | 18 |
-| [github-proxy-list.shawty.club](https://github-proxy-list.shawty.club/https.txt) | http | 19,493 | 18,376 | 1,234 | 162 |
-| [nguyenduytan/NDT-Proxy-Scraper](https://raw.githubusercontent.com/nguyenduytan/NDT-Proxy-Scraper/main/http.txt) | http | 10,451 | 10,181 | 1,209 | 216 |
-| [bond2bill/free-proxies](https://raw.githubusercontent.com/bond2bill/free-proxies/main/proxies.txt) | http | 1,712 | 1,531 | 1,156 | 41 |
-| [Tianndev/free-proxy](https://raw.githubusercontent.com/Tianndev/free-proxy/main/proxy/http.txt) | http | 10,595 | 10,525 | 1,110 | 69 |
-| [Mohammedcha/ProxRipper](https://raw.githubusercontent.com/Mohammedcha/ProxRipper/main/full_proxies/http.txt) | http | 8,286 | 8,090 | 1,105 | 206 |
-| [vmheaven/VMHeaven-Free-Proxy-Updated](https://raw.githubusercontent.com/vmheaven/VMHeaven-Free-Proxy-Updated/main/https.txt) | http | 5,629 | 5,608 | 1,088 | 64 |
-| [vmheaven/VMHeaven.io-Free-Proxy-List](https://raw.githubusercontent.com/vmheaven/VMHeaven.io-Free-Proxy-List/main/https.txt) | http | 5,629 | 5,608 | 1,088 | 64 |
+| [wuyingzhishang/proxy-checker](https://raw.githubusercontent.com/wuyingzhishang/proxy-checker/main/proxy.json) | http | 16,534 | 16,249 | 2,001 | 578 |
+| [CharlesPikachu/freeproxy](https://raw.githubusercontent.com/CharlesPikachu/freeproxy/master/proxies.json) | http | 15,099 | 14,686 | 1,927 | 493 |
+| [deproxy-io/free-proxy-list](https://raw.githubusercontent.com/deproxy-io/free-proxy-list/main/proxies/all.txt) | http | 3,455 | 3,116 | 1,695 | 12 |
+| [github-proxy-list.shawty.club](https://github-proxy-list.shawty.club/http.txt) | http | 16,864 | 16,238 | 1,409 | 234 |
+| [monosans/proxy-list](https://raw.githubusercontent.com/monosans/proxy-list/main/proxies/all.txt) | http | 2,829 | 2,793 | 1,363 | 31 |
+| [MADEVAL/free-proxy-list](https://raw.githubusercontent.com/MADEVAL/free-proxy-list/main/elite.txt) | http | 13,326 | 12,284 | 1,343 | 119 |
+| [elliottophellia/proxylist](https://raw.githubusercontent.com/elliottophellia/proxylist/master/results/pmix_checked.txt) | http | 2,663 | 2,633 | 1,330 | 18 |
+| [github-proxy-list.shawty.club](https://github-proxy-list.shawty.club/https.txt) | http | 19,493 | 18,377 | 1,229 | 162 |
+| [nguyenduytan/NDT-Proxy-Scraper](https://raw.githubusercontent.com/nguyenduytan/NDT-Proxy-Scraper/main/http.txt) | http | 10,451 | 10,182 | 1,204 | 216 |
+| [bond2bill/free-proxies](https://raw.githubusercontent.com/bond2bill/free-proxies/main/proxies.txt) | http | 1,712 | 1,531 | 1,157 | 41 |
+| [Tianndev/free-proxy](https://raw.githubusercontent.com/Tianndev/free-proxy/main/proxy/http.txt) | http | 10,595 | 10,526 | 1,104 | 69 |
+| [Mohammedcha/ProxRipper](https://raw.githubusercontent.com/Mohammedcha/ProxRipper/main/full_proxies/http.txt) | http | 8,286 | 8,090 | 1,097 | 206 |
+| [vmheaven/VMHeaven-Free-Proxy-Updated](https://raw.githubusercontent.com/vmheaven/VMHeaven-Free-Proxy-Updated/main/https.txt) | http | 5,629 | 5,608 | 1,081 | 64 |
+| [vmheaven/VMHeaven.io-Free-Proxy-List](https://raw.githubusercontent.com/vmheaven/VMHeaven.io-Free-Proxy-List/main/https.txt) | http | 5,629 | 5,608 | 1,081 | 64 |
 | [github-proxy-list.shawty.club](https://github-proxy-list.shawty.club/socks4.txt) | socks4 | 9,045 | 8,396 | 1,055 | 225 |
 
 All of them, with the ones that failed, are in [stats.json](stats.json).
